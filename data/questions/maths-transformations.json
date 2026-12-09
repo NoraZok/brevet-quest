@@ -1,0 +1,743 @@
+{
+  "zone": "maths-transformations",
+  "questions": [
+    {
+      "id": "trans-001",
+      "notion": "trans-symetries",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un repère d'origine O, on considère le point A(3 ; 2). Quelles sont les coordonnées de son symétrique par rapport à O ?",
+      "choix": [
+        "(−3 ; −2)",
+        "(−3 ; 2)",
+        "(3 ; −2)",
+        "(2 ; 3)"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : O est le milieu de [AA'], donc les deux coordonnées changent de signe.",
+        "(−3 ; 2) est le symétrique de A par rapport à l'axe des ordonnées (symétrie axiale), pas par rapport au point O.",
+        "(3 ; −2) est le symétrique de A par rapport à l'axe des abscisses (symétrie axiale), pas par rapport au point O.",
+        "Échanger les coordonnées ne correspond pas à une symétrie centrale de centre O."
+      ],
+      "regle": "Symétrie centrale de centre O : O est le milieu du segment qui joint un point et son image. Dans un repère, le symétrique de (x ; y) par rapport à l'origine est (−x ; −y).",
+      "application": "O est le milieu de [AA'] : A(3 ; 2) a pour image A'(−3 ; −2)."
+    },
+    {
+      "id": "trans-002",
+      "notion": "trans-symetries",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le miroir enchanté du donjon agit comme une symétrie axiale d'axe d. Une gemme A est posée à 3 cm de la droite d. Son reflet A' est son symétrique par rapport à d. Quelle est la distance AA' ?",
+      "choix": [
+        "3 cm",
+        "6 cm",
+        "1,5 cm",
+        "9 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "3 cm, c'est la distance de A à l'axe. Le reflet est aussi à 3 cm, mais de l'autre côté.",
+        "Oui : A et A' sont chacun à 3 cm de l'axe, de part et d'autre : AA' = 3 + 3 = 6 cm.",
+        "1,5 cm, c'est la moitié de 3 cm : il faut au contraire doubler la distance à l'axe.",
+        "9 cm, c'est 3 × 3 : la distance à l'axe se double, elle ne se met pas au carré ni ne se triple."
+      ],
+      "regle": "Symétrie axiale d'axe d : d est la médiatrice du segment qui joint un point et son image. Le point et son image sont à la même distance de l'axe, de part et d'autre.",
+      "application": "L'axe d est la médiatrice de [AA'] : A est à 3 cm de d, A' aussi, donc AA' = 6 cm."
+    },
+    {
+      "id": "trans-003",
+      "notion": "trans-symetries",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Dans une symétrie de centre O, O est le milieu de [AA'].",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition de la symétrie centrale."
+        },
+        {
+          "texte": "Dans une symétrie axiale, l'axe est la médiatrice de [AA'].",
+          "vrai": true,
+          "explication": "Vrai : l'axe est perpendiculaire à [AA'] et passe par son milieu."
+        },
+        {
+          "texte": "Une symétrie centrale, c'est un demi-tour autour du centre.",
+          "vrai": true,
+          "explication": "Vrai : c'est une rotation de 180°."
+        },
+        {
+          "texte": "Le centre d'une symétrie centrale a pour image un autre point.",
+          "vrai": false,
+          "explication": "Faux : le centre est son propre symétrique, il ne bouge pas."
+        },
+        {
+          "texte": "Un point situé sur l'axe d'une symétrie axiale est son propre symétrique.",
+          "vrai": true,
+          "explication": "Vrai : il est à une distance nulle de l'axe, il ne bouge pas."
+        },
+        {
+          "texte": "Le symétrique de (−1 ; 4) par rapport à l'origine est (1 ; −4).",
+          "vrai": true,
+          "explication": "Vrai : les deux coordonnées changent de signe."
+        },
+        {
+          "texte": "Un triangle équilatéral a un centre de symétrie.",
+          "vrai": false,
+          "explication": "Faux : il a trois axes de symétrie, mais aucun centre de symétrie."
+        },
+        {
+          "texte": "Une symétrie centrale réduit la taille d'une figure.",
+          "vrai": false,
+          "explication": "Faux : elle conserve les longueurs ; l'image est superposable à la figure."
+        },
+        {
+          "texte": "Un parallélogramme a pour centre de symétrie le point d'intersection de ses diagonales.",
+          "vrai": true,
+          "explication": "Vrai : ses diagonales se coupent en leur milieu."
+        },
+        {
+          "texte": "Le symétrique de (5 ; 2) par rapport à l'axe des abscisses est (−5 ; 2).",
+          "vrai": false,
+          "explication": "Faux : par rapport à l'axe des abscisses, c'est l'ordonnée qui change de signe : (5 ; −2)."
+        }
+      ],
+      "regle": "Symétrie centrale de centre O : O est le milieu du segment qui joint un point et son image. Dans un repère, le symétrique de (x ; y) par rapport à l'origine est (−x ; −y). Symétrie axiale d'axe d : d est la médiatrice du segment qui joint un point et son image. Le point et son image sont à la même distance de l'axe, de part et d'autre."
+    },
+    {
+      "id": "trans-004",
+      "notion": "trans-symetries",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Dans un repère, j'ai construit le symétrique B' du point B(1 ; 4) par rapport au point C(3 ; 2). Où est mon erreur ?",
+      "lignes": [
+        "C doit être le milieu de [BB'].",
+        "Pour aller de B à C, on ajoute 2 à l'abscisse et on enlève 2 à l'ordonnée.",
+        "Pour aller de C à B', on fait le même déplacement : B' = (3 + 2 ; 2 + 2).",
+        "Donc B'(5 ; 4)."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est la définition de la symétrie de centre C.",
+        "Cette ligne est juste : 3 − 1 = 2 et 2 − 4 = −2.",
+        "C'est bien là ! Bram a écrit le bon déplacement mais l'a mal appliqué : il faut enlever 2 à l'ordonnée. B' = (3 + 2 ; 2 − 2) = (5 ; 0).",
+        "Cette ligne découle de l'erreur précédente. Le bon résultat est B'(5 ; 0) : C(3 ; 2) est bien le milieu de B(1 ; 4) et B'(5 ; 0)."
+      ],
+      "regle": "Symétrie centrale de centre O : O est le milieu du segment qui joint un point et son image. Dans un repère, le symétrique de (x ; y) par rapport à l'origine est (−x ; −y).",
+      "application": "De B à C : +2 en abscisse, −2 en ordonnée. On recommence à partir de C : B'(5 ; 0)."
+    },
+    {
+      "id": "trans-005",
+      "notion": "trans-symetries",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un repère, quel est le symétrique du point M(−2 ; 5) par rapport à l'axe des ordonnées ?",
+      "choix": [
+        "(−2 ; −5)",
+        "(2 ; −5)",
+        "(2 ; 5)",
+        "(5 ; −2)"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "(−2 ; −5) est le symétrique par rapport à l'axe des abscisses : c'est l'ordonnée qui a changé de signe.",
+        "(2 ; −5) est le symétrique par rapport à l'origine (symétrie centrale) : les deux signes ont changé.",
+        "Oui : l'axe des ordonnées est vertical ; le point reste à la même hauteur et passe de l'autre côté. Seule l'abscisse change de signe.",
+        "Échanger les coordonnées ne correspond pas à cette symétrie."
+      ],
+      "regle": "Symétrie axiale d'axe d : d est la médiatrice du segment qui joint un point et son image. Le point et son image sont à la même distance de l'axe, de part et d'autre.",
+      "application": "L'axe des ordonnées est vertical : M(−2 ; 5) a pour image (2 ; 5), à la même hauteur et à la même distance de l'axe."
+    },
+    {
+      "id": "trans-006",
+      "notion": "trans-symetries",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla t'apprend à construire, à l'équerre et au compas, le symétrique d'une rune A par rapport à une droite d (A n'est pas sur d). Remets les étapes dans l'ordre.",
+      "elements": [
+        "Tracer la droite perpendiculaire à d passant par A.",
+        "Nommer H le point d'intersection de cette perpendiculaire avec d.",
+        "Prendre au compas la longueur AH.",
+        "Reporter cette longueur à partir de H, sur la perpendiculaire, de l'autre côté de d.",
+        "Nommer A' le point obtenu : c'est le symétrique de A."
+      ],
+      "explication": "On trace d'abord la perpendiculaire, on repère le pied H, puis on reporte la distance AH de l'autre côté de l'axe.",
+      "regle": "Symétrie axiale d'axe d : d est la médiatrice du segment qui joint un point et son image. Le point et son image sont à la même distance de l'axe, de part et d'autre.",
+      "application": "A' est sur la perpendiculaire à d passant par A, avec HA' = HA : d est bien la médiatrice de [AA']."
+    },
+    {
+      "id": "trans-007",
+      "notion": "trans-translation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un repère, la translation qui transforme A(1 ; 1) en B(4 ; 3) transforme C(2 ; 5) en D. Quelles sont les coordonnées de D ?",
+      "choix": [
+        "(5 ; 7)",
+        "(6 ; 8)",
+        "(−1 ; 3)",
+        "(3 ; 2)"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : de A à B, on ajoute 3 à l'abscisse et 2 à l'ordonnée. On fait pareil à partir de C : D(2 + 3 ; 5 + 2) = (5 ; 7).",
+        "(6 ; 8), c'est C + B : tu as ajouté les coordonnées de B au lieu du déplacement de A vers B.",
+        "(−1 ; 3), c'est le déplacement dans le mauvais sens (on a enlevé 3 et 2) : c'est la translation de B vers A.",
+        "(3 ; 2) est le déplacement de A vers B, pas l'image de C."
+      ],
+      "regle": "Une translation fait glisser toutes les figures du même déplacement : même direction, même sens, même longueur. Chaque point subit exactement le même décalage.",
+      "application": "Déplacement de A vers B : +3 et +2. Appliqué à C(2 ; 5) : D(5 ; 7)."
+    },
+    {
+      "id": "trans-008",
+      "notion": "trans-translation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "A, B et C sont trois points non alignés. La translation qui transforme A en B transforme C en D. Que peut-on affirmer ?",
+      "choix": [
+        "ABDC est un parallélogramme",
+        "ABCD est un parallélogramme",
+        "ABDC est toujours un rectangle",
+        "ABDC est un trapèze dont les côtés [AB] et [CD] ont des longueurs différentes"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : [AB] et [CD] sont parallèles, de même longueur et dans le même sens. Dans l'ordre A, B, D, C, on obtient un parallélogramme.",
+        "Attention à l'ordre des lettres : dans ABCD, [AB] et [CD] seraient des côtés opposés parcourus en sens contraires. Le bon nom est ABDC.",
+        "Rien n'impose d'angle droit : ABDC est un parallélogramme, mais pas forcément un rectangle.",
+        "Une translation conserve les longueurs : CD = AB."
+      ],
+      "regle": "Une translation fait glisser toutes les figures du même déplacement : même direction, même sens, même longueur. Chaque point subit exactement le même décalage. Si la translation qui transforme A en B transforme C en D, alors ABDC est un parallélogramme (éventuellement aplati).",
+      "application": "Le déplacement de C vers D est le même que de A vers B : [AB] et [CD] sont parallèles et de même longueur, donc ABDC est un parallélogramme."
+    },
+    {
+      "id": "trans-009",
+      "notion": "trans-translation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le grimoire décrit quatre sortilèges de déplacement. Lequel est une translation ?",
+      "choix": [
+        "La figure glisse en ligne droite, sans tourner ni se retourner",
+        "La figure tourne autour d'un point fixe",
+        "La figure se retourne comme dans un miroir",
+        "La figure garde sa forme mais double de taille"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : une translation est un glissement ; tous les points bougent du même déplacement.",
+        "Tourner autour d'un point fixe, c'est une rotation.",
+        "Se retourner comme dans un miroir, c'est une symétrie axiale.",
+        "Changer de taille, c'est un agrandissement : une translation conserve les longueurs."
+      ],
+      "regle": "Une translation fait glisser toutes les figures du même déplacement : même direction, même sens, même longueur. Chaque point subit exactement le même décalage.",
+      "application": "Glisser en ligne droite, sans tourner ni retourner : c'est la définition d'une translation."
+    },
+    {
+      "id": "trans-010",
+      "notion": "trans-translation",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Grimbold déplace son étal par une translation : 5 unités vers la droite et 2 vers le bas. L'étal est un triangle P(0 ; 0), Q(2 ; 0), R(1 ; 3). J'ai calculé les nouvelles positions. Où est mon erreur ?",
+      "lignes": [
+        "Chaque point gagne 5 en abscisse et perd 2 en ordonnée.",
+        "P(0 ; 0) devient P'(5 ; −2).",
+        "Q(2 ; 0) devient Q'(7 ; −2).",
+        "R(1 ; 3) devient R'(6 ; 5)."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : vers la droite, l'abscisse augmente ; vers le bas, l'ordonnée diminue.",
+        "Cette ligne est juste : 0 + 5 = 5 et 0 − 2 = −2.",
+        "Cette ligne est juste : 2 + 5 = 7 et 0 − 2 = −2.",
+        "C'est bien là ! Bram a ajouté 2 à l'ordonnée au lieu de l'enlever : 3 − 2 = 1, donc R'(6 ; 1)."
+      ],
+      "regle": "Une translation fait glisser toutes les figures du même déplacement : même direction, même sens, même longueur. Chaque point subit exactement le même décalage.",
+      "application": "Chaque point subit le même déplacement (+5 ; −2) : P'(5 ; −2), Q'(7 ; −2), R'(6 ; 1)."
+    },
+    {
+      "id": "trans-011",
+      "notion": "trans-translation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un repère, une translation transforme E(−3 ; 1) en F(0 ; −1). Quelle est l'image de G(2 ; 2) ?",
+      "choix": [
+        "(5 ; 4)",
+        "(−1 ; 4)",
+        "(2 ; 1)",
+        "(5 ; 0)"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "(5 ; 4) : l'abscisse est juste, mais l'ordonnée doit diminuer de 2 (de 1 à −1), pas augmenter.",
+        "(−1 ; 4) : tu as appliqué le déplacement à l'envers, de F vers E.",
+        "(2 ; 1) : tu as ajouté les coordonnées de F à G, au lieu du déplacement de E vers F.",
+        "Oui : de E à F, l'abscisse augmente de 3 et l'ordonnée diminue de 2. G(2 ; 2) devient (5 ; 0)."
+      ],
+      "regle": "Une translation fait glisser toutes les figures du même déplacement : même direction, même sens, même longueur. Chaque point subit exactement le même décalage.",
+      "application": "Déplacement de E vers F : 0 − (−3) = +3 et −1 − 1 = −2. Image de G : (2 + 3 ; 2 − 2) = (5 ; 0)."
+    },
+    {
+      "id": "trans-012",
+      "notion": "trans-translation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la carte au trésor, la caravane part de la case (2 ; 1) et arrive en (6 ; 4) en glissant tout droit, sans tourner. Au départ, son drapeau était en (3 ; 3). Où est le drapeau à l'arrivée ?",
+      "choix": [
+        "(7 ; 6)",
+        "(−1 ; 0)",
+        "(9 ; 7)",
+        "(4 ; 3)"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la caravane avance de +4 en abscisse et +3 en ordonnée ; le drapeau fait le même trajet : (3 + 4 ; 3 + 3) = (7 ; 6).",
+        "(−1 ; 0) : tu as appliqué le déplacement dans le mauvais sens.",
+        "(9 ; 7) : tu as ajouté les coordonnées de l'arrivée (6 ; 4) au drapeau, au lieu du déplacement (4 ; 3).",
+        "(4 ; 3) est le déplacement lui-même, pas la nouvelle position du drapeau."
+      ],
+      "regle": "Une translation fait glisser toutes les figures du même déplacement : même direction, même sens, même longueur. Chaque point subit exactement le même décalage.",
+      "application": "Glisser sans tourner, c'est une translation : déplacement (+4 ; +3), donc le drapeau passe de (3 ; 3) à (7 ; 6)."
+    },
+    {
+      "id": "trans-013",
+      "notion": "trans-rotation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un repère d'origine O, le point A(4 ; 0) tourne autour de O d'un angle de 90°, dans le sens inverse des aiguilles d'une montre. Quelle est son image ?",
+      "choix": [
+        "(0 ; −4)",
+        "(0 ; 4)",
+        "(−4 ; 0)",
+        "(4 ; 4)"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "(0 ; −4) est l'image dans le sens des aiguilles d'une montre : le sens compte.",
+        "Oui : A est à droite de O ; un quart de tour dans le sens inverse des aiguilles d'une montre l'amène au-dessus de O, toujours à 4 unités.",
+        "(−4 ; 0) correspond à un demi-tour (180°), pas à un quart de tour.",
+        "(4 ; 4) n'est pas à la même distance de O que A : une rotation conserve la distance au centre."
+      ],
+      "regle": "Une rotation est définie par un centre, un angle et un sens. Chaque point tourne autour du centre de cet angle, en restant à la même distance du centre.",
+      "application": "OA = 4 et l'angle vaut 90° dans le sens inverse des aiguilles d'une montre : A(4 ; 0) va en (0 ; 4)."
+    },
+    {
+      "id": "trans-014",
+      "notion": "trans-rotation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La grande aiguille de l'horloge de la tour tourne autour du centre du cadran. De quel angle tourne-t-elle entre 12 h 00 et 12 h 20 ?",
+      "choix": [
+        "20°",
+        "60°",
+        "120°",
+        "240°"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "20 minutes ne font pas 20° : le tour complet (360°) se fait en 60 minutes.",
+        "60°, c'est l'angle parcouru en 10 minutes seulement.",
+        "Oui : en 60 minutes la grande aiguille fait 360°, donc 6° par minute ; en 20 minutes : 20 × 6 = 120°.",
+        "240°, c'est l'angle parcouru en 40 minutes (ou l'angle restant pour finir le tour)."
+      ],
+      "regle": "Une rotation est définie par un centre, un angle et un sens. Chaque point tourne autour du centre de cet angle, en restant à la même distance du centre.",
+      "application": "La grande aiguille fait une rotation de 360° en 60 min, soit 6° par minute : 20 × 6 = 120°, dans le sens des aiguilles d'une montre."
+    },
+    {
+      "id": "trans-015",
+      "notion": "trans-rotation",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Une rotation de 180° est une symétrie centrale.",
+          "vrai": true,
+          "explication": "Vrai : un demi-tour autour d'un point, c'est la symétrie de centre ce point."
+        },
+        {
+          "texte": "Pour décrire une rotation, il faut un centre, un angle et un sens.",
+          "vrai": true,
+          "explication": "Vrai : sans le sens, on ne sait pas de quel côté tourner (sauf pour 180°)."
+        },
+        {
+          "texte": "Le centre d'une rotation bouge pendant la rotation.",
+          "vrai": false,
+          "explication": "Faux : le centre est le seul point qui ne bouge pas (pour un angle qui n'est pas un tour complet)."
+        },
+        {
+          "texte": "Si A' est l'image de A par une rotation de centre O, alors OA' = OA.",
+          "vrai": true,
+          "explication": "Vrai : chaque point reste à la même distance du centre."
+        },
+        {
+          "texte": "Une rotation peut agrandir une figure.",
+          "vrai": false,
+          "explication": "Faux : une rotation conserve les longueurs."
+        },
+        {
+          "texte": "Un hexagone régulier de centre O reste en place par la rotation de centre O et d'angle 60°.",
+          "vrai": true,
+          "explication": "Vrai : 360° ÷ 6 = 60°, chaque sommet prend la place du suivant."
+        },
+        {
+          "texte": "Un carré de centre O reste en place par la rotation de centre O et d'angle 45°.",
+          "vrai": false,
+          "explication": "Faux : il faut 90° (360° ÷ 4). Avec 45°, le carré tourné ne se superpose pas au carré de départ."
+        },
+        {
+          "texte": "L'image d'une droite par une rotation de 90° est parallèle à cette droite.",
+          "vrai": false,
+          "explication": "Faux : elle lui est perpendiculaire."
+        },
+        {
+          "texte": "Pour une rotation de 90°, le sens n'a pas d'importance.",
+          "vrai": false,
+          "explication": "Faux : un quart de tour à gauche et un quart de tour à droite ne donnent pas la même image."
+        }
+      ],
+      "regle": "Une rotation est définie par un centre, un angle et un sens. Chaque point tourne autour du centre de cet angle, en restant à la même distance du centre."
+    },
+    {
+      "id": "trans-016",
+      "notion": "trans-rotation",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "ABCDEF est un hexagone régulier de centre O, sommets nommés dans le sens inverse des aiguilles d'une montre. Pour ouvrir le coffre, je cherche l'image de A par la rotation de centre O, d'angle 120°, dans ce même sens. Où est mon erreur ?",
+      "lignes": [
+        "Un tour complet fait 360° et l'hexagone a 6 sommets.",
+        "Passer d'un sommet au suivant, c'est tourner de 360° ÷ 6 = 60°.",
+        "120°, c'est 2 × 60° : on avance de deux sommets.",
+        "En partant de A, on avance de deux sommets : l'image de A est D."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : les sommets sont régulièrement répartis autour de O.",
+        "Cette ligne est juste : 120 ÷ 60 = 2.",
+        "C'est bien là ! Bram a compté trois sommets. En avançant de deux : A → B → C. L'image de A est C. (D serait l'image par la rotation de 180°.)"
+      ],
+      "regle": "Une rotation est définie par un centre, un angle et un sens. Chaque point tourne autour du centre de cet angle, en restant à la même distance du centre.",
+      "application": "Chaque pas de 60° fait passer au sommet suivant : 120° = 2 pas, donc A a pour image C."
+    },
+    {
+      "id": "trans-017",
+      "notion": "trans-rotation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un triangle équilatéral a pour centre O. Quel est le plus petit angle d'une rotation de centre O qui le laisse à la même place ?",
+      "choix": [
+        "60°",
+        "90°",
+        "120°",
+        "180°"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "60° est l'angle de chaque sommet du triangle, mais après une rotation de 60°, le triangle se retrouve « tête en bas » : il ne se superpose pas à lui-même.",
+        "90° convient pour un carré (4 sommets), pas pour un triangle.",
+        "Oui : 360° ÷ 3 = 120°. Chaque sommet prend la place du suivant.",
+        "Avec 180°, le triangle pointerait dans l'autre sens : il ne revient pas à sa place."
+      ],
+      "regle": "Une rotation est définie par un centre, un angle et un sens. Chaque point tourne autour du centre de cet angle, en restant à la même distance du centre.",
+      "application": "Les 3 sommets sont régulièrement répartis autour de O : la rotation de 360° ÷ 3 = 120° échange les sommets."
+    },
+    {
+      "id": "trans-018",
+      "notion": "trans-rotation",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "On veut construire l'image A' du point A par la rotation de centre O, d'angle 60°, dans le sens inverse des aiguilles d'une montre. Remets les étapes dans l'ordre.",
+      "elements": [
+        "Tracer le segment [OA].",
+        "Placer le centre du rapporteur en O, avec le zéro sur [OA].",
+        "Marquer l'angle de 60° dans le sens inverse des aiguilles d'une montre.",
+        "Tracer la demi-droite d'origine O passant par cette marque.",
+        "Reporter au compas la longueur OA sur cette demi-droite : on obtient A'."
+      ],
+      "explication": "On part de [OA], on mesure l'angle au rapporteur depuis [OA], on trace la demi-droite, puis on reporte OA pour que OA' = OA.",
+      "regle": "Une rotation est définie par un centre, un angle et un sens. Chaque point tourne autour du centre de cet angle, en restant à la même distance du centre.",
+      "application": "A' est tel que l'angle AOA' mesure 60° (dans le bon sens) et OA' = OA."
+    },
+    {
+      "id": "trans-019",
+      "notion": "trans-proprietes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle ABC a pour mesures AB = 5 cm, angle BAC = 40° et aire 9 cm². Son image par une rotation de centre O et d'angle 90° est A'B'C'. Que peut-on affirmer ?",
+      "choix": [
+        "A'B' = 5 cm, B'A'C' = 40° et l'aire vaut 9 cm²",
+        "A'B' = 5 cm, B'A'C' = 130° et l'aire vaut 9 cm²",
+        "A'B' = 5 cm, B'A'C' = 40° et l'aire vaut 18 cm²",
+        "On ne peut rien dire sans voir la figure"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : une rotation conserve les longueurs, les angles et les aires. A'B'C' est superposable à ABC.",
+        "130°, c'est 40° + 90° : l'angle de la rotation ne s'ajoute pas aux angles de la figure. Les angles sont conservés.",
+        "Une rotation ne change pas la taille : l'aire reste 9 cm².",
+        "Pas besoin de figure : les propriétés de conservation suffisent."
+      ],
+      "regle": "Les symétries, les translations et les rotations conservent les longueurs, les angles, les aires, l'alignement et le parallélisme : l'image d'une figure est une figure superposable.",
+      "application": "Par une rotation : A'B' = AB = 5 cm, B'A'C' = BAC = 40° et aire(A'B'C') = aire(ABC) = 9 cm²."
+    },
+    {
+      "id": "trans-020",
+      "notion": "trans-proprietes",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Une symétrie axiale conserve les longueurs.",
+          "vrai": true,
+          "explication": "Vrai : la figure et son image sont superposables."
+        },
+        {
+          "texte": "Une translation conserve les aires.",
+          "vrai": true,
+          "explication": "Vrai : elle fait seulement glisser la figure."
+        },
+        {
+          "texte": "Une rotation conserve le parallélisme.",
+          "vrai": true,
+          "explication": "Vrai : deux droites parallèles ont des images parallèles."
+        },
+        {
+          "texte": "L'image d'un cercle par une symétrie axiale peut être un carré.",
+          "vrai": false,
+          "explication": "Faux : l'image d'un cercle est un cercle de même rayon."
+        },
+        {
+          "texte": "Une rotation peut transformer un carré en rectangle non carré.",
+          "vrai": false,
+          "explication": "Faux : les longueurs sont conservées, l'image d'un carré est un carré."
+        },
+        {
+          "texte": "Une symétrie centrale transforme une droite en une droite parallèle.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété de la symétrie centrale."
+        },
+        {
+          "texte": "Par une translation, l'image d'un segment est plus longue que le segment.",
+          "vrai": false,
+          "explication": "Faux : une translation conserve les longueurs."
+        },
+        {
+          "texte": "Une symétrie axiale conserve l'alignement.",
+          "vrai": true,
+          "explication": "Vrai : l'image de trois points alignés est formée de trois points alignés."
+        },
+        {
+          "texte": "Une rotation change la mesure des angles.",
+          "vrai": false,
+          "explication": "Faux : les angles sont conservés."
+        }
+      ],
+      "regle": "Les symétries, les translations et les rotations conservent les longueurs, les angles, les aires, l'alignement et le parallélisme : l'image d'une figure est une figure superposable."
+    },
+    {
+      "id": "trans-021",
+      "notion": "trans-proprietes",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Le carré ABCD a pour côté 4 cm. Je l'ai transformé par une symétrie de centre O en A'B'C'D'. Voici ce que j'en déduis. Où est mon erreur ?",
+      "lignes": [
+        "A'B' = AB = 4 cm, car la symétrie centrale conserve les longueurs.",
+        "Les angles sont conservés, donc A'B'C'D' a quatre angles droits.",
+        "A'B'C'D' est un carré de côté 4 cm, donc d'aire 16 cm².",
+        "La droite (A'B') est perpendiculaire à la droite (AB)."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : un angle droit a pour image un angle droit.",
+        "Cette ligne est juste : 4 × 4 = 16 cm², et l'aire est conservée.",
+        "C'est bien là ! Une symétrie centrale transforme une droite en une droite **parallèle** : (A'B') est parallèle à (AB), pas perpendiculaire."
+      ],
+      "regle": "Les symétries, les translations et les rotations conservent les longueurs, les angles, les aires, l'alignement et le parallélisme : l'image d'une figure est une figure superposable. De plus, une symétrie centrale transforme une droite en une droite parallèle.",
+      "application": "A'B'C'D' est un carré de côté 4 cm et d'aire 16 cm², et (A'B') est parallèle à (AB)."
+    },
+    {
+      "id": "trans-022",
+      "notion": "trans-proprietes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le maître verrier découpe un triangle rouge de périmètre 18 cm. Il en découpe un second, symétrique du premier par rapport à un axe. Quel est le périmètre du second ?",
+      "choix": [
+        "9 cm",
+        "18 cm",
+        "36 cm",
+        "Ça dépend de la position de l'axe"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une symétrie ne réduit pas la figure : les longueurs sont conservées.",
+        "Oui : la symétrie axiale conserve les longueurs, donc le périmètre reste 18 cm.",
+        "36 cm, c'est le périmètre des deux triangles ensemble, pas celui du second.",
+        "L'axe change la position de l'image, pas ses dimensions."
+      ],
+      "regle": "Les symétries, les translations et les rotations conservent les longueurs, les angles, les aires, l'alignement et le parallélisme : l'image d'une figure est une figure superposable.",
+      "application": "Chaque côté de l'image a la même longueur que le côté correspondant : le périmètre reste 18 cm."
+    },
+    {
+      "id": "trans-023",
+      "notion": "trans-proprietes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Par laquelle de ces transformations l'image d'une droite est-elle **toujours** parallèle à cette droite (ou confondue avec elle) ?",
+      "choix": [
+        "Une rotation d'angle 90°",
+        "Une translation",
+        "Une symétrie axiale",
+        "Une rotation d'angle 60°"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une rotation de 90° transforme une droite en une droite perpendiculaire.",
+        "Oui : une translation fait glisser la droite sans la tourner, son image lui est parallèle.",
+        "Pas toujours : avec une symétrie axiale, l'image est parallèle seulement si la droite est parallèle ou perpendiculaire à l'axe.",
+        "Une rotation de 60° tourne la droite : son image fait un angle de 60° avec elle."
+      ],
+      "regle": "Une translation fait glisser toutes les figures du même déplacement : même direction, même sens, même longueur. Chaque point subit exactement le même décalage. L'image d'une droite par une translation est une droite parallèle (ou confondue).",
+      "application": "La translation ne fait pas tourner les figures : toute droite a pour image une droite qui lui est parallèle."
+    },
+    {
+      "id": "trans-024",
+      "notion": "trans-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une frise court le long du mur du château : le même motif de flèche se répète tous les 3 cm, toujours dans le même sens, sans être retourné ni tourné. Quelle transformation fait passer d'un motif au suivant ?",
+      "choix": [
+        "Une symétrie axiale",
+        "Une translation",
+        "Une symétrie centrale",
+        "Une rotation d'angle 90°"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une symétrie axiale retournerait le motif, comme dans un miroir.",
+        "Oui : le motif glisse de 3 cm sans tourner ni se retourner : c'est une translation.",
+        "Une symétrie centrale ferait faire un demi-tour au motif : la flèche pointerait dans l'autre sens.",
+        "Une rotation de 90° ferait pivoter la flèche d'un quart de tour."
+      ],
+      "regle": "Pour reconnaître une transformation : un glissement sans rotation est une translation ; un retournement comme dans un miroir est une symétrie axiale ; un demi-tour autour d'un point est une symétrie centrale ; un tour d'un certain angle autour d'un point est une rotation.",
+      "application": "Chaque flèche se déduit de la précédente par un glissement de 3 cm le long de la frise : c'est une translation."
+    },
+    {
+      "id": "trans-025",
+      "notion": "trans-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans une frise, deux motifs voisins sont « en miroir » l'un de l'autre, de part et d'autre d'une droite verticale placée entre eux. Quelle transformation fait passer de l'un à l'autre ?",
+      "choix": [
+        "Une translation",
+        "Une symétrie centrale",
+        "Une symétrie axiale",
+        "Une rotation d'angle 90°"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Une translation fait glisser le motif sans le retourner : on ne verrait pas d'effet miroir.",
+        "Une symétrie centrale correspond à un demi-tour : le motif serait à l'envers, la tête en bas.",
+        "Oui : l'effet miroir par rapport à une droite, c'est une symétrie axiale ; la droite verticale est l'axe.",
+        "Une rotation de 90° ferait basculer le motif d'un quart de tour."
+      ],
+      "regle": "Pour reconnaître une transformation : un glissement sans rotation est une translation ; un retournement comme dans un miroir est une symétrie axiale ; un demi-tour autour d'un point est une symétrie centrale ; un tour d'un certain angle autour d'un point est une rotation.",
+      "application": "Le motif est retourné comme dans un miroir par rapport à la droite verticale : c'est la symétrie axiale d'axe cette droite."
+    },
+    {
+      "id": "trans-026",
+      "notion": "trans-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La rosace du vitrail est formée de 8 pétales identiques, régulièrement répartis autour du centre O. Quel est le plus petit angle d'une rotation de centre O qui fait passer d'un pétale au suivant ?",
+      "choix": [
+        "45°",
+        "8°",
+        "90°",
+        "30°"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 360° ÷ 8 = 45°.",
+        "8° vient du nombre de pétales : il faut diviser le tour complet (360°) par 8.",
+        "90° fait passer d'un pétale à celui situé deux crans plus loin : ce n'est pas le plus petit angle.",
+        "30° correspondrait à 12 pétales (360° ÷ 12)."
+      ],
+      "regle": "Pour reconnaître une transformation : un glissement sans rotation est une translation ; un retournement comme dans un miroir est une symétrie axiale ; un demi-tour autour d'un point est une symétrie centrale ; un tour d'un certain angle autour d'un point est une rotation.",
+      "application": "Une rosace à n motifs réguliers est invariante par la rotation d'angle 360° ÷ n : ici 360° ÷ 8 = 45°."
+    },
+    {
+      "id": "trans-027",
+      "notion": "trans-reconnaitre",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Vrai ou faux ? Orla te montre des motifs de tapisserie.",
+      "affirmations": [
+        {
+          "texte": "Un motif qui glisse sans tourner : translation.",
+          "vrai": true,
+          "explication": "Vrai : c'est un simple glissement."
+        },
+        {
+          "texte": "Un motif retourné comme dans un miroir : symétrie axiale.",
+          "vrai": true,
+          "explication": "Vrai : l'axe joue le rôle du miroir."
+        },
+        {
+          "texte": "Un motif qui fait un demi-tour autour d'un point : symétrie centrale.",
+          "vrai": true,
+          "explication": "Vrai : une symétrie centrale est une rotation de 180°."
+        },
+        {
+          "texte": "Un motif qui pivote d'un quart de tour : translation.",
+          "vrai": false,
+          "explication": "Faux : pivoter autour d'un point, c'est une rotation (ici de 90°)."
+        },
+        {
+          "texte": "Une rosace s'obtient en faisant tourner un motif autour d'un centre.",
+          "vrai": true,
+          "explication": "Vrai : on applique plusieurs fois la même rotation."
+        },
+        {
+          "texte": "Dans une frise, une translation retourne le motif.",
+          "vrai": false,
+          "explication": "Faux : une translation ne retourne pas le motif, elle le fait glisser."
+        },
+        {
+          "texte": "Un rectangle non carré a 4 axes de symétrie.",
+          "vrai": false,
+          "explication": "Faux : il n'en a que 2 (les médiatrices de ses côtés). Ses diagonales ne sont pas des axes de symétrie."
+        },
+        {
+          "texte": "Un cercle a une infinité d'axes de symétrie.",
+          "vrai": true,
+          "explication": "Vrai : toute droite qui passe par son centre est un axe de symétrie."
+        },
+        {
+          "texte": "Une symétrie centrale est la même chose qu'une symétrie axiale.",
+          "vrai": false,
+          "explication": "Faux : la symétrie centrale est un demi-tour autour d'un point, la symétrie axiale un retournement autour d'une droite."
+        }
+      ],
+      "regle": "Pour reconnaître une transformation : un glissement sans rotation est une translation ; un retournement comme dans un miroir est une symétrie axiale ; un demi-tour autour d'un point est une symétrie centrale ; un tour d'un certain angle autour d'un point est une rotation."
+    },
+    {
+      "id": "trans-028",
+      "notion": "trans-reconnaitre",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Range ces figures de celle qui a le moins d'axes de symétrie à celle qui en a le plus.",
+      "elements": [
+        "Un triangle isocèle non équilatéral",
+        "Un rectangle non carré",
+        "Un triangle équilatéral",
+        "Un carré",
+        "Un hexagone régulier"
+      ],
+      "explication": "Triangle isocèle non équilatéral : 1 axe ; rectangle non carré : 2 ; triangle équilatéral : 3 ; carré : 4 ; hexagone régulier : 6.",
+      "regle": "Un polygone régulier à n côtés a exactement n axes de symétrie.",
+      "application": "Le triangle équilatéral (3 côtés) a 3 axes, le carré 4, l'hexagone régulier 6. Le rectangle non carré en a 2 et le triangle isocèle non équilatéral un seul."
+    }
+  ]
+}

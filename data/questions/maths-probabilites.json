@@ -1,0 +1,750 @@
+{
+  "zone": "maths-probabilites",
+  "questions": [
+    {
+      "id": "probabilites-001",
+      "notion": "proba-vocabulaire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla lance un dé équilibré à 6 faces, numérotées de 1 à 6, pour choisir la prochaine zone à explorer. Combien cette expérience a-t-elle d'issues ?",
+      "choix": [
+        "6",
+        "1",
+        "3",
+        "21"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : les issues sont tous les résultats possibles, ici 1, 2, 3, 4, 5 et 6. Il y en a 6.",
+        "Le dé ne donne qu'un seul résultat à chaque lancer, mais une issue, c'est un résultat **possible** : il y en a plusieurs.",
+        "3, c'est le nombre de faces paires (2, 4, 6) ou impaires. Mais on demande toutes les issues possibles de l'expérience.",
+        "21, c'est la somme 1 + 2 + 3 + 4 + 5 + 6. On ne compte pas les issues en additionnant les numéros : on compte combien de résultats sont possibles."
+      ],
+      "regle": "Une **issue** est un résultat possible d'une expérience aléatoire. Pour les compter, on fait la liste de tous les résultats possibles.",
+      "application": "Les résultats possibles sont 1, 2, 3, 4, 5 et 6 : l'expérience a 6 issues."
+    },
+    {
+      "id": "probabilites-002",
+      "notion": "proba-vocabulaire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "On lance un dé cubique numéroté de 1 à 6. Quelles issues réalisent l'événement « obtenir un nombre premier » ?",
+      "choix": [
+        "1, 3 et 5",
+        "2, 3 et 5",
+        "3 et 5",
+        "1, 2, 3 et 5"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "1, 3 et 5 sont les nombres **impairs**. Or 1 n'est pas premier, et 2 est premier.",
+        "Oui : un nombre premier a exactement deux diviseurs, 1 et lui-même. Entre 1 et 6, ce sont 2, 3 et 5.",
+        "Il manque 2 : c'est le seul nombre premier pair. Ses seuls diviseurs sont 1 et 2.",
+        "1 n'est pas premier : il n'a qu'un seul diviseur (lui-même), alors qu'un nombre premier en a exactement deux."
+      ],
+      "regle": "Un **événement** est un ensemble d'issues. Il est réalisé si l'issue obtenue en fait partie.",
+      "application": "Les issues 1 à 6 qui sont des nombres premiers sont 2, 3 et 5 : elles réalisent l'événement."
+    },
+    {
+      "id": "probabilites-003",
+      "notion": "proba-vocabulaire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le sac de Grimbold ne contient que des gemmes rouges et des gemmes bleues. Tu en tires une au hasard. Quel événement est impossible ?",
+      "choix": [
+        "Tirer une gemme rouge",
+        "Tirer une gemme rouge ou bleue",
+        "Tirer une gemme verte",
+        "Tirer une gemme bleue"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Il y a des gemmes rouges dans le sac : cet événement est possible.",
+        "Toutes les gemmes sont rouges ou bleues : cet événement se produit à coup sûr. Il est **certain**, pas impossible.",
+        "Oui : il n'y a aucune gemme verte dans le sac. Aucune issue ne réalise cet événement, sa probabilité est 0.",
+        "Il y a des gemmes bleues dans le sac : cet événement est possible."
+      ],
+      "regle": "Un événement **impossible** n'est réalisé par aucune issue : sa probabilité est 0. Un événement **certain** est réalisé par toutes les issues : sa probabilité est 1.",
+      "application": "Aucune gemme n'est verte : « tirer une gemme verte » est impossible, sa probabilité vaut 0."
+    },
+    {
+      "id": "probabilites-004",
+      "notion": "proba-vocabulaire",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Lancer une pièce de monnaie est une expérience aléatoire.",
+          "vrai": true,
+          "explication": "Vrai : on connaît les issues possibles, mais on ne peut pas prévoir laquelle va sortir."
+        },
+        {
+          "texte": "Une probabilité peut valoir 1,5.",
+          "vrai": false,
+          "explication": "Faux : une probabilité est toujours comprise entre 0 et 1."
+        },
+        {
+          "texte": "Un événement impossible a une probabilité de 0.",
+          "vrai": true,
+          "explication": "Vrai : aucune issue ne le réalise."
+        },
+        {
+          "texte": "Un événement certain a une probabilité de 1.",
+          "vrai": true,
+          "explication": "Vrai : toutes les issues le réalisent."
+        },
+        {
+          "texte": "Avec un dé à 6 faces, « obtenir 7 » est un événement certain.",
+          "vrai": false,
+          "explication": "Faux : aucune face ne porte 7, c'est un événement impossible."
+        },
+        {
+          "texte": "Une probabilité peut s'écrire en pourcentage, par exemple 25 %.",
+          "vrai": true,
+          "explication": "Vrai : 25 % = 0,25 = 1/4."
+        },
+        {
+          "texte": "Une issue est un résultat possible de l'expérience.",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition d'une issue."
+        },
+        {
+          "texte": "Une probabilité peut être négative.",
+          "vrai": false,
+          "explication": "Faux : une probabilité est comprise entre 0 et 1."
+        },
+        {
+          "texte": "Si une expérience a 4 issues, chacune a forcément une probabilité de 1/4.",
+          "vrai": false,
+          "explication": "Faux : c'est vrai seulement si les issues sont équiprobables (même chance). Une roue avec des secteurs de tailles différentes, par exemple, ne l'est pas."
+        },
+        {
+          "texte": "Avec un dé équilibré, « obtenir 6 » a moins de chances que « obtenir 1 ».",
+          "vrai": false,
+          "explication": "Faux : le dé est équilibré, chaque face a la même probabilité, 1/6."
+        }
+      ],
+      "regle": "Une probabilité est un nombre entre 0 (événement impossible) et 1 (événement certain). Les issues n'ont la même probabilité que si l'expérience est équiprobable."
+    },
+    {
+      "id": "probabilites-005",
+      "notion": "proba-vocabulaire",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "On lance un dé équilibré à 6 faces numérotées de 1 à 6. Range ces événements du moins probable au plus probable.",
+      "elements": [
+        "Obtenir 7",
+        "Obtenir 6",
+        "Obtenir un nombre pair",
+        "Obtenir un nombre supérieur à 1",
+        "Obtenir un nombre inférieur à 7"
+      ],
+      "explication": "« Obtenir 7 » est impossible (0). « Obtenir 6 » : 1 issue sur 6 (1/6). « Nombre pair » : 2, 4, 6, soit 3/6 = 1/2. « Supérieur à 1 » : 2, 3, 4, 5, 6, soit 5/6. « Inférieur à 7 » : toutes les issues, c'est certain (1).",
+      "regle": "On place un événement sur l'échelle des probabilités, de 0 (impossible) à 1 (certain). Plus il y a d'issues favorables, plus l'événement est probable.",
+      "application": "0 < 1/6 < 1/2 < 5/6 < 1 : de « obtenir 7 » (impossible) à « obtenir un nombre inférieur à 7 » (certain)."
+    },
+    {
+      "id": "probabilites-006",
+      "notion": "proba-calcul",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans un coffre, il y a 3 gemmes rouges, 5 gemmes bleues et 2 gemmes vertes, toutes de même forme. Tu en tires une au hasard. Quelle est la probabilité de tirer une gemme bleue ?",
+      "choix": [
+        "1/2",
+        "1/3",
+        "1/5",
+        "5/3"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : il y a 3 + 5 + 2 = 10 gemmes, dont 5 bleues. P(bleue) = 5/10 = 1/2.",
+        "1/3 reviendrait à dire que les 3 couleurs ont la même chance. Mais il y a plus de gemmes bleues que de rouges ou de vertes : il faut compter les gemmes, pas les couleurs.",
+        "1/5 donne une chance sur 5. Il fallait mettre les 5 gemmes bleues au numérateur et le nombre total de gemmes (10) au dénominateur.",
+        "5/3 est plus grand que 1 : impossible pour une probabilité. Tu as comparé les bleues aux rouges au lieu de diviser par le nombre total de gemmes."
+      ],
+      "regle": "Quand toutes les issues ont la même chance : probabilité = nombre d'issues favorables ÷ nombre total d'issues.",
+      "application": "Issues favorables : 5 gemmes bleues. Issues possibles : 10 gemmes. P(bleue) = 5/10 = 1/2."
+    },
+    {
+      "id": "probabilites-007",
+      "notion": "proba-calcul",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? (dés, pièces et sacs sont équilibrés, les tirages se font au hasard)",
+      "affirmations": [
+        {
+          "texte": "Avec un dé à 6 faces, P(obtenir 4) = 1/6.",
+          "vrai": true,
+          "explication": "Vrai : 1 issue favorable sur 6."
+        },
+        {
+          "texte": "Avec un dé à 6 faces, P(obtenir un multiple de 3) = 1/3.",
+          "vrai": true,
+          "explication": "Vrai : 3 et 6, soit 2/6 = 1/3."
+        },
+        {
+          "texte": "Avec une pièce, P(Face) = 0,5.",
+          "vrai": true,
+          "explication": "Vrai : 1 issue sur 2."
+        },
+        {
+          "texte": "Un sac contient 2 boules rouges et 3 vertes : P(rouge) = 2/3.",
+          "vrai": false,
+          "explication": "Faux : il y a 5 boules en tout, donc P(rouge) = 2/5."
+        },
+        {
+          "texte": "Un sac contient 1 boule noire et 9 blanches : P(noire) = 10 %.",
+          "vrai": true,
+          "explication": "Vrai : 1/10 = 0,1 = 10 %."
+        },
+        {
+          "texte": "Avec un dé à 6 faces, P(obtenir un nombre pair) = 1/3.",
+          "vrai": false,
+          "explication": "Faux : 2, 4 et 6, soit 3/6 = 1/2."
+        },
+        {
+          "texte": "Une roue a 4 secteurs de tailles différentes : chaque secteur a une probabilité de 1/4.",
+          "vrai": false,
+          "explication": "Faux : les secteurs ne sont pas de même taille, donc pas équiprobables."
+        },
+        {
+          "texte": "Avec un dé à 6 faces, P(obtenir 1 ou 2) = 1/3.",
+          "vrai": true,
+          "explication": "Vrai : 2/6 = 1/3."
+        },
+        {
+          "texte": "Une urne contient 5 jetons numérotés de 1 à 5 : P(obtenir 6) = 1/5.",
+          "vrai": false,
+          "explication": "Faux : aucun jeton ne porte 6, la probabilité est 0."
+        }
+      ],
+      "regle": "Dans une situation d'équiprobabilité : probabilité = nombre d'issues favorables ÷ nombre total d'issues."
+    },
+    {
+      "id": "probabilites-008",
+      "notion": "proba-calcul",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La roue de la fortune de Grimbold est partagée en 8 secteurs identiques : 3 secteurs « or », 4 secteurs « argent » et 1 secteur « cuivre ». Quelle est la probabilité de tomber sur « or » ?",
+      "choix": [
+        "0,3",
+        "0,375",
+        "3/5",
+        "0,5"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "0,3 = 3/10, pas 3/8. On ne peut pas écrire « 3 sur 8 » en mettant simplement un 3 après la virgule : il faut diviser 3 par 8.",
+        "Oui : 3 secteurs favorables sur 8 secteurs identiques. P(or) = 3/8 = 3 ÷ 8 = 0,375.",
+        "3/5 compare les secteurs « or » (3) aux autres secteurs (5). Il faut diviser par le nombre **total** de secteurs, 8.",
+        "0,5 = 4/8, c'est la probabilité de tomber sur « argent », pas sur « or »."
+      ],
+      "regle": "Probabilité = nombre d'issues favorables ÷ nombre total d'issues, quand les issues sont équiprobables. Pour l'écrire en décimal, on effectue la division.",
+      "application": "Les 8 secteurs sont identiques. P(or) = 3/8 = 0,375."
+    },
+    {
+      "id": "probabilites-009",
+      "notion": "proba-calcul",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une roue est partagée en trois secteurs : le rouge occupe la moitié de la roue, le bleu un quart, et le vert le reste. On la fait tourner. Quelle est la probabilité d'obtenir vert ?",
+      "choix": [
+        "1/3",
+        "1/2",
+        "1/4",
+        "3/4"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "1/3 supposerait que les 3 secteurs ont la même taille. Ici ce n'est pas le cas : les couleurs ne sont pas équiprobables.",
+        "1/2, c'est la probabilité du rouge, qui occupe la moitié de la roue.",
+        "Oui : le vert occupe 1 − 1/2 − 1/4 = 1/4 de la roue. P(vert) = 1/4.",
+        "3/4 = 1/2 + 1/4, c'est la probabilité d'obtenir rouge **ou** bleu. Le vert, c'est ce qui reste : 1 − 3/4."
+      ],
+      "regle": "Quand les issues ne sont pas équiprobables, la probabilité de chaque issue dépend de sa part (taille du secteur…). La somme des probabilités de toutes les issues vaut 1.",
+      "application": "P(rouge) = 1/2 et P(bleu) = 1/4, donc P(vert) = 1 − 1/2 − 1/4 = 1/4."
+    },
+    {
+      "id": "probabilites-010",
+      "notion": "proba-calcul",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram : « Dans le coffre, il y a 4 rubis, 6 saphirs et 10 perles. J'ai calculé la probabilité de tirer un rubis au hasard. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Il y a 4 + 6 + 10 = 20 objets dans le coffre.",
+        "Chaque objet a la même chance d'être tiré.",
+        "Il y a 4 issues favorables : les 4 rubis.",
+        "P(rubis) = 4/16 = 1/4",
+        "Il y a donc 25 % de chances de tirer un rubis."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : 4 + 6 + 10 = 20.",
+        "Cette ligne est juste : le tirage se fait au hasard, la situation est équiprobable.",
+        "Cette ligne est juste : il y a 4 rubis.",
+        "C'est bien là ! Bram a divisé par 16, le nombre d'objets qui ne sont **pas** des rubis. Il faut diviser par le nombre total d'objets : P(rubis) = 4/20 = 1/5.",
+        "Cette ligne est fausse, mais seulement parce qu'elle reprend le résultat faux de la ligne précédente. La bonne réponse est 1/5 = 20 %."
+      ],
+      "regle": "Probabilité = nombre d'issues favorables ÷ nombre **total** d'issues (et non ÷ nombre d'issues défavorables).",
+      "application": "P(rubis) = 4/20 = 1/5 = 0,2, soit 20 % de chances."
+    },
+    {
+      "id": "probabilites-011",
+      "notion": "proba-calcul",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une classe compte 25 élèves, dont 15 filles. On tire au sort un élève de la classe. Quelle est la probabilité que ce soit un garçon ?",
+      "choix": [
+        "0,6",
+        "2/3",
+        "0,1",
+        "0,4"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "0,6 = 15/25, c'est la probabilité de tirer une fille.",
+        "2/3 = 10/15 : tu as comparé les garçons aux filles. Il faut diviser par l'effectif total, 25.",
+        "0,1 = 10/100. Le dénominateur est le nombre total d'élèves, 25, pas 100.",
+        "Oui : il y a 25 − 15 = 10 garçons. P(garçon) = 10/25 = 2/5 = 0,4."
+      ],
+      "regle": "Probabilité = nombre d'issues favorables ÷ nombre total d'issues, quand chaque issue a la même chance.",
+      "application": "10 garçons sur 25 élèves : P(garçon) = 10/25 = 0,4."
+    },
+    {
+      "id": "probabilites-012",
+      "notion": "proba-calcul",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram : « Orla a mis 50 parchemins numérotés de 1 à 50 dans une urne. J'ai calculé la probabilité de tirer un multiple de 7. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Les 50 parchemins ont la même chance d'être tirés.",
+        "Les multiples de 7 jusqu'à 50 sont 7, 14, 21, 28, 35 et 42 : il y en a 6.",
+        "P(multiple de 7) = 6/50",
+        "P(multiple de 7) = 0,12"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : le tirage se fait au hasard, la situation est équiprobable.",
+        "C'est bien là ! Bram a oublié 49 = 7 × 7. Il y a 7 multiples de 7 entre 1 et 50.",
+        "Cette ligne est fausse, mais seulement parce qu'elle utilise le compte faux de la ligne précédente. Il fallait 7/50.",
+        "Cette ligne découle de l'erreur : le bon résultat est 7/50 = 0,14."
+      ],
+      "regle": "Pour calculer une probabilité, on dénombre soigneusement les issues favorables, puis on divise par le nombre total d'issues.",
+      "application": "Les multiples de 7 sont 7, 14, 21, 28, 35, 42 et 49 : P = 7/50 = 0,14."
+    },
+    {
+      "id": "probabilites-013",
+      "notion": "proba-contraire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "La probabilité d'un événement A est 0,35. Quelle est la probabilité de l'événement contraire « non A » ?",
+      "choix": [
+        "0,35",
+        "0,75",
+        "0,65",
+        "1,35"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "L'événement contraire n'a pas la même probabilité que A (sauf si P(A) = 0,5).",
+        "Erreur de soustraction : 0,35 + 0,75 = 1,10, pas 1. Le bon calcul est 1 − 0,35 = 0,65.",
+        "Oui : P(non A) = 1 − P(A) = 1 − 0,35 = 0,65.",
+        "1,35 = 1 + 0,35 : il faut soustraire, pas additionner. D'ailleurs, une probabilité ne dépasse jamais 1."
+      ],
+      "regle": "La somme des probabilités d'un événement et de son contraire vaut 1 : **P(non A) = 1 − P(A)**.",
+      "application": "P(non A) = 1 − 0,35 = 0,65."
+    },
+    {
+      "id": "probabilites-014",
+      "notion": "proba-contraire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le forgeron réussit une épée enchantée avec une probabilité de 3/8. Quelle est la probabilité qu'il rate son épée ?",
+      "choix": [
+        "3/5",
+        "5/8",
+        "8/3",
+        "3/8"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "3/5 compare les réussites (3) aux échecs (5). Ce n'est pas une probabilité d'échec : il faut 1 − 3/8.",
+        "Oui : rater est l'événement contraire de réussir. P(rater) = 1 − 3/8 = 8/8 − 3/8 = 5/8.",
+        "8/3 est plus grand que 1 : impossible pour une probabilité. Ce n'est pas l'inverse qu'il faut prendre, c'est le complément à 1.",
+        "3/8 est la probabilité de réussir. L'événement contraire a pour probabilité 1 − 3/8."
+      ],
+      "regle": "Probabilité de l'événement contraire : **P(non A) = 1 − P(A)**.",
+      "application": "P(rater) = 1 − P(réussir) = 1 − 3/8 = 5/8."
+    },
+    {
+      "id": "probabilites-015",
+      "notion": "proba-contraire",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "P(A) + P(non A) = 1",
+          "vrai": true,
+          "explication": "Vrai : un événement et son contraire se partagent toutes les issues."
+        },
+        {
+          "texte": "Si P(A) = 0,2, alors P(non A) = 0,8.",
+          "vrai": true,
+          "explication": "Vrai : 1 − 0,2 = 0,8."
+        },
+        {
+          "texte": "Si P(A) = 1/3, alors P(non A) = 1/3.",
+          "vrai": false,
+          "explication": "Faux : 1 − 1/3 = 2/3."
+        },
+        {
+          "texte": "Au dé, le contraire de « obtenir 6 » est « obtenir 1 ».",
+          "vrai": false,
+          "explication": "Faux : c'est « obtenir 1, 2, 3, 4 ou 5 », c'est-à-dire « ne pas obtenir 6 »."
+        },
+        {
+          "texte": "Au dé, le contraire de « obtenir un nombre pair » est « obtenir un nombre impair ».",
+          "vrai": true,
+          "explication": "Vrai : chaque nombre de 1 à 6 est soit pair, soit impair."
+        },
+        {
+          "texte": "Si P(A) = 45 %, alors P(non A) = 55 %.",
+          "vrai": true,
+          "explication": "Vrai : 100 % − 45 % = 55 %."
+        },
+        {
+          "texte": "Si P(A) = 0,9, alors P(non A) = 0,01.",
+          "vrai": false,
+          "explication": "Faux : 1 − 0,9 = 0,1."
+        },
+        {
+          "texte": "Le contraire d'un événement certain est un événement impossible.",
+          "vrai": true,
+          "explication": "Vrai : 1 − 1 = 0."
+        },
+        {
+          "texte": "Si P(A) = 0,7, alors P(non A) = 0,7.",
+          "vrai": false,
+          "explication": "Faux : 1 − 0,7 = 0,3."
+        }
+      ],
+      "regle": "L'événement contraire de A, noté « non A », est réalisé quand A ne l'est pas. P(non A) = 1 − P(A)."
+    },
+    {
+      "id": "probabilites-016",
+      "notion": "proba-contraire",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram : « Une urne contient 10 boules numérotées de 1 à 10. J'ai calculé la probabilité de ne pas tirer un multiple de 4. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Les multiples de 4 entre 1 et 10 sont 4 et 8.",
+        "P(multiple de 4) = 2/10 = 0,2",
+        "« Ne pas tirer un multiple de 4 » est l'événement contraire.",
+        "P(pas un multiple de 4) = 1 + 0,2 = 1,2",
+        "Il y a donc 120 % de chances de ne pas tirer un multiple de 4."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : 4 = 4 × 1 et 8 = 4 × 2 ; 12 dépasse 10.",
+        "Cette ligne est juste : 2 issues favorables sur 10.",
+        "Cette ligne est juste : c'est bien l'événement contraire de « tirer un multiple de 4 ».",
+        "C'est bien là ! Pour l'événement contraire, on **soustrait** : 1 − 0,2 = 0,8. Une probabilité ne peut pas dépasser 1.",
+        "Cette ligne découle de l'erreur précédente. Une chance de plus de 100 % n'existe pas : la bonne réponse est 80 %."
+      ],
+      "regle": "P(non A) = 1 − P(A). Une probabilité est toujours comprise entre 0 et 1.",
+      "application": "P(pas un multiple de 4) = 1 − 0,2 = 0,8, soit 80 %."
+    },
+    {
+      "id": "probabilites-017",
+      "notion": "proba-contraire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la réserve de Grimbold, on tire une potion au hasard. La probabilité qu'elle soit rouge est 0,3, et celle qu'elle soit bleue est 0,45. Toutes les autres potions sont vertes. Quelle est la probabilité de tirer une potion verte ?",
+      "choix": [
+        "0,7",
+        "0,15",
+        "0,75",
+        "0,25"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "0,7 = 1 − 0,3 : c'est la probabilité de ne pas tirer une rouge. Il faut aussi retirer les bleues.",
+        "0,15 = 0,45 − 0,3 : soustraire les probabilités entre elles n'a pas de sens ici. Il faut partir de 1.",
+        "0,75 = 0,3 + 0,45, c'est la probabilité de tirer une rouge ou une bleue. La verte, c'est le reste.",
+        "Oui : rouge, bleue et verte couvrent toutes les issues, donc P(verte) = 1 − (0,3 + 0,45) = 1 − 0,75 = 0,25."
+      ],
+      "regle": "La somme des probabilités de toutes les issues d'une expérience vaut 1.",
+      "application": "P(rouge) + P(bleue) + P(verte) = 1, donc P(verte) = 1 − 0,3 − 0,45 = 0,25."
+    },
+    {
+      "id": "probabilites-018",
+      "notion": "proba-deux-epreuves",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "On lance deux fois de suite une pièce équilibrée. Quelle est la probabilité d'obtenir deux fois Pile ?",
+      "choix": [
+        "1/2",
+        "1/4",
+        "1/3"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "1/2 est la probabilité d'obtenir Pile en **un** lancer. Avec deux lancers, il y a plus d'issues.",
+        "Oui : les issues sont (Pile ; Pile), (Pile ; Face), (Face ; Pile) et (Face ; Face). Une seule est favorable : 1/4.",
+        "1/3 vient de trois résultats : « deux Pile », « deux Face », « un de chaque ». Mais « un de chaque » regroupe deux issues : (Pile ; Face) et (Face ; Pile). Il y a 4 issues équiprobables."
+      ],
+      "regle": "Pour une expérience à deux épreuves, on liste toutes les issues avec un tableau à double entrée : chaque case est une issue, et les cases sont équiprobables.",
+      "application": "Tableau 2 × 2 : 4 issues équiprobables, dont une seule (Pile ; Pile). P = 1/4."
+    },
+    {
+      "id": "probabilites-019",
+      "notion": "proba-deux-epreuves",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Pour ouvrir la porte du Cercle des Augures, tu lances deux dés équilibrés à 6 faces et tu additionnes les résultats. La porte s'ouvre si la somme vaut 7. Quelle est la probabilité qu'elle s'ouvre ?",
+      "choix": [
+        "1/11",
+        "1/12",
+        "7/36",
+        "1/6"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Les sommes vont de 2 à 12 (11 valeurs), mais elles n'ont pas la même chance : 2 ne s'obtient que par (1 ; 1), alors que 7 s'obtient de 6 façons.",
+        "1/12 = 3/36 : tu as compté (1 ; 6), (2 ; 5) et (3 ; 4), mais pas (6 ; 1), (5 ; 2) et (4 ; 3). Les deux dés sont différents, l'ordre compte.",
+        "7/36 met la somme cherchée au numérateur. Il faut compter les cases du tableau dont la somme vaut 7 : il y en a 6.",
+        "Oui : le tableau 6 × 6 a 36 cases. La somme 7 apparaît 6 fois : (1 ; 6), (2 ; 5), (3 ; 4), (4 ; 3), (5 ; 2), (6 ; 1). P = 6/36 = 1/6."
+      ],
+      "regle": "Avec deux dés, on fait un tableau à double entrée : 6 × 6 = 36 issues équiprobables. On compte les cases favorables.",
+      "application": "6 cases donnent une somme de 7 sur 36 cases : P = 6/36 = 1/6."
+    },
+    {
+      "id": "probabilites-020",
+      "notion": "proba-deux-epreuves",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "On lance deux dés équilibrés à 4 faces numérotées de 1 à 4 et on multiplie les deux résultats. Remets dans l'ordre les étapes pour calculer la probabilité d'obtenir un produit pair.",
+      "elements": [
+        "Dessiner un tableau à double entrée : résultats du 1er dé en ligne, du 2e dé en colonne.",
+        "Écrire dans chaque case le produit des deux résultats.",
+        "Compter les cases contenant un produit pair : il y en a 12.",
+        "Diviser par le nombre total de cases : 12/16.",
+        "Simplifier : la probabilité d'obtenir un produit pair est 3/4."
+      ],
+      "explication": "On construit le tableau, on le remplit, on compte les cases favorables, puis on divise par le nombre total de cases (4 × 4 = 16) et on simplifie.",
+      "regle": "Un tableau à double entrée donne toutes les issues d'une expérience à deux épreuves. Probabilité = cases favorables ÷ nombre total de cases.",
+      "application": "Le produit n'est impair que si les deux résultats sont impairs (1 ou 3) : 2 × 2 = 4 cases. Il reste 16 − 4 = 12 cases paires, donc P = 12/16 = 3/4."
+    },
+    {
+      "id": "probabilites-021",
+      "notion": "proba-deux-epreuves",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram : « J'ai lancé deux dés équilibrés à 6 faces. J'ai calculé la probabilité d'obtenir un double (deux fois le même nombre). » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Je fais un tableau à double entrée : 6 lignes et 6 colonnes.",
+        "Il y a donc 6 + 6 = 12 issues.",
+        "Les doubles sont (1 ; 1), (2 ; 2), (3 ; 3), (4 ; 4), (5 ; 5) et (6 ; 6) : il y en a 6.",
+        "P(double) = 6/12 = 1/2"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : un dé en ligne, l'autre en colonne.",
+        "C'est bien là ! Un tableau de 6 lignes et 6 colonnes a 6 × 6 = 36 cases, pas 12. Chaque case est une issue.",
+        "Cette ligne est juste : il y a bien 6 doubles, sur la diagonale du tableau.",
+        "Cette ligne découle de l'erreur sur le nombre d'issues. La bonne réponse est 6/36 = 1/6."
+      ],
+      "regle": "Avec deux dés à 6 faces, le tableau à double entrée compte 6 × 6 = 36 issues équiprobables.",
+      "application": "6 doubles sur 36 issues : P(double) = 6/36 = 1/6."
+    },
+    {
+      "id": "probabilites-022",
+      "notion": "proba-deux-epreuves",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "L'urne A contient trois boules numérotées 1, 2 et 3. L'urne B contient deux boules numérotées 1 et 2. On tire une boule dans chaque urne et on additionne les deux numéros. Quelle est la probabilité d'obtenir une somme égale à 3 ?",
+      "choix": [
+        "1/4",
+        "1/3",
+        "2/5",
+        "1/6"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Les sommes possibles sont 2, 3, 4 et 5, mais elles ne sont pas équiprobables : il faut compter les cases du tableau, pas les sommes.",
+        "Oui : le tableau 3 × 2 a 6 cases équiprobables. La somme 3 s'obtient avec (1 ; 2) et (2 ; 1). P = 2/6 = 1/3.",
+        "2/5 divise par 5, le nombre total de boules. Mais les issues sont les couples de boules : il y en a 3 × 2 = 6.",
+        "1/6 ne compte qu'une seule case. La somme 3 s'obtient de deux façons : 1 + 2 et 2 + 1."
+      ],
+      "regle": "Pour deux tirages, on construit un tableau à double entrée : nombre de cases = nombre de possibilités de la 1re épreuve × nombre de possibilités de la 2de.",
+      "application": "Tableau 3 × 2 = 6 issues ; sommes : 2, 3, 3, 4, 4, 5. La somme 3 apparaît 2 fois : P = 2/6 = 1/3."
+    },
+    {
+      "id": "probabilites-023",
+      "notion": "proba-deux-epreuves",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Tu fais tourner deux roues magiques identiques, chacune partagée en 3 secteurs égaux : Feu, Eau et Terre. Quelle est la probabilité d'obtenir deux fois le même élément ?",
+      "choix": [
+        "1/3",
+        "1/9",
+        "1/2",
+        "2/3"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le tableau 3 × 3 a 9 cases. Les cases (Feu ; Feu), (Eau ; Eau) et (Terre ; Terre) sont favorables : P = 3/9 = 1/3.",
+        "1/9, c'est la probabilité d'obtenir un élément **précis** deux fois, par exemple Feu-Feu. Ici, n'importe quel élément convient.",
+        "1/2 vient de 3 cas sur 6 : tu as compté « Feu-Eau » et « Eau-Feu » comme une seule issue. Les deux roues sont différentes, l'ordre compte : il y a 9 issues.",
+        "2/3 est la probabilité de l'événement contraire : obtenir deux éléments différents."
+      ],
+      "regle": "Pour une expérience à deux épreuves, on dénombre avec un tableau à double entrée. Chaque case est une issue équiprobable.",
+      "application": "9 issues, dont 3 doubles : P = 3/9 = 1/3."
+    },
+    {
+      "id": "probabilites-024",
+      "notion": "proba-frequences",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram : « J'ai lancé un dé 200 fois et le 6 est sorti 38 fois. J'ai calculé la fréquence d'apparition du 6. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Effectif du 6 : 38.",
+        "Nombre total de lancers : 200.",
+        "Fréquence du 6 = 200 ÷ 38 ≈ 5,26",
+        "Ma fréquence dépasse 1, c'est normal avec autant de lancers."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : le 6 est sorti 38 fois.",
+        "Cette ligne est juste : il y a eu 200 lancers.",
+        "C'est bien là ! Bram a inversé la division. Fréquence = effectif ÷ effectif total = 38 ÷ 200 = 0,19.",
+        "Cette ligne découle de l'erreur. Une fréquence est toujours comprise entre 0 et 1, quel que soit le nombre de lancers."
+      ],
+      "regle": "**Fréquence = effectif ÷ effectif total.** Elle est toujours comprise entre 0 et 1.",
+      "application": "Fréquence du 6 = 38 ÷ 200 = 0,19, soit 19 %."
+    },
+    {
+      "id": "probabilites-025",
+      "notion": "proba-frequences",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla lance une pièce équilibrée 10 fois et obtient 7 fois Pile. Quelle affirmation est juste ?",
+      "choix": [
+        "La pièce est forcément truquée.",
+        "Sur 10 lancers seulement, obtenir 7 Pile est tout à fait possible avec une pièce équilibrée.",
+        "La probabilité d'obtenir Pile avec cette pièce est 0,7.",
+        "Au 11e lancer, Face a plus de chances de sortir, pour compenser."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Sur un petit nombre de lancers, la fréquence peut s'éloigner de la probabilité. 10 lancers ne suffisent pas pour conclure.",
+        "Oui : sur peu d'essais, la fréquence varie beaucoup. Elle ne se stabilise près de la probabilité (0,5) qu'avec un grand nombre de lancers.",
+        "0,7 est la **fréquence** observée sur 10 lancers, pas la probabilité. La pièce est équilibrée : P(Pile) = 0,5.",
+        "La pièce n'a pas de mémoire : à chaque lancer, P(Face) = 0,5, quels que soient les résultats précédents."
+      ],
+      "regle": "La fréquence observée varie d'une série à l'autre. Quand le nombre d'essais devient grand, elle **se stabilise** autour de la probabilité.",
+      "application": "7/10 = 0,7 est une fréquence sur une petite série ; avec des milliers de lancers, la fréquence de Pile se rapprocherait de 0,5."
+    },
+    {
+      "id": "probabilites-026",
+      "notion": "proba-frequences",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Fréquence = effectif ÷ nombre total d'essais.",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition."
+        },
+        {
+          "texte": "Une fréquence est toujours comprise entre 0 et 1.",
+          "vrai": true,
+          "explication": "Vrai : l'effectif ne dépasse jamais le nombre total d'essais."
+        },
+        {
+          "texte": "Sur un grand nombre d'essais, la fréquence se rapproche de la probabilité.",
+          "vrai": true,
+          "explication": "Vrai : c'est la stabilisation des fréquences."
+        },
+        {
+          "texte": "Après 5 Pile de suite, Face a plus de chances de sortir au lancer suivant.",
+          "vrai": false,
+          "explication": "Faux : la pièce n'a pas de mémoire, P(Face) reste 0,5."
+        },
+        {
+          "texte": "Un résultat obtenu 30 fois sur 120 essais a une fréquence de 0,25.",
+          "vrai": true,
+          "explication": "Vrai : 30 ÷ 120 = 0,25."
+        },
+        {
+          "texte": "La fréquence observée peut changer d'une série d'essais à l'autre.",
+          "vrai": true,
+          "explication": "Vrai : c'est le hasard. La probabilité, elle, ne change pas."
+        },
+        {
+          "texte": "Obtenir 2 Pile sur 4 lancers prouve que la pièce est équilibrée.",
+          "vrai": false,
+          "explication": "Faux : 4 lancers, c'est bien trop peu pour conclure."
+        },
+        {
+          "texte": "Fréquence et probabilité, c'est exactement la même chose.",
+          "vrai": false,
+          "explication": "Faux : la fréquence est observée sur des essais réels ; la probabilité est une valeur théorique."
+        },
+        {
+          "texte": "On peut estimer une probabilité inconnue par la fréquence observée sur un grand nombre d'essais.",
+          "vrai": true,
+          "explication": "Vrai : c'est ce qu'on fait quand on ne peut pas calculer la probabilité, par exemple avec une punaise."
+        },
+        {
+          "texte": "Sur 600 lancers d'un dé équilibré, le 3 sort forcément exactement 100 fois.",
+          "vrai": false,
+          "explication": "Faux : il sortira environ 100 fois, mais rarement exactement 100 fois."
+        }
+      ],
+      "regle": "Fréquence = effectif ÷ effectif total. Sur un grand nombre d'essais, la fréquence se stabilise autour de la probabilité, sans jamais être garantie égale."
+    },
+    {
+      "id": "probabilites-027",
+      "notion": "proba-frequences",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une punaise lancée retombe soit pointe en haut, soit sur le côté. Sur 2 000 lancers, elle est retombée 1 240 fois pointe en haut. Quelle est la meilleure estimation de la probabilité qu'elle retombe pointe en haut ?",
+      "choix": [
+        "0,5",
+        "0,62",
+        "0,38",
+        "1,24"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Il y a deux issues, mais rien ne dit qu'elles sont équiprobables : une punaise n'est pas une pièce équilibrée.",
+        "Oui : fréquence = 1 240 ÷ 2 000 = 0,62. Avec 2 000 lancers, c'est une bonne estimation de la probabilité.",
+        "0,38 = 760 ÷ 2 000 : c'est la fréquence de « sur le côté », l'issue contraire.",
+        "1,24 vient d'une division par 1 000 au lieu de 2 000. Une fréquence ne dépasse jamais 1."
+      ],
+      "regle": "Quand on ne peut pas calculer une probabilité, on l'estime par la **fréquence** observée sur un grand nombre d'essais.",
+      "application": "Fréquence de « pointe en haut » = 1 240 ÷ 2 000 = 0,62 : la probabilité est environ 0,62."
+    },
+    {
+      "id": "probabilites-028",
+      "notion": "proba-frequences",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Grimbold vend une pièce « porte-bonheur » qui semble truquée. Orla veut estimer la probabilité qu'elle tombe sur Pile. Remets ses étapes dans l'ordre.",
+      "elements": [
+        "Lancer la pièce un grand nombre de fois, par exemple 1 000 fois.",
+        "Compter le nombre de Pile obtenus.",
+        "Diviser ce nombre par le nombre total de lancers.",
+        "Obtenir ainsi la fréquence de Pile.",
+        "Prendre cette fréquence comme estimation de la probabilité d'obtenir Pile."
+      ],
+      "explication": "On fait d'abord beaucoup d'essais, on compte l'effectif de Pile, on calcule la fréquence (effectif ÷ total), et c'est elle qui sert d'estimation de la probabilité.",
+      "regle": "Sur un grand nombre d'essais, la fréquence se stabilise autour de la probabilité : on peut l'utiliser pour estimer une probabilité inconnue.",
+      "application": "Si Pile sort par exemple 640 fois sur 1 000, la fréquence vaut 0,64 : la probabilité d'obtenir Pile est environ 0,64."
+    }
+  ]
+}

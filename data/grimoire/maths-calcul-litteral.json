@@ -1,0 +1,48 @@
+{
+  "zone": "maths-calcul-litteral",
+  "titre": "Le calcul littéral",
+  "regles": [
+    {
+      "titre": "Les conventions d'écriture",
+      "texte": "On peut **supprimer le signe ×** devant une lettre ou une parenthèse : 3 × x = 3x, 2 × (x + 1) = 2(x + 1). On écrit x × x = **x²** et x × x × x = **x³**. Attention : 4 + x ne s'écrit jamais 4x."
+    },
+    {
+      "titre": "Calculer une expression",
+      "texte": "On **remplace la lettre par sa valeur** (entre parenthèses si elle est négative), puis on respecte les **priorités** : puissances, puis multiplications, puis additions et soustractions. Pour x = −2 : 3x² = 3 × (−2)² = 3 × 4 = 12."
+    },
+    {
+      "titre": "Réduire",
+      "texte": "On regroupe les **termes de même nature** : les x avec les x, les x² avec les x², les nombres avec les nombres. **ax + bx = (a + b)x**. Exemple : 4a + 3 − a + 2 = 3a + 5. Dans un produit, on multiplie les nombres entre eux et les lettres entre elles : 3x × 4x = 12x²."
+    },
+    {
+      "titre": "Développer",
+      "texte": "Distributivité simple : **k(a + b) = ka + kb** et **k(a − b) = ka − kb**. Le facteur multiplie **chaque** terme de la parenthèse. Avec un facteur négatif, attention aux signes : −2(x − 5) = −2x + 10. Un signe − devant une parenthèse change le signe de tous ses termes : −(3x − 4) = −3x + 4."
+    },
+    {
+      "titre": "Factoriser",
+      "texte": "C'est le contraire de développer : **ka + kb = k(a + b)**. On cherche un **facteur commun** à tous les termes (un nombre ou une lettre). Exemples : 6x + 15 = 3(2x + 5) ; x² + 4x = x(x + 4). On vérifie en redéveloppant."
+    },
+    {
+      "titre": "Programmes de calcul",
+      "texte": "On traduit le programme **étape par étape**, avec x comme nombre de départ. Quand une étape porte sur tout le résultat précédent, on met ce résultat **entre parenthèses** : « ajoute 3, puis multiplie par 2 » donne 2(x + 3). Pour prouver qu'un programme donne toujours le même type de résultat, on développe et on réduit : **un exemple ne suffit pas**."
+    }
+  ],
+  "methode": [
+    "Repère si l'on te demande de calculer, réduire, développer ou factoriser.",
+    "Pour développer : multiplie le facteur par chaque terme de la parenthèse, en appliquant la règle des signes.",
+    "Supprime les parenthèses précédées d'un − en changeant le signe de chaque terme.",
+    "Regroupe les termes de même nature pour réduire.",
+    "Vérifie ton résultat en remplaçant x par une valeur simple (par exemple 1) dans l'expression de départ et dans ton résultat : tu dois trouver la même chose."
+  ],
+  "exemple": {
+    "enonce": "Développe et réduis A = 3(2x − 1) − (x − 5).",
+    "solution": [
+      "A = 3 × 2x − 3 × 1 − x + 5",
+      "A = 6x − 3 − x + 5",
+      "A = 6x − x − 3 + 5",
+      "A = 5x + 2",
+      "Vérification pour x = 1 : 3 × 1 − (−4) = 7 et 5 × 1 + 2 = 7."
+    ]
+  },
+  "piege": "Oublier de multiplier le second terme : 3(x + 4) = 3x + 12, pas 3x + 4. Autre piège : −(3x − 4) = −3x + 4, il faut changer le signe de tous les termes. Et ne mélange pas les termes : 3x + 2 ne se réduit pas en 5x, et x² + x ne fait pas x³."
+}

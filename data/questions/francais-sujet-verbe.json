@@ -1,0 +1,502 @@
+{
+  "zone": "francais-sujet-verbe",
+  "questions": [
+    {
+      "id": "sujet-verbe-001",
+      "notion": "sv-eloigne",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne forme au présent : « Les gardiens de la vieille tour ___ chaque nuit. » (veiller)",
+      "choix": ["veille", "veilles", "veillent", "veillez"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as accordé avec « tour », le mot le plus proche. Mais qui est-ce qui veille ? Les gardiens, au pluriel.",
+        "La terminaison -es correspond à « tu ». Le sujet est « les gardiens » (3e personne du pluriel).",
+        "Oui : qui est-ce qui veille ? « Les gardiens de la vieille tour ». Le noyau du sujet est « gardiens », 3e personne du pluriel : -ent.",
+        "La terminaison -ez correspond à « vous ». Le sujet « les gardiens » se remplace par « ils »."
+      ],
+      "regle": "Le verbe s'accorde avec le noyau du sujet, même si d'autres mots (comme un complément du nom) le séparent du verbe.",
+      "application": "Qui est-ce qui veille ? « Les gardiens » (= ils), complété par « de la vieille tour » : « veillent »."
+    },
+    {
+      "id": "sujet-verbe-002",
+      "notion": "sv-eloigne",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne forme au présent : « Le chef des archers ___ ses hommes. » (rassembler)",
+      "choix": ["rassemble", "rassemblent", "rassembles"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : qui est-ce qui rassemble ? « Le chef ». « Des archers » complète le nom « chef » : il ne commande pas l'accord.",
+        "Tu as accordé avec « archers », juste avant le verbe. Mais « des archers » est un complément du nom : le sujet est « le chef », au singulier.",
+        "La terminaison -es correspond à « tu ». « Le chef » se remplace par « il » : -e."
+      ],
+      "regle": "Le verbe s'accorde avec le noyau du sujet, pas avec le complément du nom placé juste avant lui.",
+      "application": "Le noyau du sujet est « chef » (= il) : « Le chef des archers rassemble »."
+    },
+    {
+      "id": "sujet-verbe-003",
+      "notion": "sv-eloigne",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Depuis la colline, Orla prévient : « Les loups nous ___ depuis ce matin. » (observer, présent)",
+      "choix": ["observons", "observent", "observe", "observez"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Nous » n'est pas le sujet ici : c'est le COD (les loups observent qui ? nous). Le sujet est « les loups ».",
+        "Oui : qui est-ce qui observe ? « Les loups », 3e personne du pluriel. « Nous » est le COD placé devant le verbe.",
+        "« Observe » est au singulier, alors que le sujet « les loups » est au pluriel.",
+        "La terminaison -ez correspond à « vous ». Le sujet est « les loups » (= ils)."
+      ],
+      "regle": "Un pronom placé devant le verbe (me, te, nous, vous, le, la, les, leur) n'est pas forcément le sujet. Pose la question « Qui est-ce qui… ? » pour trouver le vrai sujet.",
+      "application": "Qui est-ce qui observe ? « Les loups » ; « nous » est COD : « Les loups nous observent »."
+    },
+    {
+      "id": "sujet-verbe-004",
+      "notion": "sv-eloigne",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne forme au présent : « Chaque matin, le bruit des sabots sur les pavés ___ les habitants. » (réveiller)",
+      "choix": ["réveillent", "réveilles", "réveille"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Sabots », « pavés » et « habitants » sont au pluriel, mais aucun n'est le sujet. Qui est-ce qui réveille ? Le bruit.",
+        "La terminaison -es correspond à « tu ». « Le bruit » se remplace par « il ».",
+        "Oui : qui est-ce qui réveille ? « Le bruit », 3e personne du singulier. « Des sabots sur les pavés » le complète, « les habitants » est le COD."
+      ],
+      "regle": "Le verbe s'accorde avec le noyau du sujet. Les compléments placés autour ne comptent pas, même s'ils sont au pluriel.",
+      "application": "Le noyau du sujet est « bruit » (= il) : « le bruit des sabots sur les pavés réveille les habitants »."
+    },
+    {
+      "id": "sujet-verbe-005",
+      "notion": "sv-eloigne",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a écrit la chronique de la semaine à la tour. Touche la première ligne qui contient une faute d'accord.",
+      "lignes": [
+        "Les apprentis de la tour étudient les runes.",
+        "Chaque matin, le maître des apprentis leur donne un sort à apprendre.",
+        "Les pages de ce vieux grimoire est déchirées.",
+        "Les apprentis les recollent avec soin."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : le sujet est « les apprentis », 3e personne du pluriel : « étudient ».",
+        "Cette ligne est juste : le sujet est « le maître » (singulier) ; « leur » est un pronom complément, il ne compte pas.",
+        "C'est bien là ! Qui est-ce qui est déchiré ? « Les pages », au pluriel. Bram a accordé avec « grimoire ». Il faut écrire « sont déchirées ».",
+        "Cette ligne est juste : le sujet est « les apprentis » ; « les » est le COD : « recollent »."
+      ],
+      "regle": "Le verbe s'accorde avec le noyau du sujet, même s'il en est séparé par un complément du nom.",
+      "application": "Le noyau du sujet est « pages » (= elles) : « Les pages de ce vieux grimoire sont déchirées »."
+    },
+    {
+      "id": "sujet-verbe-006",
+      "notion": "sv-eloigne",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le verbe est bien accordé.",
+      "affirmations": [
+        { "texte": "Les chevaux du roi galopent.", "vrai": true, "explication": "Vrai : le sujet est « les chevaux », au pluriel." },
+        { "texte": "La lanterne des gardes brillent.", "vrai": false, "explication": "Faux : le sujet est « la lanterne » : « brille »." },
+        { "texte": "Le mage les appelle.", "vrai": true, "explication": "Vrai : « les » est COD, le sujet est « le mage »." },
+        { "texte": "Les sorcières le regardent.", "vrai": true, "explication": "Vrai : le sujet est « les sorcières », « le » est COD." },
+        { "texte": "Le chant des oiseaux me réveillent.", "vrai": false, "explication": "Faux : le sujet est « le chant » : « me réveille »." },
+        { "texte": "Les murs de la cité tremblent.", "vrai": true, "explication": "Vrai : le sujet est « les murs »." },
+        { "texte": "Le marchand leur vendent des cartes.", "vrai": false, "explication": "Faux : « leur » est complément, le sujet est « le marchand » : « vend »." },
+        { "texte": "L'ombre des arbres s'allonge.", "vrai": true, "explication": "Vrai : le sujet est « l'ombre », au singulier." },
+        { "texte": "Les flèches de l'archer siffle.", "vrai": false, "explication": "Faux : le sujet est « les flèches » : « sifflent »." },
+        { "texte": "Le bruit des vagues nous berce.", "vrai": true, "explication": "Vrai : le sujet est « le bruit », « nous » est COD." }
+      ],
+      "regle": "Le verbe s'accorde avec le noyau du sujet, pas avec le mot placé juste avant lui (complément du nom ou pronom complément)."
+    },
+    {
+      "id": "sujet-verbe-007",
+      "notion": "sv-eloigne",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Les lanternes du vieux pont (éclairer, présent) le fleuve. » Remets dans l'ordre la méthode pour accorder le verbe.",
+      "elements": [
+        "Je repère le verbe conjugué : « éclairer ».",
+        "Je pose la question « Qui est-ce qui éclaire ? »",
+        "Je trouve le sujet, en écartant le complément du nom : « les lanternes ».",
+        "Je repère sa personne et son nombre : 3e personne du pluriel.",
+        "J'accorde le verbe : « Les lanternes du vieux pont éclairent le fleuve. »"
+      ],
+      "explication": "On part du verbe, on cherche son sujet avec la question « Qui est-ce qui… ? », on identifie sa personne et son nombre, puis on accorde.",
+      "regle": "Pour accorder un verbe, cherche son sujet avec « Qui est-ce qui… ? » et ne te laisse pas piéger par les mots qui le séparent du verbe.",
+      "application": "Le sujet est « les lanternes » (= elles) : « éclairent »."
+    },
+    {
+      "id": "sujet-verbe-008",
+      "notion": "sv-inverse",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne forme au présent : « Dans la grotte ___ trois dragons endormis. » (dormir)",
+      "choix": ["dort", "dorment", "dors"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as accordé avec « la grotte », placé avant le verbe. Mais c'est un complément de lieu. Qui est-ce qui dort ? Trois dragons.",
+        "Oui : le sujet « trois dragons endormis » est placé après le verbe. Il est au pluriel : « dorment ».",
+        "« Dors » correspond à « je » ou « tu ». Le sujet est « trois dragons » (= ils)."
+      ],
+      "regle": "Le sujet peut être placé après le verbe, notamment quand la phrase commence par un complément de lieu ou de temps. Le verbe s'accorde quand même avec lui.",
+      "application": "Qui est-ce qui dort ? « Trois dragons endormis », placé après le verbe : « dorment »."
+    },
+    {
+      "id": "sujet-verbe-009",
+      "notion": "sv-inverse",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne forme au présent : « Où ___ tes grands-parents ? » (habiter)",
+      "choix": ["habite", "habites", "habitent"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Habite » est au singulier. Qui est-ce qui habite ? « Tes grands-parents », au pluriel.",
+        "« Tes » ne veut pas dire que le sujet est « tu » : le sujet est « tes grands-parents » (= ils).",
+        "Oui : dans cette question, le sujet « tes grands-parents » est placé après le verbe. Il est à la 3e personne du pluriel."
+      ],
+      "regle": "Dans une question, le sujet est souvent placé après le verbe. Remets la phrase dans l'ordre habituel pour le trouver.",
+      "application": "Dans l'ordre habituel : « Tes grands-parents habitent où ? » Le verbe s'accorde avec « tes grands-parents » : « habitent »."
+    },
+    {
+      "id": "sujet-verbe-010",
+      "notion": "sv-inverse",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne forme au passé simple : « Suivez-moi sans bruit, ___ les deux guides. » (dire)",
+      "choix": ["dit", "dirent", "dis"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Dit » est au singulier. Qui est-ce qui dit ? « Les deux guides », au pluriel.",
+        "Oui : dans une incise (le petit passage qui indique qui parle), le sujet est placé après le verbe. « Les deux guides » = ils : « dirent ».",
+        "« Dis » correspond à « je » ou « tu ». Le sujet est « les deux guides » (= ils)."
+      ],
+      "regle": "Dans une proposition incise (dit-il, répondit-elle…), le sujet est placé après le verbe. Le verbe s'accorde avec lui.",
+      "application": "Le sujet de l'incise est « les deux guides » (= ils). Au passé simple : « ils dirent »."
+    },
+    {
+      "id": "sujet-verbe-011",
+      "notion": "sv-inverse",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne forme au présent : « Le village où ___ les meilleurs forgerons se trouve au nord. » (vivre)",
+      "choix": ["vivent", "vit", "vis"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : après « où », le sujet est souvent placé après le verbe. Qui est-ce qui vit ? « Les meilleurs forgerons » (= ils).",
+        "Tu as accordé avec « le village ». Mais « le village » est le sujet de « se trouve ». Le sujet de « vivre » est « les meilleurs forgerons ».",
+        "« Vis » correspond à « je » ou « tu ». Le sujet est « les meilleurs forgerons »."
+      ],
+      "regle": "Dans une proposition qui commence par « où » (ou « que »), le sujet est souvent placé après le verbe.",
+      "application": "Dans la subordonnée « où vivent les meilleurs forgerons », le sujet est « les meilleurs forgerons » : « vivent »."
+    },
+    {
+      "id": "sujet-verbe-012",
+      "notion": "sv-inverse",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne forme à l'imparfait : « Au sommet des remparts ___ une lumière étrange. » (briller)",
+      "choix": ["brillaient", "brillais", "brillait"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as accordé avec « remparts ». Mais « au sommet des remparts » est un complément de lieu. Qui est-ce qui brillait ? Une lumière, au singulier.",
+        "La terminaison -ais correspond à « je » ou « tu ». Le sujet « une lumière étrange » se remplace par « elle ».",
+        "Oui : le sujet « une lumière étrange » est placé après le verbe. Il est à la 3e personne du singulier : « brillait »."
+      ],
+      "regle": "Quand la phrase commence par un complément de lieu, le sujet est souvent placé après le verbe. Le verbe s'accorde avec ce sujet, pas avec le complément.",
+      "application": "Qui est-ce qui brillait ? « Une lumière étrange » (= elle) : « brillait »."
+    },
+    {
+      "id": "sujet-verbe-013",
+      "notion": "sv-inverse",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram décrit la tour en ruine qu'il a explorée. Touche la première ligne qui contient une faute d'accord.",
+      "lignes": [
+        "Au bord du lac s'élève une tour en ruine.",
+        "Chaque nuit, dans les escaliers, résonne des pas mystérieux.",
+        "Dans ses murs vivent des chauves-souris.",
+        "Personne ne sait d'où viennent ces bruits."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : le sujet « une tour en ruine », placé après le verbe, est au singulier : « s'élève ».",
+        "C'est bien là ! Qui est-ce qui résonne ? « Des pas mystérieux », au pluriel, placé après le verbe. Il faut écrire « résonnent ».",
+        "Cette ligne est juste : le sujet « des chauves-souris », placé après le verbe, est au pluriel : « vivent ».",
+        "Cette ligne est juste : le sujet de « viennent » est « ces bruits », placé après le verbe."
+      ],
+      "regle": "Le verbe s'accorde avec son sujet, même quand celui-ci est placé après lui.",
+      "application": "Le sujet de « résonner » est « des pas mystérieux » (= ils) : « résonnent »."
+    },
+    {
+      "id": "sujet-verbe-014",
+      "notion": "sv-inverse",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le verbe est bien accordé.",
+      "affirmations": [
+        { "texte": "Où vont les voyageurs ?", "vrai": true, "explication": "Vrai : le sujet « les voyageurs » est au pluriel." },
+        { "texte": "Dans la forêt vit des loups.", "vrai": false, "explication": "Faux : le sujet est « des loups » : « vivent »." },
+        { "texte": "« Entrez », dirent les gardes.", "vrai": true, "explication": "Vrai : le sujet de l'incise est « les gardes »." },
+        { "texte": "Sur la table brillaient une épée.", "vrai": false, "explication": "Faux : le sujet est « une épée » : « brillait »." },
+        { "texte": "la ville où règnent les marchands", "vrai": true, "explication": "Vrai : le sujet de « règnent » est « les marchands »." },
+        { "texte": "Que cherche les pirates ?", "vrai": false, "explication": "Faux : le sujet est « les pirates » : « cherchent »." },
+        { "texte": "Au loin passe un cavalier.", "vrai": true, "explication": "Vrai : le sujet « un cavalier » est au singulier." },
+        { "texte": "Ainsi parlait les anciens.", "vrai": false, "explication": "Faux : le sujet est « les anciens » : « parlaient »." },
+        { "texte": "Dans le ciel volent des corbeaux.", "vrai": true, "explication": "Vrai : le sujet « des corbeaux » est au pluriel." },
+        { "texte": "Quand arrivent les renforts ?", "vrai": true, "explication": "Vrai : le sujet « les renforts » est au pluriel." }
+      ],
+      "regle": "Quand le sujet est placé après le verbe (question, incise, après un complément de lieu, après « où » ou « que »), le verbe s'accorde quand même avec lui."
+    },
+    {
+      "id": "sujet-verbe-015",
+      "notion": "sv-qui",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Devant le coffre scellé, tu déclares : « C'est moi qui ___ la clé. » (avoir, présent)",
+      "choix": ["a", "ai", "as", "ont"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« A » est à la 3e personne. Or « qui » remplace « moi » : le verbe se met à la 1re personne du singulier.",
+        "Oui : « qui » remplace « moi », 1re personne du singulier. Le verbe s'accorde comme avec « je » : « j'ai », donc « moi qui ai ».",
+        "« As » est à la 2e personne (« tu as »). « Qui » remplace « moi », pas « toi ».",
+        "« Ont » est à la 3e personne du pluriel. « Qui » remplace « moi », un seul personnage qui parle."
+      ],
+      "regle": "Le pronom relatif « qui » sujet prend la personne et le nombre de son antécédent (le mot qu'il remplace). Le verbe s'accorde avec cet antécédent.",
+      "application": "L'antécédent de « qui » est « moi » (1re personne du singulier) : « C'est moi qui ai la clé »."
+    },
+    {
+      "id": "sujet-verbe-016",
+      "notion": "sv-qui",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne forme : « C'est toi qui ___ gagné le tournoi. » (avoir)",
+      "choix": ["a", "ai", "as"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Erreur fréquente : on accorde « qui » à la 3e personne. Mais « qui » remplace « toi » : 2e personne du singulier.",
+        "« Ai » est à la 1re personne (« j'ai »). L'antécédent est « toi », pas « moi ».",
+        "Oui : « qui » remplace « toi », 2e personne du singulier : « tu as », donc « toi qui as »."
+      ],
+      "regle": "Le verbe dont le sujet est « qui » s'accorde avec l'antécédent de « qui ».",
+      "application": "L'antécédent est « toi » (2e personne du singulier) : « C'est toi qui as gagné »."
+    },
+    {
+      "id": "sujet-verbe-017",
+      "notion": "sv-qui",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne forme au présent : « Les épées qui ___ au mur de la forge appartiennent à Grimbold. » (pendre)",
+      "choix": ["pend", "pendent", "pends"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as accordé avec « le mur » ou « la forge ». Mais qu'est-ce qui pend ? « Qui », c'est-à-dire « les épées ».",
+        "Oui : « qui » remplace « les épées », 3e personne du pluriel : « pendent ».",
+        "« Pends » correspond à « je » ou « tu ». « Qui » remplace « les épées » (= elles)."
+      ],
+      "regle": "Le pronom relatif « qui » sujet a la personne et le nombre de son antécédent.",
+      "application": "L'antécédent de « qui » est « les épées » (= elles) : « qui pendent »."
+    },
+    {
+      "id": "sujet-verbe-018",
+      "notion": "sv-qui",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne forme : « Nous qui ___ tant voyagé, nous connaissons ces routes. » (avoir)",
+      "choix": ["avons", "ont", "a"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « qui » remplace « nous », 1re personne du pluriel : « nous avons », donc « nous qui avons ».",
+        "« Ont » est à la 3e personne du pluriel (« ils ont »). L'antécédent de « qui » est « nous ».",
+        "« A » est à la 3e personne du singulier. « Qui » ne se conjugue pas toujours à la 3e personne : il prend la personne de son antécédent."
+      ],
+      "regle": "Le verbe dont le sujet est « qui » s'accorde avec l'antécédent de « qui ».",
+      "application": "L'antécédent est « nous » (1re personne du pluriel) : « Nous qui avons tant voyagé »."
+    },
+    {
+      "id": "sujet-verbe-019",
+      "notion": "sv-qui",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Avant la ronde de nuit, Bram répartit les tâches. Touche la première ligne qui contient une faute d'accord.",
+      "lignes": [
+        "C'est nous qui gardons la porte ce soir.",
+        "C'est moi qui va chercher les torches.",
+        "Ces torches, qui éclairent tout le chemin, sont précieuses.",
+        "Toi qui connais la forêt, guide-nous."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : « qui » remplace « nous » : « nous gardons ».",
+        "C'est bien là ! « Qui » remplace « moi », 1re personne du singulier : « je vais ». Il faut écrire « C'est moi qui vais ».",
+        "Cette ligne est juste : « qui » remplace « ces torches » (= elles) : « éclairent ».",
+        "Cette ligne est juste : « qui » remplace « toi » : « tu connais »."
+      ],
+      "regle": "Le verbe dont le sujet est « qui » s'accorde avec l'antécédent de « qui ».",
+      "application": "L'antécédent est « moi » : « C'est moi qui vais chercher les torches »."
+    },
+    {
+      "id": "sujet-verbe-020",
+      "notion": "sv-qui",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le verbe est bien accordé.",
+      "affirmations": [
+        { "texte": "C'est moi qui suis le chef.", "vrai": true, "explication": "Vrai : « qui » remplace « moi » : « je suis »." },
+        { "texte": "C'est toi qui a raison.", "vrai": false, "explication": "Faux : « qui » remplace « toi » : « C'est toi qui as raison »." },
+        { "texte": "C'est vous qui décidez.", "vrai": true, "explication": "Vrai : « qui » remplace « vous » : « vous décidez »." },
+        { "texte": "Les arbres qui pousse ici sont vieux.", "vrai": false, "explication": "Faux : « qui » remplace « les arbres » : « poussent »." },
+        { "texte": "nous qui partons demain", "vrai": true, "explication": "Vrai : « qui » remplace « nous » : « nous partons »." },
+        { "texte": "C'est moi qui fait la cuisine.", "vrai": false, "explication": "Faux : « qui » remplace « moi » : « C'est moi qui fais »." },
+        { "texte": "C'est lui qui commande.", "vrai": true, "explication": "Vrai : « qui » remplace « lui », 3e personne du singulier." },
+        { "texte": "toi qui sais lire les runes", "vrai": true, "explication": "Vrai : « qui » remplace « toi » : « tu sais »." },
+        { "texte": "C'est nous qui ont gagné.", "vrai": false, "explication": "Faux : « qui » remplace « nous » : « C'est nous qui avons gagné »." },
+        { "texte": "les clés qui ouvrent le coffre", "vrai": true, "explication": "Vrai : « qui » remplace « les clés » (= elles)." }
+      ],
+      "regle": "Le pronom relatif « qui » sujet prend la personne et le nombre de son antécédent : le verbe s'accorde avec cet antécédent."
+    },
+    {
+      "id": "sujet-verbe-021",
+      "notion": "sv-qui",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« C'est toi qui (avoir, présent) la carte. » Remets dans l'ordre le raisonnement pour accorder le verbe.",
+      "elements": [
+        "Je repère le sujet du verbe : le pronom relatif « qui ».",
+        "Je cherche son antécédent, le mot qu'il remplace : « toi ».",
+        "« Toi » est à la 2e personne du singulier.",
+        "J'accorde le verbe comme avec « tu » : « C'est toi qui as la carte. »"
+      ],
+      "explication": "« Qui » n'a pas de personne à lui : il faut d'abord trouver son antécédent, en déduire la personne, puis accorder.",
+      "regle": "Le verbe dont le sujet est « qui » s'accorde avec l'antécédent de « qui ».",
+      "application": "Antécédent « toi » (2e personne du singulier) : « qui as »."
+    },
+    {
+      "id": "sujet-verbe-022",
+      "notion": "sv-plusieurs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne forme au présent : « Chaque matin, Grimbold et son apprenti ___ la boutique. » (ouvrir)",
+      "choix": ["ouvre", "ouvrons", "ouvrent", "ouvres"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Ouvre » est au singulier. Mais il y a deux sujets : Grimbold et son apprenti.",
+        "« Ouvrons » correspond à « nous ». Ni Grimbold ni son apprenti ne parle : ils sont à la 3e personne.",
+        "Oui : deux sujets coordonnés par « et » (Grimbold et son apprenti = ils) : le verbe est au pluriel.",
+        "La terminaison -es correspond à « tu ». Les deux sujets équivalent à « ils »."
+      ],
+      "regle": "Quand un verbe a plusieurs sujets coordonnés par « et », il se met au pluriel.",
+      "application": "« Grimbold et son apprenti » = ils : « ouvrent »."
+    },
+    {
+      "id": "sujet-verbe-023",
+      "notion": "sv-plusieurs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne forme au futur : « Toi et moi ___ demain à l'aube. » (partir)",
+      "choix": ["partirez", "partiront", "partira", "partirons"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Partirez » correspond à « vous ». Mais « moi » fait partie des sujets : on dit « nous ».",
+        "« Partiront » correspond à « ils ». « Toi et moi » ne se remplace pas par « ils ».",
+        "Le verbe a deux sujets : il doit être au pluriel.",
+        "Oui : « toi et moi » se remplace par « nous ». Quand « moi » fait partie des sujets, le verbe est à la 1re personne du pluriel."
+      ],
+      "regle": "Avec plusieurs sujets de personnes différentes, la 1re personne l'emporte sur les autres (→ nous), et la 2e sur la 3e (→ vous).",
+      "application": "« Toi et moi » = nous : « Toi et moi partirons »."
+    },
+    {
+      "id": "sujet-verbe-024",
+      "notion": "sv-plusieurs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Cachée dans les fourrés, la patrouille chuchote : « On ___ le signal pour attaquer. » (attendre, présent)",
+      "choix": ["attendons", "attend", "attendent", "attends"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Même quand « on » veut dire « nous », le verbe se conjugue à la 3e personne du singulier, comme avec « il ».",
+        "Oui : « on » est un pronom de la 3e personne du singulier. Le verbe se conjugue comme avec « il » : « il attend », donc « on attend ».",
+        "« On » désigne ici plusieurs personnes, mais grammaticalement il est au singulier : pas de -ent.",
+        "« Attends » correspond à « je » ou « tu ». Avec « on », c'est la 3e personne du singulier : « attend »."
+      ],
+      "regle": "« On » est toujours suivi d'un verbe à la 3e personne du singulier, même quand il signifie « nous ».",
+      "application": "« On » se conjugue comme « il » : « on attend »."
+    },
+    {
+      "id": "sujet-verbe-025",
+      "notion": "sv-plusieurs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne forme au présent : « Dans les tribunes, la foule ___ le vainqueur du tournoi. » (acclamer)",
+      "choix": ["acclame", "acclament", "acclames"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « la foule » est un nom collectif au singulier. Il désigne beaucoup de gens, mais grammaticalement c'est un seul nom : « acclame ».",
+        "Une foule contient beaucoup de personnes, mais le nom « foule » est au singulier : le verbe aussi.",
+        "La terminaison -es correspond à « tu ». « La foule » se remplace par « elle »."
+      ],
+      "regle": "Un nom collectif au singulier employé seul (la foule, l'armée, le peuple, la meute) est suivi d'un verbe au singulier.",
+      "application": "« La foule » (= elle) est au singulier : « acclame »."
+    },
+    {
+      "id": "sujet-verbe-026",
+      "notion": "sv-plusieurs",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram raconte le départ de l'expédition. Touche la première ligne qui contient une faute d'accord.",
+      "lignes": [
+        "Mon frère et moi préparons nos sacs.",
+        "La troupe se met en marche à l'aube.",
+        "Toi et ton cousin fermerez la marche.",
+        "On avancent en silence dans le brouillard.",
+        "La plupart des soldats dorment à la belle étoile."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « mon frère et moi » = nous : « préparons ».",
+        "Cette ligne est juste : « la troupe » est un nom collectif au singulier : « se met ».",
+        "Cette ligne est juste : « toi et ton cousin » = vous : « fermerez ».",
+        "C'est bien là ! « On » se conjugue toujours à la 3e personne du singulier : il faut écrire « On avance ».",
+        "Cette ligne est juste : après « la plupart des… », le verbe se met au pluriel."
+      ],
+      "regle": "« On » est suivi d'un verbe à la 3e personne du singulier. Plusieurs sujets coordonnés entraînent le pluriel.",
+      "application": "« On » se conjugue comme « il » : « On avance en silence »."
+    },
+    {
+      "id": "sujet-verbe-027",
+      "notion": "sv-plusieurs",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le verbe est bien accordé.",
+      "affirmations": [
+        { "texte": "Le roi et la reine arrivent.", "vrai": true, "explication": "Vrai : deux sujets coordonnés, verbe au pluriel." },
+        { "texte": "Toi et moi irons au marché.", "vrai": true, "explication": "Vrai : « toi et moi » = nous." },
+        { "texte": "Toi et lui viendront.", "vrai": false, "explication": "Faux : « toi et lui » = vous : « viendrez »." },
+        { "texte": "On chantons.", "vrai": false, "explication": "Faux : « on » se conjugue comme « il » : « on chante »." },
+        { "texte": "La plupart des élèves pensent ainsi.", "vrai": true, "explication": "Vrai : après « la plupart des… », verbe au pluriel." },
+        { "texte": "Le peuple réclament du pain.", "vrai": false, "explication": "Faux : « le peuple » est au singulier : « réclame »." },
+        { "texte": "Ma sœur et moi partons.", "vrai": true, "explication": "Vrai : « ma sœur et moi » = nous." },
+        { "texte": "La meute hurle.", "vrai": true, "explication": "Vrai : nom collectif au singulier, verbe au singulier." },
+        { "texte": "Chacun choisit son arme.", "vrai": true, "explication": "Vrai : « chacun » est au singulier." },
+        { "texte": "L'armée avancent.", "vrai": false, "explication": "Faux : « l'armée » est au singulier : « avance »." }
+      ],
+      "regle": "Plusieurs sujets : pluriel (moi → nous ; toi sans moi → vous). « On », « chacun » et les noms collectifs au singulier employés seuls : 3e personne du singulier."
+    },
+    {
+      "id": "sujet-verbe-028",
+      "notion": "sv-plusieurs",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla t'écrit : « Ton ami et toi (venir, futur) à la tour ce soir. » Remets dans l'ordre le raisonnement pour accorder le verbe.",
+      "elements": [
+        "Je repère les sujets du verbe : « ton ami » et « toi ».",
+        "Il y a deux sujets coordonnés : le verbe se met au pluriel.",
+        "« Toi » est à la 2e personne : « ton ami et toi » équivaut à « vous ».",
+        "J'écris : « Ton ami et toi viendrez à la tour ce soir. »"
+      ],
+      "explication": "On trouve d'abord tous les sujets, on en déduit le pluriel, puis la personne qui l'emporte (la 2e sur la 3e), et on conjugue.",
+      "regle": "Plusieurs sujets entraînent le pluriel. La 1re personne l'emporte sur les autres, la 2e sur la 3e.",
+      "application": "« Ton ami et toi » = vous : « viendrez »."
+    }
+  ]
+}

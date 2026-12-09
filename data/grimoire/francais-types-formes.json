@@ -1,0 +1,48 @@
+{
+  "zone": "francais-types-formes",
+  "titre": "Types et formes de phrases, voix passive",
+  "regles": [
+    {
+      "titre": "Les types de phrases",
+      "texte": "Le programme distingue **trois types** : **déclaratif** (on affirme : « Le jour se lève. »), **interrogatif** (on pose une question : « Viens-tu ? »), **impératif** (on ordonne, conseille ou interdit : « Ferme la porte. »). L'**exclamation** (« Comme il fait beau ! ») est une **forme** qui s'ajoute à un type ; beaucoup de manuels la présentent comme un quatrième type. Le type dépend du sens, pas seulement de la ponctuation."
+    },
+    {
+      "titre": "Poser une question",
+      "texte": "Trois tournures : l'**intonation** (« Tu viens ? », plutôt orale), « **est-ce que** » (« Est-ce que tu viens ? », courante), l'**inversion du sujet** (« Viens-tu ? », soutenue). Une question rapportée (« Je me demande si tu viens. ») est dans une phrase **déclarative**."
+    },
+    {
+      "titre": "La forme négative",
+      "texte": "Deux mots encadrent le verbe : **ne… pas, ne… plus, ne… jamais, ne… rien, ne… personne, ne… aucun, ne… ni… ni**. À un temps composé, ils encadrent l'**auxiliaire** : « il **n'**a **pas** vu ». Devant un infinitif : « **ne pas** toucher ». À l'écrit, « ne » est **obligatoire** (« on **n'**a rien vu »). « Ne… que » n'est pas une vraie négation : il signifie **seulement**."
+    },
+    {
+      "titre": "Reconnaître la voix passive",
+      "texte": "Le sujet **subit** l'action. Le verbe = **être conjugué + participe passé** accordé avec le sujet. Celui qui agit est le **complément d'agent** (« **par** les loups »), parfois absent. Le **temps** est celui de l'auxiliaire : « est pris » (présent), « fut pris » (passé simple), « a été pris » (passé composé), « sera pris » (futur). Attention : « elle est partie » est un passé composé **actif**."
+    },
+    {
+      "titre": "Passer de l'actif au passif",
+      "texte": "Le **COD** devient **sujet** ; on conjugue **être au temps du verbe actif** ; on ajoute le **participe passé accordé** ; l'ancien sujet devient **complément d'agent**. « Le dragon **garde** le trésor » → « Le trésor **est gardé** par le dragon ». Si le sujet actif est « on », il disparaît : « On a volé la couronne » → « La couronne a été volée »."
+    },
+    {
+      "titre": "La forme impersonnelle",
+      "texte": "Le sujet est un **« il » qui ne désigne rien** : on ne peut pas le remplacer par un nom. Le verbe reste à la **3e personne du singulier**. Verbes toujours impersonnels : il pleut, il neige, il faut. Emplois impersonnels : il manque, il reste, il arrive, **il y a**, il fait froid, il est temps. Cette forme met l'accent sur le fait plutôt que sur un acteur."
+    }
+  ],
+  "methode": [
+    "Pour le type : demande-toi si la phrase affirme, questionne ou ordonne, sans te fier seulement à la ponctuation.",
+    "Pour la forme négative : repère les deux éléments (ne… pas, ne… jamais…) et vérifie la place de l'auxiliaire.",
+    "Pour la voix : cherche « être » + participe passé, puis demande-toi si le sujet fait l'action ou la subit.",
+    "Pour le temps d'un verbe passif : donne le temps de l'auxiliaire « être ».",
+    "Pour la forme impersonnelle : essaie de remplacer « il » par un nom ; si c'est impossible, il est impersonnel."
+  ],
+  "exemple": {
+    "enonce": "Mets à la voix passive : « Les éclaireurs avaient repéré le campement. »",
+    "solution": [
+      "Le COD « le campement » devient le sujet.",
+      "« Avaient repéré » est au plus-que-parfait : « être » se met au plus-que-parfait, « avait été ».",
+      "Le participe passé « repéré » s'accorde avec « le campement » (masculin singulier).",
+      "L'ancien sujet devient complément d'agent : « par les éclaireurs ».",
+      "Résultat : « Le campement avait été repéré par les éclaireurs. »"
+    ]
+  },
+  "piege": "Prendre un passé composé avec « être » pour un passif. « Les loups sont arrivés » est actif : les loups font l'action, et « arriver » n'a pas de COD. Autre piège : changer de temps en passant au passif. « Les archers repoussèrent l'ennemi » (passé simple) donne « L'ennemi **fut** repoussé », pas « a été repoussé »."
+}

@@ -1,0 +1,733 @@
+{
+  "zone": "francais-types-formes",
+  "questions": [
+    {
+      "id": "types-formes-001",
+      "notion": "tf-types",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel est le type de la phrase « Range ta chambre avant ce soir. » ?",
+      "choix": [
+        "Impératif",
+        "Déclaratif",
+        "Interrogatif"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la phrase donne un ordre, avec un verbe à l'impératif (« range »).",
+        "Elle se termine par un point, comme une déclarative, mais elle n'affirme rien : elle donne un ordre.",
+        "Aucune question n'est posée, et il n'y a pas de point d'interrogation."
+      ],
+      "regle": "Le programme distingue **trois types de phrases** : **déclaratif** (on affirme quelque chose), **interrogatif** (on pose une question), **impératif** (on donne un ordre, un conseil, une interdiction). L'**exclamation** est une **forme** de phrase qui exprime une émotion (certains manuels en font un quatrième type). Le type dépend du sens et de la construction, pas seulement de la ponctuation.",
+      "application": "« Range ta chambre » donne un ordre : la phrase est de type impératif, même si elle se termine par un point."
+    },
+    {
+      "id": "types-formes-002",
+      "notion": "tf-types",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla interroge son apprenti. Laquelle de ces phrases est de type interrogatif ?",
+      "choix": [
+        "As-tu lu le grimoire ?",
+        "Je me demande si tu as lu le grimoire.",
+        "Lis le grimoire.",
+        "Tu as lu le grimoire."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : une question directe, avec inversion du sujet (« as-tu ») et un point d'interrogation.",
+        "La question est rapportée de façon indirecte dans une phrase qui se termine par un point : la phrase est déclarative.",
+        "C'est un ordre : la phrase est de type impératif.",
+        "C'est une affirmation : la phrase est déclarative."
+      ],
+      "regle": "Le programme distingue **trois types de phrases** : **déclaratif** (on affirme quelque chose), **interrogatif** (on pose une question), **impératif** (on donne un ordre, un conseil, une interdiction). L'**exclamation** est une **forme** de phrase qui exprime une émotion (certains manuels en font un quatrième type). Le type dépend du sens et de la construction, pas seulement de la ponctuation.",
+      "application": "« As-tu lu le grimoire ? » pose directement une question : type interrogatif."
+    },
+    {
+      "id": "types-formes-003",
+      "notion": "tf-types",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle phrase est à la forme exclamative ?",
+      "choix": [
+        "Comme cette forêt est sombre !",
+        "Cette forêt est-elle sombre ?",
+        "Cette forêt n'est pas sombre.",
+        "Traverse cette forêt."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « comme » et le point d'exclamation expriment une émotion (l'étonnement, la crainte).",
+        "C'est une question : la phrase est de type interrogatif.",
+        "C'est une phrase déclarative à la forme négative.",
+        "C'est un ordre : la phrase est de type impératif."
+      ],
+      "regle": "Le programme distingue **trois types de phrases** : **déclaratif** (on affirme quelque chose), **interrogatif** (on pose une question), **impératif** (on donne un ordre, un conseil, une interdiction). L'**exclamation** est une **forme** de phrase qui exprime une émotion (certains manuels en font un quatrième type). Le type dépend du sens et de la construction, pas seulement de la ponctuation. La forme exclamative utilise souvent « comme », « que », « quel » et un point d'exclamation.",
+      "application": "« Comme cette forêt est sombre ! » exprime une émotion : elle est à la forme exclamative."
+    },
+    {
+      "id": "types-formes-004",
+      "notion": "tf-types",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Type de phrase : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« Ferme la porte. » est de type impératif.",
+          "vrai": true,
+          "explication": "Vrai : c'est un ordre."
+        },
+        {
+          "texte": "« Est-ce que tu viens ? » est de type déclaratif.",
+          "vrai": false,
+          "explication": "Faux : c'est une question, de type interrogatif."
+        },
+        {
+          "texte": "Une phrase de type impératif peut se terminer par un point.",
+          "vrai": true,
+          "explication": "Vrai : « Ferme la porte. »"
+        },
+        {
+          "texte": "« Tu viens ? » est de type interrogatif.",
+          "vrai": true,
+          "explication": "Vrai : la question est marquée par l'intonation et le point d'interrogation."
+        },
+        {
+          "texte": "« Je me demande qui viendra. » est de type interrogatif.",
+          "vrai": false,
+          "explication": "Faux : la question est rapportée ; la phrase est déclarative."
+        },
+        {
+          "texte": "« Ne pas marcher sur la pelouse. » exprime une interdiction.",
+          "vrai": true,
+          "explication": "Vrai : l'infinitif peut servir à donner un ordre ou une interdiction."
+        },
+        {
+          "texte": "Une phrase déclarative ne peut pas être à la forme négative.",
+          "vrai": false,
+          "explication": "Faux : « Il ne pleut pas. » est déclarative et négative."
+        },
+        {
+          "texte": "« Le soleil se couche. » est de type déclaratif.",
+          "vrai": true,
+          "explication": "Vrai : on affirme un fait."
+        },
+        {
+          "texte": "Toute phrase qui finit par « ! » est de type impératif.",
+          "vrai": false,
+          "explication": "Faux : « Quelle belle journée ! » ne donne aucun ordre."
+        }
+      ],
+      "regle": "Le programme distingue **trois types de phrases** : **déclaratif** (on affirme quelque chose), **interrogatif** (on pose une question), **impératif** (on donne un ordre, un conseil, une interdiction). L'**exclamation** est une **forme** de phrase qui exprime une émotion (certains manuels en font un quatrième type). Le type dépend du sens et de la construction, pas seulement de la ponctuation."
+    },
+    {
+      "id": "types-formes-005",
+      "notion": "tf-types",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold demande à un client s'il reviendra demain. Laquelle de ses trois questions utilise l'inversion du sujet ?",
+      "choix": [
+        "Reviendrez-vous demain ?",
+        "Est-ce que vous reviendrez demain ?",
+        "Vous reviendrez demain ?"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le sujet « vous » est placé après le verbe et relié par un trait d'union. C'est la tournure la plus soutenue.",
+        "Ici, la question est marquée par « est-ce que » ; le sujet reste avant le verbe. C'est une tournure courante.",
+        "Ici, seuls l'intonation et le point d'interrogation marquent la question. C'est une tournure surtout orale, familière."
+      ],
+      "regle": "Il y a trois façons de poser une question directe : l'**intonation** (« Tu viens ? », plutôt orale), « **est-ce que** » (« Est-ce que tu viens ? », courante) et l'**inversion du sujet** (« Viens-tu ? », soutenue).",
+      "application": "Dans « Reviendrez-vous demain ? », le sujet « vous » est placé après le verbe : c'est l'inversion."
+    },
+    {
+      "id": "types-formes-006",
+      "notion": "tf-types",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai classé les phrases de mon carnet de chasse au dragon. Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "« Le dragon dort. » : type déclaratif.",
+        "« Le dragon dort-il ? » : type interrogatif.",
+        "« Ne réveille pas le dragon. » : type déclaratif, car elle finit par un point.",
+        "« Qu'il est grand, ce dragon ! » : forme exclamative."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : on affirme un fait.",
+        "Cette ligne est juste : on pose une question, avec inversion du sujet.",
+        "C'est bien là ! La phrase donne un ordre (une interdiction), avec un verbe à l'impératif : elle est de type impératif. Le point ne suffit pas à en faire une déclarative.",
+        "Cette ligne est juste : « qu' » et le point d'exclamation expriment l'étonnement."
+      ],
+      "regle": "Le programme distingue **trois types de phrases** : **déclaratif** (on affirme quelque chose), **interrogatif** (on pose une question), **impératif** (on donne un ordre, un conseil, une interdiction). L'**exclamation** est une **forme** de phrase qui exprime une émotion (certains manuels en font un quatrième type). Le type dépend du sens et de la construction, pas seulement de la ponctuation.",
+      "application": "« Ne réveille pas le dragon. » : type impératif, à la forme négative."
+    },
+    {
+      "id": "types-formes-007",
+      "notion": "tf-negation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la forme négative de « Je vois quelqu'un sur le chemin. » ?",
+      "choix": [
+        "Je ne vois personne sur le chemin.",
+        "Je ne vois pas quelqu'un sur le chemin.",
+        "Je vois personne sur le chemin.",
+        "Je ne vois rien sur le chemin."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « quelqu'un » devient « personne », avec « ne » devant le verbe.",
+        "À la forme négative, « quelqu'un » se transforme en « personne ». « Ne… pas quelqu'un » ne nie pas correctement la phrase.",
+        "Il manque « ne ». À l'oral familier, on l'oublie souvent, mais à l'écrit il est obligatoire.",
+        "« Rien » s'emploie pour une chose. Pour une personne (« quelqu'un »), on dit « personne »."
+      ],
+      "regle": "La **forme négative** utilise deux mots qui encadrent le verbe : **ne… pas**, **ne… plus**, **ne… jamais**, **ne… rien**, **ne… personne**, **ne… aucun**, **ne… ni… ni**. À un temps composé, ils encadrent l'**auxiliaire** (« il n'a pas vu »). Devant un infinitif, ils se placent ensemble avant lui (« ne pas toucher »). À l'écrit, le « ne » est obligatoire ; devant une voyelle, il devient « n' ». « Quelqu'un » devient « personne », « quelque chose » devient « rien ».",
+      "application": "« Quelqu'un » → « personne » : « Je ne vois personne sur le chemin. »"
+    },
+    {
+      "id": "types-formes-008",
+      "notion": "tf-negation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold soupire derrière son comptoir. Quelle phrase est correctement écrite ?",
+      "choix": [
+        "On n'a rien vendu aujourd'hui.",
+        "On a rien vendu aujourd'hui.",
+        "On ne a rien vendu aujourd'hui."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « rien » exige « ne », qui devient « n' » devant la voyelle de « a ».",
+        "À l'oral, la liaison de « on » cache le « n' », mais il est obligatoire à l'écrit : « rien » va avec « ne ».",
+        "Devant une voyelle, « ne » s'élide : on écrit « n' »."
+      ],
+      "regle": "La **forme négative** utilise deux mots qui encadrent le verbe : **ne… pas**, **ne… plus**, **ne… jamais**, **ne… rien**, **ne… personne**, **ne… aucun**, **ne… ni… ni**. À un temps composé, ils encadrent l'**auxiliaire** (« il n'a pas vu »). Devant un infinitif, ils se placent ensemble avant lui (« ne pas toucher »). À l'écrit, le « ne » est obligatoire ; devant une voyelle, il devient « n' ». Astuce : remplace « on » par « il » : « il n'a rien vendu ». Tu entends alors le « n' ».",
+      "application": "« Rien » appelle « ne », élidé devant « a » : « On n'a rien vendu aujourd'hui. »"
+    },
+    {
+      "id": "types-formes-009",
+      "notion": "tf-negation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Que signifie la phrase « Le mage ne boit que de l'eau » ?",
+      "choix": [
+        "Il boit seulement de l'eau.",
+        "Il ne boit jamais d'eau.",
+        "Il ne boit rien du tout.",
+        "Il boit de tout, sauf de l'eau."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « ne… que » signifie « seulement ». C'est une restriction : il boit de l'eau, et rien d'autre.",
+        "Contresens : « ne… que » ne nie pas l'action. Le mage boit bien de l'eau.",
+        "Il boit quelque chose : de l'eau. « Ne… que » limite, il ne supprime pas.",
+        "C'est le contraire : l'eau est la seule boisson qu'il boit."
+      ],
+      "regle": "« Ne… que » exprime une **restriction** (= seulement). Il ne nie pas l'action : « Il ne boit que de l'eau » veut dire « il boit seulement de l'eau ».",
+      "application": "« Ne boit que de l'eau » = boit seulement de l'eau."
+    },
+    {
+      "id": "types-formes-010",
+      "notion": "tf-negation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans le rapport de la garde, quelle phrase place correctement la négation au passé composé ?",
+      "choix": [
+        "Les gardes n'ont pas vu l'intrus.",
+        "Les gardes ont pas vu l'intrus.",
+        "Les gardes n'ont vu pas l'intrus.",
+        "Les gardes ne pas ont vu l'intrus."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : à un temps composé, « ne… pas » encadre l'auxiliaire « ont ».",
+        "Il manque « n' » : à l'écrit, la négation a deux éléments.",
+        "« Pas » doit se placer juste après l'auxiliaire, avant le participe passé.",
+        "« Ne pas » ensemble se place devant un infinitif, pas devant un verbe conjugué."
+      ],
+      "regle": "La **forme négative** utilise deux mots qui encadrent le verbe : **ne… pas**, **ne… plus**, **ne… jamais**, **ne… rien**, **ne… personne**, **ne… aucun**, **ne… ni… ni**. À un temps composé, ils encadrent l'**auxiliaire** (« il n'a pas vu »). Devant un infinitif, ils se placent ensemble avant lui (« ne pas toucher »). À l'écrit, le « ne » est obligatoire ; devant une voyelle, il devient « n' ».",
+      "application": "Au passé composé, la négation encadre l'auxiliaire : « n'ont pas vu »."
+    },
+    {
+      "id": "types-formes-011",
+      "notion": "tf-negation",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Forme négative : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« Il n'a jamais menti. » est à la forme négative.",
+          "vrai": true,
+          "explication": "Vrai : « ne… jamais » encadre l'auxiliaire."
+        },
+        {
+          "texte": "La forme négative de « Il pleut encore » est « Il ne pleut pas encore ».",
+          "vrai": false,
+          "explication": "Faux : « encore » (= toujours) devient « plus » : « Il ne pleut plus »."
+        },
+        {
+          "texte": "Devant un infinitif, on écrit « ne pas » avant le verbe : « ne pas toucher ».",
+          "vrai": true,
+          "explication": "Vrai : les deux mots se placent ensemble devant l'infinitif."
+        },
+        {
+          "texte": "La forme négative de « J'ai du pain » est « Je n'ai pas du pain ».",
+          "vrai": false,
+          "explication": "Faux : on dit « Je n'ai pas de pain »."
+        },
+        {
+          "texte": "« Personne n'est venu. » est à la forme négative.",
+          "vrai": true,
+          "explication": "Vrai : « personne » et « ne » forment la négation."
+        },
+        {
+          "texte": "« Je ne mange que des légumes » signifie que je ne mange pas de légumes.",
+          "vrai": false,
+          "explication": "Faux : « ne… que » = seulement. Je mange seulement des légumes."
+        },
+        {
+          "texte": "« Il n'aime ni le thé ni le café. » est à la forme négative.",
+          "vrai": true,
+          "explication": "Vrai : « ne… ni… ni » nie les deux éléments."
+        },
+        {
+          "texte": "À l'écrit, le « ne » de la négation est obligatoire.",
+          "vrai": true,
+          "explication": "Vrai : on ne le supprime qu'à l'oral familier."
+        },
+        {
+          "texte": "« On a rien vu. » est correctement écrit.",
+          "vrai": false,
+          "explication": "Faux : il faut écrire « On n'a rien vu »."
+        }
+      ],
+      "regle": "La **forme négative** utilise deux mots qui encadrent le verbe : **ne… pas**, **ne… plus**, **ne… jamais**, **ne… rien**, **ne… personne**, **ne… aucun**, **ne… ni… ni**. À un temps composé, ils encadrent l'**auxiliaire** (« il n'a pas vu »). Devant un infinitif, ils se placent ensemble avant lui (« ne pas toucher »). À l'écrit, le « ne » est obligatoire ; devant une voyelle, il devient « n' »."
+    },
+    {
+      "id": "types-formes-012",
+      "notion": "tf-negation",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le capitaine fait l'éloge d'une sentinelle. Remets les morceaux dans l'ordre pour former sa phrase négative.",
+      "elements": [
+        "Le garde",
+        "n'a",
+        "jamais",
+        "quitté",
+        "son poste."
+      ],
+      "explication": "Au passé composé, la négation encadre l'auxiliaire : « n' » avant « a », « jamais » juste après, puis le participe passé « quitté ».",
+      "regle": "La **forme négative** utilise deux mots qui encadrent le verbe : **ne… pas**, **ne… plus**, **ne… jamais**, **ne… rien**, **ne… personne**, **ne… aucun**, **ne… ni… ni**. À un temps composé, ils encadrent l'**auxiliaire** (« il n'a pas vu »). Devant un infinitif, ils se placent ensemble avant lui (« ne pas toucher »). À l'écrit, le « ne » est obligatoire ; devant une voyelle, il devient « n' ».",
+      "application": "« Le garde n'a jamais quitté son poste. » : « ne… jamais » encadre l'auxiliaire « a »."
+    },
+    {
+      "id": "types-formes-013",
+      "notion": "tf-passive-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle phrase est à la voix passive ?",
+      "choix": [
+        "Le village a été attaqué par des loups.",
+        "Les loups sont arrivés au village.",
+        "Les loups ont attaqué le village.",
+        "Les loups attaquaient le village."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le sujet « le village » subit l'action, et « par des loups » est le complément d'agent.",
+        "« Sont arrivés » est le passé composé actif du verbe « arriver », qui se conjugue avec être. Les loups font l'action.",
+        "Voix active : le sujet « les loups » fait l'action.",
+        "Voix active à l'imparfait : le sujet « les loups » fait l'action."
+      ],
+      "regle": "À la **voix passive**, le sujet **subit** l'action. Le verbe est formé de l'**auxiliaire être** conjugué et du **participe passé**, accordé avec le sujet. Celui qui fait l'action, s'il est exprimé, est le **complément d'agent** (introduit par « par », parfois « de »). Le **temps** du verbe passif est celui de l'auxiliaire être : « est construit » (présent), « a été construit » (passé composé), « sera construit » (futur). Attention : « être » + participe passé peut aussi être un passé composé actif (« ils sont arrivés »).",
+      "application": "« Le village a été attaqué par des loups » : le sujet subit l'action, il y a un complément d'agent. C'est la voix passive."
+    },
+    {
+      "id": "types-formes-014",
+      "notion": "tf-passive-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la chronique d'Orla : « Le traître sera jugé par le conseil. » À quel temps est ce verbe passif ?",
+      "choix": [
+        "Futur simple",
+        "Présent",
+        "Passé composé",
+        "Futur antérieur"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : l'auxiliaire « sera » est au futur simple, donc le verbe passif est au futur simple.",
+        "Au présent, on aurait « est jugé ».",
+        "Au passé composé, on aurait « a été jugé ».",
+        "Au futur antérieur passif, il faudrait « aura été jugé ». Au passif, c'est l'auxiliaire « être » seul qui porte le temps."
+      ],
+      "regle": "À la **voix passive**, le sujet **subit** l'action. Le verbe est formé de l'**auxiliaire être** conjugué et du **participe passé**, accordé avec le sujet. Celui qui fait l'action, s'il est exprimé, est le **complément d'agent** (introduit par « par », parfois « de »). Le **temps** du verbe passif est celui de l'auxiliaire être : « est construit » (présent), « a été construit » (passé composé), « sera construit » (futur).",
+      "application": "« Sera » est le futur simple de « être » : « sera jugé » est au futur simple de la voix passive."
+    },
+    {
+      "id": "types-formes-015",
+      "notion": "tf-passive-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « La lettre a été écrite par la reine », quelle est la fonction de « par la reine » ?",
+      "choix": [
+        "Complément d'agent",
+        "Sujet",
+        "COD",
+        "Complément circonstanciel de moyen"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : à la voix passive, « par la reine » désigne celle qui fait l'action d'écrire.",
+        "Le sujet grammatical est « la lettre », qui commande l'accord du verbe.",
+        "Un verbe au passif n'a pas de COD : l'ancien COD est devenu le sujet.",
+        "La reine n'est pas un moyen ou un outil : c'est elle qui accomplit l'action."
+      ],
+      "regle": "À la **voix passive**, le sujet **subit** l'action. Le verbe est formé de l'**auxiliaire être** conjugué et du **participe passé**, accordé avec le sujet. Celui qui fait l'action, s'il est exprimé, est le **complément d'agent** (introduit par « par », parfois « de »). Le **temps** du verbe passif est celui de l'auxiliaire être : « est construit » (présent), « a été construit » (passé composé), « sera construit » (futur).",
+      "application": "À la voix active : « La reine a écrit la lettre ». « Par la reine » est le complément d'agent."
+    },
+    {
+      "id": "types-formes-016",
+      "notion": "tf-passive-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur une ruine, une inscription : « Les murailles avaient été détruites. » À quel temps est ce verbe ?",
+      "choix": [
+        "Plus-que-parfait, voix passive",
+        "Imparfait, voix passive",
+        "Passé composé, voix passive",
+        "Plus-que-parfait, voix active"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « avaient été » est le plus-que-parfait de « être » ; avec le participe « détruites », c'est le plus-que-parfait passif.",
+        "À l'imparfait passif, on aurait « étaient détruites ».",
+        "Au passé composé passif, on aurait « ont été détruites ».",
+        "Le sujet « les murailles » subit l'action : c'est la voix passive. À l'actif, on aurait par exemple « Ils avaient détruit les murailles »."
+      ],
+      "regle": "À la **voix passive**, le sujet **subit** l'action. Le verbe est formé de l'**auxiliaire être** conjugué et du **participe passé**, accordé avec le sujet. Celui qui fait l'action, s'il est exprimé, est le **complément d'agent** (introduit par « par », parfois « de »). Le **temps** du verbe passif est celui de l'auxiliaire être : « est construit » (présent), « a été construit » (passé composé), « sera construit » (futur).",
+      "application": "« Avaient été » = plus-que-parfait de « être » : « avaient été détruites » est au plus-que-parfait passif."
+    },
+    {
+      "id": "types-formes-017",
+      "notion": "tf-passive-reconnaitre",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Voix active ou passive : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« Le pont est construit par les nains. » est à la voix passive.",
+          "vrai": true,
+          "explication": "Vrai : le pont subit l'action ; « par les nains » est complément d'agent."
+        },
+        {
+          "texte": "« Elle est partie tôt. » est à la voix passive.",
+          "vrai": false,
+          "explication": "Faux : c'est le passé composé actif de « partir »."
+        },
+        {
+          "texte": "« Le voleur a été arrêté. » est à la voix passive.",
+          "vrai": true,
+          "explication": "Vrai : le voleur subit l'action, même sans complément d'agent."
+        },
+        {
+          "texte": "« Les élèves ont été attentifs. » est à la voix passive.",
+          "vrai": false,
+          "explication": "Faux : « attentifs » est un adjectif attribut du sujet, pas un participe passé."
+        },
+        {
+          "texte": "Au passif, le temps est donné par l'auxiliaire « être ».",
+          "vrai": true,
+          "explication": "Vrai : « sera vu » est au futur, « a été vu » au passé composé."
+        },
+        {
+          "texte": "« Le chat a mangé la souris. » est à la voix passive.",
+          "vrai": false,
+          "explication": "Faux : le sujet « le chat » fait l'action."
+        },
+        {
+          "texte": "Au passif, le participe passé s'accorde avec le sujet.",
+          "vrai": true,
+          "explication": "Vrai : « Les portes ont été fermées »."
+        },
+        {
+          "texte": "Un verbe au passif peut ne pas avoir de complément d'agent.",
+          "vrai": true,
+          "explication": "Vrai : « La couronne a été volée »."
+        },
+        {
+          "texte": "« Nous sommes venus à pied. » est à la voix passive.",
+          "vrai": false,
+          "explication": "Faux : c'est le passé composé actif de « venir »."
+        }
+      ],
+      "regle": "À la **voix passive**, le sujet **subit** l'action. Le verbe est formé de l'**auxiliaire être** conjugué et du **participe passé**, accordé avec le sujet. Celui qui fait l'action, s'il est exprimé, est le **complément d'agent** (introduit par « par », parfois « de »). Le **temps** du verbe passif est celui de l'auxiliaire être : « est construit » (présent), « a été construit » (passé composé), « sera construit » (futur)."
+    },
+    {
+      "id": "types-formes-018",
+      "notion": "tf-passive-reconnaitre",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé « Les portes du donjon furent forcées par les assaillants. » Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "Le verbe est formé de l'auxiliaire « être » et d'un participe passé : « furent forcées ».",
+        "« Par les assaillants » est le complément d'agent : ce sont eux qui font l'action.",
+        "Le verbe est donc à la voix passive.",
+        "L'auxiliaire « furent » est au passé simple, mais le verbe passif est au passé antérieur.",
+        "À la voix active, on écrirait : « Les assaillants avaient forcé les portes du donjon. »"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « furent » (être) + « forcées » (participe passé).",
+        "Cette ligne est juste : les assaillants forcent les portes.",
+        "Cette ligne est juste : le sujet « les portes » subit l'action.",
+        "C'est bien là ! Au passif, le temps est celui de l'auxiliaire : « furent » est au passé simple, donc « furent forcées » est au passé simple passif. Le passé antérieur passif serait « eurent été forcées ».",
+        "Cette ligne découle de l'erreur : le verbe étant au passé simple, l'actif est « Les assaillants forcèrent les portes du donjon »."
+      ],
+      "regle": "À la **voix passive**, le sujet **subit** l'action. Le verbe est formé de l'**auxiliaire être** conjugué et du **participe passé**, accordé avec le sujet. Celui qui fait l'action, s'il est exprimé, est le **complément d'agent** (introduit par « par », parfois « de »). Le **temps** du verbe passif est celui de l'auxiliaire être : « est construit » (présent), « a été construit » (passé composé), « sera construit » (futur).",
+      "application": "« Furent forcées » est au passé simple passif ; à l'actif : « Les assaillants forcèrent les portes du donjon. »"
+    },
+    {
+      "id": "types-formes-019",
+      "notion": "tf-passive-transformer",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets les morceaux dans l'ordre pour mettre à la voix passive : « Les nains ont construit ce pont. »",
+      "elements": [
+        "Ce pont",
+        "a été",
+        "construit",
+        "par les nains."
+      ],
+      "explication": "Le COD « ce pont » devient sujet ; « être » se met au passé composé comme « ont construit » (« a été ») ; le participe « construit » s'accorde avec « ce pont » ; « les nains » devient complément d'agent.",
+      "regle": "Pour passer de l'actif au passif : le **COD** de la phrase active devient le **sujet** ; on conjugue **être au temps du verbe actif** et on ajoute le **participe passé** accordé avec le nouveau sujet ; l'ancien sujet devient **complément d'agent** (par…). Si le sujet actif est « on », on ne l'écrit pas. Seuls les verbes qui ont un COD peuvent se mettre au passif.",
+      "application": "« Les nains ont construit ce pont » (passé composé) → « Ce pont a été construit par les nains. »"
+    },
+    {
+      "id": "types-formes-020",
+      "notion": "tf-passive-transformer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla dicte : « Les archers repoussèrent l'ennemi. » Quelle est la phrase passive correcte ?",
+      "choix": [
+        "L'ennemi fut repoussé par les archers.",
+        "L'ennemi était repoussé par les archers.",
+        "L'ennemi a été repoussé par les archers.",
+        "L'ennemi fut repoussés par les archers."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « repoussèrent » est au passé simple, donc « être » se met au passé simple : « fut repoussé ».",
+        "« Était » est à l'imparfait : le temps a changé. Il faut garder le passé simple.",
+        "« A été » est au passé composé : le temps a changé. Il faut garder le passé simple.",
+        "Le participe s'accorde avec le sujet « l'ennemi » (masculin singulier), pas avec le complément d'agent."
+      ],
+      "regle": "Pour passer de l'actif au passif : le **COD** de la phrase active devient le **sujet** ; on conjugue **être au temps du verbe actif** et on ajoute le **participe passé** accordé avec le nouveau sujet ; l'ancien sujet devient **complément d'agent** (par…). Si le sujet actif est « on », on ne l'écrit pas. Seuls les verbes qui ont un COD peuvent se mettre au passif.",
+      "application": "Passé simple actif → « être » au passé simple : « L'ennemi fut repoussé par les archers. »"
+    },
+    {
+      "id": "types-formes-021",
+      "notion": "tf-passive-transformer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Mets à la voix passive : « On a volé la couronne. »",
+      "choix": [
+        "La couronne a été volée.",
+        "La couronne a été volée par on.",
+        "La couronne est volée.",
+        "La couronne a été volé."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : quand le sujet actif est « on », on supprime le complément d'agent. Passé composé conservé, participe accordé au féminin.",
+        "« On » ne devient jamais complément d'agent : on le supprime.",
+        "« Est volée » est au présent : le temps a changé. « A volé » est au passé composé, il faut « a été volée ».",
+        "Le participe s'accorde avec le sujet « la couronne », féminin : « volée »."
+      ],
+      "regle": "Pour passer de l'actif au passif : le **COD** de la phrase active devient le **sujet** ; on conjugue **être au temps du verbe actif** et on ajoute le **participe passé** accordé avec le nouveau sujet ; l'ancien sujet devient **complément d'agent** (par…). Si le sujet actif est « on », on ne l'écrit pas. Seuls les verbes qui ont un COD peuvent se mettre au passif.",
+      "application": "« On » disparaît ; passé composé → « a été » ; accord avec « la couronne » : « La couronne a été volée. »"
+    },
+    {
+      "id": "types-formes-022",
+      "notion": "tf-passive-transformer",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Le forgeron réparera l'épée. » Remets dans l'ordre les étapes pour mettre cette phrase à la voix passive.",
+      "elements": [
+        "Je repère le COD de la phrase active : « l'épée ».",
+        "Ce COD devient le sujet de la phrase passive : « L'épée… ».",
+        "Je conjugue « être » au temps du verbe actif, le futur : « sera ».",
+        "J'ajoute le participe passé accordé avec le nouveau sujet : « réparée ».",
+        "L'ancien sujet devient complément d'agent : « par le forgeron »."
+      ],
+      "explication": "On part du COD, qui devient sujet. Le verbe se construit avec « être » au même temps, puis le participe accordé. Enfin, l'ancien sujet devient complément d'agent.",
+      "regle": "Pour passer de l'actif au passif : le **COD** de la phrase active devient le **sujet** ; on conjugue **être au temps du verbe actif** et on ajoute le **participe passé** accordé avec le nouveau sujet ; l'ancien sujet devient **complément d'agent** (par…). Si le sujet actif est « on », on ne l'écrit pas. Seuls les verbes qui ont un COD peuvent se mettre au passif.",
+      "application": "« L'épée sera réparée par le forgeron. »"
+    },
+    {
+      "id": "types-formes-023",
+      "notion": "tf-passive-transformer",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai mis « Les habitants avaient abandonné le village » à la voix passive. Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "Le COD « le village » devient le sujet.",
+        "Le verbe actif est au plus-que-parfait.",
+        "Je conjugue donc « être » à l'imparfait : « était ».",
+        "Ma phrase : « Le village était abandonné par les habitants. »"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : le COD de la phrase active devient sujet au passif.",
+        "Cette ligne est juste : « avaient abandonné » = auxiliaire à l'imparfait + participe passé, c'est un plus-que-parfait.",
+        "C'est bien là ! « Être » doit être au même temps que le verbe actif, le plus-que-parfait : « avait été ».",
+        "Cette ligne découle de l'erreur : la bonne phrase est « Le village avait été abandonné par les habitants »."
+      ],
+      "regle": "Pour passer de l'actif au passif : le **COD** de la phrase active devient le **sujet** ; on conjugue **être au temps du verbe actif** et on ajoute le **participe passé** accordé avec le nouveau sujet ; l'ancien sujet devient **complément d'agent** (par…). Si le sujet actif est « on », on ne l'écrit pas. Seuls les verbes qui ont un COD peuvent se mettre au passif.",
+      "application": "Plus-que-parfait actif → « être » au plus-que-parfait : « Le village avait été abandonné par les habitants. »"
+    },
+    {
+      "id": "types-formes-024",
+      "notion": "tf-impersonnelle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans quelle phrase « il » est-il un pronom impersonnel ?",
+      "choix": [
+        "Il neige sur la montagne.",
+        "Il marche sur la montagne.",
+        "Il chante faux.",
+        "Il ouvre la fenêtre."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « il » ne désigne personne. On ne peut pas demander « qui neige ? ».",
+        "Ici, « il » désigne une personne (ou un animal) qui marche : on peut le remplacer par un nom (« Le berger marche »).",
+        "Ici, « il » désigne quelqu'un qui chante : on peut le remplacer par un nom.",
+        "Ici, « il » désigne quelqu'un qui ouvre la fenêtre : on peut le remplacer par un nom."
+      ],
+      "regle": "À la **forme impersonnelle**, le sujet est le pronom **« il »**, qui **ne désigne personne ni rien** : on ne peut pas le remplacer par un nom. Le verbe est toujours à la 3e personne du singulier. Certains verbes sont toujours impersonnels (il pleut, il neige, il faut) ; d'autres peuvent être employés ainsi (il manque, il reste, il arrive, il y a, il fait froid). Cette forme met l'accent sur le fait ou l'événement plutôt que sur un acteur.",
+      "application": "« Il neige » : « il » ne représente rien, on ne peut pas le remplacer par un nom. C'est un pronom impersonnel."
+    },
+    {
+      "id": "types-formes-025",
+      "notion": "tf-impersonnelle",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold fait son inventaire : « Il manque trois potions dans ma réserve. » Que peut-on dire de cette phrase ?",
+      "choix": [
+        "Elle est à la forme impersonnelle : « il » ne désigne personne.",
+        "« Il » désigne Grimbold.",
+        "Elle est à la voix passive.",
+        "Elle est de type impératif."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « il » ne représente rien, le verbe « manque » est employé de façon impersonnelle. On aurait aussi pu dire « Trois potions manquent ».",
+        "Ce n'est pas Grimbold qui manque ! « Il » ne désigne personne.",
+        "Il n'y a ni auxiliaire « être » suivi d'un participe passé, ni complément d'agent.",
+        "La phrase constate un fait, elle ne donne pas d'ordre : elle est déclarative."
+      ],
+      "regle": "À la **forme impersonnelle**, le sujet est le pronom **« il »**, qui **ne désigne personne ni rien** : on ne peut pas le remplacer par un nom. Le verbe est toujours à la 3e personne du singulier. Certains verbes sont toujours impersonnels (il pleut, il neige, il faut) ; d'autres peuvent être employés ainsi (il manque, il reste, il arrive, il y a, il fait froid). Cette forme met l'accent sur le fait ou l'événement plutôt que sur un acteur.",
+      "application": "« Il manque trois potions » : le « il » est impersonnel. La phrase est déclarative, à la forme impersonnelle."
+    },
+    {
+      "id": "types-formes-026",
+      "notion": "tf-impersonnelle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle phrase n'est **pas** à la forme impersonnelle ?",
+      "choix": [
+        "Il ouvre la porte du donjon.",
+        "Il faut ouvrir la porte du donjon.",
+        "Il y a une porte au donjon.",
+        "Il fait froid dans le donjon."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : ici, « il » désigne quelqu'un qui ouvre la porte. On peut le remplacer par un nom : « Le garde ouvre la porte ».",
+        "« Il faut » est toujours impersonnel : « il » ne désigne personne.",
+        "« Il y a » est une tournure impersonnelle.",
+        "« Il fait froid » est impersonnel : « il » ne désigne rien."
+      ],
+      "regle": "À la **forme impersonnelle**, le sujet est le pronom **« il »**, qui **ne désigne personne ni rien** : on ne peut pas le remplacer par un nom. Le verbe est toujours à la 3e personne du singulier. Certains verbes sont toujours impersonnels (il pleut, il neige, il faut) ; d'autres peuvent être employés ainsi (il manque, il reste, il arrive, il y a, il fait froid). Cette forme met l'accent sur le fait ou l'événement plutôt que sur un acteur.",
+      "application": "Dans « Il ouvre la porte », « il » représente une personne : ce n'est pas la forme impersonnelle."
+    },
+    {
+      "id": "types-formes-027",
+      "notion": "tf-impersonnelle",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Forme impersonnelle : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« Il pleut. » est à la forme impersonnelle.",
+          "vrai": true,
+          "explication": "Vrai : « il » ne désigne rien."
+        },
+        {
+          "texte": "Dans « Il dort », « il » est impersonnel.",
+          "vrai": false,
+          "explication": "Faux : « il » désigne quelqu'un qui dort."
+        },
+        {
+          "texte": "« Il faut partir. » est à la forme impersonnelle.",
+          "vrai": true,
+          "explication": "Vrai : « falloir » est toujours impersonnel."
+        },
+        {
+          "texte": "Le « il » impersonnel peut être remplacé par un nom.",
+          "vrai": false,
+          "explication": "Faux : il ne représente rien, on ne peut pas le remplacer."
+        },
+        {
+          "texte": "« Il reste du pain. » est à la forme impersonnelle.",
+          "vrai": true,
+          "explication": "Vrai : « il » ne désigne rien ; c'est le pain qui reste."
+        },
+        {
+          "texte": "« Il y a » est une tournure impersonnelle.",
+          "vrai": true,
+          "explication": "Vrai : « il » ne représente rien."
+        },
+        {
+          "texte": "Un verbe à la forme impersonnelle se conjugue à toutes les personnes.",
+          "vrai": false,
+          "explication": "Faux : seulement à la 3e personne du singulier."
+        },
+        {
+          "texte": "« Il est temps de partir. » est à la forme impersonnelle.",
+          "vrai": true,
+          "explication": "Vrai : « il » ne désigne personne."
+        },
+        {
+          "texte": "Dans « Il mange une pomme », « il » est impersonnel.",
+          "vrai": false,
+          "explication": "Faux : « il » désigne quelqu'un qui mange."
+        }
+      ],
+      "regle": "À la **forme impersonnelle**, le sujet est le pronom **« il »**, qui **ne désigne personne ni rien** : on ne peut pas le remplacer par un nom. Le verbe est toujours à la 3e personne du singulier. Certains verbes sont toujours impersonnels (il pleut, il neige, il faut) ; d'autres peuvent être employés ainsi (il manque, il reste, il arrive, il y a, il fait froid). Cette forme met l'accent sur le fait ou l'événement plutôt que sur un acteur."
+    },
+    {
+      "id": "types-formes-028",
+      "notion": "tf-impersonnelle",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai classé ces phrases de mon carnet de route. Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "« Il tonne au loin. » : forme impersonnelle.",
+        "« Il s'est produit un éboulement. » : forme impersonnelle.",
+        "« Il sourit à Orla. » : forme impersonnelle.",
+        "« Il suffit d'un mot. » : forme impersonnelle."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « tonner » s'emploie de façon impersonnelle, « il » ne désigne rien.",
+        "Cette ligne est juste : « il » ne désigne rien ; on pourrait dire « Un éboulement s'est produit ».",
+        "C'est bien là ! Ici, « il » désigne quelqu'un qui sourit à Orla : on peut le remplacer par un nom (« Bram sourit à Orla »). Ce n'est pas la forme impersonnelle.",
+        "Cette ligne est juste : « il suffit » est impersonnel, « il » ne désigne rien."
+      ],
+      "regle": "À la **forme impersonnelle**, le sujet est le pronom **« il »**, qui **ne désigne personne ni rien** : on ne peut pas le remplacer par un nom. Le verbe est toujours à la 3e personne du singulier. Certains verbes sont toujours impersonnels (il pleut, il neige, il faut) ; d'autres peuvent être employés ainsi (il manque, il reste, il arrive, il y a, il fait froid). Cette forme met l'accent sur le fait ou l'événement plutôt que sur un acteur.",
+      "application": "Dans « Il sourit à Orla », « il » est un pronom personnel qui désigne quelqu'un : la phrase n'est pas impersonnelle."
+    }
+  ]
+}

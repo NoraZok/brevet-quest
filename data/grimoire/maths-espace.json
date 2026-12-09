@@ -1,0 +1,43 @@
+{
+  "zone": "maths-espace",
+  "titre": "Géométrie dans l'espace",
+  "regles": [
+    {
+      "titre": "Les solides",
+      "texte": "**Prisme droit** : deux bases superposables et parallèles, faces latérales rectangulaires. **Pyramide** : une base polygonale, faces latérales triangulaires réunies au sommet. **Cylindre** : deux disques. **Cône** : un disque et un sommet. **Boule** : surface courbe, sans arête. Cube et pavé droit : 6 faces, 12 arêtes, 8 sommets."
+    },
+    {
+      "titre": "Patrons et perspective cavalière",
+      "texte": "Un **patron** se plie pour former le solide. Celui d'un cylindre : 2 disques + un rectangle dont la longueur est le **périmètre du disque** (2 × π × r). Celui d'un cône : un disque + un secteur de disque. En **perspective cavalière** : face avant en vraie grandeur, fuyantes parallèles et réduites, arêtes cachées en **pointillés**."
+    },
+    {
+      "titre": "Se repérer dans un pavé droit",
+      "texte": "On choisit un sommet comme origine et trois arêtes qui en partent. Un point est repéré par **(abscisse ; ordonnée ; altitude)**. L'altitude dit à quelle hauteur se trouve le point."
+    },
+    {
+      "titre": "Se repérer sur la sphère",
+      "texte": "La **latitude** se mesure depuis l'**équateur** : de 0° à 90° N ou S. La **longitude** se mesure depuis le **méridien de Greenwich** : de 0° à 180° E ou O. Les points de même latitude forment un **parallèle** ; ceux de même longitude, un **méridien**."
+    },
+    {
+      "titre": "Sections planes",
+      "texte": "Plan parallèle à une face d'un pavé droit : **rectangle identique** à cette face. Plan parallèle aux bases d'un cylindre : **disque de même rayon**. Plan parallèle à la base d'une pyramide ou d'un cône : **réduction de la base**. Section d'une boule : un **disque**, le plus grand quand le plan passe par le centre."
+    }
+  ],
+  "methode": [
+    "Identifie le solide : combien de bases, quelle forme, y a-t-il un sommet ?",
+    "Pour un repérage, repère l'origine et les trois directions, puis compte le déplacement dans chacune.",
+    "Pour une section, regarde à quoi le plan est parallèle (une face, la base, l'axe).",
+    "Pour calculer une longueur de section, cherche une réduction ou un triangle rectangle caché (Pythagore).",
+    "Contrôle : une section est toujours contenue dans le solide."
+  ],
+  "exemple": {
+    "enonce": "Une boule de rayon 5 cm est coupée par un plan à 3 cm de son centre. Calcule le rayon r de la section.",
+    "solution": [
+      "Le centre O de la boule, le centre H de la section et un point M du bord de la section forment un triangle OHM rectangle en H.",
+      "L'hypoténuse est [OM], un rayon de la boule : OM = 5 cm, et OH = 3 cm.",
+      "D'après le théorème de Pythagore : HM² = OM² − OH² = 25 − 9 = 16.",
+      "r = HM = √16 = 4 cm."
+    ]
+  },
+  "piege": "Confondre latitude et longitude : la latitude dit « nord ou sud » (depuis l'équateur), la longitude dit « est ou ouest » (depuis Greenwich). Autre piège : en perspective cavalière, un carré de côté dessiné de biais n'apparaît pas comme un carré, mais c'en est bien un dans la réalité."
+}

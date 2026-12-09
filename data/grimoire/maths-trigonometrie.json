@@ -1,0 +1,45 @@
+{
+  "zone": "maths-trigonometrie",
+  "titre": "La trigonométrie dans le triangle rectangle",
+  "regles": [
+    {
+      "titre": "Nommer les côtés",
+      "texte": "Dans un triangle rectangle, l'**hypoténuse** est le côté opposé à l'angle droit. Pour un angle aigu donné, le **côté opposé** est celui qui ne touche pas l'angle, et le **côté adjacent** est le côté de l'angle qui n'est pas l'hypoténuse."
+    },
+    {
+      "titre": "Les trois rapports",
+      "texte": "Pour un angle aigu x : **cos x = adjacent ÷ hypoténuse**, **sin x = opposé ÷ hypoténuse**, **tan x = opposé ÷ adjacent**. Moyen mnémotechnique : **CAH SOH TOA**."
+    },
+    {
+      "titre": "Ordres de grandeur",
+      "texte": "Le cosinus et le sinus d'un angle aigu sont toujours **entre 0 et 1** (on divise par l'hypoténuse, le plus long côté). La tangente peut dépasser 1. Valeurs utiles : cos 60° = sin 30° = 0,5 et tan 45° = 1."
+    },
+    {
+      "titre": "Calculer une longueur",
+      "texte": "Choisis le rapport qui relie l'angle connu, le côté connu et le côté cherché. Si la longueur cherchée est **au numérateur**, on **multiplie** (AB = 8 × cos 40°) ; si elle est **au dénominateur**, on **divise** (DF = 6 ÷ cos 35°)."
+    },
+    {
+      "titre": "Calculer un angle",
+      "texte": "Calcule le rapport avec les deux longueurs connues, puis utilise la touche **arccos**, **arcsin** ou **arctan** (notées aussi cos⁻¹, sin⁻¹, tan⁻¹). La calculatrice doit être en **mode degrés**."
+    }
+  ],
+  "methode": [
+    "Vérifie que le triangle est rectangle et repère l'hypoténuse.",
+    "Repère l'angle aigu utilisé, puis son côté opposé et son côté adjacent.",
+    "Choisis le rapport (CAH, SOH ou TOA) qui contient les deux côtés en jeu : le connu et le cherché.",
+    "Écris l'égalité avec les lettres, puis remplace par les valeurs.",
+    "Isole l'inconnue : multiplie, divise, ou utilise la touche inverse pour un angle.",
+    "Arrondis comme demandé et contrôle : un côté de l'angle droit est plus court que l'hypoténuse."
+  ],
+  "exemple": {
+    "enonce": "ABC est rectangle en A, l'angle ABC mesure 40° et BC = 8 cm. Calcule AB, arrondi au dixième.",
+    "solution": [
+      "Le triangle ABC est rectangle en A, donc l'hypoténuse est [BC].",
+      "Pour l'angle en B, [AB] est le côté adjacent : cos(ABC) = AB ÷ BC.",
+      "cos 40° = AB ÷ 8",
+      "AB = 8 × cos 40°",
+      "AB ≈ 6,1 cm"
+    ]
+  },
+  "piege": "Calculatrice en mode radians : sin(30) affiche alors −0,988 au lieu de 0,5. Vérifie toujours le mode degrés. Autre piège : confondre la touche cos (qui donne un nombre) et arccos (qui donne un angle)."
+}

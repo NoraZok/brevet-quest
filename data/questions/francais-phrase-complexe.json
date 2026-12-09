@@ -1,0 +1,726 @@
+{
+  "zone": "francais-phrase-complexe",
+  "questions": [
+    {
+      "id": "phrase-complexe-001",
+      "notion": "pc-propositions",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien de propositions la phrase suivante contient-elle ? « Le vent soufflait, la pluie tombait et les loups hurlaient. »",
+      "choix": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : il y a trois verbes conjugués (soufflait, tombait, hurlaient), donc trois propositions.",
+        "Une seule proposition, ce serait une phrase simple avec un seul verbe conjugué. Ici, il y en a trois.",
+        "Tu as oublié un verbe : « soufflait », « tombait » et « hurlaient » sont trois verbes conjugués.",
+        "Il n'y a que trois verbes conjugués. « Et » ou la virgule relient des propositions, ils n'en forment pas une de plus."
+      ],
+      "regle": "Une proposition s'organise autour d'un verbe conjugué. En général, une phrase contient autant de propositions que de verbes conjugués. Une phrase simple a un seul verbe conjugué ; une phrase complexe en a plusieurs.",
+      "application": "Les verbes conjugués sont soufflait, tombait et hurlaient : trois verbes, donc trois propositions."
+    },
+    {
+      "id": "phrase-complexe-002",
+      "notion": "pc-propositions",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur un parchemin de la tour, tu lis : « Le mage veut traverser la forêt avant la nuit. » Cette phrase est-elle simple ou complexe ?",
+      "choix": [
+        "Simple : elle n'a qu'un verbe conjugué",
+        "Complexe : elle a deux verbes, « veut » et « traverser »",
+        "Complexe : « avant » sépare deux propositions"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : seul « veut » est conjugué. « Traverser » est à l'infinitif : il ne forme pas une proposition à lui seul.",
+        "« Traverser » est un infinitif, pas un verbe conjugué. Il complète « veut » dans la même proposition.",
+        "Ici, « avant » est une préposition suivie d'un nom (« la nuit »), pas un mot qui introduit une proposition. Il n'y a qu'un verbe conjugué."
+      ],
+      "regle": "Une proposition s'organise autour d'un verbe conjugué. En général, une phrase contient autant de propositions que de verbes conjugués. Une phrase simple a un seul verbe conjugué ; une phrase complexe en a plusieurs. Un infinitif n'est pas un verbe conjugué.",
+      "application": "« Veut » est le seul verbe conjugué ; « traverser » est un infinitif. Une seule proposition : la phrase est simple."
+    },
+    {
+      "id": "phrase-complexe-003",
+      "notion": "pc-propositions",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces phrases est une phrase simple ?",
+      "choix": [
+        "Les chevaliers ont été accueillis par le roi.",
+        "Les chevaliers arrivent quand le soleil se couche.",
+        "Le roi sourit, la reine applaudit.",
+        "Je crois que tu as raison."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « ont été accueillis » est un seul verbe, conjugué au passé composé de la voix passive. Une seule proposition.",
+        "Deux verbes conjugués (« arrivent », « se couche ») : deux propositions, donc une phrase complexe.",
+        "Deux verbes conjugués (« sourit », « applaudit ») : c'est une phrase complexe, avec deux propositions juxtaposées.",
+        "Deux verbes conjugués (« crois », « as ») : c'est une phrase complexe."
+      ],
+      "regle": "Une proposition s'organise autour d'un verbe conjugué. En général, une phrase contient autant de propositions que de verbes conjugués. Une phrase simple a un seul verbe conjugué ; une phrase complexe en a plusieurs. Un verbe à un temps composé ou au passif compte pour un seul verbe.",
+      "application": "« Ont été accueillis » forme un seul verbe conjugué : la phrase n'a qu'une proposition."
+    },
+    {
+      "id": "phrase-complexe-004",
+      "notion": "pc-propositions",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Phrase simple ou complexe ? Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« Il a longtemps marché. » est une phrase simple.",
+          "vrai": true,
+          "explication": "Vrai : « a marché » est un seul verbe au passé composé."
+        },
+        {
+          "texte": "« Je pense, donc je suis. » est une phrase simple.",
+          "vrai": false,
+          "explication": "Faux : deux verbes conjugués (pense, suis), donc deux propositions."
+        },
+        {
+          "texte": "Une phrase complexe contient au moins deux verbes conjugués.",
+          "vrai": true,
+          "explication": "Vrai : au moins deux propositions, donc au moins deux verbes conjugués."
+        },
+        {
+          "texte": "« Le dragon dort depuis cent ans. » contient deux propositions.",
+          "vrai": false,
+          "explication": "Faux : un seul verbe conjugué, « dort ». C'est une phrase simple."
+        },
+        {
+          "texte": "« Le garde qui veille est fatigué. » contient deux propositions.",
+          "vrai": true,
+          "explication": "Vrai : deux verbes conjugués, « veille » et « est »."
+        },
+        {
+          "texte": "Dans « Elle a été blessée », il y a deux verbes conjugués.",
+          "vrai": false,
+          "explication": "Faux : « a été blessée » est un seul verbe, au passé composé de la voix passive."
+        },
+        {
+          "texte": "Un verbe à l'infinitif compte comme un verbe conjugué.",
+          "vrai": false,
+          "explication": "Faux : l'infinitif n'est pas conjugué (manger, partir, finir…)."
+        },
+        {
+          "texte": "« Tu viens ou tu restes ? » est une phrase complexe.",
+          "vrai": true,
+          "explication": "Vrai : deux verbes conjugués, « viens » et « restes »."
+        },
+        {
+          "texte": "« Les élèves de la classe de mon frère jouent au basket. » est une phrase complexe.",
+          "vrai": false,
+          "explication": "Faux : un seul verbe conjugué, « jouent ». La phrase est longue, mais simple."
+        },
+        {
+          "texte": "En général, il y a autant de propositions que de verbes conjugués.",
+          "vrai": true,
+          "explication": "Vrai : c'est le moyen le plus sûr de compter les propositions."
+        }
+      ],
+      "regle": "Une proposition s'organise autour d'un verbe conjugué. En général, une phrase contient autant de propositions que de verbes conjugués. Une phrase simple a un seul verbe conjugué ; une phrase complexe en a plusieurs."
+    },
+    {
+      "id": "phrase-complexe-005",
+      "notion": "pc-propositions",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé la phrase « Le forgeron a fini l'épée que le chevalier attendait. » Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "Je cherche les verbes conjugués : ce sont eux qui forment les propositions.",
+        "« Attendait » est un verbe conjugué à l'imparfait.",
+        "« A » et « fini » sont deux verbes conjugués différents.",
+        "Il y a donc trois propositions dans cette phrase."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : chaque proposition s'organise autour d'un verbe conjugué.",
+        "Cette ligne est juste : « attendait » est l'imparfait du verbe « attendre ».",
+        "C'est bien là ! « A fini » est un seul verbe, « finir », conjugué au passé composé : l'auxiliaire « a » et le participe passé « fini » vont ensemble.",
+        "Cette ligne découle de l'erreur : il n'y a que deux verbes conjugués (« a fini », « attendait »), donc deux propositions."
+      ],
+      "regle": "Une proposition s'organise autour d'un verbe conjugué. En général, une phrase contient autant de propositions que de verbes conjugués. Une phrase simple a un seul verbe conjugué ; une phrase complexe en a plusieurs. Au passé composé, l'auxiliaire et le participe passé forment un seul verbe.",
+      "application": "Verbes conjugués : « a fini » (passé composé) et « attendait ». Deux propositions : « Le forgeron a fini l'épée » et « que le chevalier attendait »."
+    },
+    {
+      "id": "phrase-complexe-006",
+      "notion": "pc-propositions",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla te confie une phrase à analyser : « Quand la lune se lève, les loups sortent et le village se barricade. » Remets les étapes de l'analyse dans l'ordre.",
+      "elements": [
+        "Je repère les verbes conjugués : « se lève », « sortent » et « se barricade ».",
+        "J'en déduis qu'il y a trois propositions.",
+        "Je délimite ces trois propositions : « quand la lune se lève », « les loups sortent », « le village se barricade ».",
+        "J'observe les liens : « quand » introduit une subordonnée, « et » coordonne les deux autres propositions."
+      ],
+      "explication": "On part toujours des verbes conjugués : ils donnent le nombre de propositions. On peut alors délimiter chaque proposition, puis seulement regarder comment elles sont reliées.",
+      "regle": "Une proposition s'organise autour d'un verbe conjugué. En général, une phrase contient autant de propositions que de verbes conjugués. Une phrase simple a un seul verbe conjugué ; une phrase complexe en a plusieurs.",
+      "application": "Trois verbes conjugués, donc trois propositions. « Quand la lune se lève » est subordonnée ; « les loups sortent » et « le village se barricade » sont coordonnées par « et »."
+    },
+    {
+      "id": "phrase-complexe-007",
+      "notion": "pc-juxtaposition-coordination",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Le ciel s'assombrit ; l'orage approche. » Comment les deux propositions sont-elles reliées ?",
+      "choix": [
+        "Par juxtaposition",
+        "Par coordination",
+        "Par subordination"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : seul un point-virgule relie les deux propositions. Aucun mot de liaison : c'est une juxtaposition.",
+        "Pour une coordination, il faudrait une conjonction de coordination (mais, ou, et, donc, or, ni, car). Ici, il n'y a qu'un point-virgule.",
+        "Pour une subordination, il faudrait un mot subordonnant (quand, que, qui, parce que…). Ici, les deux propositions sont sur le même plan."
+      ],
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car).",
+      "application": "Les propositions « Le ciel s'assombrit » et « l'orage approche » sont reliées par un point-virgule, sans mot de liaison : elles sont juxtaposées."
+    },
+    {
+      "id": "phrase-complexe-008",
+      "notion": "pc-juxtaposition-coordination",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold grommelle : « Mon échoppe est petite, mais mes prix sont honnêtes. » Comment ses deux propositions sont-elles reliées ?",
+      "choix": [
+        "Par coordination, grâce à « mais »",
+        "Par juxtaposition, grâce à la virgule",
+        "Par subordination, grâce à « mais »"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « mais » est une conjonction de coordination. Elle relie deux propositions de même niveau en marquant une opposition.",
+        "Il y a bien une virgule, mais c'est « mais » qui relie les propositions. Dès qu'une conjonction de coordination est présente, on parle de coordination.",
+        "« Mais » n'est pas un mot subordonnant : c'est une conjonction de coordination. Chaque proposition pourrait former une phrase seule."
+      ],
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car). La virgule placée avant « mais » ne change rien : c'est la conjonction qui compte.",
+      "application": "« Mon échoppe est petite » et « mes prix sont honnêtes » sont reliées par la conjonction de coordination « mais » : elles sont coordonnées."
+    },
+    {
+      "id": "phrase-complexe-009",
+      "notion": "pc-juxtaposition-coordination",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle liste ne contient que des conjonctions de coordination ?",
+      "choix": [
+        "mais, ou, et, donc, or, ni, car",
+        "mais, ou, et, quand, or, ni, car",
+        "mais, puisque, et, donc, or, ni, car",
+        "mais, ou, et, donc, que, ni, car"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : ce sont les sept conjonctions de coordination. Moyen mnémotechnique : « Mais où est donc Ornicar ? »",
+        "« Quand » est une conjonction de subordination : elle introduit une subordonnée de temps.",
+        "« Puisque » est une conjonction de subordination : elle introduit une subordonnée de cause.",
+        "« Que » est une conjonction de subordination (ou un pronom relatif), jamais une conjonction de coordination."
+      ],
+      "regle": "Les conjonctions de coordination sont : mais, ou, et, donc, or, ni, car. Elles relient des éléments de même niveau.",
+      "application": "Dans la bonne liste, on retrouve exactement « Mais où est donc Ornicar ? » : mais, ou, et, donc, or, ni, car."
+    },
+    {
+      "id": "phrase-complexe-010",
+      "notion": "pc-juxtaposition-coordination",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla veut relier « Le pont est effondré » et « nous passerons par la montagne » par une **coordination** qui exprime la **conséquence**. Quelle phrase choisir ?",
+      "choix": [
+        "Le pont est effondré, donc nous passerons par la montagne.",
+        "Le pont est effondré, car nous passerons par la montagne.",
+        "Le pont est effondré, mais nous passerons par la montagne.",
+        "Le pont est effondré : nous passerons par la montagne."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « donc » est une conjonction de coordination qui exprime la conséquence.",
+        "« Car » exprime la cause : la phrase voudrait dire que le pont s'est effondré parce que vous passerez par la montagne. C'est l'inverse !",
+        "« Mais » exprime l'opposition, pas la conséquence.",
+        "Les deux-points font comprendre la conséquence, mais c'est une juxtaposition : il n'y a pas de conjonction de coordination."
+      ],
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car). Chaque conjonction a un sens : « donc » marque la conséquence, « car » la cause, « mais » l'opposition.",
+      "application": "Il faut une conjonction de coordination de conséquence : « donc ». « Le pont est effondré, donc nous passerons par la montagne. »"
+    },
+    {
+      "id": "phrase-complexe-011",
+      "notion": "pc-juxtaposition-coordination",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Juxtaposition ou coordination ? Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« Il pleut, je reste. » : les propositions sont juxtaposées.",
+          "vrai": true,
+          "explication": "Vrai : seule une virgule les relie."
+        },
+        {
+          "texte": "« Il pleut, donc je reste. » : les propositions sont juxtaposées.",
+          "vrai": false,
+          "explication": "Faux : « donc » est une conjonction de coordination. Elles sont coordonnées."
+        },
+        {
+          "texte": "« Car » est une conjonction de coordination.",
+          "vrai": true,
+          "explication": "Vrai : mais, ou, et, donc, or, ni, car."
+        },
+        {
+          "texte": "Deux propositions séparées par un point-virgule sont coordonnées.",
+          "vrai": false,
+          "explication": "Faux : sans conjonction, elles sont juxtaposées."
+        },
+        {
+          "texte": "« Je cours mais je perds. » contient une coordination.",
+          "vrai": true,
+          "explication": "Vrai : « mais » coordonne les deux propositions."
+        },
+        {
+          "texte": "Les deux-points peuvent relier deux propositions juxtaposées.",
+          "vrai": true,
+          "explication": "Vrai : « Il se tait : il a peur. »"
+        },
+        {
+          "texte": "« Quand » est une conjonction de coordination.",
+          "vrai": false,
+          "explication": "Faux : « quand » est une conjonction de subordination."
+        },
+        {
+          "texte": "« Tu viens ou tu restes ? » : les propositions sont juxtaposées.",
+          "vrai": false,
+          "explication": "Faux : « ou » est une conjonction de coordination."
+        },
+        {
+          "texte": "Dans une juxtaposition, aucun mot ne relie les propositions.",
+          "vrai": true,
+          "explication": "Vrai : seul un signe de ponctuation les sépare."
+        }
+      ],
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car)."
+    },
+    {
+      "id": "phrase-complexe-012",
+      "notion": "pc-juxtaposition-coordination",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai classé les phrases de mon journal de quête. Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "« Le soleil se lève, la troupe s'en va. » : juxtaposition.",
+        "« La route est longue, mais personne ne se plaint. » : coordination.",
+        "« Nous avancions vite, car l'ennemi nous suivait. » : juxtaposition.",
+        "« Le guide s'arrête : un arbre barre la route. » : juxtaposition."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : une simple virgule relie les deux propositions.",
+        "Cette ligne est juste : « mais » est une conjonction de coordination.",
+        "C'est bien là ! « Car » est une conjonction de coordination : les deux propositions sont coordonnées, même s'il y a une virgule avant « car ».",
+        "Cette ligne est juste : les deux-points relient les propositions sans conjonction."
+      ],
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car).",
+      "application": "« Nous avancions vite » et « l'ennemi nous suivait » sont reliées par « car » : c'est une coordination."
+    },
+    {
+      "id": "phrase-complexe-013",
+      "notion": "pc-subordination",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Les gardes ferment les portes dès que la nuit tombe », quelle est la proposition subordonnée ?",
+      "choix": [
+        "dès que la nuit tombe",
+        "Les gardes ferment les portes",
+        "la nuit tombe",
+        "ferment les portes dès que"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : elle commence par la conjonction de subordination « dès que » et ne peut pas former une phrase seule.",
+        "C'est la principale : elle pourrait former une phrase à elle seule.",
+        "Il manque le mot subordonnant : la subordonnée commence par « dès que », qui en fait partie.",
+        "Ce groupe mélange deux propositions et coupe le sujet « les gardes » de son verbe."
+      ],
+      "regle": "Une **proposition subordonnée** dépend d'une autre proposition, la **principale**. Elle est introduite par un mot subordonnant (qui, que, dont, où, quand, si, parce que, puisque…) et ne peut pas former une phrase seule. Elle peut se placer avant, après ou au milieu de la principale.",
+      "application": "« Dès que » est une conjonction de subordination : la subordonnée est « dès que la nuit tombe ». La principale est « Les gardes ferment les portes »."
+    },
+    {
+      "id": "phrase-complexe-014",
+      "notion": "pc-subordination",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur une stèle du rempart : « Le chevalier qui gardait la porte s'endormit. » Quelle est la proposition principale ?",
+      "choix": [
+        "Le chevalier s'endormit",
+        "Le chevalier qui gardait la porte",
+        "qui gardait la porte",
+        "gardait la porte s'endormit"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la subordonnée « qui gardait la porte » coupe la principale en deux. Sans elle, il reste « Le chevalier s'endormit ».",
+        "Ce groupe contient la subordonnée et oublie le verbe principal « s'endormit ».",
+        "C'est la subordonnée relative : elle commence par le pronom relatif « qui ».",
+        "Ce groupe mélange deux verbes de propositions différentes et n'a pas de sujet."
+      ],
+      "regle": "Une **proposition subordonnée** dépend d'une autre proposition, la **principale**. Elle est introduite par un mot subordonnant (qui, que, dont, où, quand, si, parce que, puisque…) et ne peut pas former une phrase seule. Elle peut se placer avant, après ou au milieu de la principale.",
+      "application": "On retire la subordonnée relative « qui gardait la porte » : il reste la principale « Le chevalier s'endormit »."
+    },
+    {
+      "id": "phrase-complexe-015",
+      "notion": "pc-subordination",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Pour trouver la principale de « L'homme qui frappe à la porte semble pressé », remets les étapes dans l'ordre.",
+      "elements": [
+        "Je repère les verbes conjugués : « frappe » et « semble ».",
+        "Je repère le mot subordonnant : le pronom relatif « qui ».",
+        "Je délimite la subordonnée : « qui frappe à la porte ».",
+        "Je la retire : il reste la principale « L'homme semble pressé »."
+      ],
+      "explication": "Les verbes conjugués indiquent combien il y a de propositions. Le mot subordonnant marque le début de la subordonnée. Une fois délimitée, on la retire : ce qui reste est la principale.",
+      "regle": "Une **proposition subordonnée** dépend d'une autre proposition, la **principale**. Elle est introduite par un mot subordonnant (qui, que, dont, où, quand, si, parce que, puisque…) et ne peut pas former une phrase seule. Elle peut se placer avant, après ou au milieu de la principale.",
+      "application": "La subordonnée « qui frappe à la porte » est placée au milieu de la principale « L'homme semble pressé »."
+    },
+    {
+      "id": "phrase-complexe-016",
+      "notion": "pc-subordination",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla commence une leçon : « Une proposition subordonnée… » Quelle fin est juste ?",
+      "choix": [
+        "… dépend d'une proposition principale et ne peut pas former une phrase seule.",
+        "… est toujours placée après la principale.",
+        "… est toujours séparée de la principale par une virgule.",
+        "… commence toujours par « que »."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : c'est ce qui la définit. « Parce qu'il pleut. » ne suffit pas à former une phrase.",
+        "Elle peut aussi être placée avant (« Quand il pleut, je lis ») ou au milieu de la principale.",
+        "Souvent, il n'y a pas de virgule : « Je sais que tu mens. »",
+        "Beaucoup d'autres mots introduisent une subordonnée : qui, dont, où, quand, si, parce que, puisque…"
+      ],
+      "regle": "Une **proposition subordonnée** dépend d'une autre proposition, la **principale**. Elle est introduite par un mot subordonnant (qui, que, dont, où, quand, si, parce que, puisque…) et ne peut pas former une phrase seule. Elle peut se placer avant, après ou au milieu de la principale.",
+      "application": "Une subordonnée dépend toujours d'une principale ; sa place, sa ponctuation et son mot d'introduction peuvent varier."
+    },
+    {
+      "id": "phrase-complexe-017",
+      "notion": "pc-subordination",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Principale et subordonnée : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Une subordonnée peut être placée avant la principale.",
+          "vrai": true,
+          "explication": "Vrai : « Quand il fait beau, je sors. »"
+        },
+        {
+          "texte": "Dans « Quand il pleut, je lis », la principale est « je lis ».",
+          "vrai": true,
+          "explication": "Vrai : « quand il pleut » est la subordonnée."
+        },
+        {
+          "texte": "« Parce que » introduit une proposition subordonnée.",
+          "vrai": true,
+          "explication": "Vrai : c'est une conjonction de subordination (cause)."
+        },
+        {
+          "texte": "Une subordonnée peut former une phrase à elle seule.",
+          "vrai": false,
+          "explication": "Faux : elle dépend toujours d'une principale."
+        },
+        {
+          "texte": "Dans « Je sais qu'il ment », la principale est « qu'il ment ».",
+          "vrai": false,
+          "explication": "Faux : la principale est « Je sais » ; « qu'il ment » est la subordonnée."
+        },
+        {
+          "texte": "« Mais » introduit une proposition subordonnée.",
+          "vrai": false,
+          "explication": "Faux : « mais » est une conjonction de coordination."
+        },
+        {
+          "texte": "Une principale peut être coupée en deux par une subordonnée.",
+          "vrai": true,
+          "explication": "Vrai : « Le chat qui dort ronronne. »"
+        },
+        {
+          "texte": "« Si tu veux, nous partirons. » contient une subordonnée.",
+          "vrai": true,
+          "explication": "Vrai : « si tu veux » dépend de « nous partirons »."
+        },
+        {
+          "texte": "Une phrase complexe contient forcément une subordonnée.",
+          "vrai": false,
+          "explication": "Faux : elle peut n'avoir que des propositions juxtaposées ou coordonnées."
+        }
+      ],
+      "regle": "Une **proposition subordonnée** dépend d'une autre proposition, la **principale**. Elle est introduite par un mot subordonnant (qui, que, dont, où, quand, si, parce que, puisque…) et ne peut pas former une phrase seule. Elle peut se placer avant, après ou au milieu de la principale."
+    },
+    {
+      "id": "phrase-complexe-018",
+      "notion": "pc-subordination",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai analysé la phrase « Puisque la route est longue, nous partirons tôt. » Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "Les verbes conjugués sont « est » et « partirons » : il y a deux propositions.",
+        "« Puisque » est une conjonction de subordination.",
+        "La subordonnée est « Puisque la route est longue ».",
+        "La principale est « la route est longue »."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : deux verbes conjugués, donc deux propositions.",
+        "Cette ligne est juste : « puisque » introduit une subordonnée qui exprime la cause.",
+        "Cette ligne est juste : la subordonnée va du mot subordonnant « puisque » jusqu'à la virgule.",
+        "C'est bien là ! « La route est longue » fait partie de la subordonnée. La principale est l'autre proposition : « nous partirons tôt »."
+      ],
+      "regle": "Une **proposition subordonnée** dépend d'une autre proposition, la **principale**. Elle est introduite par un mot subordonnant (qui, que, dont, où, quand, si, parce que, puisque…) et ne peut pas former une phrase seule. Elle peut se placer avant, après ou au milieu de la principale.",
+      "application": "On retire la subordonnée « Puisque la route est longue » : il reste la principale « nous partirons tôt »."
+    },
+    {
+      "id": "phrase-complexe-019",
+      "notion": "pc-relative-conjonctive",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Le livre que tu m'as prêté est passionnant », la subordonnée « que tu m'as prêté » est :",
+      "choix": [
+        "relative, car « que » reprend le nom « livre »",
+        "conjonctive, car elle commence par « que »",
+        "interrogative indirecte, car elle pose une question"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « que » est un pronom relatif. Il reprend l'antécédent « livre » : tu m'as prêté le livre.",
+        "« Que » n'est pas toujours une conjonction : ici, il reprend le nom « livre ». C'est donc un pronom relatif.",
+        "Aucune question n'est posée, ni directement ni indirectement : la subordonnée précise de quel livre on parle."
+      ],
+      "regle": "Une subordonnée **relative** est introduite par un **pronom relatif** (qui, que, quoi, dont, où, lequel…) qui reprend un nom placé avant, son **antécédent**. Une subordonnée **conjonctive** est introduite par une **conjonction de subordination** (que, quand, si, parce que…) qui ne reprend aucun nom. Test : remplace « que » par le nom qu'il reprend (tu m'as prêté le livre).",
+      "application": "« Que » reprend « livre » (tu m'as prêté le livre) : c'est un pronom relatif, et la subordonnée est relative."
+    },
+    {
+      "id": "phrase-complexe-020",
+      "notion": "pc-relative-conjonctive",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Je sais que tu m'as menti », la subordonnée « que tu m'as menti » est :",
+      "choix": [
+        "conjonctive, car « que » ne reprend aucun nom",
+        "relative, car elle commence par « que »",
+        "relative, car « que » reprend « je »"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « que » est ici une conjonction de subordination. Il ne reprend rien, il relie seulement la subordonnée au verbe « sais ».",
+        "Commencer par « que » ne suffit pas : pour une relative, « que » doit reprendre un nom placé avant. Ici, il n'y en a pas.",
+        "« Je » est un pronom personnel sujet de « sais ». « Que » ne le reprend pas : on ne peut pas dire « tu m'as menti je »."
+      ],
+      "regle": "Une subordonnée **relative** est introduite par un **pronom relatif** (qui, que, quoi, dont, où, lequel…) qui reprend un nom placé avant, son **antécédent**. Une subordonnée **conjonctive** est introduite par une **conjonction de subordination** (que, quand, si, parce que…) qui ne reprend aucun nom. Une conjonctive est complète sans « que » : « tu m'as menti » a déjà son sujet et ses compléments.",
+      "application": "« Que » n'a pas d'antécédent et la proposition « tu m'as menti » est complète : c'est une conjonction, la subordonnée est conjonctive."
+    },
+    {
+      "id": "phrase-complexe-021",
+      "notion": "pc-relative-conjonctive",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur l'enseigne de Grimbold : « J'espère que la potion que je vends vous plaira. » Laquelle de ces propositions est une subordonnée relative ?",
+      "choix": [
+        "« que je vends », qui complète le nom « potion »",
+        "« que la potion… vous plaira », qui complète le verbe « espère »",
+        "« J'espère », qui contient le premier verbe de la phrase"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : ce « que » reprend l'antécédent « potion » (je vends la potion). C'est un pronom relatif.",
+        "Celle-ci commence par une conjonction de subordination : ce « que » ne reprend aucun nom. C'est une subordonnée conjonctive.",
+        "« J'espère » est la proposition principale : elle n'est introduite par aucun mot subordonnant."
+      ],
+      "regle": "Une subordonnée **relative** est introduite par un **pronom relatif** (qui, que, quoi, dont, où, lequel…) qui reprend un nom placé avant, son **antécédent**. Une subordonnée **conjonctive** est introduite par une **conjonction de subordination** (que, quand, si, parce que…) qui ne reprend aucun nom.",
+      "application": "Le second « que » reprend « potion » : « que je vends » est relative. Le premier « que » ne reprend rien : « que la potion… vous plaira » est conjonctive."
+    },
+    {
+      "id": "phrase-complexe-022",
+      "notion": "pc-relative-conjonctive",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "La subordonnée citée est-elle une relative ? Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« L'épée que tu portes brille. » : « que tu portes » est une relative.",
+          "vrai": true,
+          "explication": "Vrai : « que » reprend « épée »."
+        },
+        {
+          "texte": "« Je crois que tu as raison. » : « que tu as raison » est une relative.",
+          "vrai": false,
+          "explication": "Faux : « que » ne reprend aucun nom. C'est une conjonctive."
+        },
+        {
+          "texte": "« Le village où je suis né est calme. » : « où je suis né » est une relative.",
+          "vrai": true,
+          "explication": "Vrai : « où » reprend « village »."
+        },
+        {
+          "texte": "« Il faut que tu partes. » : « que tu partes » est une relative.",
+          "vrai": false,
+          "explication": "Faux : « que » est une conjonction. C'est une conjonctive."
+        },
+        {
+          "texte": "« L'ami qui m'aide est fidèle. » : « qui m'aide » est une relative.",
+          "vrai": true,
+          "explication": "Vrai : « qui » reprend « ami »."
+        },
+        {
+          "texte": "« Je pars quand il arrive. » : « quand il arrive » est une relative.",
+          "vrai": false,
+          "explication": "Faux : « quand » est une conjonction de subordination."
+        },
+        {
+          "texte": "« La lettre dont tu parles est perdue. » : « dont tu parles » est une relative.",
+          "vrai": true,
+          "explication": "Vrai : « dont » reprend « lettre »."
+        },
+        {
+          "texte": "« On dit que le roi est malade. » : « que le roi est malade » est une relative.",
+          "vrai": false,
+          "explication": "Faux : « que » ne reprend aucun nom. C'est une conjonctive."
+        }
+      ],
+      "regle": "Une subordonnée **relative** est introduite par un **pronom relatif** (qui, que, quoi, dont, où, lequel…) qui reprend un nom placé avant, son **antécédent**. Une subordonnée **conjonctive** est introduite par une **conjonction de subordination** (que, quand, si, parce que…) qui ne reprend aucun nom."
+    },
+    {
+      "id": "phrase-complexe-023",
+      "notion": "pc-relative-conjonctive",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé l'annonce du marchand : « Le marchand affirme que l'armure qu'il vend est solide. » Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "Il y a trois verbes conjugués : « affirme », « vend » et « est ».",
+        "« qu'il vend » est une relative : « qu' » reprend le nom « armure ».",
+        "Dans cette relative, « qu' » est COD de « vend » : il vend l'armure.",
+        "« que l'armure… est solide » est aussi une relative, car elle commence par « que ».",
+        "Les deux subordonnées complètent donc chacune un nom."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : trois verbes conjugués, donc trois propositions.",
+        "Cette ligne est juste : « qu' » reprend l'antécédent « armure ».",
+        "Cette ligne est juste : le marchand vend quoi ? l'armure, reprise par « qu' ».",
+        "C'est bien là ! Ce premier « que » ne reprend aucun nom : c'est une conjonction de subordination. « Que l'armure… est solide » est une subordonnée conjonctive, qui complète le verbe « affirme ».",
+        "Cette ligne découle de l'erreur : seule la relative complète un nom (« armure ») ; la conjonctive complète le verbe « affirme »."
+      ],
+      "regle": "Une subordonnée **relative** est introduite par un **pronom relatif** (qui, que, quoi, dont, où, lequel…) qui reprend un nom placé avant, son **antécédent**. Une subordonnée **conjonctive** est introduite par une **conjonction de subordination** (que, quand, si, parce que…) qui ne reprend aucun nom.",
+      "application": "Le « que » après « affirme » n'a pas d'antécédent : la subordonnée est conjonctive. Seul « qu'il vend » est relatif."
+    },
+    {
+      "id": "phrase-complexe-024",
+      "notion": "pc-interrogative-indirecte",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle phrase contient une subordonnée interrogative indirecte ?",
+      "choix": [
+        "Je me demande si le pont tiendra.",
+        "Si le pont tient, nous passerons.",
+        "Le pont tiendra-t-il ?",
+        "Le pont que tu vois tiendra."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « si le pont tiendra » rapporte la question « Le pont tiendra-t-il ? » après le verbe « se demander ».",
+        "Ici, « si » exprime une condition : « si le pont tient » dit à quelle condition nous passerons. Aucune question n'est rapportée.",
+        "C'est une interrogation directe, dans une phrase simple : il n'y a pas de subordonnée.",
+        "« que tu vois » est une relative : « que » reprend le nom « pont »."
+      ],
+      "regle": "La **subordonnée interrogative indirecte** rapporte une question à l'intérieur d'une phrase. Elle dépend d'un verbe comme demander, se demander, savoir, ignorer. Elle commence par « si » (question fermée, réponse oui ou non) ou par un mot interrogatif (qui, quand, où, pourquoi, comment…). Pas d'inversion du sujet, pas de « est-ce que », pas de point d'interrogation.",
+      "application": "Après « je me demande », « si le pont tiendra » rapporte une question fermée : c'est une subordonnée interrogative indirecte."
+    },
+    {
+      "id": "phrase-complexe-025",
+      "notion": "pc-interrogative-indirecte",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla demande à la sentinelle : « Qui a ouvert la porte ? » Tu rapportes sa question. Quelle phrase est correcte ?",
+      "choix": [
+        "Orla demande qui a ouvert la porte.",
+        "Orla demande qui a ouvert la porte ?",
+        "Orla demande qui est-ce qui a ouvert la porte.",
+        "Orla demande qui a-t-il ouvert la porte."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le mot interrogatif « qui » introduit la subordonnée, et la phrase se termine par un point.",
+        "La question est rapportée dans une phrase déclarative : pas de point d'interrogation à la fin.",
+        "« Est-ce qui » appartient à l'interrogation directe. Dans une interrogative indirecte, on ne l'emploie pas.",
+        "L'inversion « a-t-il » appartient à l'interrogation directe. Dans une interrogative indirecte, pas d'inversion de ce type."
+      ],
+      "regle": "La **subordonnée interrogative indirecte** rapporte une question à l'intérieur d'une phrase. Elle dépend d'un verbe comme demander, se demander, savoir, ignorer. Elle commence par « si » (question fermée, réponse oui ou non) ou par un mot interrogatif (qui, quand, où, pourquoi, comment…). Pas d'inversion du sujet, pas de « est-ce que », pas de point d'interrogation.",
+      "application": "On garde le mot interrogatif « qui », sans « est-ce qui », sans inversion, et on termine par un point : « Orla demande qui a ouvert la porte. »"
+    },
+    {
+      "id": "phrase-complexe-026",
+      "notion": "pc-interrogative-indirecte",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Rapporte cette question à l'aide d'une interrogative indirecte : « Est-ce que tu viendras ce soir ? », me demande mon frère. → Mon frère me demande…",
+      "choix": [
+        "… si je viendrai ce soir.",
+        "… est-ce que je viendrai ce soir.",
+        "… que je viendrai ce soir.",
+        "… si tu viendras ce soir."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la question fermée devient « si », et « tu » devient « je » car c'est à moi que la question est posée.",
+        "« Est-ce que » n'existe pas dans l'interrogation indirecte : une question fermée est introduite par « si ».",
+        "« Que » sert à rapporter une affirmation (« il dit que… »), pas une question.",
+        "« Si » est bien choisi, mais le pronom ne va pas : la personne interrogée, c'est moi, donc « je viendrai »."
+      ],
+      "regle": "La **subordonnée interrogative indirecte** rapporte une question à l'intérieur d'une phrase. Elle dépend d'un verbe comme demander, se demander, savoir, ignorer. Elle commence par « si » (question fermée, réponse oui ou non) ou par un mot interrogatif (qui, quand, où, pourquoi, comment…). Pas d'inversion du sujet, pas de « est-ce que », pas de point d'interrogation. Pense à adapter les pronoms personnels.",
+      "application": "Question fermée → « si » ; « tu » (moi) → « je » : « Mon frère me demande si je viendrai ce soir. »"
+    },
+    {
+      "id": "phrase-complexe-027",
+      "notion": "pc-interrogative-indirecte",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai transformé « Pourquoi le pont s'est-il effondré ? » en interrogation indirecte. Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "Je choisis un verbe introducteur : « Le roi demande ».",
+        "Je garde le mot interrogatif « pourquoi ».",
+        "Je garde l'inversion du sujet : « pourquoi le pont s'est-il effondré ».",
+        "Je termine par un point, car la phrase entière est déclarative."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « demander » peut introduire une interrogative indirecte.",
+        "Cette ligne est juste : une question ouverte garde son mot interrogatif.",
+        "C'est bien là ! Dans une interrogative indirecte, on n'utilise pas la reprise « s'est-il » : le sujet se place devant le verbe. Il faut « pourquoi le pont s'est effondré ».",
+        "Cette ligne est juste : la question est rapportée, la phrase entière se termine par un point."
+      ],
+      "regle": "La **subordonnée interrogative indirecte** rapporte une question à l'intérieur d'une phrase. Elle dépend d'un verbe comme demander, se demander, savoir, ignorer. Elle commence par « si » (question fermée, réponse oui ou non) ou par un mot interrogatif (qui, quand, où, pourquoi, comment…). Pas d'inversion du sujet, pas de « est-ce que », pas de point d'interrogation.",
+      "application": "« Le roi demande pourquoi le pont s'est effondré. »"
+    },
+    {
+      "id": "phrase-complexe-028",
+      "notion": "pc-interrogative-indirecte",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le garde s'écrie : « Où le voleur s'est-il caché ? » Remets les morceaux dans l'ordre pour rapporter sa question.",
+      "elements": [
+        "Le garde",
+        "veut savoir",
+        "où",
+        "le voleur",
+        "s'est caché."
+      ],
+      "explication": "On commence par la principale (« Le garde veut savoir »), puis le mot interrogatif « où » introduit la subordonnée. Le sujet « le voleur » se place devant le verbe, et la phrase se termine par un point.",
+      "regle": "La **subordonnée interrogative indirecte** rapporte une question à l'intérieur d'une phrase. Elle dépend d'un verbe comme demander, se demander, savoir, ignorer. Elle commence par « si » (question fermée, réponse oui ou non) ou par un mot interrogatif (qui, quand, où, pourquoi, comment…). Pas d'inversion du sujet, pas de « est-ce que », pas de point d'interrogation.",
+      "application": "« Le garde veut savoir où le voleur s'est caché. » : sans « -il », sans point d'interrogation."
+    }
+  ]
+}

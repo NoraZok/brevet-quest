@@ -1,0 +1,719 @@
+{
+  "zone": "maths-relatifs",
+  "questions": [
+    {
+      "id": "relatifs-001",
+      "notion": "rel-comparer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Deux leviers ouvrent la herse du pont. Le bon est marqué d'une inégalité vraie. Lequel tires-tu ?",
+      "choix": [
+        "−7 < −3",
+        "−7 > −3",
+        "−2,5 < −3",
+        "−0,1 < −1"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : −7 est plus loin de zéro que −3, du côté négatif, donc −7 est plus petit.",
+        "Tu as comparé 7 et 3 sans tenir compte du signe. Chez les négatifs, c'est l'inverse : plus on est loin de zéro, plus on est petit.",
+        "−2,5 est plus proche de zéro que −3 : il est donc plus grand. L'inégalité est à l'envers.",
+        "−0,1 est tout près de zéro, alors que −1 en est plus loin : −0,1 est plus grand que −1."
+      ],
+      "regle": "Sur une droite graduée, le plus petit nombre est le plus à gauche. Entre deux nombres négatifs, le plus petit est celui qui est le plus loin de zéro.",
+      "application": "−7 et −3 sont négatifs ; −7 est plus loin de zéro, donc −7 < −3."
+    },
+    {
+      "id": "relatifs-002",
+      "notion": "rel-comparer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel est le rangement dans l'ordre croissant des nombres −2 ; 1,5 ; −2,3 ; 0 ; −0,8 ?",
+      "choix": [
+        "−2 < −2,3 < −0,8 < 0 < 1,5",
+        "−2,3 < −2 < −0,8 < 0 < 1,5",
+        "0 < −0,8 < 1,5 < −2 < −2,3",
+        "1,5 < 0 < −0,8 < −2 < −2,3"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Presque : mais −2,3 est plus loin de zéro que −2, donc −2,3 est plus petit que −2.",
+        "Oui : les négatifs d'abord, du plus éloigné de zéro au plus proche, puis 0, puis les positifs.",
+        "Tu as rangé les nombres selon leur distance à zéro, en oubliant les signes. Or tout négatif est plus petit que 0.",
+        "Ce rangement est exact, mais il est décroissant (du plus grand au plus petit). Croissant veut dire du plus petit au plus grand."
+      ],
+      "regle": "Sur une droite graduée, le plus petit nombre est le plus à gauche. Entre deux nombres négatifs, le plus petit est celui qui est le plus loin de zéro.",
+      "application": "Négatifs : −2,3 < −2 < −0,8 (de plus en plus près de zéro). Puis 0, puis 1,5."
+    },
+    {
+      "id": "relatifs-003",
+      "notion": "rel-comparer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur le pont, une torche est plantée à l'abscisse −3 et une autre à l'abscisse 5 (en mètres). Quelle distance les sépare ?",
+      "choix": [
+        "2 m",
+        "8 m",
+        "−8 m"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "2, c'est 5 + (−3). Mais pour aller de −3 à 5, il faut d'abord parcourir 3 m jusqu'à zéro, puis encore 5 m.",
+        "Oui : de −3 à 0 il y a 3 m, puis de 0 à 5 il y a 5 m, soit 3 + 5 = 8 m. C'est aussi 5 − (−3) = 8.",
+        "Une distance n'est jamais négative. −8 vient de −3 − 5 : il faut soustraire dans l'autre sens, 5 − (−3) = 8."
+      ],
+      "regle": "La distance entre deux points d'une droite graduée est la différence entre la plus grande abscisse et la plus petite. Une distance est toujours positive.",
+      "application": "Distance = 5 − (−3) = 5 + 3 = 8 m."
+    },
+    {
+      "id": "relatifs-004",
+      "notion": "rel-comparer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel nombre est compris entre −1,5 et −1,2 ?",
+      "choix": [
+        "−1,6",
+        "−1,3",
+        "−1,1",
+        "1,3"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "−1,6 est plus loin de zéro que −1,5 : il est plus petit que −1,5, donc en dehors.",
+        "Oui : −1,5 < −1,3 < −1,2. Sur la droite graduée, −1,3 est entre les deux.",
+        "−1,1 est plus près de zéro que −1,2 : il est plus grand que −1,2, donc en dehors.",
+        "1,3 est positif : il est plus grand que tous les nombres négatifs."
+      ],
+      "regle": "Sur une droite graduée, le plus petit nombre est le plus à gauche. Entre deux nombres négatifs, le plus petit est celui qui est le plus loin de zéro.",
+      "application": "−1,5 < −1,3 < −1,2 : −1,3 est entre −1,5 et −1,2."
+    },
+    {
+      "id": "relatifs-005",
+      "notion": "rel-comparer",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Les galeries sous le pont sont repérées par leur altitude (en mètres) par rapport à la rivière. Range-les de la plus basse à la plus haute.",
+      "elements": [
+        "−5,2",
+        "−5",
+        "−0,5",
+        "0",
+        "0,5",
+        "5"
+      ],
+      "explication": "Les nombres négatifs sont les plus bas : le plus loin de zéro (−5,2) est le plus petit. Ensuite viennent 0, puis les positifs.",
+      "regle": "Sur une droite graduée, le plus petit nombre est le plus à gauche. Entre deux nombres négatifs, le plus petit est celui qui est le plus loin de zéro.",
+      "application": "−5,2 < −5 < −0,5 < 0 < 0,5 < 5."
+    },
+    {
+      "id": "relatifs-006",
+      "notion": "rel-comparer",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "−4 < −9",
+          "vrai": false,
+          "explication": "Faux : −9 est plus loin de zéro que −4, donc −9 < −4."
+        },
+        {
+          "texte": "−1 > −10",
+          "vrai": true,
+          "explication": "Vrai : −1 est plus près de zéro, il est donc plus grand."
+        },
+        {
+          "texte": "0 > −0,5",
+          "vrai": true,
+          "explication": "Vrai : tout nombre négatif est plus petit que 0."
+        },
+        {
+          "texte": "L'opposé de −6 est 6.",
+          "vrai": true,
+          "explication": "Vrai : −6 et 6 sont à la même distance de zéro, de part et d'autre."
+        },
+        {
+          "texte": "−3,2 > −3,15",
+          "vrai": false,
+          "explication": "Faux : 3,2 > 3,15, donc −3,2 est plus loin de zéro et −3,2 < −3,15."
+        },
+        {
+          "texte": "Un nombre négatif est toujours plus petit qu'un nombre positif.",
+          "vrai": true,
+          "explication": "Vrai : les négatifs sont à gauche de zéro, les positifs à droite."
+        },
+        {
+          "texte": "La distance à zéro de −7 est −7.",
+          "vrai": false,
+          "explication": "Faux : une distance est positive. La distance à zéro de −7 est 7."
+        },
+        {
+          "texte": "L'opposé de 0 est 0.",
+          "vrai": true,
+          "explication": "Vrai : 0 + 0 = 0, donc 0 est son propre opposé."
+        },
+        {
+          "texte": "−12 est plus grand que −2.",
+          "vrai": false,
+          "explication": "Faux : −12 est plus loin de zéro, il est plus petit que −2."
+        }
+      ],
+      "regle": "Entre deux négatifs, le plus petit est le plus loin de zéro. Tout négatif est plus petit que 0 et que tout positif. Deux nombres opposés sont à la même distance de zéro."
+    },
+    {
+      "id": "relatifs-007",
+      "notion": "rel-comparer",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai comparé −3,7 et −3,25 pour savoir quelle galerie est la plus profonde. Où est mon erreur ?",
+      "lignes": [
+        "Les deux nombres sont négatifs.",
+        "Leurs distances à zéro sont 3,7 et 3,25.",
+        "3,7 > 3,25.",
+        "Donc −3,7 > −3,25."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : les deux nombres ont le signe −.",
+        "Cette ligne est juste : on enlève le signe pour obtenir la distance à zéro.",
+        "Cette ligne est juste : 3,70 > 3,25.",
+        "C'est là ! Chez les négatifs, le sens s'inverse : le plus loin de zéro est le plus petit. Donc −3,7 < −3,25."
+      ],
+      "regle": "Sur une droite graduée, le plus petit nombre est le plus à gauche. Entre deux nombres négatifs, le plus petit est celui qui est le plus loin de zéro.",
+      "application": "−3,7 est plus loin de zéro que −3,25, donc −3,7 < −3,25 : la galerie à −3,7 m est la plus profonde."
+    },
+    {
+      "id": "relatifs-008",
+      "notion": "rel-addition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "En haut de la tour, il faisait −6 °C à l'aube et 4 °C à midi. De combien de degrés la température a-t-elle augmenté ?",
+      "choix": [
+        "2 °C",
+        "10 °C",
+        "−10 °C",
+        "−2 °C"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "2, c'est −6 + 4 ou 6 − 4 : tu n'as pas calculé l'écart. Pour aller de −6 à 0, il faut déjà 6 degrés.",
+        "Oui : l'augmentation est 4 − (−6) = 4 + 6 = 10 °C.",
+        "−10 vient de −6 − 4 : la soustraction est dans le mauvais sens. On fait température finale − température initiale.",
+        "−2, c'est −6 + 4 : tu as calculé une somme, pas l'écart entre les deux températures."
+      ],
+      "regle": "Pour additionner deux relatifs de même signe, on additionne leurs distances à zéro et on garde le signe. De signes contraires, on soustrait les distances à zéro et on prend le signe de celui qui est le plus loin de zéro. Soustraire un nombre, c'est additionner son opposé.",
+      "application": "Écart = 4 − (−6) = 4 + 6 = 10 °C."
+    },
+    {
+      "id": "relatifs-009",
+      "notion": "rel-addition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule −7 + 3.",
+      "choix": [
+        "−10",
+        "−4",
+        "4",
+        "10"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as additionné les distances à zéro (7 + 3) en gardant le signe −. Mais les signes sont contraires : on soustrait.",
+        "Oui : signes contraires, donc 7 − 3 = 4, et −7 est plus loin de zéro : le résultat est négatif, −4.",
+        "Le calcul 7 − 3 = 4 est bon, mais le signe est faux : −7 est plus loin de zéro que 3, le résultat est négatif.",
+        "Tu as ignoré le signe de −7 : 7 + 3 = 10."
+      ],
+      "regle": "Pour additionner deux relatifs de même signe, on additionne leurs distances à zéro et on garde le signe. De signes contraires, on soustrait les distances à zéro et on prend le signe de celui qui est le plus loin de zéro. Soustraire un nombre, c'est additionner son opposé.",
+      "application": "−7 et 3 sont de signes contraires : 7 − 3 = 4, signe de −7, donc −7 + 3 = −4."
+    },
+    {
+      "id": "relatifs-010",
+      "notion": "rel-addition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule 5 − (−8).",
+      "choix": [
+        "−3",
+        "13",
+        "3",
+        "−13"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "−3, c'est 5 + (−8). Mais ici on soustrait −8 : il faut additionner son opposé, 8.",
+        "Oui : soustraire −8, c'est ajouter 8. 5 − (−8) = 5 + 8 = 13.",
+        "3 vient de 8 − 5 : ni le sens ni le signe ne conviennent.",
+        "Le résultat 13 est bon en valeur, mais le signe est faux : 5 + 8 est positif."
+      ],
+      "regle": "Pour additionner deux relatifs de même signe, on additionne leurs distances à zéro et on garde le signe. De signes contraires, on soustrait les distances à zéro et on prend le signe de celui qui est le plus loin de zéro. Soustraire un nombre, c'est additionner son opposé.",
+      "application": "5 − (−8) = 5 + 8 = 13."
+    },
+    {
+      "id": "relatifs-011",
+      "notion": "rel-addition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Ta bourse affiche −12 écus : tu dois 12 écus à Grimbold. Tu gagnes 30 écus dans une quête, puis tu en dépenses 25. Où en est ta bourse ?",
+      "choix": [
+        "−7 écus",
+        "7 écus",
+        "−67 écus",
+        "43 écus"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : −12 + 30 − 25 = 18 − 25 = −7. Tu dois encore 7 écus.",
+        "Le bon calcul −12 + 30 − 25 donne −7, pas 7 : tu as perdu le signe −. Ta dette n'est pas encore remboursée.",
+        "−67, c'est −12 − 30 − 25 : tu as compté le gain de 30 écus comme une dépense.",
+        "43, c'est −12 + 30 + 25 : tu as compté la dépense de 25 écus comme un gain."
+      ],
+      "regle": "Pour additionner deux relatifs de même signe, on additionne leurs distances à zéro et on garde le signe. De signes contraires, on soustrait les distances à zéro et on prend le signe de celui qui est le plus loin de zéro. Soustraire un nombre, c'est additionner son opposé.",
+      "application": "−12 + 30 = 18, puis 18 − 25 = −7 : ta bourse affiche −7 écus."
+    },
+    {
+      "id": "relatifs-012",
+      "notion": "rel-addition",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai calculé −4,5 − 2,3 + 6. Où est mon erreur ?",
+      "lignes": [
+        "−4,5 − 2,3 + 6",
+        "= −4,5 + (−2,3) + 6",
+        "= −2,2 + 6",
+        "= 3,8"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est le calcul de départ.",
+        "Cette ligne est juste : soustraire 2,3, c'est ajouter son opposé −2,3.",
+        "C'est là ! −4,5 et −2,3 sont tous deux négatifs : on additionne les distances à zéro, 4,5 + 2,3 = 6,8. Donc −4,5 + (−2,3) = −6,8, pas −2,2.",
+        "Le calcul −2,2 + 6 = 3,8 est juste, mais il part du résultat faux de la ligne précédente. Le bon résultat est −6,8 + 6 = −0,8."
+      ],
+      "regle": "Pour additionner deux relatifs de même signe, on additionne leurs distances à zéro et on garde le signe. De signes contraires, on soustrait les distances à zéro et on prend le signe de celui qui est le plus loin de zéro. Soustraire un nombre, c'est additionner son opposé.",
+      "application": "−4,5 + (−2,3) = −6,8, puis −6,8 + 6 = −0,8."
+    },
+    {
+      "id": "relatifs-013",
+      "notion": "rel-addition",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Grimbold vérifie ses comptes. Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "−5 + 5 = 0",
+          "vrai": true,
+          "explication": "Vrai : la somme de deux opposés est nulle."
+        },
+        {
+          "texte": "−3 + (−4) = −7",
+          "vrai": true,
+          "explication": "Vrai : même signe, on additionne 3 + 4 et on garde le signe −."
+        },
+        {
+          "texte": "−9 + 2 = −11",
+          "vrai": false,
+          "explication": "Faux : signes contraires, 9 − 2 = 7, signe de −9 : −9 + 2 = −7."
+        },
+        {
+          "texte": "6 − 10 = −4",
+          "vrai": true,
+          "explication": "Vrai : 6 + (−10) = −4."
+        },
+        {
+          "texte": "−2 − 3 = 1",
+          "vrai": false,
+          "explication": "Faux : −2 − 3 = −2 + (−3) = −5."
+        },
+        {
+          "texte": "7 − (−1) = 8",
+          "vrai": true,
+          "explication": "Vrai : soustraire −1, c'est ajouter 1."
+        },
+        {
+          "texte": "−8 − (−8) = −16",
+          "vrai": false,
+          "explication": "Faux : −8 − (−8) = −8 + 8 = 0."
+        },
+        {
+          "texte": "0 − 4 = 4",
+          "vrai": false,
+          "explication": "Faux : 0 − 4 = −4."
+        },
+        {
+          "texte": "−1,5 + 0,5 = −1",
+          "vrai": true,
+          "explication": "Vrai : 1,5 − 0,5 = 1, signe de −1,5."
+        }
+      ],
+      "regle": "Pour additionner deux relatifs de même signe, on additionne leurs distances à zéro et on garde le signe. De signes contraires, on soustrait les distances à zéro et on prend le signe de celui qui est le plus loin de zéro. Soustraire un nombre, c'est additionner son opposé."
+    },
+    {
+      "id": "relatifs-014",
+      "notion": "rel-addition",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes du calcul de A = −3 − (−5) + (−9) + 4.",
+      "elements": [
+        "A = −3 − (−5) + (−9) + 4",
+        "A = −3 + 5 + (−9) + 4",
+        "A = 2 + (−9) + 4",
+        "A = −7 + 4",
+        "A = −3"
+      ],
+      "explication": "On transforme d'abord la soustraction en addition de l'opposé, puis on additionne de gauche à droite, deux nombres à la fois.",
+      "regle": "Pour additionner deux relatifs de même signe, on additionne leurs distances à zéro et on garde le signe. De signes contraires, on soustrait les distances à zéro et on prend le signe de celui qui est le plus loin de zéro. Soustraire un nombre, c'est additionner son opposé.",
+      "application": "−3 − (−5) = −3 + 5 = 2 ; 2 + (−9) = −7 ; −7 + 4 = −3."
+    },
+    {
+      "id": "relatifs-015",
+      "notion": "rel-multiplication",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule (−6) × (−7).",
+      "choix": [
+        "42",
+        "−42",
+        "−13",
+        "13"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : deux facteurs négatifs, le produit est positif. 6 × 7 = 42.",
+        "Moins par moins donne plus : le produit de deux négatifs est positif.",
+        "−13, c'est (−6) + (−7) : tu as additionné au lieu de multiplier.",
+        "13 vient d'une addition des distances à zéro, 6 + 7 : ici on multiplie."
+      ],
+      "regle": "Règle des signes : le produit (ou le quotient) de deux nombres de même signe est positif ; de deux nombres de signes contraires, il est négatif. Avec plusieurs facteurs : un nombre pair de facteurs négatifs donne un résultat positif, un nombre impair un résultat négatif.",
+      "application": "Même signe, donc produit positif : (−6) × (−7) = 42."
+    },
+    {
+      "id": "relatifs-016",
+      "notion": "rel-multiplication",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule (−2) × 3 × (−1) × (−5) × 4.",
+      "choix": [
+        "120",
+        "−120",
+        "−1"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "La valeur 120 est bonne, mais il y a 3 facteurs négatifs (−2, −1 et −5) : un nombre impair, donc le produit est négatif.",
+        "Oui : 2 × 3 × 1 × 5 × 4 = 120, et il y a 3 facteurs négatifs, un nombre impair : le résultat est −120.",
+        "−1 est la somme −2 + 3 − 1 − 5 + 4 : tu as additionné au lieu de multiplier."
+      ],
+      "regle": "Règle des signes : le produit (ou le quotient) de deux nombres de même signe est positif ; de deux nombres de signes contraires, il est négatif. Avec plusieurs facteurs : un nombre pair de facteurs négatifs donne un résultat positif, un nombre impair un résultat négatif.",
+      "application": "3 facteurs négatifs (nombre impair) : produit négatif. 2 × 3 × 1 × 5 × 4 = 120, donc le résultat est −120."
+    },
+    {
+      "id": "relatifs-017",
+      "notion": "rel-multiplication",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le mécanisme d'une porte de la crypte affiche : « Code = (−36) ÷ (−4) ». Quel code tapes-tu ?",
+      "choix": [
+        "−9",
+        "9",
+        "−32",
+        "−40"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le quotient de deux négatifs est positif : la règle des signes vaut aussi pour la division.",
+        "Oui : même signe, quotient positif. 36 ÷ 4 = 9.",
+        "−32, c'est (−36) − (−4) : tu as soustrait au lieu de diviser.",
+        "−40, c'est (−36) + (−4) : tu as additionné au lieu de diviser."
+      ],
+      "regle": "Règle des signes : le produit (ou le quotient) de deux nombres de même signe est positif ; de deux nombres de signes contraires, il est négatif. Avec plusieurs facteurs : un nombre pair de facteurs négatifs donne un résultat positif, un nombre impair un résultat négatif.",
+      "application": "(−36) et (−4) ont le même signe : le quotient est positif, 36 ÷ 4 = 9."
+    },
+    {
+      "id": "relatifs-018",
+      "notion": "rel-multiplication",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule (−0,5) × (−0,4).",
+      "choix": [
+        "−0,2",
+        "0,2",
+        "2",
+        "0,02"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Deux facteurs négatifs : le produit est positif, pas négatif.",
+        "Oui : produit positif, et 0,5 × 0,4 = 0,20 = 0,2.",
+        "0,5 × 0,4 n'est pas 2 : il y a deux chiffres après la virgule en tout (5 × 4 = 20, donc 0,20).",
+        "Il y a deux chiffres après la virgule au total : 5 × 4 = 20 donne 0,20, soit 0,2, pas 0,02."
+      ],
+      "regle": "Règle des signes : le produit (ou le quotient) de deux nombres de même signe est positif ; de deux nombres de signes contraires, il est négatif. Avec plusieurs facteurs : un nombre pair de facteurs négatifs donne un résultat positif, un nombre impair un résultat négatif.",
+      "application": "Même signe, produit positif : (−0,5) × (−0,4) = 0,2."
+    },
+    {
+      "id": "relatifs-019",
+      "notion": "rel-multiplication",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai calculé (−2) × (−5) × (−3) pour ouvrir le coffre. Il est resté fermé. Où est mon erreur ?",
+      "lignes": [
+        "Je compte les facteurs négatifs : il y en a 3.",
+        "3 est un nombre impair.",
+        "Donc le produit est positif.",
+        "Résultat : 30."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : −2, −5 et −3 sont négatifs.",
+        "Cette ligne est juste : 3 n'est pas divisible par 2.",
+        "C'est là ! Un nombre impair de facteurs négatifs donne un produit négatif.",
+        "La valeur 30 est bonne (2 × 5 × 3), mais le signe découle de l'erreur précédente : le résultat est −30."
+      ],
+      "regle": "Règle des signes : le produit (ou le quotient) de deux nombres de même signe est positif ; de deux nombres de signes contraires, il est négatif. Avec plusieurs facteurs : un nombre pair de facteurs négatifs donne un résultat positif, un nombre impair un résultat négatif.",
+      "application": "3 facteurs négatifs, nombre impair : (−2) × (−5) × (−3) = −30."
+    },
+    {
+      "id": "relatifs-020",
+      "notion": "rel-multiplication",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "(−3) × 4 = −12",
+          "vrai": true,
+          "explication": "Vrai : signes contraires, produit négatif."
+        },
+        {
+          "texte": "(−5) × (−2) = −10",
+          "vrai": false,
+          "explication": "Faux : deux négatifs donnent un produit positif, 10."
+        },
+        {
+          "texte": "(−20) ÷ 5 = −4",
+          "vrai": true,
+          "explication": "Vrai : signes contraires, quotient négatif."
+        },
+        {
+          "texte": "(−1) × (−1) × (−1) = 1",
+          "vrai": false,
+          "explication": "Faux : 3 facteurs négatifs, le produit est −1."
+        },
+        {
+          "texte": "(−8) ÷ (−2) = 4",
+          "vrai": true,
+          "explication": "Vrai : même signe, quotient positif."
+        },
+        {
+          "texte": "0 × (−7) = −7",
+          "vrai": false,
+          "explication": "Faux : un produit par 0 vaut 0."
+        },
+        {
+          "texte": "(−2) × (−2) × (−2) × (−2) = 16",
+          "vrai": true,
+          "explication": "Vrai : 4 facteurs négatifs, nombre pair, produit positif."
+        },
+        {
+          "texte": "Le produit de deux nombres négatifs est négatif.",
+          "vrai": false,
+          "explication": "Faux : il est positif."
+        }
+      ],
+      "regle": "Règle des signes : le produit (ou le quotient) de deux nombres de même signe est positif ; de deux nombres de signes contraires, il est négatif. Avec plusieurs facteurs : un nombre pair de facteurs négatifs donne un résultat positif, un nombre impair un résultat négatif."
+    },
+    {
+      "id": "relatifs-021",
+      "notion": "rel-multiplication",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla a multiplié un nombre mystère par −4 et a obtenu 2,8. Quel est ce nombre ?",
+      "choix": [
+        "0,7",
+        "−0,7",
+        "−11,2",
+        "6,8"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Vérifie : 0,7 × (−4) = −2,8, pas 2,8. Le signe ne va pas.",
+        "Oui : le nombre est 2,8 ÷ (−4) = −0,7. Vérification : (−0,7) × (−4) = 2,8.",
+        "−11,2, c'est 2,8 × (−4) : il fallait diviser, pas multiplier.",
+        "6,8, c'est 2,8 − (−4) : il fallait diviser 2,8 par −4."
+      ],
+      "regle": "Règle des signes : le produit (ou le quotient) de deux nombres de même signe est positif ; de deux nombres de signes contraires, il est négatif. Avec plusieurs facteurs : un nombre pair de facteurs négatifs donne un résultat positif, un nombre impair un résultat négatif.",
+      "application": "Nombre = 2,8 ÷ (−4). Signes contraires, quotient négatif : −0,7."
+    },
+    {
+      "id": "relatifs-022",
+      "notion": "rel-priorites",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule −3 + 4 × (−2).",
+      "choix": [
+        "−2",
+        "−11",
+        "5"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "−2, c'est (−3 + 4) × (−2) : tu as fait l'addition avant la multiplication.",
+        "Oui : la multiplication d'abord, 4 × (−2) = −8, puis −3 + (−8) = −11.",
+        "5 vient de −3 + 8 : 4 × (−2) vaut −8, pas 8."
+      ],
+      "regle": "Priorités : on calcule d'abord ce qui est entre parenthèses, puis les multiplications et divisions, puis les additions et soustractions, de gauche à droite.",
+      "application": "4 × (−2) = −8, puis −3 + (−8) = −11."
+    },
+    {
+      "id": "relatifs-023",
+      "notion": "rel-priorites",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule 10 − 2 × (3 − 7).",
+      "choix": [
+        "−32",
+        "2",
+        "18",
+        "−3"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "−32, c'est (10 − 2) × (−4) : la multiplication passe avant la soustraction.",
+        "2 vient de 10 − 8 : mais 2 × (−4) = −8, et 10 − (−8) = 18.",
+        "Oui : parenthèses, 3 − 7 = −4 ; multiplication, 2 × (−4) = −8 ; puis 10 − (−8) = 18.",
+        "−3, c'est 10 − 2 × 3 − 7 : tu as oublié les parenthèses."
+      ],
+      "regle": "Priorités : on calcule d'abord ce qui est entre parenthèses, puis les multiplications et divisions, puis les additions et soustractions, de gauche à droite.",
+      "application": "3 − 7 = −4, puis 2 × (−4) = −8, puis 10 − (−8) = 10 + 8 = 18."
+    },
+    {
+      "id": "relatifs-024",
+      "notion": "rel-priorites",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La serrure runique demande la valeur de (−20) ÷ (−4) − 3 × (−2). Que vaut-elle ?",
+      "choix": [
+        "11",
+        "−1",
+        "−4"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : (−20) ÷ (−4) = 5 et 3 × (−2) = −6, puis 5 − (−6) = 11.",
+        "−1 vient de 5 − 6 : mais on soustrait −6, ce qui revient à ajouter 6.",
+        "−4, c'est (5 − 3) × (−2) : tu as calculé de gauche à droite sans respecter la priorité de la multiplication."
+      ],
+      "regle": "Priorités : on calcule d'abord ce qui est entre parenthèses, puis les multiplications et divisions, puis les additions et soustractions, de gauche à droite.",
+      "application": "(−20) ÷ (−4) = 5 ; 3 × (−2) = −6 ; 5 − (−6) = 11."
+    },
+    {
+      "id": "relatifs-025",
+      "notion": "rel-priorites",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai calculé B = 7 − 3 × (−2 + 5) pour régler le contrepoids du pont-levis. Où est mon erreur ?",
+      "lignes": [
+        "B = 7 − 3 × (−2 + 5)",
+        "B = 7 − 3 × 3",
+        "B = 4 × 3",
+        "B = 12"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est le calcul de départ.",
+        "Cette ligne est juste : −2 + 5 = 3, on commence par les parenthèses.",
+        "C'est là ! Bram a fait 7 − 3 avant la multiplication. Il faut d'abord 3 × 3 = 9, puis 7 − 9 = −2.",
+        "Le calcul 4 × 3 = 12 est juste, mais il découle de l'erreur précédente. Le bon résultat est −2."
+      ],
+      "regle": "Priorités : on calcule d'abord ce qui est entre parenthèses, puis les multiplications et divisions, puis les additions et soustractions, de gauche à droite.",
+      "application": "B = 7 − 3 × 3 = 7 − 9 = −2."
+    },
+    {
+      "id": "relatifs-026",
+      "notion": "rel-priorites",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes du calcul de C = 6 − 4 × (1 − 3) ÷ (−2).",
+      "elements": [
+        "C = 6 − 4 × (1 − 3) ÷ (−2)",
+        "C = 6 − 4 × (−2) ÷ (−2)",
+        "C = 6 − (−8) ÷ (−2)",
+        "C = 6 − 4",
+        "C = 2"
+      ],
+      "explication": "On calcule d'abord la parenthèse, puis la multiplication et la division de gauche à droite, et la soustraction en dernier.",
+      "regle": "Priorités : on calcule d'abord ce qui est entre parenthèses, puis les multiplications et divisions, puis les additions et soustractions, de gauche à droite.",
+      "application": "1 − 3 = −2 ; 4 × (−2) = −8 ; (−8) ÷ (−2) = 4 ; 6 − 4 = 2."
+    },
+    {
+      "id": "relatifs-027",
+      "notion": "rel-priorites",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "2 + 3 × (−4) = −10",
+          "vrai": true,
+          "explication": "Vrai : 3 × (−4) = −12, puis 2 − 12 = −10."
+        },
+        {
+          "texte": "(2 + 3) × (−4) = −20",
+          "vrai": true,
+          "explication": "Vrai : 5 × (−4) = −20."
+        },
+        {
+          "texte": "−5 − 2 × 3 = −21",
+          "vrai": false,
+          "explication": "Faux : 2 × 3 = 6 d'abord, puis −5 − 6 = −11."
+        },
+        {
+          "texte": "12 ÷ (−3) + 1 = −3",
+          "vrai": true,
+          "explication": "Vrai : 12 ÷ (−3) = −4, puis −4 + 1 = −3."
+        },
+        {
+          "texte": "1 − (−2) × 5 = 15",
+          "vrai": false,
+          "explication": "Faux : (−2) × 5 = −10, puis 1 − (−10) = 11."
+        },
+        {
+          "texte": "(−6 + 2) × (−1) = 4",
+          "vrai": true,
+          "explication": "Vrai : −6 + 2 = −4, puis (−4) × (−1) = 4."
+        },
+        {
+          "texte": "8 − 2 − 3 = 9",
+          "vrai": false,
+          "explication": "Faux : de gauche à droite, 8 − 2 = 6, puis 6 − 3 = 3."
+        },
+        {
+          "texte": "−10 ÷ 2 × 5 = −1",
+          "vrai": false,
+          "explication": "Faux : de gauche à droite, −10 ÷ 2 = −5, puis −5 × 5 = −25."
+        }
+      ],
+      "regle": "Priorités : on calcule d'abord ce qui est entre parenthèses, puis les multiplications et divisions, puis les additions et soustractions, de gauche à droite."
+    },
+    {
+      "id": "relatifs-028",
+      "notion": "rel-priorites",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au tournoi de l'Académie, une bonne réponse rapporte 3 points et une mauvaise en retire 2. Tu donnes 8 bonnes réponses et 5 mauvaises. Quel est ton score ?",
+      "choix": [
+        "34",
+        "14",
+        "−1"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "34 vient de 24 + 10 : les 5 mauvaises réponses retirent des points, elles ne doivent pas en ajouter.",
+        "Oui : 8 × 3 + 5 × (−2) = 24 + (−10) = 14 points.",
+        "−1, c'est 8 × (−2) + 5 × 3 : tu as inversé les points des bonnes et des mauvaises réponses."
+      ],
+      "regle": "Priorités : on calcule d'abord ce qui est entre parenthèses, puis les multiplications et divisions, puis les additions et soustractions, de gauche à droite.",
+      "application": "Score = 8 × 3 + 5 × (−2) = 24 − 10 = 14."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "zone": "maths-relatifs",
+  "titre": "Les nombres relatifs",
+  "regles": [
+    {
+      "titre": "Comparer",
+      "texte": "Sur une droite graduée, les nombres sont rangés de gauche à droite dans l'ordre croissant. Tout nombre négatif est plus petit que 0. **Entre deux négatifs, le plus petit est le plus loin de zéro** : −7 < −3."
+    },
+    {
+      "titre": "Additionner",
+      "texte": "**Même signe** : on additionne les distances à zéro et on garde le signe (−3 + (−4) = −7). **Signes contraires** : on soustrait les distances à zéro et on prend le signe du nombre le plus loin de zéro (−7 + 3 = −4)."
+    },
+    {
+      "titre": "Soustraire",
+      "texte": "**Soustraire un nombre, c'est additionner son opposé** : 5 − (−8) = 5 + 8 = 13 et 2 − 6 = 2 + (−6) = −4."
+    },
+    {
+      "titre": "Multiplier et diviser",
+      "texte": "Règle des signes : **même signe → positif**, **signes contraires → négatif**. Elle vaut pour la multiplication et la division. Avec plusieurs facteurs, on compte les négatifs : un nombre **pair** donne un résultat positif, un nombre **impair** un résultat négatif."
+    },
+    {
+      "titre": "Priorités",
+      "texte": "On calcule dans cet ordre : **parenthèses**, puis **multiplications et divisions**, puis **additions et soustractions**. À priorité égale, on va de gauche à droite."
+    }
+  ],
+  "methode": [
+    "Repère les parenthèses et calcule-les en premier.",
+    "Effectue les multiplications et les divisions, de gauche à droite, en appliquant la règle des signes.",
+    "Transforme les soustractions en additions de l'opposé.",
+    "Additionne de gauche à droite, deux nombres à la fois.",
+    "Contrôle le signe du résultat avec un ordre de grandeur."
+  ],
+  "exemple": {
+    "enonce": "Calcule D = −5 + 3 × (2 − 6).",
+    "solution": [
+      "Parenthèses : 2 − 6 = −4, donc D = −5 + 3 × (−4).",
+      "Multiplication : 3 × (−4) = −12 (signes contraires), donc D = −5 + (−12).",
+      "Addition : même signe, 5 + 12 = 17, donc D = −17."
+    ]
+  },
+  "piege": "Écrire −2 − 3 = 1 ou −2 − 3 = −1 : quand on soustrait un positif à un négatif, on s'éloigne encore plus de zéro, −2 − 3 = −5. Autre piège : appliquer la règle des signes à l'addition, comme si −3 + (−4) faisait 7. La règle « moins par moins donne plus » ne vaut que pour la multiplication et la division."
+}

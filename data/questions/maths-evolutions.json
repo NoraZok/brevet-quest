@@ -1,0 +1,634 @@
+{
+  "zone": "maths-evolutions",
+  "questions": [
+    {
+      "id": "evolutions-001",
+      "notion": "evo-coefficient",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Augmenter une quantité de 20 %, c'est la multiplier par :",
+      "choix": ["0,2", "1,2", "20", "0,8"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Multiplier par 0,2 donne seulement 20 % de la quantité, c'est-à-dire le montant de la hausse, pas la nouvelle valeur.",
+        "Oui : on garde 100 % de la quantité et on ajoute 20 %, soit 120 % = 1,2.",
+        "Multiplier par 20 rend la quantité 20 fois plus grande : c'est une hausse de 1 900 %.",
+        "0,8 = 1 − 0,2 : c'est le coefficient d'une baisse de 20 %, pas d'une hausse."
+      ],
+      "regle": "Augmenter de t %, c'est multiplier par 1 + t/100. Ce nombre est le coefficient multiplicateur.",
+      "application": "Hausse de 20 % : coefficient 1 + 20/100 = 1,2."
+    },
+    {
+      "id": "evolutions-002",
+      "notion": "evo-coefficient",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Diminuer une quantité de 35 %, c'est la multiplier par :",
+      "choix": ["0,35", "1,35", "0,65", "65"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Multiplier par 0,35 donne 35 % de la quantité : c'est le montant de la baisse, pas ce qui reste.",
+        "1,35 correspond à une hausse de 35 %, pas à une baisse.",
+        "Oui : il reste 100 % − 35 % = 65 % de la quantité, soit 0,65.",
+        "Multiplier par 65 rend la quantité 65 fois plus grande. Il faut écrire 65 % sous forme décimale : 0,65."
+      ],
+      "regle": "Diminuer de t %, c'est multiplier par 1 − t/100.",
+      "application": "Baisse de 35 % : coefficient 1 − 35/100 = 0,65."
+    },
+    {
+      "id": "evolutions-003",
+      "notion": "evo-coefficient",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Coefficients multiplicateurs : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Multiplier par 1,05 revient à augmenter de 5 %.",
+          "vrai": true,
+          "explication": "Vrai : 1,05 = 1 + 5/100."
+        },
+        {
+          "texte": "Multiplier par 1,5 revient à augmenter de 5 %.",
+          "vrai": false,
+          "explication": "Faux : 1,5 = 1 + 50/100, c'est une hausse de 50 %."
+        },
+        {
+          "texte": "Multiplier par 0,9 revient à diminuer de 10 %.",
+          "vrai": true,
+          "explication": "Vrai : 0,9 = 1 − 10/100."
+        },
+        {
+          "texte": "Multiplier par 0,3 revient à diminuer de 30 %.",
+          "vrai": false,
+          "explication": "Faux : 0,3 = 1 − 0,7, c'est une baisse de 70 %."
+        },
+        {
+          "texte": "Multiplier par 2 revient à augmenter de 100 %.",
+          "vrai": true,
+          "explication": "Vrai : 2 = 1 + 100/100. Doubler, c'est augmenter de 100 %."
+        },
+        {
+          "texte": "Augmenter de 3 %, c'est multiplier par 1,03.",
+          "vrai": true,
+          "explication": "Vrai : 1 + 3/100 = 1,03."
+        },
+        {
+          "texte": "Diminuer de 8 %, c'est multiplier par 0,08.",
+          "vrai": false,
+          "explication": "Faux : c'est multiplier par 1 − 0,08 = 0,92."
+        },
+        {
+          "texte": "Un coefficient compris entre 0 et 1 traduit une baisse.",
+          "vrai": true,
+          "explication": "Vrai : multiplier par un nombre entre 0 et 1 rend la valeur plus petite."
+        },
+        {
+          "texte": "Augmenter de 150 %, c'est multiplier par 1,5.",
+          "vrai": false,
+          "explication": "Faux : 1 + 150/100 = 2,5."
+        },
+        {
+          "texte": "Multiplier par 1 ne change pas la valeur.",
+          "vrai": true,
+          "explication": "Vrai : c'est une évolution de 0 %."
+        }
+      ],
+      "regle": "Hausse de t % : coefficient 1 + t/100. Baisse de t % : coefficient 1 − t/100. Coefficient supérieur à 1 : hausse ; entre 0 et 1 : baisse."
+    },
+    {
+      "id": "evolutions-004",
+      "notion": "evo-coefficient",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur l'échoppe de Grimbold, une affiche annonce : « Tous les prix multipliés par 0,85 ! » Cela correspond à :",
+      "choix": ["une baisse de 85 %", "une hausse de 85 %", "une baisse de 15 %", "une baisse de 0,85 %"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Avec une baisse de 85 %, il ne resterait que 15 % du prix, soit un coefficient de 0,15. Ici, il reste 85 % du prix.",
+        "Le coefficient 0,85 est inférieur à 1 : les prix baissent. Une hausse de 85 % correspondrait à 1,85.",
+        "Oui : 0,85 = 1 − 0,15. On paie 85 % du prix, donc on économise 15 %.",
+        "0,85 n'est pas un pourcentage : c'est un coefficient. Il correspond à 85 %, donc à une baisse de 15 %."
+      ],
+      "regle": "Un coefficient multiplicateur c inférieur à 1 correspond à une baisse de (1 − c) × 100 %.",
+      "application": "1 − 0,85 = 0,15, soit une baisse de 15 %."
+    },
+    {
+      "id": "evolutions-005",
+      "notion": "evo-coefficient",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Range ces évolutions de la plus forte baisse à la plus forte hausse.",
+      "elements": [
+        "Multiplier par 0,6",
+        "Multiplier par 0,95",
+        "Multiplier par 1,02",
+        "Multiplier par 1,3",
+        "Multiplier par 2"
+      ],
+      "explication": "On traduit chaque coefficient : ×0,6 = −40 % ; ×0,95 = −5 % ; ×1,02 = +2 % ; ×1,3 = +30 % ; ×2 = +100 %. Plus le coefficient est grand, plus l'évolution est favorable.",
+      "regle": "Un coefficient c correspond à une évolution de (c − 1) × 100 % : négative si c < 1 (baisse), positive si c > 1 (hausse).",
+      "application": "Il suffit de ranger les coefficients dans l'ordre croissant : 0,6 < 0,95 < 1,02 < 1,3 < 2."
+    },
+    {
+      "id": "evolutions-006",
+      "notion": "evo-coefficient",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Après une nuit de méditation, ta réserve de mana est multipliée par 1,4. De quel pourcentage a-t-elle augmenté ?",
+      "choix": ["4 %", "40 %", "140 %", "1,4 %"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une hausse de 4 % correspond au coefficient 1,04, pas 1,4.",
+        "Oui : 1,4 = 1 + 0,4 et 0,4 = 40/100. C'est une hausse de 40 %.",
+        "140 % est la nouvelle réserve comparée à l'ancienne. La hausse, c'est ce qui s'ajoute aux 100 % du départ : 40 %.",
+        "1,4 est un coefficient, pas un pourcentage. On retire 1, puis on multiplie par 100 : (1,4 − 1) × 100 = 40 %."
+      ],
+      "regle": "Un coefficient c supérieur à 1 correspond à une hausse de (c − 1) × 100 %.",
+      "application": "(1,4 − 1) × 100 = 40 : la réserve a augmenté de 40 %."
+    },
+    {
+      "id": "evolutions-007",
+      "notion": "evo-appliquer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un vélo coûte 240 €. Son prix augmente de 15 %. Quel est son nouveau prix ?",
+      "choix": ["255 €", "36 €", "276 €", "204 €"],
+      "bonne_reponse": 2,
+      "explications": [
+        "255 = 240 + 15 : tu as ajouté 15 € au lieu de 15 %.",
+        "36 €, c'est le montant de la hausse (15 % de 240). Il faut l'ajouter au prix de départ.",
+        "Oui : 240 × 1,15 = 276 €. (Ou : 15 % de 240 = 36, puis 240 + 36 = 276.)",
+        "204 = 240 × 0,85 : c'est le prix après une baisse de 15 %, pas une hausse."
+      ],
+      "regle": "Pour augmenter une valeur de t %, on la multiplie par 1 + t/100.",
+      "application": "240 × 1,15 = 276. Le vélo coûte maintenant 276 €."
+    },
+    {
+      "id": "evolutions-008",
+      "notion": "evo-appliquer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une épée coûte 80 écus. Grimbold la solde à −25 %. Quel est son prix soldé ?",
+      "choix": ["55 écus", "20 écus", "100 écus", "60 écus"],
+      "bonne_reponse": 3,
+      "explications": [
+        "55 = 80 − 25 : tu as retiré 25 écus au lieu de 25 %.",
+        "20 écus, c'est le montant de la remise (25 % de 80). Le prix soldé, c'est ce qu'il reste à payer.",
+        "100 = 80 × 1,25 : c'est une hausse de 25 %. Une solde fait baisser le prix.",
+        "Oui : 80 × 0,75 = 60 écus. (Ou : 25 % de 80 = 20, puis 80 − 20 = 60.)"
+      ],
+      "regle": "Pour diminuer une valeur de t %, on la multiplie par 1 − t/100.",
+      "application": "80 × (1 − 0,25) = 80 × 0,75 = 60 écus."
+    },
+    {
+      "id": "evolutions-009",
+      "notion": "evo-appliquer",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "« Un abonnement coûte 45 € par mois et augmente de 8 %. J'ai calculé le nouveau prix. Où est mon erreur ? »",
+      "lignes": [
+        "Augmenter de 8 %, c'est multiplier par 1 + 8/100.",
+        "Le coefficient multiplicateur est 1,8.",
+        "45 × 1,8 = 81",
+        "Le nouveau prix est 81 €."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : c'est la règle du coefficient multiplicateur pour une hausse.",
+        "C'est bien là ! 8/100 = 0,08, donc le coefficient est 1 + 0,08 = 1,08. Le coefficient 1,8 correspondrait à une hausse de 80 %.",
+        "Le calcul 45 × 1,8 = 81 est juste, mais il utilise le coefficient faux de la ligne 2.",
+        "Cette conclusion découle de l'erreur. Une hausse de 8 % ne peut pas presque doubler un prix."
+      ],
+      "regle": "Hausse de t % : coefficient 1 + t/100. Attention : 8 % = 0,08, et non 0,8.",
+      "application": "45 × 1,08 = 48,60. Le nouveau prix est 48,60 €."
+    },
+    {
+      "id": "evolutions-010",
+      "notion": "evo-appliquer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Laissée près du feu, une fiole de 250 mL de potion perd 12 % de son volume par évaporation. Quel volume reste-t-il ?",
+      "choix": ["238 mL", "220 mL", "30 mL", "280 mL"],
+      "bonne_reponse": 1,
+      "explications": [
+        "238 = 250 − 12 : tu as retiré 12 mL au lieu de 12 %.",
+        "Oui : 250 × 0,88 = 220 mL.",
+        "30 mL, c'est le volume évaporé (12 % de 250). La question demande ce qui reste.",
+        "280 = 250 × 1,12 : c'est une hausse de 12 %. Le volume diminue."
+      ],
+      "regle": "Pour diminuer une valeur de t %, on la multiplie par 1 − t/100.",
+      "application": "250 × (1 − 0,12) = 250 × 0,88 = 220 mL."
+    },
+    {
+      "id": "evolutions-011",
+      "notion": "evo-appliquer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un jeu vidéo coûte 60 €. Quelle expression donne son prix après une baisse de 30 % ?",
+      "choix": ["60 × 0,3", "60 − 0,3", "60 × 1,3", "60 × 0,7"],
+      "bonne_reponse": 3,
+      "explications": [
+        "60 × 0,3 = 18 € : c'est le montant de la baisse, pas le nouveau prix.",
+        "On ne retire pas 0,3 € : on retire 30 % du prix, c'est-à-dire 18 €.",
+        "60 × 1,3 donne le prix après une hausse de 30 %.",
+        "Oui : après une baisse de 30 %, il reste 70 % du prix : 60 × 0,7 = 42 €."
+      ],
+      "regle": "Diminuer de t %, c'est multiplier par 1 − t/100.",
+      "application": "Baisse de 30 % : coefficient 1 − 0,3 = 0,7, donc prix = 60 × 0,7."
+    },
+    {
+      "id": "evolutions-012",
+      "notion": "evo-appliquer",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Une armure enchantée coûte 320 écus. Son prix augmente de 5 %. Remets dans l'ordre les étapes du calcul de son nouveau prix.",
+      "elements": [
+        "Augmenter de 5 %, c'est multiplier par 1 + 5/100.",
+        "Le coefficient multiplicateur est donc 1,05.",
+        "On calcule 320 × 1,05.",
+        "320 × 1,05 = 336.",
+        "L'armure coûte maintenant 336 écus."
+      ],
+      "explication": "On traduit l'évolution en coefficient multiplicateur, on l'applique à la valeur de départ, puis on conclut avec l'unité.",
+      "regle": "Pour augmenter une valeur de t %, on la multiplie par 1 + t/100.",
+      "application": "320 × 1,05 = 336 écus."
+    },
+    {
+      "id": "evolutions-013",
+      "notion": "evo-taux",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le prix d'un article passe de 50 € à 60 €. Quel est le taux d'évolution ?",
+      "choix": ["+10 %", "+20 %", "Environ +16,7 %", "+120 %"],
+      "bonne_reponse": 1,
+      "explications": [
+        "10 est la hausse en euros, pas en pourcentage. Il faut la comparer au prix de départ.",
+        "Oui : la hausse est de 10 €, et 10 ÷ 50 = 0,2, soit +20 %.",
+        "16,7 % vient de 10 ÷ 60 : on a divisé par la valeur d'arrivée. Il faut diviser par la valeur de départ, 50.",
+        "60 ÷ 50 = 1,2 est le coefficient multiplicateur. Il correspond à +20 %, pas à +120 %."
+      ],
+      "regle": "Taux d'évolution = (valeur d'arrivée − valeur de départ) ÷ valeur de départ, puis on multiplie par 100.",
+      "application": "(60 − 50) ÷ 50 = 0,2, soit une hausse de 20 %."
+    },
+    {
+      "id": "evolutions-014",
+      "notion": "evo-taux",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Après un hiver rigoureux, la garnison du rempart passe de 200 à 170 soldats. Quel est le taux d'évolution ?",
+      "choix": ["−30 %", "+15 %", "−15 %", "Environ −17,6 %"],
+      "bonne_reponse": 2,
+      "explications": [
+        "30 est la baisse en nombre de soldats. En pourcentage du départ : 30 ÷ 200 = 15 %.",
+        "Le nombre de soldats diminue : le taux est négatif.",
+        "Oui : (170 − 200) ÷ 200 = −30 ÷ 200 = −0,15, soit −15 %.",
+        "17,6 % vient de 30 ÷ 170 : on a divisé par la valeur d'arrivée. On divise par la valeur de départ, 200."
+      ],
+      "regle": "Taux d'évolution = (valeur d'arrivée − valeur de départ) ÷ valeur de départ. Un taux négatif indique une baisse.",
+      "application": "(170 − 200) ÷ 200 = −0,15 : la garnison a baissé de 15 %."
+    },
+    {
+      "id": "evolutions-015",
+      "notion": "evo-taux",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "« La bibliothèque d'Orla est passée de 400 à 520 visiteurs en un an. J'ai calculé le taux d'évolution. Où est mon erreur ? »",
+      "lignes": [
+        "Valeur de départ : 400 ; valeur d'arrivée : 520.",
+        "Augmentation : 520 − 400 = 120 visiteurs.",
+        "Taux : 120 ÷ 520 ≈ 0,231.",
+        "La fréquentation a augmenté d'environ 23,1 %."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : Bram a bien repéré les deux valeurs.",
+        "Cette ligne est juste : 520 − 400 = 120.",
+        "C'est bien là ! On divise l'augmentation par la valeur de départ : 120 ÷ 400 = 0,3.",
+        "Cette conclusion découle de l'erreur de la ligne 3. Le bon taux est +30 %."
+      ],
+      "regle": "Taux d'évolution = variation ÷ valeur de départ. On divise toujours par la valeur de départ.",
+      "application": "120 ÷ 400 = 0,3 : la fréquentation a augmenté de 30 %."
+    },
+    {
+      "id": "evolutions-016",
+      "notion": "evo-taux",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une valeur passe de 80 à 92. On calcule 92 ÷ 80 = 1,15. Que peut-on en conclure ?",
+      "choix": ["Une hausse de 1,15 %", "Une hausse de 15 %", "Une hausse de 115 %", "Une baisse de 15 %"],
+      "bonne_reponse": 1,
+      "explications": [
+        "1,15 est un coefficient multiplicateur, pas un pourcentage.",
+        "Oui : le coefficient 1,15 = 1 + 0,15 correspond à une hausse de 15 %.",
+        "115 % est la valeur d'arrivée comparée au départ. La hausse, c'est ce qui dépasse 100 % : 15 %.",
+        "Le coefficient est supérieur à 1, donc la valeur augmente."
+      ],
+      "regle": "Le coefficient multiplicateur vaut valeur d'arrivée ÷ valeur de départ. S'il vaut c, le taux d'évolution est (c − 1) × 100 %.",
+      "application": "c = 1,15, donc taux = (1,15 − 1) × 100 = 15 % : une hausse de 15 %."
+    },
+    {
+      "id": "evolutions-017",
+      "notion": "evo-taux",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Taux d'évolution : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Passer de 100 à 130, c'est une hausse de 30 %.",
+          "vrai": true,
+          "explication": "Vrai : 30 ÷ 100 = 0,3."
+        },
+        {
+          "texte": "Passer de 50 à 25, c'est une baisse de 50 %.",
+          "vrai": true,
+          "explication": "Vrai : on perd 25, soit la moitié de 50."
+        },
+        {
+          "texte": "Passer de 20 à 40, c'est une hausse de 200 %.",
+          "vrai": false,
+          "explication": "Faux : 20 ÷ 20 = 1, c'est une hausse de 100 %."
+        },
+        {
+          "texte": "Passer de 200 à 150, c'est une baisse de 50 %.",
+          "vrai": false,
+          "explication": "Faux : 50 ÷ 200 = 0,25, c'est une baisse de 25 %."
+        },
+        {
+          "texte": "Passer de 10 à 11, c'est une hausse de 10 %.",
+          "vrai": true,
+          "explication": "Vrai : 1 ÷ 10 = 0,1."
+        },
+        {
+          "texte": "Passer de 80 à 60, c'est une baisse de 20 %.",
+          "vrai": false,
+          "explication": "Faux : 20 ÷ 80 = 0,25, c'est une baisse de 25 %."
+        },
+        {
+          "texte": "On calcule un taux en divisant la variation par la valeur de départ.",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition du taux d'évolution."
+        },
+        {
+          "texte": "Passer de 40 à 50, c'est une hausse de 25 %.",
+          "vrai": true,
+          "explication": "Vrai : 10 ÷ 40 = 0,25."
+        },
+        {
+          "texte": "Passer de 300 à 297, c'est une baisse de 3 %.",
+          "vrai": false,
+          "explication": "Faux : 3 ÷ 300 = 0,01, c'est une baisse de 1 %."
+        }
+      ],
+      "regle": "Taux d'évolution = (arrivée − départ) ÷ départ, puis × 100. On divise toujours par la valeur de départ."
+    },
+    {
+      "id": "evolutions-018",
+      "notion": "evo-taux",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Braise, ton dragonnet, pesait 2,5 kg au printemps. Il pèse maintenant 4 kg. De quel pourcentage sa masse a-t-elle augmenté ?",
+      "choix": ["150 %", "37,5 %", "60 %", "160 %"],
+      "bonne_reponse": 2,
+      "explications": [
+        "1,5 est la prise de masse en kilogrammes, pas un pourcentage. Il faut la comparer à la masse de départ.",
+        "37,5 % vient de 1,5 ÷ 4 : on a divisé par la masse d'arrivée. Il faut diviser par la masse de départ, 2,5 kg.",
+        "Oui : il a pris 4 − 2,5 = 1,5 kg, et 1,5 ÷ 2,5 = 0,6, soit +60 %.",
+        "4 ÷ 2,5 = 1,6 est le coefficient multiplicateur. Il correspond à une hausse de 60 %, pas 160 %."
+      ],
+      "regle": "Taux d'évolution = (valeur d'arrivée − valeur de départ) ÷ valeur de départ, puis × 100.",
+      "application": "(4 − 2,5) ÷ 2,5 = 1,5 ÷ 2,5 = 0,6 : sa masse a augmenté de 60 %."
+    },
+    {
+      "id": "evolutions-019",
+      "notion": "evo-successives",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un prix augmente de 10 %, puis baisse de 10 %. Au final, par rapport au prix de départ :",
+      "choix": [
+        "il revient au prix de départ",
+        "il augmente de 1 %",
+        "il baisse de 1 %",
+        "il baisse de 0,01 %"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Les deux 10 % ne portent pas sur le même prix : la baisse s'applique à un prix déjà augmenté, donc elle retire plus.",
+        "Le coefficient global est 1,1 × 0,9 = 0,99, inférieur à 1 : c'est une baisse.",
+        "Oui : coefficient global 1,1 × 0,9 = 0,99 = 1 − 0,01, soit une baisse de 1 %.",
+        "0,99 = 1 − 0,01 et 0,01 correspond à 1 %, pas à 0,01 %."
+      ],
+      "regle": "Pour enchaîner des évolutions, on multiplie leurs coefficients multiplicateurs. On n'additionne pas les pourcentages.",
+      "application": "1,1 × 0,9 = 0,99 : le prix final vaut 99 % du prix de départ, soit une baisse de 1 %."
+    },
+    {
+      "id": "evolutions-020",
+      "notion": "evo-successives",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le prix d'un bouclier runique augmente de 20 % au printemps, puis encore de 20 % à l'automne. Quelle est la hausse totale ?",
+      "choix": ["40 %", "44 %", "4 %", "1,44 %"],
+      "bonne_reponse": 1,
+      "explications": [
+        "On n'additionne pas les pourcentages : la seconde hausse s'applique à un prix déjà augmenté.",
+        "Oui : 1,2 × 1,2 = 1,44, soit une hausse totale de 44 %.",
+        "4 % viendrait de 0,2 × 0,2 = 0,04 : il faut multiplier les coefficients 1,2, pas les taux 0,2.",
+        "1,44 est le coefficient global. Il correspond à une hausse de 44 %, pas de 1,44 %."
+      ],
+      "regle": "Pour enchaîner des évolutions, on multiplie leurs coefficients multiplicateurs.",
+      "application": "1,2 × 1,2 = 1,44 = 1 + 0,44 : hausse totale de 44 %."
+    },
+    {
+      "id": "evolutions-021",
+      "notion": "evo-successives",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "« Un jeu de société vaut 150 €. Son prix baisse de 20 %, puis augmente de 30 %. J'ai calculé son prix final. Où est mon erreur ? »",
+      "lignes": [
+        "Baisse de 20 % : coefficient 0,8.",
+        "Hausse de 30 % : coefficient 1,3.",
+        "Coefficient global : 0,8 + 1,3 = 2,1.",
+        "Prix final : 150 × 2,1 = 315 €."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 1 − 0,2 = 0,8.",
+        "Cette ligne est juste : 1 + 0,3 = 1,3.",
+        "C'est bien là ! Des évolutions successives se combinent en multipliant les coefficients : 0,8 × 1,3 = 1,04.",
+        "Ce prix découle de l'erreur. Un prix qui baisse puis remonte un peu ne peut pas plus que doubler."
+      ],
+      "regle": "Le coefficient global de plusieurs évolutions successives est le produit des coefficients.",
+      "application": "0,8 × 1,3 = 1,04, donc prix final = 150 × 1,04 = 156 €. Au total, une hausse de 4 %."
+    },
+    {
+      "id": "evolutions-022",
+      "notion": "evo-successives",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Grimbold augmente de 25 % le prix d'une cape de 600 écus, puis la solde de 40 %. Remets dans l'ordre les étapes pour trouver le prix final et l'évolution globale.",
+      "elements": [
+        "On traduit chaque évolution par un coefficient : 1,25 pour la hausse, 0,6 pour la baisse.",
+        "Coefficient global : 1,25 × 0,6 = 0,75.",
+        "Prix final : 600 × 0,75 = 450 écus.",
+        "Bilan : le prix a baissé de 600 − 450 = 150 écus, et 150 ÷ 600 = 0,25, soit une baisse de 25 %."
+      ],
+      "explication": "On convertit les pourcentages en coefficients, on les multiplie, on applique le coefficient global au prix de départ, puis on compare le prix final au prix de départ.",
+      "regle": "Pour enchaîner des évolutions, on multiplie leurs coefficients multiplicateurs.",
+      "application": "1,25 × 0,6 = 0,75 : le prix final vaut 75 % du prix de départ, soit 450 écus (baisse de 25 %)."
+    },
+    {
+      "id": "evolutions-023",
+      "notion": "evo-successives",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le tarif d'un parc baisse de 50 %, puis augmente de 50 %. Par rapport au tarif de départ, le tarif final :",
+      "choix": [
+        "est le même",
+        "a baissé de 25 %",
+        "a augmenté de 25 %",
+        "a baissé de 50 %"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "La hausse de 50 % s'applique au tarif déjà divisé par deux : elle ne compense pas la baisse.",
+        "Oui : 0,5 × 1,5 = 0,75 = 1 − 0,25, soit une baisse de 25 %. Exemple : 100 € → 50 € → 75 €.",
+        "Le coefficient global est 0,75, inférieur à 1 : c'est une baisse, pas une hausse.",
+        "Après la baisse, le tarif remonte de 50 % : il ne reste pas à la moitié. Exemple : 100 € → 50 € → 75 €."
+      ],
+      "regle": "Le coefficient global de plusieurs évolutions successives est le produit des coefficients.",
+      "application": "0,5 × 1,5 = 0,75 : le tarif final vaut 75 % du tarif de départ, soit une baisse de 25 %."
+    },
+    {
+      "id": "evolutions-024",
+      "notion": "evo-initiale",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Après une hausse de 25 %, un article coûte 75 €. Quel était son prix avant la hausse ?",
+      "choix": ["50 €", "56,25 €", "60 €", "93,75 €"],
+      "bonne_reponse": 2,
+      "explications": [
+        "50 = 75 − 25 : tu as retiré 25 € au lieu d'annuler une hausse de 25 %.",
+        "56,25 = 75 × 0,75 : retirer 25 % du nouveau prix n'annule pas la hausse, car les 25 % portaient sur l'ancien prix.",
+        "Oui : prix de départ × 1,25 = 75, donc prix de départ = 75 ÷ 1,25 = 60 €. Vérification : 60 × 1,25 = 75.",
+        "93,75 = 75 × 1,25 : tu as appliqué la hausse une seconde fois."
+      ],
+      "regle": "Pour retrouver la valeur de départ, on divise la valeur d'arrivée par le coefficient multiplicateur.",
+      "application": "75 ÷ 1,25 = 60. L'article coûtait 60 €."
+    },
+    {
+      "id": "evolutions-025",
+      "notion": "evo-initiale",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Soldé à −20 %, un casque à cornes coûte 64 écus chez Grimbold. Quel était son prix avant la solde ?",
+      "choix": ["76,80 écus", "84 écus", "80 écus", "51,20 écus"],
+      "bonne_reponse": 2,
+      "explications": [
+        "76,80 = 64 × 1,2 : ajouter 20 % au prix soldé n'annule pas la baisse, car les 20 % portaient sur le prix de départ.",
+        "84 = 64 + 20 : tu as ajouté 20 écus au lieu de raisonner avec le coefficient.",
+        "Oui : prix de départ × 0,8 = 64, donc prix de départ = 64 ÷ 0,8 = 80 écus. Vérification : 80 × 0,8 = 64.",
+        "51,20 = 64 × 0,8 : tu as appliqué la solde une seconde fois."
+      ],
+      "regle": "Pour retrouver la valeur de départ, on divise la valeur d'arrivée par le coefficient multiplicateur.",
+      "application": "Baisse de 20 % : coefficient 0,8. Prix de départ : 64 ÷ 0,8 = 80 écus."
+    },
+    {
+      "id": "evolutions-026",
+      "notion": "evo-initiale",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "« Après une hausse de 10 %, l'adhésion à la guilde des archers coûte 33 écus. J'ai cherché son prix d'avant. Où est mon erreur ? »",
+      "lignes": [
+        "Hausse de 10 % : coefficient multiplicateur 1,1.",
+        "Prix de départ × 1,1 = 33.",
+        "Prix de départ = 33 × 0,9 = 29,70.",
+        "L'adhésion coûtait 29,70 écus."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 1 + 10/100 = 1,1.",
+        "Cette ligne est juste : la hausse transforme le prix de départ en 33 écus.",
+        "C'est bien là ! Pour annuler une multiplication par 1,1, on divise par 1,1 : 33 ÷ 1,1 = 30. Multiplier par 0,9 n'annule pas la hausse.",
+        "Ce résultat découle de l'erreur. Vérification : 29,70 × 1,1 = 32,67, pas 33."
+      ],
+      "regle": "Pour retrouver la valeur de départ, on divise la valeur d'arrivée par le coefficient multiplicateur. Une baisse de 10 % n'annule pas une hausse de 10 %.",
+      "application": "33 ÷ 1,1 = 30. L'adhésion coûtait 30 écus. Vérification : 30 × 1,1 = 33."
+    },
+    {
+      "id": "evolutions-027",
+      "notion": "evo-initiale",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Retrouver la valeur de départ : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Si x × 1,2 = 60, alors x = 50.",
+          "vrai": true,
+          "explication": "Vrai : 60 ÷ 1,2 = 50."
+        },
+        {
+          "texte": "Pour retrouver la valeur de départ, on divise par le coefficient multiplicateur.",
+          "vrai": true,
+          "explication": "Vrai : diviser annule la multiplication."
+        },
+        {
+          "texte": "Après une baisse de 50 %, un prix vaut 40 € : il valait 80 €.",
+          "vrai": true,
+          "explication": "Vrai : 40 ÷ 0,5 = 80."
+        },
+        {
+          "texte": "Après une hausse de 20 %, un prix vaut 120 € : il valait 100 €.",
+          "vrai": true,
+          "explication": "Vrai : 120 ÷ 1,2 = 100."
+        },
+        {
+          "texte": "Pour annuler une hausse de 10 %, il suffit d'une baisse de 10 %.",
+          "vrai": false,
+          "explication": "Faux : 1,1 × 0,9 = 0,99, on ne revient pas au départ."
+        },
+        {
+          "texte": "Après une baisse de 10 %, un prix vaut 90 € : il valait 99 €.",
+          "vrai": false,
+          "explication": "Faux : 90 ÷ 0,9 = 100 €."
+        },
+        {
+          "texte": "Si x × 0,75 = 30, alors x = 40.",
+          "vrai": true,
+          "explication": "Vrai : 30 ÷ 0,75 = 40."
+        },
+        {
+          "texte": "Après une hausse de 100 %, un prix vaut 50 € : il valait 25 €.",
+          "vrai": true,
+          "explication": "Vrai : une hausse de 100 % double le prix, et 50 ÷ 2 = 25."
+        },
+        {
+          "texte": "Si x × 1,5 = 45, alors x = 67,5.",
+          "vrai": false,
+          "explication": "Faux : 45 ÷ 1,5 = 30. 67,5, c'est 45 × 1,5."
+        },
+        {
+          "texte": "Après une baisse de 20 %, un prix vaut 40 € : il valait 48 €.",
+          "vrai": false,
+          "explication": "Faux : 40 ÷ 0,8 = 50 €."
+        }
+      ],
+      "regle": "Valeur de départ = valeur d'arrivée ÷ coefficient multiplicateur."
+    },
+    {
+      "id": "evolutions-028",
+      "notion": "evo-initiale",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla note qu'après une sécheresse, le niveau du lac des Brumes a baissé de 15 % : il est maintenant de 3,4 m. Quel était le niveau avant la sécheresse ?",
+      "choix": ["3,91 m", "4 m", "2,89 m", "3,55 m"],
+      "bonne_reponse": 1,
+      "explications": [
+        "3,91 = 3,4 × 1,15 : ajouter 15 % au niveau actuel n'annule pas la baisse, car les 15 % portaient sur le niveau de départ.",
+        "Oui : niveau de départ × 0,85 = 3,4, donc niveau de départ = 3,4 ÷ 0,85 = 4 m. Vérification : 4 × 0,85 = 3,4.",
+        "2,89 = 3,4 × 0,85 : tu as appliqué la baisse une seconde fois. Le niveau d'avant devait être plus haut.",
+        "3,55 = 3,4 + 0,15 : on n'ajoute pas un pourcentage à une longueur."
+      ],
+      "regle": "Pour retrouver la valeur de départ, on divise la valeur d'arrivée par le coefficient multiplicateur.",
+      "application": "Baisse de 15 % : coefficient 0,85. Niveau de départ : 3,4 ÷ 0,85 = 4 m."
+    }
+  ]
+}

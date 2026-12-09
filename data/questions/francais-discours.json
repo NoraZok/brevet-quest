@@ -1,0 +1,501 @@
+{
+  "zone": "francais-discours",
+  "questions": [
+    {
+      "id": "discours-001",
+      "notion": "dr-direct",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Quelle phrase rapporte les paroles du chevalier au discours direct ?",
+      "choix": ["Le chevalier annonça qu'il partirait à l'aube.", "« Je pars à l'aube », annonça le chevalier.", "Le chevalier annonça son départ pour l'aube."],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est du discours indirect : les paroles sont intégrées à la phrase avec « que », sans guillemets, et le « je » est devenu « il ».",
+        "Oui : les paroles sont reproduites telles quelles, entre guillemets, avec le « je » du chevalier. C'est le discours direct.",
+        "Ici, le narrateur résume les paroles sans les citer : on ne sait pas ce que le chevalier a dit exactement. Ce n'est pas du discours direct."
+      ],
+      "regle": "Le discours direct rapporte les paroles telles qu'elles ont été prononcées : elles sont placées entre guillemets (ou après un tiret dans un dialogue) et gardent les pronoms et les temps de celui qui parle.",
+      "application": "« Je pars à l'aube » est cité mot pour mot, entre guillemets, avec « je » : discours direct."
+    },
+    {
+      "id": "discours-002",
+      "notion": "dr-direct",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Je suis prêt, dit le chevalier, partons. » Comment appelle-t-on « dit le chevalier » ?",
+      "choix": ["Une subordonnée relative", "Un complément circonstanciel", "Une proposition incise", "Un discours indirect"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Une relative commence par un pronom relatif (qui, que, dont, où…) et complète un nom. Ce n'est pas le cas ici.",
+        "Un complément circonstanciel précise les circonstances (temps, lieu, cause…). « dit le chevalier » indique qui parle.",
+        "Oui : c'est une incise. Elle est insérée dans les paroles ou placée après elles, et indique qui parle. Le sujet y est inversé : « dit le chevalier ».",
+        "Le discours indirect intègre les paroles avec « que ». Ici, les paroles sont citées telles quelles : c'est du discours direct."
+      ],
+      "regle": "Au discours direct, la proposition incise (« dit-il », « répondit Orla ») indique qui parle. Elle est placée dans les paroles ou après elles, et son sujet est inversé.",
+      "application": "« dit le chevalier » coupe les paroles et indique qui parle, avec le sujet après le verbe : c'est une incise."
+    },
+    {
+      "id": "discours-003",
+      "notion": "dr-direct",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Bram recopie un dialogue entre Orla et Grimbold. Quel signe doit-il mettre au début d'une réplique pour montrer qu'un autre personnage prend la parole ?",
+      "choix": ["Un deux-points", "Des parenthèses", "Un point-virgule", "Un tiret"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Le deux-points annonce les paroles au début du dialogue, après le verbe de parole. Il ne marque pas le changement de personnage.",
+        "Les parenthèses servent à ajouter une précision, pas à introduire une réplique.",
+        "Le point-virgule sépare deux propositions dans une phrase. Il ne sert pas dans un dialogue pour changer d'interlocuteur.",
+        "Oui : dans un dialogue, chaque changement d'interlocuteur est signalé par un tiret en début de ligne."
+      ],
+      "regle": "Dans un dialogue, le deux-points et les guillemets ouvrent les paroles ; chaque changement de personnage est marqué par un tiret, en revenant à la ligne.",
+      "application": "Quand Grimbold répond à Orla, Bram va à la ligne et commence par un tiret."
+    },
+    {
+      "id": "discours-004",
+      "notion": "dr-direct",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le discours direct.",
+      "affirmations": [
+        { "texte": "Le discours direct cite les paroles telles qu'elles ont été prononcées.", "vrai": true, "explication": "Vrai : c'est sa définition." },
+        { "texte": "Des guillemets peuvent ouvrir et fermer un dialogue.", "vrai": true, "explication": "Vrai : on ouvre au début des paroles, on ferme à la fin du dialogue." },
+        { "texte": "Dans un dialogue, un tiret signale un changement de personnage.", "vrai": true, "explication": "Vrai : chaque nouvelle réplique commence par un tiret." },
+        { "texte": "Dans une incise, le sujet est placé avant le verbe.", "vrai": false, "explication": "Faux : le sujet est inversé. On écrit « dit-il », « répondit Orla »." },
+        { "texte": "Au discours direct, on change les temps des paroles.", "vrai": false, "explication": "Faux : les paroles sont citées telles quelles, avec leurs temps d'origine." },
+        { "texte": "« Je pars », annonça-t-il. : c'est du discours direct.", "vrai": true, "explication": "Vrai : paroles entre guillemets et incise." },
+        { "texte": "« Il annonça qu'il partait » : c'est du discours direct.", "vrai": false, "explication": "Faux : c'est du discours indirect (« que », pas de guillemets)." },
+        { "texte": "Le deux-points peut annoncer des paroles au discours direct.", "vrai": true, "explication": "Vrai : Il s'écria : « Au feu ! »" }
+      ],
+      "regle": "Discours direct : paroles citées telles quelles, entre guillemets ou après un tiret, souvent annoncées par un deux-points ou suivies d'une incise au sujet inversé."
+    },
+    {
+      "id": "discours-005",
+      "notion": "dr-direct",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai recopié un dialogue entre Orla et moi. Il y a une faute de ponctuation : où ?",
+      "lignes": [
+        "Orla se tourna vers Bram :",
+        "« As-tu rangé les grimoires ?",
+        "— Pas encore, avoua t-il, mais je m'y mets.",
+        "— Alors dépêche-toi ! » s'impatienta la chouette."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : le deux-points annonce les paroles.",
+        "Cette ligne est juste : les guillemets s'ouvrent et la question se termine par un point d'interrogation.",
+        "C'est bien là ! Dans l'incise, le verbe et le sujet inversé sont reliés par des traits d'union. Comme « avoua » finit par une voyelle, on ajoute un « t » entre deux traits d'union : « avoua-t-il ».",
+        "Cette ligne est juste : le tiret marque le changement de personnage et les guillemets se ferment à la fin du dialogue."
+      ],
+      "regle": "Dans une incise, le sujet pronom est relié au verbe par un trait d'union (« dit-il »). Si le verbe finit par une voyelle, on intercale un « t » entre deux traits d'union (« avoua-t-il », « demanda-t-elle »).",
+      "application": "« avoua » finit par « a » : on écrit « avoua-t-il », avec deux traits d'union."
+    },
+    {
+      "id": "discours-006",
+      "notion": "dr-direct",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Les lignes de ce dialogue dans la boutique de Grimbold ont été mélangées. Remets-les dans l'ordre.",
+      "elements": [
+        "Grimbold leva les yeux de son comptoir et demanda :",
+        "« Que cherches-tu, voyageur ?",
+        "— Une lanterne pour traverser la forêt, répondit Bram.",
+        "— J'en ai une à dix écus.",
+        "— Je la prends ! »"
+      ],
+      "explication": "Le verbe de parole et le deux-points annoncent le dialogue ; les guillemets s'ouvrent sur la question de Grimbold et se ferment après la dernière réplique. Les tirets alternent les personnages : question, réponse, prix, achat.",
+      "regle": "Un dialogue s'ouvre après un deux-points par des guillemets ; chaque changement de personnage commence par un tiret ; les guillemets se ferment à la fin du dialogue.",
+      "application": "La première ligne annonce les paroles (« demanda : »), la deuxième ouvre les guillemets, la dernière les ferme."
+    },
+    {
+      "id": "discours-007",
+      "notion": "dr-indirect",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Je suis fatigué », déclare Tom. Quelle est la bonne transformation au discours indirect ?",
+      "choix": ["Tom déclare que je suis fatigué.", "Tom déclare qu'il était fatigué.", "Tom déclare qu'il est fatigué.", "Tom déclare : qu'il est fatigué."],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le « je » de Tom doit devenir « il » : sinon, on croirait que c'est le narrateur qui est fatigué.",
+        "« déclare » est au présent : le temps des paroles ne change pas. « était » serait juste après un verbe au passé.",
+        "Oui : on supprime les guillemets, on relie avec « que », et « je » devient « il ». Le verbe introducteur est au présent, donc « est » reste au présent.",
+        "Au discours indirect, on supprime le deux-points : les paroles sont reliées directement au verbe par « que »."
+      ],
+      "regle": "Pour passer au discours indirect : on supprime les guillemets et le deux-points, on relie les paroles au verbe introducteur par « que », et on adapte les pronoms. Si le verbe introducteur est au présent, les temps ne changent pas.",
+      "application": "« Je suis fatigué » → « qu'il est fatigué » : « je » devient « il », le présent reste car « déclare » est au présent."
+    },
+    {
+      "id": "discours-008",
+      "notion": "dr-indirect",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Où vas-tu ? » me demande Orla. Comment rapporter sa question au discours indirect ?",
+      "choix": ["Orla me demande où je vais.", "Orla me demande où vais-je.", "Orla me demande si je vais.", "Orla me demande où tu vas."],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : on garde le mot interrogatif « où », on remet le sujet avant le verbe et on supprime le point d'interrogation. « tu » devient « je », car Orla s'adresse à moi.",
+        "Au discours indirect, il n'y a plus d'inversion du sujet : on écrit « où je vais », pas « où vais-je ».",
+        "« si » s'emploie pour une question fermée (à laquelle on répond par oui ou non). Ici, la question porte sur le lieu : on garde « où ».",
+        "Orla me parle à moi : son « tu », c'est moi. Il devient donc « je »."
+      ],
+      "regle": "Une question rapportée au discours indirect devient une subordonnée interrogative indirecte : on garde le mot interrogatif (où, quand, pourquoi, qui…), on supprime l'inversion du sujet et le point d'interrogation.",
+      "application": "« Où vas-tu ? » → « où je vais » : « où » est conservé, le sujet est avant le verbe, « tu » devient « je »."
+    },
+    {
+      "id": "discours-009",
+      "notion": "dr-indirect",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Range ta chambre ! » m'ordonne ma mère. Quelle est la bonne transformation au discours indirect ?",
+      "choix": ["Ma mère m'ordonne si je range ma chambre.", "Ma mère m'ordonne : range ma chambre.", "Ma mère m'ordonne de ranger ta chambre.", "Ma mère m'ordonne de ranger ma chambre."],
+      "bonne_reponse": 3,
+      "explications": [
+        "« si » introduit une question au discours indirect. Ici, c'est un ordre.",
+        "Il reste le deux-points et l'impératif : ce n'est pas du discours indirect.",
+        "L'impératif devient bien « de » + infinitif, mais « ta » doit devenir « ma » : c'est ma chambre, puisque ma mère s'adresse à moi.",
+        "Oui : l'ordre à l'impératif devient « de » + infinitif, et « ta » devient « ma »."
+      ],
+      "regle": "Au discours indirect, un ordre à l'impératif devient « de » + infinitif (« Pars ! » → « il m'ordonne de partir »). On adapte aussi les déterminants possessifs.",
+      "application": "« Range » → « de ranger » ; « ta chambre » → « ma chambre », car c'est à moi que ma mère parle."
+    },
+    {
+      "id": "discours-010",
+      "notion": "dr-indirect",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« As-tu faim ? » me demande Grimbold. Comment rapporter sa question au discours indirect ?",
+      "choix": ["Grimbold me demande que j'ai faim.", "Grimbold me demande si j'ai faim.", "Grimbold me demande ai-je faim.", "Grimbold me demande si tu as faim."],
+      "bonne_reponse": 1,
+      "explications": [
+        "« que » introduit une affirmation au discours indirect. Pour une question, il faut « si » ou un mot interrogatif.",
+        "Oui : la question se répond par oui ou non (question totale), elle est donc introduite par « si ». L'inversion disparaît et « tu » devient « je ».",
+        "Au discours indirect, l'inversion du sujet disparaît, et il faut un mot pour relier la question au verbe : « si ».",
+        "Grimbold s'adresse à moi : son « tu » devient « je »."
+      ],
+      "regle": "Une question totale (réponse oui ou non) devient au discours indirect une subordonnée introduite par « si », sans inversion du sujet et sans point d'interrogation.",
+      "application": "« As-tu faim ? » → « si j'ai faim » : « si », sujet avant le verbe, « tu » → « je »."
+    },
+    {
+      "id": "discours-011",
+      "notion": "dr-indirect",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai transformé « Que veux-tu ? » me demande le marchand. Où est mon erreur ?",
+      "lignes": [
+        "Les paroles sont une question : j'en fais une interrogative indirecte.",
+        "Je supprime les guillemets et le point d'interrogation.",
+        "Le verbe introducteur « demande » est au présent : je garde le présent.",
+        "« tu » devient « je », car le marchand s'adresse à moi.",
+        "J'écris : « Le marchand me demande qu'est-ce que je veux. »"
+      ],
+      "bonne_reponse": 4,
+      "explications": [
+        "Cette ligne est juste : une question rapportée devient une interrogative indirecte.",
+        "Cette ligne est juste : au discours indirect, il n'y a ni guillemets ni point d'interrogation.",
+        "Cette ligne est juste : après un verbe introducteur au présent, les temps ne changent pas.",
+        "Cette ligne est juste : le marchand me parle, son « tu » me désigne.",
+        "C'est bien là ! « qu'est-ce que » ne s'emploie pas au discours indirect. « Que » (ou « qu'est-ce que ») devient « ce que » : « Le marchand me demande ce que je veux. »"
+      ],
+      "regle": "Au discours indirect, « que » et « qu'est-ce que » deviennent « ce que » ; « qu'est-ce qui » devient « ce qui ».",
+      "application": "« Que veux-tu ? » → « ce que je veux »."
+    },
+    {
+      "id": "discours-012",
+      "notion": "dr-indirect",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« As-tu terminé ta potion ? » me demanda Orla. Remets les groupes de mots dans l'ordre pour écrire cette question au discours indirect.",
+      "elements": ["Orla", "me demanda", "si", "j'avais terminé", "ma potion."],
+      "explication": "Le verbe introducteur vient d'abord, suivi de « si » (question totale), puis de la question sans inversion. Le passé composé « as-tu terminé » devient le plus-que-parfait « j'avais terminé » car « demanda » est au passé.",
+      "regle": "Une question totale au discours indirect : verbe introducteur + « si » + sujet + verbe, sans inversion ni point d'interrogation.",
+      "application": "« Orla me demanda si j'avais terminé ma potion. »"
+    },
+    {
+      "id": "discours-013",
+      "notion": "dr-temps",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Je suis prêt », affirma le chevalier. Quelle est la bonne transformation au discours indirect ?",
+      "choix": ["Le chevalier affirma qu'il était prêt.", "Le chevalier affirma qu'il est prêt.", "Le chevalier affirma qu'il fut prêt.", "Le chevalier affirma qu'il serait prêt."],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « affirma » est au passé, donc le présent « suis » devient l'imparfait « était ».",
+        "« affirma » est au passé simple : il faut appliquer la concordance des temps, le présent devient imparfait.",
+        "Le présent des paroles ne devient pas passé simple : il devient imparfait.",
+        "« serait » exprimerait un futur : le chevalier serait prêt plus tard. Or il dit qu'il est prêt maintenant."
+      ],
+      "regle": "Concordance des temps : quand le verbe introducteur est au passé, le présent des paroles devient l'imparfait.",
+      "application": "« affirma » est au passé : « je suis » → « qu'il était »."
+    },
+    {
+      "id": "discours-014",
+      "notion": "dr-temps",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Je viendrai demain », promit Bram. Quelle est la bonne transformation au discours indirect ?",
+      "choix": ["Bram promit qu'il viendra le lendemain.", "Bram promit qu'il était venu le lendemain.", "Bram promit que je viendrais le lendemain.", "Bram promit qu'il viendrait le lendemain."],
+      "bonne_reponse": 3,
+      "explications": [
+        "« promit » est au passé : le futur « viendrai » doit devenir le conditionnel présent « viendrait ».",
+        "Le plus-que-parfait présenterait la venue comme déjà faite. Or Bram promet une action à venir.",
+        "Le « je » de Bram doit devenir « il », sinon c'est le narrateur qui viendrait.",
+        "Oui : après un verbe au passé, le futur devient le conditionnel présent (futur dans le passé), « je » devient « il » et « demain » devient « le lendemain »."
+      ],
+      "regle": "Concordance des temps : après un verbe introducteur au passé, le futur des paroles devient le conditionnel présent.",
+      "application": "« promit » est au passé : « je viendrai » → « qu'il viendrait »."
+    },
+    {
+      "id": "discours-015",
+      "notion": "dr-temps",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« J'ai perdu ma clé », expliqua la voisine. Quelle est la bonne transformation au discours indirect ?",
+      "choix": ["La voisine expliqua qu'elle a perdu sa clé.", "La voisine expliqua qu'elle avait perdu sa clé.", "La voisine expliqua qu'elle perdait sa clé.", "La voisine expliqua qu'elle aurait perdu sa clé."],
+      "bonne_reponse": 1,
+      "explications": [
+        "« expliqua » est au passé : le passé composé doit devenir le plus-que-parfait.",
+        "Oui : après un verbe au passé, le passé composé « ai perdu » devient le plus-que-parfait « avait perdu ».",
+        "L'imparfait montrerait une action en cours. Or la clé est déjà perdue : l'action est achevée.",
+        "Le conditionnel passé présenterait la perte comme incertaine ou supposée. Or la voisine l'affirme."
+      ],
+      "regle": "Concordance des temps : après un verbe introducteur au passé, le passé composé des paroles devient le plus-que-parfait.",
+      "application": "« expliqua » est au passé : « j'ai perdu » → « qu'elle avait perdu »."
+    },
+    {
+      "id": "discours-016",
+      "notion": "dr-temps",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? La concordance des temps au discours indirect.",
+      "affirmations": [
+        { "texte": "Après un verbe introducteur au présent, le temps des paroles ne change pas.", "vrai": true, "explication": "Vrai : « Il dit qu'il a faim »." },
+        { "texte": "Après un verbe au passé, le présent devient imparfait.", "vrai": true, "explication": "Vrai : « J'ai faim » → « Il a dit qu'il avait faim »." },
+        { "texte": "Après un verbe au passé, le passé composé devient plus-que-parfait.", "vrai": true, "explication": "Vrai : « j'ai fini » → « qu'il avait fini »." },
+        { "texte": "Après un verbe au passé, le futur devient futur antérieur.", "vrai": false, "explication": "Faux : il devient conditionnel présent. « je viendrai » → « qu'il viendrait »." },
+        { "texte": "Après un verbe au passé, l'imparfait reste à l'imparfait.", "vrai": true, "explication": "Vrai : « j'étais malade » → « qu'il était malade »." },
+        { "texte": "« Il affirma qu'il viendra » respecte la concordance des temps.", "vrai": false, "explication": "Faux : il faut « qu'il viendrait »." },
+        { "texte": "Après un verbe au passé, le futur antérieur devient conditionnel passé.", "vrai": true, "explication": "Vrai : « j'aurai fini » → « qu'il aurait fini »." },
+        { "texte": "Après un verbe au passé, le présent devient passé simple.", "vrai": false, "explication": "Faux : il devient imparfait." }
+      ],
+      "regle": "Après un verbe introducteur au passé : présent → imparfait ; passé composé → plus-que-parfait ; futur → conditionnel présent ; futur antérieur → conditionnel passé ; l'imparfait et le plus-que-parfait ne changent pas."
+    },
+    {
+      "id": "discours-017",
+      "notion": "dr-temps",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai transformé : « Je suis en retard, j'ai raté le bus et je prendrai un taxi », expliqua Léa. Où est mon erreur ?",
+      "lignes": [
+        "Le verbe introducteur « expliqua » est au passé : je dois changer les temps.",
+        "Léa expliqua qu'elle était en retard,",
+        "qu'elle avait raté le bus",
+        "et qu'elle prendra un taxi."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « expliqua » est au passé simple, la concordance des temps s'applique.",
+        "Cette ligne est juste : le présent « suis » devient l'imparfait « était ».",
+        "Cette ligne est juste : le passé composé « ai raté » devient le plus-que-parfait « avait raté ».",
+        "C'est bien là ! Après un verbe au passé, le futur « prendrai » devient le conditionnel présent : « et qu'elle prendrait un taxi »."
+      ],
+      "regle": "Après un verbe introducteur au passé, le futur des paroles devient le conditionnel présent.",
+      "application": "« je prendrai » (futur) → « qu'elle prendrait » (conditionnel présent)."
+    },
+    {
+      "id": "discours-018",
+      "notion": "dr-temps",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Je garde le pont », déclara la sentinelle. Remets dans l'ordre la méthode pour passer ces paroles au discours indirect.",
+      "elements": [
+        "Je repère le temps du verbe introducteur : « déclara » est au passé simple.",
+        "J'en déduis que je dois appliquer la concordance des temps.",
+        "Je transforme le présent « garde » en imparfait : « gardait ».",
+        "J'écris : « La sentinelle déclara qu'elle gardait le pont. »"
+      ],
+      "explication": "C'est le temps du verbe introducteur qui décide : on le repère d'abord, puis on transforme les verbes des paroles, et on écrit la phrase finale.",
+      "regle": "Après un verbe introducteur au passé, le présent des paroles devient l'imparfait.",
+      "application": "« déclara » (passé) : « je garde » → « qu'elle gardait »."
+    },
+    {
+      "id": "discours-019",
+      "notion": "dr-reperes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Je partirai demain », annonça le mage. Au discours indirect, dans ce récit au passé, que devient « demain » ?",
+      "choix": ["la veille", "le lendemain", "ce jour-là", "hier"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« la veille » remplace « hier » : c'est le jour d'avant, pas celui d'après.",
+        "Oui : « demain » devient « le lendemain » : « Le mage annonça qu'il partirait le lendemain. »",
+        "« ce jour-là » remplace « aujourd'hui ».",
+        "« hier » est le contraire de « demain » et dépend toujours du moment où l'on parle."
+      ],
+      "regle": "Au discours indirect dans un récit au passé, les indicateurs de temps liés au moment de la parole changent : aujourd'hui → ce jour-là ; hier → la veille ; demain → le lendemain ; maintenant → à ce moment-là.",
+      "application": "Le départ a lieu le jour qui suit les paroles du mage : « demain » → « le lendemain »."
+    },
+    {
+      "id": "discours-020",
+      "notion": "dr-reperes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un récit au passé : « J'habite ici », expliqua le gardien. Quelle est la bonne transformation ?",
+      "choix": ["Le gardien expliqua qu'il habitait ici.", "Le gardien expliqua que j'habitais là.", "Le gardien expliqua qu'il habite là.", "Le gardien expliqua qu'il habitait là."],
+      "bonne_reponse": 3,
+      "explications": [
+        "« ici » désigne le lieu où se trouve celui qui parle. Au discours indirect, on rapporte le lieu du gardien : « ici » devient « là ».",
+        "Le « je » du gardien doit devenir « il ».",
+        "« expliqua » est au passé : le présent « habite » doit devenir l'imparfait « habitait ».",
+        "Oui : « je » → « il », « habite » → « habitait » (concordance), « ici » → « là »."
+      ],
+      "regle": "Au discours indirect, les pronoms de la 1re et 2e personne et les indicateurs de lieu liés à celui qui parle changent : « ici » devient « là ».",
+      "application": "« J'habite ici » → « qu'il habitait là »."
+    },
+    {
+      "id": "discours-021",
+      "notion": "dr-reperes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Je te prêterai mon épée », promit Bram à Léa. Quelle est la bonne transformation au discours indirect ?",
+      "choix": ["Bram promit à Léa qu'il te prêterait mon épée.", "Bram promit à Léa qu'il lui prêterait son épée.", "Bram promit à Léa qu'il lui prêterait mon épée.", "Bram promit à Léa qu'elle lui prêterait son épée."],
+      "bonne_reponse": 1,
+      "explications": [
+        "« te » et « mon » renvoient à Bram et à Léa dans la scène : rapportés par le narrateur, ils deviennent « lui » et « son ».",
+        "Oui : « je » (Bram) → « il », « te » (Léa) → « lui », « mon » → « son », et le futur devient conditionnel.",
+        "« lui » est juste, mais « mon » laisserait croire que l'épée appartient au narrateur : il faut « son ».",
+        "C'est Bram qui prête, pas Léa : « je » devient « il », pas « elle »."
+      ],
+      "regle": "Au discours indirect, on remplace les pronoms personnels et les déterminants possessifs de la 1re et de la 2e personne par ceux de la 3e personne, en fonction de qui parle et à qui.",
+      "application": "Bram (« je ») → « il » ; Léa (« te ») → « lui » ; « mon épée » → « son épée »."
+    },
+    {
+      "id": "discours-022",
+      "notion": "dr-reperes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Hier, j'ai vu un renard », raconta le berger. Quelle est la bonne transformation au discours indirect ?",
+      "choix": ["Le berger raconta que, le lendemain, il avait vu un renard.", "Le berger raconta que, la veille, j'avais vu un renard.", "Le berger raconta que, la veille, il avait vu un renard.", "Le berger raconta que, la veille, il a vu un renard."],
+      "bonne_reponse": 2,
+      "explications": [
+        "« le lendemain » remplace « demain ». Pour « hier », il faut « la veille ».",
+        "Le « je » du berger doit devenir « il ».",
+        "Oui : « hier » → « la veille », « je » → « il », et le passé composé devient plus-que-parfait car « raconta » est au passé.",
+        "« raconta » est au passé : le passé composé « ai vu » doit devenir le plus-que-parfait « avait vu »."
+      ],
+      "regle": "Au discours indirect dans un récit au passé : hier → la veille ; je → il ou elle ; passé composé → plus-que-parfait.",
+      "application": "« Hier, j'ai vu » → « la veille, il avait vu »."
+    },
+    {
+      "id": "discours-023",
+      "notion": "dr-reperes",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Dans un récit au passé, au discours indirect…",
+      "affirmations": [
+        { "texte": "« demain » devient « le lendemain ».", "vrai": true, "explication": "Vrai : le jour qui suit les paroles." },
+        { "texte": "« hier » devient « la veille ».", "vrai": true, "explication": "Vrai : le jour qui précède les paroles." },
+        { "texte": "« aujourd'hui » devient « ce jour-là ».", "vrai": true, "explication": "Vrai : le jour où les paroles ont été dites." },
+        { "texte": "« ici » devient « là ».", "vrai": true, "explication": "Vrai : on désigne le lieu de celui qui parlait." },
+        { "texte": "« maintenant » devient « la veille ».", "vrai": false, "explication": "Faux : « maintenant » devient « à ce moment-là »." },
+        { "texte": "« la semaine prochaine » devient « la semaine précédente ».", "vrai": false, "explication": "Faux : elle devient « la semaine suivante »." },
+        { "texte": "« mon » peut devenir « son ».", "vrai": true, "explication": "Vrai : « mon épée » → « son épée »." },
+        { "texte": "« nous » reste toujours « nous ».", "vrai": false, "explication": "Faux : si le narrateur ne fait pas partie du groupe, « nous » devient « ils » ou « elles »." }
+      ],
+      "regle": "Au discours indirect, les repères liés à celui qui parle changent : pronoms (je → il), possessifs (mon → son), temps (demain → le lendemain, hier → la veille, aujourd'hui → ce jour-là, maintenant → à ce moment-là) et lieu (ici → là)."
+    },
+    {
+      "id": "discours-024",
+      "notion": "dr-reperes",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai transformé « Aujourd'hui, je reste ici », déclara la reine. Où est mon erreur ?",
+      "lignes": [
+        "Le verbe « déclara » est au passé : je dois adapter les repères et les temps.",
+        "« je » devient « elle », car c'est la reine qui parle.",
+        "« Aujourd'hui » devient « ce jour-là ».",
+        "« reste » devient « restait ».",
+        "« ici » ne change pas.",
+        "J'écris : « La reine déclara que ce jour-là elle restait ici. »"
+      ],
+      "bonne_reponse": 4,
+      "explications": [
+        "Cette ligne est juste : un verbe introducteur au passé entraîne ces transformations.",
+        "Cette ligne est juste : la reine parle d'elle-même, son « je » devient « elle ».",
+        "Cette ligne est juste : « aujourd'hui » devient « ce jour-là ».",
+        "Cette ligne est juste : le présent devient l'imparfait (concordance des temps).",
+        "C'est bien là ! « ici » désigne le lieu où se trouvait la reine : au discours indirect, il devient « là ».",
+        "Cette ligne découle de l'erreur précédente : il faut écrire « La reine déclara que ce jour-là elle restait là. »"
+      ],
+      "regle": "Au discours indirect dans un récit au passé, « ici » devient « là » et « aujourd'hui » devient « ce jour-là ».",
+      "application": "« Aujourd'hui, je reste ici » → « que ce jour-là elle restait là »."
+    },
+    {
+      "id": "discours-025",
+      "notion": "dr-indirect-libre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Le chevalier s'arrêta devant la grotte. Allait-il vraiment affronter ce dragon ? Il n'avait qu'une épée rouillée ! » Comment sont rapportées les pensées du chevalier dans les deux dernières phrases ?",
+      "choix": ["Au discours direct", "Au discours indirect", "Au discours indirect libre"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Il n'y a ni guillemets ni « je » : ce n'est pas du discours direct, qui serait « Vais-je vraiment affronter ce dragon ? »",
+        "Il n'y a pas de verbe introducteur (« il se demanda si… ») : ce n'est pas du discours indirect.",
+        "Oui : pas de verbe introducteur ni de guillemets, les pronoms et temps du récit (« il », imparfait), mais la question et l'exclamation font entendre la pensée du personnage."
+      ],
+      "regle": "Le discours indirect libre mêle paroles ou pensées du personnage et récit : pas de verbe introducteur ni de guillemets, les pronoms et les temps du récit, mais la ponctuation expressive et le ton du personnage.",
+      "application": "« Allait-il vraiment… ? » : 3e personne et imparfait comme dans le récit, mais la question est celle que se pose le chevalier."
+    },
+    {
+      "id": "discours-026",
+      "notion": "dr-indirect-libre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle phrase décrit correctement le discours indirect libre ?",
+      "choix": ["Il utilise des guillemets et des tirets.", "Il commence toujours par un verbe de parole suivi de « que ».", "Il garde le « je » et le « tu » des paroles d'origine.", "Il n'a ni guillemets ni verbe introducteur, mais garde le ton du personnage."],
+      "bonne_reponse": 3,
+      "explications": [
+        "Les guillemets et les tirets sont les marques du discours direct.",
+        "Le verbe introducteur suivi de « que » caractérise le discours indirect.",
+        "Garder « je » et « tu » est propre au discours direct. Le discours indirect libre passe à la 3e personne du récit.",
+        "Oui : il se fond dans le récit (pronoms et temps du récit), mais on entend la voix du personnage (questions, exclamations, mots familiers)."
+      ],
+      "regle": "Le discours indirect libre n'a ni guillemets ni verbe introducteur ; il emploie les pronoms et les temps du récit, mais conserve la ponctuation et les tournures expressives du personnage.",
+      "application": "On le reconnaît à l'absence de « que » et de guillemets, et à la présence de questions ou d'exclamations dans le récit."
+    },
+    {
+      "id": "discours-027",
+      "notion": "dr-indirect-libre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Je suis perdu ! » pensa le voyageur. Quelle phrase rapporte cette pensée au discours indirect libre ?",
+      "choix": ["Le voyageur regarda autour de lui. Il était perdu !", "Le voyageur pensa qu'il était perdu.", "Le voyageur pensa : « Je suis perdu ! »"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : pas de verbe introducteur ni de guillemets, la 3e personne et l'imparfait du récit, mais le point d'exclamation fait entendre l'inquiétude du voyageur.",
+        "Le verbe introducteur « pensa » suivi de « que » : c'est du discours indirect.",
+        "Les guillemets et le « je » : c'est du discours direct."
+      ],
+      "regle": "Pour passer au discours indirect libre : on supprime le verbe introducteur et les guillemets, on met les pronoms et les temps du récit, et on garde la ponctuation expressive.",
+      "application": "« Je suis perdu ! » → « Il était perdu ! » : 3e personne, imparfait, exclamation conservée."
+    },
+    {
+      "id": "discours-028",
+      "notion": "dr-indirect-libre",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Direct, indirect ou indirect libre ?",
+      "affirmations": [
+        { "texte": "« Où suis-je ? » se demanda-t-il. : discours direct.", "vrai": true, "explication": "Vrai : guillemets, « je » et incise." },
+        { "texte": "« Il se demanda où il était » : discours indirect.", "vrai": true, "explication": "Vrai : verbe introducteur + mot interrogatif « où »." },
+        { "texte": "« Il regarda autour de lui. Où était-il donc ? » : discours indirect libre.", "vrai": true, "explication": "Vrai : ni guillemets ni verbe introducteur, mais la question du personnage." },
+        { "texte": "Le discours indirect libre utilise des guillemets.", "vrai": false, "explication": "Faux : il n'en a pas, il se fond dans le récit." },
+        { "texte": "Le discours indirect libre a un verbe introducteur suivi de « que ».", "vrai": false, "explication": "Faux : c'est le discours indirect." },
+        { "texte": "Le discours indirect libre utilise les temps du récit.", "vrai": true, "explication": "Vrai : souvent l'imparfait dans un récit au passé." },
+        { "texte": "Le discours indirect libre fait entendre les pensées d'un personnage.", "vrai": true, "explication": "Vrai : on entre dans sa tête sans quitter le récit." },
+        { "texte": "« Il dit qu'il viendrait » : discours indirect libre.", "vrai": false, "explication": "Faux : verbe introducteur + « que », c'est du discours indirect." }
+      ],
+      "regle": "Direct : guillemets, paroles exactes. Indirect : verbe introducteur + que, si ou mot interrogatif. Indirect libre : ni l'un ni l'autre, temps et pronoms du récit, mais ton du personnage."
+    }
+  ]
+}

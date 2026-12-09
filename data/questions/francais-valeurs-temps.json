@@ -1,0 +1,506 @@
+{
+  "zone": "francais-valeurs-temps",
+  "questions": [
+    {
+      "id": "valeurs-temps-001",
+      "notion": "val-present",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Le soleil se lève à l'est. » Quelle est la valeur du présent dans cette phrase ?",
+      "choix": ["Présent de vérité générale", "Présent d'énonciation", "Présent d'habitude", "Présent de narration"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : c'est un fait vrai à toutes les époques, hier comme demain.",
+        "Le présent d'énonciation décrit ce qui se passe au moment où l'on parle. Ici, la phrase reste vraie à n'importe quel moment.",
+        "Le présent d'habitude exprime une action qu'une personne répète (« chaque matin, je… »). Ici, c'est une loi de la nature, vraie pour tous et toujours.",
+        "Le présent de narration raconte des événements passés pour les rendre vivants. Ici, rien n'est raconté : c'est un fait permanent."
+      ],
+      "regle": "Le présent de vérité générale exprime un fait vrai à toutes les époques : lois de la nature, définitions, proverbes.",
+      "application": "Le soleil se lève à l'est hier, aujourd'hui et demain : c'est un présent de vérité générale."
+    },
+    {
+      "id": "valeurs-temps-002",
+      "notion": "val-present",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla confie : « Chaque nuit, je survole la Forêt des Mots avant l'aube. » Quelle est la valeur du présent ?",
+      "choix": ["Présent de vérité générale", "Présent d'habitude", "Présent à valeur de futur proche", "Présent de narration"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ce n'est pas vrai pour tout le monde et à toutes les époques : c'est une action qu'Orla, elle, répète.",
+        "Oui : « chaque nuit » montre une action répétée régulièrement. C'est un présent d'habitude (ou de répétition).",
+        "Rien n'indique une action qui va se produire bientôt : « chaque nuit » marque une répétition.",
+        "Orla ne raconte pas un événement passé : elle décrit ce qu'elle fait régulièrement."
+      ],
+      "regle": "Le présent d'habitude (ou de répétition) exprime une action qui se répète régulièrement. Il est souvent accompagné d'un indice comme « chaque jour », « tous les soirs », « souvent ».",
+      "application": "« Chaque nuit » indique une action répétée : « je survole » est un présent d'habitude."
+    },
+    {
+      "id": "valeurs-temps-003",
+      "notion": "val-present",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un livre d'histoire : « En 1429, Jeanne d'Arc délivre Orléans. » Quelle est la valeur du présent ?",
+      "choix": ["Présent d'énonciation", "Présent de vérité générale", "Présent de narration (ou historique)", "Présent d'habitude"],
+      "bonne_reponse": 2,
+      "explications": [
+        "L'action ne se passe pas au moment où l'on parle : elle date de 1429.",
+        "Ce n'est pas un fait valable à toutes les époques : c'est un événement daté, unique.",
+        "Oui : l'action est passée (1429), mais elle est racontée au présent pour la rendre plus vivante, comme si on y assistait.",
+        "Il s'agit d'un événement unique, pas d'une action qui se répète."
+      ],
+      "regle": "Le présent de narration (appelé présent historique quand il raconte l'Histoire) exprime des faits passés. Il rend le récit plus vivant, comme si le lecteur y assistait.",
+      "application": "« En 1429 » situe l'action dans le passé : « délivre » est un présent de narration (historique)."
+    },
+    {
+      "id": "valeurs-temps-004",
+      "notion": "val-present",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold ferme sa boutique en lançant : « Ne bouge pas, je reviens dans cinq minutes ! » Quelle est la valeur du présent « je reviens » ?",
+      "choix": ["Présent à valeur de passé récent", "Présent de vérité générale", "Présent d'habitude", "Présent à valeur de futur proche"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Le passé récent concerne une action qui vient d'avoir lieu (« je sors à l'instant »). Ici, le retour n'a pas encore eu lieu.",
+        "Ce n'est pas un fait vrai pour toujours : c'est une action précise de Grimbold.",
+        "Rien n'indique une répétition : il s'agit d'un retour unique, dans cinq minutes.",
+        "Oui : « dans cinq minutes » montre que l'action va se produire bientôt. Le présent prend une valeur de futur proche."
+      ],
+      "regle": "Le présent peut exprimer une action qui va bientôt se produire (valeur de futur proche) ou qui vient de se produire (valeur de passé récent). Un indicateur de temps aide à le repérer.",
+      "application": "« Dans cinq minutes » situe le retour juste après le moment où Grimbold parle : présent à valeur de futur proche."
+    },
+    {
+      "id": "valeurs-temps-005",
+      "notion": "val-present",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Trouve la valeur du présent.",
+      "affirmations": [
+        { "texte": "« Qui va à la chasse perd sa place » : présent de vérité générale.", "vrai": true, "explication": "Vrai : un proverbe se veut vrai en toutes circonstances." },
+        { "texte": "« Je sors à l'instant de la bibliothèque » : présent de narration.", "vrai": false, "explication": "Faux : « à l'instant » indique une action qui vient d'avoir lieu. C'est un présent à valeur de passé récent." },
+        { "texte": "« Tous les mardis, j'ai piscine » : présent d'habitude.", "vrai": true, "explication": "Vrai : « tous les mardis » marque une répétition." },
+        { "texte": "« Un triangle a trois côtés » : présent de narration.", "vrai": false, "explication": "Faux : c'est une définition, vraie toujours. C'est un présent de vérité générale." },
+        { "texte": "« Demain, nous partons à l'aube » : présent à valeur de futur proche.", "vrai": true, "explication": "Vrai : « demain » situe l'action dans l'avenir proche." },
+        { "texte": "« Chut, le bébé dort » : présent d'habitude.", "vrai": false, "explication": "Faux : le bébé dort en ce moment, pendant qu'on parle. C'est un présent d'énonciation." },
+        { "texte": "Passer au présent dans un récit au passé rend l'action plus vivante.", "vrai": true, "explication": "Vrai : c'est le rôle du présent de narration." },
+        { "texte": "Le présent de vérité générale est vrai à toutes les époques.", "vrai": true, "explication": "Vrai : c'est sa définition." },
+        { "texte": "Le présent d'énonciation parle d'une action passée depuis longtemps.", "vrai": false, "explication": "Faux : il désigne ce qui se passe au moment où l'on parle." }
+      ],
+      "regle": "Le présent a plusieurs valeurs : énonciation (au moment où l'on parle), habitude, vérité générale, narration, futur proche ou passé récent. Les indices de temps et le contexte permettent de trancher."
+    },
+    {
+      "id": "valeurs-temps-006",
+      "notion": "val-recit",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« La nuit tombait sur la forêt. Les loups hurlaient au loin. Soudain, une lanterne apparut entre les arbres. » Quel verbe raconte un événement de premier plan, qui fait avancer l'histoire ?",
+      "choix": ["tombait", "apparut", "hurlaient"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« tombait » est à l'imparfait : il installe le décor, c'est l'arrière-plan.",
+        "Oui : « apparut » est au passé simple. Annoncé par « soudain », c'est l'événement qui fait avancer l'histoire.",
+        "« hurlaient » est à l'imparfait : il complète le décor sonore, c'est l'arrière-plan."
+      ],
+      "regle": "Dans un récit au passé, le passé simple exprime les actions de premier plan (les événements qui font avancer l'histoire). L'imparfait exprime l'arrière-plan : décor, descriptions, actions en cours, habitudes.",
+      "application": "« tombait » et « hurlaient » (imparfait) posent le décor ; « apparut » (passé simple) est l'événement qui lance l'action."
+    },
+    {
+      "id": "valeurs-temps-007",
+      "notion": "val-recit",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Le château était immense et ses tours touchaient presque les nuages. » Pourquoi l'auteur emploie-t-il l'imparfait ?",
+      "choix": ["Pour raconter une action soudaine", "Pour décrire le décor, à l'arrière-plan", "Pour présenter une action terminée et datée", "Pour énoncer une vérité générale"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une action soudaine, de premier plan, serait plutôt au passé simple. Ici, rien ne se passe : on décrit.",
+        "Oui : la phrase décrit le château. L'imparfait est le temps de la description, de l'arrière-plan.",
+        "L'imparfait ne présente pas l'action comme terminée : il la montre en cours, sans début ni fin précis.",
+        "Une vérité générale serait au présent. Ici, c'est la description d'un château précis, dans un récit au passé."
+      ],
+      "regle": "Dans un récit au passé, l'imparfait sert à décrire (lieux, personnages) et à installer l'arrière-plan de l'histoire.",
+      "application": "« était immense » et « touchaient les nuages » décrivent le château : c'est l'imparfait de description."
+    },
+    {
+      "id": "valeurs-temps-008",
+      "notion": "val-recit",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Complète : « Le mage (lire) tranquillement son grimoire quand la porte (s'ouvrir) brutalement. »",
+      "choix": ["lut… s'ouvrait", "lisait… s'ouvrait", "lisait… s'ouvrit", "lut… s'ouvrit"],
+      "bonne_reponse": 2,
+      "explications": [
+        "C'est l'inverse : la lecture est l'action en cours (imparfait) et l'ouverture de la porte, l'événement soudain (passé simple).",
+        "« lisait » est juste, mais « brutalement » et « quand » annoncent un événement soudain qui interrompt la lecture : il faut le passé simple « s'ouvrit ».",
+        "Oui : « lisait » (imparfait) montre l'action en cours, et « s'ouvrit » (passé simple) l'événement soudain qui l'interrompt.",
+        "« s'ouvrit » est juste, mais la lecture était en train de se dérouler quand la porte s'ouvre : elle demande l'imparfait « lisait »."
+      ],
+      "regle": "Une action en cours, interrompue par une autre, se met à l'imparfait. L'action soudaine qui l'interrompt se met au passé simple.",
+      "application": "Le mage était en train de lire (« lisait ») quand un événement brusque survient (« s'ouvrit »)."
+    },
+    {
+      "id": "valeurs-temps-009",
+      "notion": "val-recit",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Pendant dix ans, le roi gouverna sagement. » L'action dure dix ans, pourtant le verbe est au passé simple. Pourquoi ?",
+      "choix": ["Parce que l'action est très brève", "Parce que c'est une habitude", "Parce que c'est une description", "Parce que l'action est vue en entier, avec un début et une fin"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Dix ans, ce n'est pas bref ! Le passé simple ne sert pas seulement aux actions courtes.",
+        "Une habitude, dans un récit au passé, serait plutôt à l'imparfait (« chaque été, il partait »).",
+        "Une description serait à l'imparfait. Ici, on résume un règne comme un fait de l'histoire.",
+        "Oui : le passé simple présente l'action comme bornée, enfermée dans des limites (dix ans), même si elle est longue."
+      ],
+      "regle": "Le passé simple présente une action dans sa totalité, avec un début et une fin : on dit qu'elle est bornée. L'imparfait la montre en cours de déroulement, sans limites précises : elle est non bornée.",
+      "application": "« Pendant dix ans » fixe les limites du règne : le passé simple « gouverna » présente ces dix ans comme un tout achevé."
+    },
+    {
+      "id": "valeurs-temps-010",
+      "notion": "val-recit",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé les temps de ce passage : « Le vent soufflait entre les tombes. Soudain, la grille claqua. » Une de mes lignes est fausse : laquelle ?",
+      "lignes": [
+        "« soufflait » est à l'imparfait.",
+        "Il décrit le décor : c'est l'arrière-plan.",
+        "« claqua » est au passé simple.",
+        "Il exprime une action qui dure sans limite précise : c'est aussi l'arrière-plan."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « soufflait » est bien l'imparfait du verbe souffler.",
+        "Cette ligne est juste : le vent qui souffle installe l'ambiance, c'est l'arrière-plan.",
+        "Cette ligne est juste : « claqua » est bien le passé simple du verbe claquer.",
+        "C'est bien là ! « Soudain » annonce un événement bref et limité : « claqua » est une action de premier plan, qui fait avancer l'histoire."
+      ],
+      "regle": "Imparfait : arrière-plan (décor, action en cours, habitude). Passé simple : premier plan (événements limités dans le temps, qui font avancer le récit).",
+      "application": "Le vent qui souffle est le décor (imparfait) ; le claquement de la grille, annoncé par « soudain », est l'événement (passé simple, premier plan)."
+    },
+    {
+      "id": "valeurs-temps-011",
+      "notion": "val-accompli",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Quand Grimbold avait vendu toutes ses potions, il fermait boutique. » Que montre le plus-que-parfait « avait vendu » ?",
+      "choix": ["Une action postérieure à « fermait »", "Une action antérieure à « fermait », déjà achevée", "Une action qui se passe en même temps que « fermait »", "Une action qui se passe au moment où l'on parle"],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'inverse : Grimbold ferme après avoir tout vendu.",
+        "Oui : le plus-que-parfait présente la vente comme achevée avant le moment où il ferme. C'est l'accompli de l'imparfait.",
+        "Les deux actions ne sont pas simultanées : il faut d'abord avoir tout vendu pour fermer.",
+        "Le plus-que-parfait est un temps du passé : il ne renvoie pas au moment où l'on parle."
+      ],
+      "regle": "Un temps composé présente l'action comme accomplie (achevée). Par rapport au temps simple correspondant, il marque l'antériorité : le plus-que-parfait exprime une action antérieure à une action à l'imparfait ou au passé simple.",
+      "application": "« avait vendu » (plus-que-parfait) est achevé avant « fermait » (imparfait) : la vente vient d'abord."
+    },
+    {
+      "id": "valeurs-temps-012",
+      "notion": "val-accompli",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Dès qu'il … la lettre, il la brûla. »",
+      "choix": ["lisait", "eut lu", "aura lu", "lira"],
+      "bonne_reponse": 1,
+      "explications": [
+        "L'imparfait montre une action en cours, non achevée. Or il brûle la lettre une fois la lecture terminée.",
+        "Oui : le passé antérieur « eut lu » marque une action achevée juste avant une action au passé simple (« brûla »).",
+        "« aura lu » est un futur antérieur : il s'emploie avec un futur, pas avec le passé simple « brûla ».",
+        "« lira » est un futur : il ne convient pas dans un récit au passé."
+      ],
+      "regle": "Le passé antérieur est l'accompli du passé simple : il exprime une action achevée juste avant une autre action au passé simple, souvent après « quand », « dès que », « lorsque », « après que ».",
+      "application": "La lecture est terminée avant que la lettre ne brûle (« brûla », passé simple) : on emploie le passé antérieur « eut lu »."
+    },
+    {
+      "id": "valeurs-temps-013",
+      "notion": "val-accompli",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla te promet : « Quand tu … ta quête, tu recevras ta récompense. » Quelle forme montre que la quête sera finie avant la récompense ?",
+      "choix": ["avais terminé", "aurais terminé", "eus terminé", "auras terminé"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Le plus-que-parfait marque une antériorité dans le passé. Or la récompense est au futur (« recevras »).",
+        "Le conditionnel passé ne s'emploie pas après « quand » avec un futur : on ne dit pas « quand tu aurais terminé, tu recevras ».",
+        "Le passé antérieur s'emploie avec le passé simple, dans un récit au passé. Ici, l'action est à venir.",
+        "Oui : le futur antérieur « auras terminé » présente la quête comme achevée avant une action au futur (« recevras »)."
+      ],
+      "regle": "Le futur antérieur est l'accompli du futur : il exprime une action qui sera achevée avant une autre action au futur.",
+      "application": "La quête sera finie (« auras terminé », futur antérieur) avant la récompense (« recevras », futur)."
+    },
+    {
+      "id": "valeurs-temps-014",
+      "notion": "val-accompli",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Chaque temps simple a un temps composé qui exprime l'accompli. Quel temps composé correspond à l'imparfait ?",
+      "choix": ["Le passé composé", "Le plus-que-parfait", "Le passé antérieur", "Le futur antérieur"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le passé composé correspond au présent : son auxiliaire est au présent (« il a chanté »).",
+        "Oui : le plus-que-parfait se forme avec l'auxiliaire à l'imparfait (« il avait chanté »).",
+        "Le passé antérieur correspond au passé simple : auxiliaire au passé simple (« il eut chanté »).",
+        "Le futur antérieur correspond au futur : auxiliaire au futur (« il aura chanté »)."
+      ],
+      "regle": "Le temps composé se forme avec l'auxiliaire conjugué au temps simple correspondant : présent → passé composé, imparfait → plus-que-parfait, passé simple → passé antérieur, futur → futur antérieur.",
+      "application": "Dans « il avait chanté », l'auxiliaire « avait » est à l'imparfait : le plus-que-parfait est l'accompli de l'imparfait."
+    },
+    {
+      "id": "valeurs-temps-015",
+      "notion": "val-accompli",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai analysé la phrase « Quand j'ai fini mes devoirs, je joue. » Où est mon erreur ?",
+      "lignes": [
+        "« j'ai fini » est au passé composé.",
+        "« je joue » est au présent.",
+        "Le passé composé est le temps composé qui correspond au présent.",
+        "Donc « j'ai fini » exprime une action qui se déroule en même temps que « je joue ».",
+        "Je joue donc pendant que je fais mes devoirs."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : auxiliaire « avoir » au présent + participe passé « fini ».",
+        "Cette ligne est juste : « joue » est le présent du verbe jouer.",
+        "Cette ligne est juste : le passé composé se forme avec l'auxiliaire au présent.",
+        "C'est bien là ! Le temps composé présente l'action comme accomplie : les devoirs sont finis **avant** que je joue. C'est une antériorité, pas une simultanéité.",
+        "Cette ligne découle de l'erreur précédente : en réalité, je joue une fois mes devoirs terminés."
+      ],
+      "regle": "Un temps composé exprime l'accompli : employé avec le temps simple correspondant, il marque une action achevée avant l'autre.",
+      "application": "« j'ai fini » (passé composé) est achevé avant « je joue » (présent) : d'abord les devoirs, ensuite le jeu."
+    },
+    {
+      "id": "valeurs-temps-016",
+      "notion": "val-accompli",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Temps simples et temps composés.",
+      "affirmations": [
+        { "texte": "« J'aurai fini » est au futur antérieur.", "vrai": true, "explication": "Vrai : auxiliaire avoir au futur + participe passé." },
+        { "texte": "Le plus-que-parfait exprime une action antérieure à une action passée.", "vrai": true, "explication": "Vrai : « Il avait plu, la route était glissante »." },
+        { "texte": "« Il eut fini » est au plus-que-parfait.", "vrai": false, "explication": "Faux : l'auxiliaire est au passé simple. C'est le passé antérieur." },
+        { "texte": "Un temps composé présente l'action comme achevée.", "vrai": true, "explication": "Vrai : c'est la valeur d'accompli." },
+        { "texte": "Le temps composé qui correspond au passé simple est le passé composé.", "vrai": false, "explication": "Faux : c'est le passé antérieur. Le passé composé correspond au présent." },
+        { "texte": "« Nous avions marché » est au plus-que-parfait.", "vrai": true, "explication": "Vrai : auxiliaire avoir à l'imparfait + participe passé." },
+        { "texte": "« Quand il aura mangé, il dormira » : il dort avant de manger.", "vrai": false, "explication": "Faux : le futur antérieur montre que le repas sera fini avant le sommeil." },
+        { "texte": "L'imparfait présente l'action en cours, sans limites précises.", "vrai": true, "explication": "Vrai : c'est un temps non accompli et non borné." },
+        { "texte": "« Elle est partie » est conjugué à un temps simple.", "vrai": false, "explication": "Faux : c'est un passé composé, avec l'auxiliaire être." }
+      ],
+      "regle": "Temps simples = non accompli (action en cours). Temps composés = accompli (action achevée, souvent antérieure à l'action au temps simple correspondant)."
+    },
+    {
+      "id": "valeurs-temps-017",
+      "notion": "val-accompli",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla raconte sa soirée : « Ce matin, j'ai rangé les grimoires. Maintenant, je lis. Quand j'aurai fini ce chapitre, je dînerai. » Remets ses actions dans l'ordre chronologique.",
+      "elements": [
+        "ranger les grimoires (« j'ai rangé »)",
+        "lire (« je lis »)",
+        "finir le chapitre (« j'aurai fini »)",
+        "dîner (« je dînerai »)"
+      ],
+      "explication": "Le passé composé renvoie au passé (ce matin), le présent au moment où Orla parle. Le futur antérieur « j'aurai fini » est achevé avant le futur « je dînerai ».",
+      "regle": "Le futur antérieur exprime une action future achevée avant une autre action au futur. Le passé composé exprime une action passée, achevée au moment où l'on parle.",
+      "application": "« j'aurai fini » (futur antérieur) vient avant « je dînerai » (futur) ; « j'ai rangé » (passé composé) est déjà fait au moment où Orla parle."
+    },
+    {
+      "id": "valeurs-temps-018",
+      "notion": "val-conditionnel",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Bram affirmait qu'il réussirait l'épreuve du dragon. » Quelle est la valeur du conditionnel « réussirait » ?",
+      "choix": ["Une politesse", "Un futur vu depuis le passé", "Une information non vérifiée", "Un souhait irréalisable"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le conditionnel de politesse sert à adoucir une demande (« Pourrais-tu… ? »). Ici, Bram ne demande rien.",
+        "Oui : au moment où Bram parlait (dans le passé), l'épreuve était encore à venir. Le conditionnel exprime ce futur vu depuis le passé.",
+        "Une information non vérifiée se trouve souvent dans les journaux (« le roi serait malade »). Ici, le conditionnel dépend de « affirmait », un verbe au passé.",
+        "Rien n'indique un souhait : Bram affirme ce qu'il compte faire."
+      ],
+      "regle": "Le conditionnel peut exprimer un futur dans le passé : après un verbe au passé, il remplace le futur (« il dit qu'il réussira » → « il disait qu'il réussirait »).",
+      "application": "« affirmait » est au passé : le futur « réussira » devient le conditionnel « réussirait », futur vu depuis le passé."
+    },
+    {
+      "id": "valeurs-temps-019",
+      "notion": "val-conditionnel",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un journal : « Selon nos informations, le ministre démissionnerait dans les prochains jours. » Pourquoi le journaliste emploie-t-il le conditionnel ?",
+      "choix": ["Pour exprimer un fait certain", "Pour exprimer une condition", "Pour présenter une information non confirmée", "Pour être poli"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Un fait certain s'écrirait à l'indicatif (« le ministre démissionnera »). Le conditionnel montre au contraire une prudence.",
+        "Il n'y a aucune condition dans la phrase (pas de « si »).",
+        "Oui : « selon nos informations » et le conditionnel montrent que le journaliste ne garantit pas l'information : il prend ses distances.",
+        "La politesse concerne une demande adressée à quelqu'un (« Pourriez-vous… ? »). Ici, le journaliste informe."
+      ],
+      "regle": "Le conditionnel peut présenter une information comme incertaine, non vérifiée : celui qui écrit ne la prend pas à son compte. Les journalistes l'emploient souvent.",
+      "application": "« démissionnerait » signale une information rapportée mais pas encore confirmée."
+    },
+    {
+      "id": "valeurs-temps-020",
+      "notion": "val-conditionnel",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Si tu étais venu hier, tu … le spectacle. »",
+      "choix": ["verrais", "aurais vu", "avais vu", "auras vu"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le conditionnel présent répond à « si » + imparfait. Ici, on a « si » + plus-que-parfait, et le spectacle a eu lieu hier : il faut le conditionnel passé.",
+        "Oui : « si » + plus-que-parfait (« étais venu ») appelle le conditionnel passé (« aurais vu »). C'est une hypothèse sur le passé, qui ne s'est pas réalisée.",
+        "Le plus-que-parfait ne peut pas exprimer la conséquence d'une hypothèse : il faut le conditionnel.",
+        "Le futur antérieur parle d'une action à venir. Or l'hypothèse porte sur hier."
+      ],
+      "regle": "Si + imparfait → conditionnel présent (hypothèse sur le présent ou l'avenir). Si + plus-que-parfait → conditionnel passé (hypothèse sur le passé, qui ne s'est pas réalisée).",
+      "application": "« Si tu étais venu » (plus-que-parfait) → « tu aurais vu » (conditionnel passé) : tu n'es pas venu, tu n'as donc pas vu le spectacle."
+    },
+    {
+      "id": "valeurs-temps-021",
+      "notion": "val-conditionnel",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai écrit mes résolutions d'apprenti. Une phrase contient une faute de temps : laquelle ?",
+      "lignes": [
+        "Si je trouve la clé, j'ouvrirai le coffre.",
+        "Si j'avais une carte, je trouverais le chemin.",
+        "Si j'aurais su, je serais venu plus tôt.",
+        "Je voudrais une potion de courage, s'il vous plaît."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « si » + présent, puis futur dans la principale.",
+        "Cette ligne est juste : « si » + imparfait, puis conditionnel présent.",
+        "C'est bien là ! Après « si » qui exprime une condition, on n'emploie jamais le conditionnel. Il faut écrire : « Si j'avais su, je serais venu plus tôt. »",
+        "Cette ligne est juste : c'est un conditionnel de politesse."
+      ],
+      "regle": "Après « si » qui introduit une condition, jamais de conditionnel : si + présent → futur ; si + imparfait → conditionnel présent ; si + plus-que-parfait → conditionnel passé.",
+      "application": "La subordonnée en « si » se met au plus-que-parfait (« si j'avais su ») ; le conditionnel passé va dans la principale (« je serais venu »)."
+    },
+    {
+      "id": "valeurs-temps-022",
+      "notion": "val-conditionnel",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Les valeurs du conditionnel.",
+      "affirmations": [
+        { "texte": "« Je voudrais un bouclier » : conditionnel de politesse.", "vrai": true, "explication": "Vrai : le conditionnel adoucit la demande." },
+        { "texte": "Après « si » de condition, on n'emploie pas le conditionnel.", "vrai": true, "explication": "Vrai : on dit « si j'avais », jamais « si j'aurais »." },
+        { "texte": "« Il dit qu'il viendra » : « viendra » est au conditionnel.", "vrai": false, "explication": "Faux : « viendra » est au futur de l'indicatif." },
+        { "texte": "« Il disait qu'il viendrait » : futur dans le passé.", "vrai": true, "explication": "Vrai : la venue est à venir par rapport à « disait »." },
+        { "texte": "« Le roi serait malade, d'après la rumeur » : l'information est sûre.", "vrai": false, "explication": "Faux : le conditionnel et « d'après la rumeur » montrent qu'elle n'est pas vérifiée." },
+        { "texte": "« Si tu m'aidais, nous finirions plus vite » exprime une hypothèse.", "vrai": true, "explication": "Vrai : si + imparfait, puis conditionnel présent." },
+        { "texte": "« Nous aurions gagné » est au conditionnel passé.", "vrai": true, "explication": "Vrai : auxiliaire avoir au conditionnel présent + participe passé." },
+        { "texte": "« Je mangerai » est au conditionnel présent.", "vrai": false, "explication": "Faux : c'est le futur. Le conditionnel serait « je mangerais »." }
+      ],
+      "regle": "Le conditionnel exprime une hypothèse (avec « si » + imparfait ou plus-que-parfait), le futur dans le passé, une information non vérifiée, la politesse ou un souhait."
+    },
+    {
+      "id": "valeurs-temps-023",
+      "notion": "val-conditionnel",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Si j'avais des ailes, je (voler) jusqu'au sommet de la tour. » Remets dans l'ordre la méthode pour conjuguer le verbe.",
+      "elements": [
+        "Je repère « si », qui introduit une condition.",
+        "Je regarde le temps du verbe après « si » : « avais » est à l'imparfait.",
+        "Je me souviens : si + imparfait appelle le conditionnel présent dans la principale.",
+        "J'écris : « je volerais »."
+      ],
+      "explication": "On part toujours de la subordonnée en « si » : c'est son temps qui décide du temps de la principale.",
+      "regle": "Si + imparfait → conditionnel présent dans la principale.",
+      "application": "« si j'avais » (imparfait) → « je volerais » (conditionnel présent, terminaison -rais)."
+    },
+    {
+      "id": "valeurs-temps-024",
+      "notion": "val-subjonctif",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Bien qu'il … fatigué, le chevalier continue sa route. »",
+      "choix": ["est", "soit", "sera", "serait"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« est » est à l'indicatif. Or « bien que » est toujours suivi du subjonctif.",
+        "Oui : « bien que » (concession) est suivi du subjonctif : « bien qu'il soit ».",
+        "« sera » est au futur de l'indicatif : « bien que » exige le subjonctif.",
+        "« serait » est au conditionnel : « bien que » exige le subjonctif."
+      ],
+      "regle": "Certaines conjonctions de subordination sont toujours suivies du subjonctif : bien que, quoique, pour que, afin que, avant que, jusqu'à ce que, à condition que, pourvu que, sans que, de peur que.",
+      "application": "« bien que » exprime une concession et impose le subjonctif : « bien qu'il soit fatigué »."
+    },
+    {
+      "id": "valeurs-temps-025",
+      "notion": "val-subjonctif",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla relit tes fiches … tu réussisses ton brevet. Quelle conjonction convient ?",
+      "choix": ["parce que", "puisque", "pour que", "pendant que"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« parce que » (cause) est suivi de l'indicatif : on dirait « parce que tu réussis ». Le subjonctif « réussisses » ne convient pas.",
+        "« puisque » (cause) est suivi de l'indicatif : « puisque tu réussis ».",
+        "Oui : « pour que » exprime le but et il est suivi du subjonctif : « pour que tu réussisses ».",
+        "« pendant que » (temps) est suivi de l'indicatif : « pendant que tu réussis »."
+      ],
+      "regle": "Les conjonctions de but (pour que, afin que) sont suivies du subjonctif. Celles de cause (parce que, puisque) et de temps comme « pendant que » sont suivies de l'indicatif.",
+      "application": "Orla agit dans un but (ta réussite) : « pour que tu réussisses », avec le subjonctif."
+    },
+    {
+      "id": "valeurs-temps-026",
+      "notion": "val-subjonctif",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai rédigé le règlement du camp. Une phrase contient une faute de mode : laquelle ?",
+      "lignes": [
+        "Rentrez au camp avant que la nuit tombe.",
+        "Attendez le guide jusqu'à ce qu'il revienne.",
+        "La sortie aura lieu à condition qu'il fait beau.",
+        "Ne partez pas sans que le chef le sache."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « avant que » est suivi du subjonctif (« tombe »).",
+        "Cette ligne est juste : « jusqu'à ce que » est suivi du subjonctif (« revienne »).",
+        "C'est bien là ! « à condition que » est suivi du subjonctif : il faut écrire « à condition qu'il fasse beau ».",
+        "Cette ligne est juste : « sans que » est suivi du subjonctif (« sache »)."
+      ],
+      "regle": "« à condition que », « avant que », « jusqu'à ce que », « sans que » sont suivis du subjonctif.",
+      "application": "« à condition que » + subjonctif de « faire » : « qu'il fasse beau »."
+    },
+    {
+      "id": "valeurs-temps-027",
+      "notion": "val-subjonctif",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Subjonctif ou indicatif ?",
+      "affirmations": [
+        { "texte": "« bien que » est suivi du subjonctif.", "vrai": true, "explication": "Vrai : « bien qu'il pleuve »." },
+        { "texte": "« parce que » est suivi du subjonctif.", "vrai": false, "explication": "Faux : indicatif. « parce qu'il pleut »." },
+        { "texte": "« afin que » est suivi du subjonctif.", "vrai": true, "explication": "Vrai : « afin que tu comprennes »." },
+        { "texte": "« pendant que » est suivi du subjonctif.", "vrai": false, "explication": "Faux : indicatif. « pendant qu'il dort »." },
+        { "texte": "« Pourvu qu'il fasse beau ! » exprime un souhait.", "vrai": true, "explication": "Vrai : le subjonctif exprime ici un souhait." },
+        { "texte": "« sache » est le subjonctif présent de « savoir ».", "vrai": true, "explication": "Vrai : « que je sache, que tu saches »." },
+        { "texte": "« même si » est suivi du subjonctif.", "vrai": false, "explication": "Faux : indicatif. « même s'il pleut »." },
+        { "texte": "« de peur que » est suivi du subjonctif.", "vrai": true, "explication": "Vrai : « de peur qu'il ne parte » ou « de peur qu'il parte »." },
+        { "texte": "« puisque » est suivi du subjonctif.", "vrai": false, "explication": "Faux : indicatif. « puisque tu es là »." }
+      ],
+      "regle": "Subjonctif après bien que, quoique, pour que, afin que, avant que, jusqu'à ce que, à condition que, pourvu que, sans que, de peur que. Indicatif après parce que, puisque, pendant que, quand, même si, si."
+    },
+    {
+      "id": "valeurs-temps-028",
+      "notion": "val-subjonctif",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Je t'explique la règle afin que tu la (comprendre). » Remets dans l'ordre la méthode pour conjuguer le verbe.",
+      "elements": [
+        "Je repère la conjonction qui introduit la subordonnée : « afin que ».",
+        "Je me demande quel mode elle exige : « afin que » (but) exige le subjonctif.",
+        "Je conjugue « comprendre » au subjonctif présent, à la 2e personne : « que tu comprennes ».",
+        "J'écris la phrase complète : « afin que tu la comprennes »."
+      ],
+      "explication": "C'est la conjonction qui décide du mode : on la repère d'abord, on en déduit le mode, puis on conjugue.",
+      "regle": "Les conjonctions de but « pour que » et « afin que » sont suivies du subjonctif.",
+      "application": "« afin que » + subjonctif présent de comprendre : « que tu comprennes »."
+    }
+  ]
+}

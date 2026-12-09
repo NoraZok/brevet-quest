@@ -1,0 +1,48 @@
+{
+  "zone": "maths-developper-factoriser",
+  "titre": "Double distributivité, factorisation et équations produit",
+  "regles": [
+    {
+      "titre": "La double distributivité",
+      "texte": "**(a + b)(c + d) = ac + ad + bc + bd**. Chaque terme de la première parenthèse multiplie chaque terme de la seconde : il y a toujours **4 produits**, puis on réduit. Exemple : (x + 2)(x + 5) = x² + 5x + 2x + 10 = x² + 7x + 10."
+    },
+    {
+      "titre": "Le carré d'une somme",
+      "texte": "Un carré est un produit : (x + 3)² = (x + 3)(x + 3) = x² + 6x + 9. **(x + 3)² n'est pas x² + 9** : il ne faut pas oublier les produits croisés."
+    },
+    {
+      "titre": "Factoriser a² − b²",
+      "texte": "Pour tous nombres a et b : **a² − b² = (a − b)(a + b)**. On écrit d'abord chaque terme comme un carré : 9x² − 4 = (3x)² − 2² = (3x − 2)(3x + 2). Une somme de carrés, comme x² + 36, ne se factorise pas ainsi."
+    },
+    {
+      "titre": "Prouver avec le calcul littéral",
+      "texte": "Pour prouver qu'une propriété est vraie pour **tous** les nombres, on utilise une lettre et on transforme l'expression. Un entier pair s'écrit **2n**, un impair **2n + 1**, deux entiers consécutifs **n et n + 1**. Pour prouver qu'une égalité est fausse, **un seul contre-exemple** suffit."
+    },
+    {
+      "titre": "L'équation produit nul",
+      "texte": "Un produit est nul si et seulement si l'un au moins de ses facteurs est nul : **A × B = 0 équivaut à A = 0 ou B = 0**. Exemple : (x − 3)(x + 5) = 0 donne x = 3 ou x = −5. Si l'équation n'est pas un produit, on factorise d'abord : x² − 4x = 0 devient x(x − 4) = 0."
+    },
+    {
+      "titre": "L'équation x² = a",
+      "texte": "Si **a > 0**, deux solutions : **√a et −√a**. Si **a = 0**, une seule solution : 0. Si **a < 0**, **aucune solution**, car un carré n'est jamais négatif. Dans un problème de longueur, on ne garde que la solution positive."
+    }
+  ],
+  "methode": [
+    "Pour développer un produit de deux parenthèses, écris les 4 produits avec leurs signes, puis réduis.",
+    "Pour factoriser, cherche d'abord un facteur commun ; sinon, regarde si l'expression est de la forme a² − b².",
+    "Pour résoudre une équation avec x², ramène tout dans un membre pour avoir 0 de l'autre côté, puis factorise.",
+    "Applique la propriété du produit nul : chaque facteur peut valoir 0.",
+    "Résous chaque petite équation et vérifie les solutions dans l'équation de départ."
+  ],
+  "exemple": {
+    "enonce": "Résous l'équation x² − 25 = 0.",
+    "solution": [
+      "x² − 25 = x² − 5² = (x − 5)(x + 5)",
+      "L'équation devient (x − 5)(x + 5) = 0.",
+      "Un produit est nul si et seulement si l'un de ses facteurs est nul : x − 5 = 0 ou x + 5 = 0.",
+      "x = 5 ou x = −5.",
+      "Vérification : 5² − 25 = 0 et (−5)² − 25 = 0. Les solutions sont 5 et −5."
+    ]
+  },
+  "piege": "Écrire (x + 3)² = x² + 9 : il manque 6x. Autre piège : oublier la solution négative de x² = 25 (il y a 5 et −5). Et la propriété du produit nul ne marche qu'avec 0 : A × B = 6 ne veut pas dire A = 6 ou B = 6."
+}

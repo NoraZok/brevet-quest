@@ -1,0 +1,518 @@
+{
+  "zone": "francais-fonctions",
+  "questions": [
+    {
+      "id": "fonctions-fr-001",
+      "notion": "fn-sujet",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Au fond de la grotte brillent des milliers de cristaux. », quel est le sujet du verbe « brillent » ?",
+      "choix": ["Au fond de la grotte", "des milliers de cristaux", "la grotte", "cristaux"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Au fond de la grotte » indique où brillent les cristaux : c'est un complément circonstanciel de lieu, pas le sujet.",
+        "Oui : qu'est-ce qui brille ? « des milliers de cristaux ». Le sujet est placé après le verbe : il est inversé.",
+        "« La grotte » est au singulier, alors que le verbe « brillent » est au pluriel. Et ce n'est pas la grotte qui brille.",
+        "« Cristaux » est le nom principal du groupe, mais le sujet est le groupe entier : « des milliers de cristaux »."
+      ],
+      "regle": "Le sujet est le groupe qui commande l'accord du verbe. On le trouve avec « Qui est-ce qui… ? » ou « Qu'est-ce qui… ? ». Il peut être placé après le verbe (sujet inversé).",
+      "application": "Qu'est-ce qui brille ? « des milliers de cristaux ». C'est le sujet, inversé après le verbe."
+    },
+    {
+      "id": "fonctions-fr-002",
+      "notion": "fn-cod-coi",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Le chevalier obéit à son roi. », quelle est la fonction de « à son roi » ?",
+      "choix": ["COD", "Complément circonstanciel de lieu", "COI", "Complément du nom"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le COD se rattache au verbe sans préposition. Ici, « à son roi » commence par la préposition « à ».",
+        "Un complément de lieu répond à « où ? ». On obéit à quelqu'un : « à son roi » répond à « à qui ? ».",
+        "Oui : on obéit à quelqu'un. « À son roi » est relié au verbe par la préposition « à » : COI. On peut dire « il lui obéit ».",
+        "Un complément du nom complète un nom. Ici, « à son roi » complète le verbe « obéit »."
+      ],
+      "regle": "Le COI (complément d'objet indirect) complète le verbe et se rattache à lui par une préposition, souvent « à » ou « de ». Il répond à « à qui ? », « à quoi ? », « de qui ? », « de quoi ? ».",
+      "application": "Le chevalier obéit à qui ? « à son roi », introduit par « à » : COI."
+    },
+    {
+      "id": "fonctions-fr-003",
+      "notion": "fn-attribut",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Ce chemin semble dangereux. », quelle est la fonction de « dangereux » ?",
+      "choix": ["Attribut du sujet", "Épithète", "COD", "Attribut du COD"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « sembler » est un verbe d'état. « Dangereux » donne une caractéristique du sujet « ce chemin » : attribut du sujet.",
+        "Une épithète est placée à côté du nom, sans verbe entre eux (« un chemin dangereux »). Ici, le verbe « semble » les sépare.",
+        "Après un verbe d'état comme « sembler », il n'y a pas de COD : « dangereux » parle du sujet lui-même.",
+        "Il n'y a pas de COD dans cette phrase : « dangereux » se rapporte au sujet « ce chemin »."
+      ],
+      "regle": "L'attribut du sujet donne une caractéristique du sujet par l'intermédiaire d'un verbe d'état : être, paraître, sembler, devenir, demeurer, rester, avoir l'air…",
+      "application": "« Sembler » est un verbe d'état ; « dangereux » qualifie le sujet « ce chemin » : attribut du sujet."
+    },
+    {
+      "id": "fonctions-fr-004",
+      "notion": "fn-expansions",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « une armure d'argent », quelle est la fonction de « d'argent » ?",
+      "choix": ["Épithète", "COI", "Apposition", "Complément du nom"],
+      "bonne_reponse": 3,
+      "explications": [
+        "L'épithète est un adjectif placé à côté du nom (« une armure brillante »). « D'argent » est un nom introduit par une préposition.",
+        "Le COI complète un verbe. Il n'y a pas de verbe ici : « d'argent » complète le nom « armure ».",
+        "L'apposition est détachée par une virgule et désigne la même réalité que le nom. « D'argent » est collé au nom et dit en quoi est l'armure.",
+        "Oui : « d'argent » complète le nom « armure » et il est introduit par la préposition « de ». C'est un complément du nom."
+      ],
+      "regle": "Le complément du nom complète un nom. Il est le plus souvent introduit par une préposition (de, à, en, sans…) : une armure d'argent, une tasse à thé, un bijou en or.",
+      "application": "« D'argent » précise le nom « armure », avec la préposition « de » : complément du nom."
+    },
+    {
+      "id": "fonctions-fr-005",
+      "notion": "fn-sujet",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla note dans le registre du rempart : « Les gardes de la tour nord, chaque nuit, surveillent la plaine. » Quel est le sujet de « surveillent » ?",
+      "choix": ["chaque nuit", "Les gardes de la tour nord", "la tour nord", "la plaine"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Chaque nuit » indique quand ils surveillent : c'est un complément circonstanciel de temps, placé entre le sujet et le verbe.",
+        "Oui : qui est-ce qui surveille ? « Les gardes de la tour nord ». Le sujet est séparé du verbe par « chaque nuit ».",
+        "« De la tour nord » complète le nom « gardes ». Ce n'est pas la tour qui surveille, et « surveillent » est au pluriel.",
+        "« La plaine » est ce qui est surveillé : c'est le COD (ils surveillent quoi ?)."
+      ],
+      "regle": "Le sujet peut être éloigné du verbe par un complément. Pour le trouver, pose la question « Qui est-ce qui… ? » devant le verbe.",
+      "application": "Qui est-ce qui surveille ? « Les gardes de la tour nord » : c'est le sujet, même s'il est séparé du verbe par « chaque nuit »."
+    },
+    {
+      "id": "fonctions-fr-006",
+      "notion": "fn-cod-coi",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold conclut une vente : « Grimbold tend un parchemin à Bram. » Quelle est la fonction de « un parchemin » ?",
+      "choix": ["COD", "COI", "Sujet", "Attribut du sujet"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : Grimbold tend quoi ? « un parchemin », relié au verbe sans préposition : c'est le COD.",
+        "Le COI de cette phrase est « à Bram », avec la préposition « à ». « Un parchemin » n'a pas de préposition.",
+        "Le sujet est « Grimbold » : c'est lui qui tend.",
+        "« Tendre » n'est pas un verbe d'état. Le parchemin n'est pas une caractéristique de Grimbold : c'est l'objet qu'il tend."
+      ],
+      "regle": "Le COD complète le verbe sans préposition. Il répond à la question « quoi ? » ou « qui ? » posée après le verbe.",
+      "application": "Grimbold tend quoi ? « un parchemin », sans préposition : COD. « À Bram » est le COI."
+    },
+    {
+      "id": "fonctions-fr-007",
+      "notion": "fn-attribut",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Après la bataille, le peuple a élu Orla gardienne des archives. Quelle est la fonction de « gardienne des archives » ?",
+      "choix": ["Attribut du sujet", "Attribut du COD", "COD", "Apposition"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Gardienne des archives » ne qualifie pas le sujet « le peuple » : c'est Orla qui devient gardienne.",
+        "Oui : le COD est « Orla », et « gardienne des archives » dit ce qu'Orla devient. Test : « le peuple l'a élue gardienne des archives ». Le groupe reste hors du pronom : attribut du COD.",
+        "Le COD est « Orla » (le peuple a élu qui ?). « Gardienne des archives » donne une caractéristique de ce COD.",
+        "Une apposition est détachée par des virgules. Ici, il n'y a pas de virgule, et le groupe dépend du verbe « élire »."
+      ],
+      "regle": "L'attribut du COD donne une caractéristique du COD, avec des verbes comme élire, nommer, rendre, trouver, juger, déclarer. Si l'on remplace le COD par un pronom, l'attribut reste en dehors.",
+      "application": "Le peuple a élu qui ? « Orla » (COD). « Le peuple l'a élue gardienne des archives » : « gardienne des archives » est attribut du COD."
+    },
+    {
+      "id": "fonctions-fr-008",
+      "notion": "fn-expansions",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Orla, la chouette archiviste, veille sur la bibliothèque. » Quelle est la fonction de « la chouette archiviste » ?",
+      "choix": ["Sujet", "Complément du nom", "Apposition", "Épithète"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le sujet est « Orla ». « La chouette archiviste » ajoute une information sur elle et peut être supprimé : « Orla veille sur la bibliothèque ».",
+        "Un complément du nom est relié au nom, souvent par une préposition (« la chouette de la tour »). Ici, le groupe est détaché par des virgules.",
+        "Oui : « la chouette archiviste » est détaché par des virgules et désigne la même réalité qu'« Orla ». C'est une apposition.",
+        "Une épithète est un adjectif accolé au nom. Ici, il s'agit d'un groupe nominal entier, détaché par des virgules."
+      ],
+      "regle": "L'apposition est un groupe (souvent un groupe nominal) détaché par une virgule, qui désigne la même réalité que le nom auquel il se rapporte. On peut la supprimer.",
+      "application": "« La chouette archiviste » = Orla. Le groupe est détaché par des virgules : apposition."
+    },
+    {
+      "id": "fonctions-fr-009",
+      "notion": "fn-sujet",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Lire des romans d'aventure l'apaise. », quel est le sujet de « apaise » ?",
+      "choix": ["des romans d'aventure", "l'", "Lire des romans d'aventure", "aventure"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Des romans d'aventure » est le COD de « lire ». Ce ne sont pas les romans eux-mêmes qui apaisent, mais le fait de les lire.",
+        "« L' » est le pronom COD de « apaise » : il désigne la personne apaisée.",
+        "Oui : qu'est-ce qui l'apaise ? « Lire des romans d'aventure ». Un groupe à l'infinitif peut être sujet. Test : « C'est lire des romans d'aventure qui l'apaise. »",
+        "« Aventure » complète le nom « romans » : c'est un complément du nom."
+      ],
+      "regle": "Le sujet peut être un groupe nominal, un pronom ou un verbe à l'infinitif (avec ses compléments). Le verbe se met alors à la 3e personne du singulier.",
+      "application": "Qu'est-ce qui l'apaise ? « Lire des romans d'aventure » : groupe infinitif sujet."
+    },
+    {
+      "id": "fonctions-fr-010",
+      "notion": "fn-cod-coi",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Cette lettre, je la lui ai confiée. » Quelle est la fonction de « lui » ?",
+      "choix": ["COD", "COI", "Sujet", "Complément circonstanciel"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le COD est « la », qui reprend « cette lettre » : j'ai confié quoi ? la lettre. D'ailleurs, le participe « confiée » s'accorde avec ce COD placé avant.",
+        "Oui : on confie quelque chose à quelqu'un. « Lui » signifie « à lui » ou « à elle » : c'est le COI.",
+        "Le sujet est « je » : c'est moi qui ai confié la lettre.",
+        "« Lui » est un pronom qui désigne la personne à qui l'on confie la lettre : il complète le verbe, ce n'est pas une circonstance."
+      ],
+      "regle": "Les pronoms le, la, les sont COD. Les pronoms lui et leur sont COI : ils remplacent un complément introduit par « à ».",
+      "application": "Je l'ai confiée à qui ? « lui » (= à lui, à elle) : COI. « La » (= cette lettre) est le COD."
+    },
+    {
+      "id": "fonctions-fr-011",
+      "notion": "fn-attribut",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Mon frère est devenu un excellent cavalier. », quelle est la fonction de « un excellent cavalier » ?",
+      "choix": ["COD", "Sujet", "Attribut du sujet", "Complément du nom"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Devenir » est un verbe d'état : il n'a jamais de COD. Le cavalier n'est pas une autre personne, c'est le frère lui-même.",
+        "Le sujet est « Mon frère » : c'est lui qui est devenu cavalier.",
+        "Oui : « devenir » est un verbe d'état, et « un excellent cavalier » désigne ce qu'est devenu le sujet « mon frère ». Attribut du sujet.",
+        "Le groupe ne complète pas un nom : il est relié au sujet par le verbe « est devenu »."
+      ],
+      "regle": "Après un verbe d'état (être, devenir, paraître, sembler, rester…), le groupe qui caractérise le sujet est attribut du sujet. Il peut être un adjectif ou un groupe nominal.",
+      "application": "« Mon frère » = « un excellent cavalier », grâce au verbe d'état « devenir » : attribut du sujet."
+    },
+    {
+      "id": "fonctions-fr-012",
+      "notion": "fn-expansions",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « un vieux grimoire poussiéreux », quelle est la fonction de « poussiéreux » ?",
+      "choix": ["Épithète du nom « grimoire »", "Attribut du sujet", "Apposition", "Complément du nom"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « poussiéreux » est un adjectif placé directement à côté du nom « grimoire », sans verbe ni virgule : épithète.",
+        "Un attribut du sujet est relié au sujet par un verbe d'état. Ici, il n'y a pas de verbe.",
+        "Une apposition est détachée par une virgule. « Poussiéreux » est collé au nom.",
+        "« Poussiéreux » est un adjectif, pas un nom introduit par une préposition : c'est une épithète."
+      ],
+      "regle": "L'adjectif épithète est placé directement avant ou après le nom qu'il qualifie, sans verbe ni virgule. Il s'accorde avec ce nom.",
+      "application": "« Poussiéreux » qualifie « grimoire » et lui est accolé : épithète. « Vieux » est aussi épithète du même nom."
+    },
+    {
+      "id": "fonctions-fr-013",
+      "notion": "fn-sujet",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans sa boutique, Grimbold demande : « Que cherchent ces deux voyageurs ? » Quel est le sujet de « cherchent » ?",
+      "choix": ["Que", "Grimbold", "sa boutique", "ces deux voyageurs"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Que » est un pronom interrogatif : il désigne la chose cherchée (ils cherchent quoi ?). C'est le COD.",
+        "« Grimbold » est le sujet de « demande », pas de « cherchent ».",
+        "« Dans sa boutique » indique le lieu où Grimbold parle : c'est un complément circonstanciel.",
+        "Oui : qui est-ce qui cherche ? « ces deux voyageurs ». Dans cette question, le sujet est placé après le verbe."
+      ],
+      "regle": "Dans une phrase interrogative, le sujet est souvent placé après le verbe. La question « Qui est-ce qui… ? » permet de le retrouver.",
+      "application": "Qui est-ce qui cherche ? « ces deux voyageurs », sujet inversé, d'où le pluriel « cherchent »."
+    },
+    {
+      "id": "fonctions-fr-014",
+      "notion": "fn-cod-coi",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la bibliothèque, Orla se souvient de la grande bataille. Quelle est la fonction de « de la grande bataille » ?",
+      "choix": ["Complément du nom", "COI", "Complément circonstanciel de temps", "COD"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un complément du nom complète un nom. Ici, le groupe complète le verbe « se souvient » : on se souvient de quelque chose.",
+        "Oui : on se souvient de quelque chose. « De la grande bataille » est relié au verbe par la préposition « de » : COI. On peut dire « Orla s'en souvient ».",
+        "Le groupe ne dit pas quand Orla se souvient : il dit de quoi elle se souvient. On ne peut ni le supprimer ni le déplacer.",
+        "Le COD n'a pas de préposition. Ici, le groupe commence par « de », exigé par le verbe « se souvenir »."
+      ],
+      "regle": "Certains verbes se construisent avec une préposition : parler à, obéir à, se souvenir de, douter de… Leur complément est un COI.",
+      "application": "Orla se souvient de quoi ? « de la grande bataille » : COI du verbe « se souvenir »."
+    },
+    {
+      "id": "fonctions-fr-015",
+      "notion": "fn-attribut",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold examine une lame et grimace. « Grimbold trouve cette épée trop chère. » Quelle est la fonction de « trop chère » ?",
+      "choix": ["Épithète du nom « épée »", "Attribut du sujet", "Attribut du COD", "Complément circonstanciel de manière"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Fais le test du pronom : « Grimbold la trouve trop chère ». « Trop chère » reste en dehors de « la » : il ne fait pas partie du groupe nominal, ce n'est pas une épithète.",
+        "Ce n'est pas Grimbold qui est cher, c'est l'épée. Et « trouver » n'est pas un verbe d'état.",
+        "Oui : le COD est « cette épée », et « trop chère » donne le jugement de Grimbold sur ce COD. Avec le pronom : « il la trouve trop chère ». Attribut du COD.",
+        "« Trop chère » ne dit pas comment Grimbold trouve : il caractérise l'épée et s'accorde avec elle (féminin)."
+      ],
+      "regle": "L'attribut du COD donne une caractéristique du COD avec des verbes comme trouver, juger, rendre, nommer. Remplace le COD par un pronom : l'attribut reste en dehors, l'épithète disparaît avec lui.",
+      "application": "« Grimbold la trouve trop chère » : « la » remplace « cette épée », « trop chère » reste. Attribut du COD."
+    },
+    {
+      "id": "fonctions-fr-016",
+      "notion": "fn-expansions",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le forgeron sort de l'atelier sa hache à double tranchant. Quelle est la fonction de « à double tranchant » ?",
+      "choix": ["COI", "Complément du nom", "Complément circonstanciel de manière", "Épithète"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un COI complète un verbe. On ne sort pas « à double tranchant » : le groupe complète le nom « hache ».",
+        "Oui : « à double tranchant » précise le nom « hache », avec la préposition « à ». C'est un complément du nom.",
+        "Le groupe ne dit pas comment le forgeron sort la hache : il décrit la hache elle-même. On ne peut pas le déplacer en tête de phrase.",
+        "Une épithète est un adjectif. Ici, c'est un groupe introduit par une préposition : un complément du nom."
+      ],
+      "regle": "Le complément du nom peut être introduit par différentes prépositions : de, à, en, sans, pour… Il reste attaché au nom qu'il complète.",
+      "application": "« Une hache à double tranchant » : le groupe complète « hache », avec la préposition « à ». Complément du nom."
+    },
+    {
+      "id": "fonctions-fr-017",
+      "notion": "fn-sujet",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Le sujet est toujours placé avant le verbe.", "vrai": false, "explication": "Faux : il peut être inversé (« Soudain surgit un loup »)." },
+        { "texte": "On peut encadrer le sujet par « C'est… qui ».", "vrai": true, "explication": "Vrai : « C'est Orla qui parle »." },
+        { "texte": "Dans « Soudain surgit un loup », le sujet est « un loup ».", "vrai": true, "explication": "Vrai : qui est-ce qui surgit ? un loup." },
+        { "texte": "Dans « Les épées que forge Bram sont tordues », le sujet de « forge » est « Bram ».", "vrai": true, "explication": "Vrai : c'est Bram qui forge ; le sujet est inversé." },
+        { "texte": "Dans la même phrase, le sujet de « sont » est « Bram ».", "vrai": false, "explication": "Faux : ce sont les épées qui sont tordues. Le sujet de « sont » est « Les épées que forge Bram »." },
+        { "texte": "Un pronom peut être sujet.", "vrai": true, "explication": "Vrai : « Ils partent », « Personne ne bouge »." },
+        { "texte": "Un verbe à l'infinitif peut être sujet.", "vrai": true, "explication": "Vrai : « Nager fatigue »." },
+        { "texte": "Dans « Les loups, la nuit, chassent », le sujet est « la nuit ».", "vrai": false, "explication": "Faux : ce sont les loups qui chassent. « La nuit » est un complément de temps." },
+        { "texte": "Le sujet commande l'accord du verbe.", "vrai": true, "explication": "Vrai : « il chasse », « ils chassent »." },
+        { "texte": "Dans « Je les entends », le sujet est « les ».", "vrai": false, "explication": "Faux : « les » est COD. Le sujet est « Je »." }
+      ],
+      "regle": "Le sujet commande l'accord du verbe. On le trouve avec « Qui est-ce qui… ? » ou « C'est… qui ». Il peut être éloigné du verbe ou placé après lui."
+    },
+    {
+      "id": "fonctions-fr-018",
+      "notion": "fn-cod-coi",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Le COD se rattache au verbe sans préposition.", "vrai": true, "explication": "Vrai : « Bram mange une pomme »." },
+        { "texte": "Le COI est introduit par une préposition, souvent « à » ou « de ».", "vrai": true, "explication": "Vrai : « Il parle à Orla », « Il doute de tout »." },
+        { "texte": "Dans « Il parle de son voyage », « de son voyage » est COD.", "vrai": false, "explication": "Faux : on parle de quelque chose, avec la préposition « de » : COI." },
+        { "texte": "Dans « Je te vois », « te » est COD.", "vrai": true, "explication": "Vrai : on voit quelqu'un, sans préposition." },
+        { "texte": "Dans « Je te parle », « te » est COD.", "vrai": false, "explication": "Faux : on parle à quelqu'un, donc « te » est COI." },
+        { "texte": "Dans « Je lui écris », « lui » est COI.", "vrai": true, "explication": "Vrai : j'écris à lui ou à elle." },
+        { "texte": "Dans « Elle chante », il n'y a pas de COD.", "vrai": true, "explication": "Vrai : le verbe est employé sans complément." },
+        { "texte": "Dans « Bram mange une pomme », « une pomme » est COI.", "vrai": false, "explication": "Faux : pas de préposition, c'est un COD." },
+        { "texte": "Dans « Je les cherche », « les » est COD.", "vrai": true, "explication": "Vrai : je cherche qui ou quoi ? les." },
+        { "texte": "On trouve le COD avec la question « à qui ? ».", "vrai": false, "explication": "Faux : le COD répond à « qui ? » ou « quoi ? ». « À qui ? » sert pour le COI." }
+      ],
+      "regle": "Le COD se rattache au verbe sans préposition (qui ? quoi ?). Le COI se rattache au verbe par une préposition (à qui ? de quoi ?). Me, te, nous, vous peuvent être COD ou COI selon la construction du verbe."
+    },
+    {
+      "id": "fonctions-fr-019",
+      "notion": "fn-attribut",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Sembler » est un verbe d'état.", "vrai": true, "explication": "Vrai : comme être, paraître, devenir, rester." },
+        { "texte": "Dans « Le ciel paraît sombre », « sombre » est attribut du sujet.", "vrai": true, "explication": "Vrai : verbe d'état « paraître » ; « sombre » qualifie « le ciel »." },
+        { "texte": "L'adjectif attribut du sujet s'accorde avec le sujet.", "vrai": true, "explication": "Vrai : « Les portes sont closes »." },
+        { "texte": "Dans « Elle mange une pomme rouge », « rouge » est attribut du sujet.", "vrai": false, "explication": "Faux : il est accolé au nom « pomme », c'est une épithète." },
+        { "texte": "Dans « On l'a nommé capitaine », « capitaine » est attribut du COD.", "vrai": true, "explication": "Vrai : il dit ce qu'est devenu le COD « l' »." },
+        { "texte": "Dans « Les gardes restent vigilants », « vigilants » est COD.", "vrai": false, "explication": "Faux : « rester » est ici un verbe d'état, « vigilants » est attribut du sujet." },
+        { "texte": "Dans « Je trouve ce livre passionnant », « passionnant » est attribut du sujet.", "vrai": false, "explication": "Faux : c'est le livre qui est passionnant, pas moi. Attribut du COD." },
+        { "texte": "« Avoir l'air » peut introduire un attribut du sujet.", "vrai": true, "explication": "Vrai : « Il a l'air fatigué »." },
+        { "texte": "Un verbe d'état peut avoir un COD.", "vrai": false, "explication": "Faux : après un verbe d'état, on trouve un attribut, jamais un COD." },
+        { "texte": "Dans « Ils ont rendu Bram célèbre », « célèbre » est attribut du COD.", "vrai": true, "explication": "Vrai : « Ils l'ont rendu célèbre » ; « célèbre » reste hors du pronom." }
+      ],
+      "regle": "L'attribut du sujet suit un verbe d'état et caractérise le sujet. L'attribut du COD caractérise le COD, avec des verbes comme élire, nommer, rendre, trouver, juger."
+    },
+    {
+      "id": "fonctions-fr-020",
+      "notion": "fn-expansions",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Dans « un bouclier de bois », « de bois » est complément du nom.", "vrai": true, "explication": "Vrai : il complète « bouclier » avec la préposition « de »." },
+        { "texte": "L'adjectif épithète est placé directement à côté du nom.", "vrai": true, "explication": "Vrai : « une cape rouge », « un vieux mage »." },
+        { "texte": "L'apposition est souvent détachée par des virgules.", "vrai": true, "explication": "Vrai : « Bram, l'apprenti, rougit »." },
+        { "texte": "Dans « la cape rouge », « rouge » est complément du nom.", "vrai": false, "explication": "Faux : « rouge » est un adjectif accolé au nom, c'est une épithète." },
+        { "texte": "Le complément du nom est souvent introduit par une préposition.", "vrai": true, "explication": "Vrai : de, à, en, sans, pour…" },
+        { "texte": "Dans « Paris, capitale de la France, », « capitale de la France » est une apposition.", "vrai": true, "explication": "Vrai : le groupe est détaché et désigne la même ville." },
+        { "texte": "Dans « le livre de Bram », « de Bram » est COI.", "vrai": false, "explication": "Faux : il complète le nom « livre » : complément du nom." },
+        { "texte": "On ne peut jamais supprimer une épithète.", "vrai": false, "explication": "Faux : en général, on peut la supprimer (« une cape rouge » → « une cape »)." },
+        { "texte": "Dans « une tasse à café », « à café » est complément du nom.", "vrai": true, "explication": "Vrai : il complète « tasse » avec la préposition « à »." },
+        { "texte": "Dans « Ce garde est courageux », « courageux » est épithète.", "vrai": false, "explication": "Faux : il est relié au sujet par le verbe « est », c'est un attribut du sujet." }
+      ],
+      "regle": "Le nom peut être enrichi par une épithète (adjectif accolé), un complément du nom (souvent introduit par une préposition) ou une apposition (groupe détaché qui désigne la même réalité)."
+    },
+    {
+      "id": "fonctions-fr-021",
+      "notion": "fn-sujet",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a cherché le sujet de chaque verbe dans son journal de route. Où est son erreur ?",
+      "lignes": [
+        "« Le soleil se lève sur la vallée » : le sujet de « se lève » est « Le soleil ».",
+        "« Dans la vallée résonne un cor » : le sujet de « résonne » est « la vallée ».",
+        "« Les chevaux de l'écurie hennissent » : le sujet de « hennissent » est « Les chevaux de l'écurie ».",
+        "« Nous partons enfin » : le sujet de « partons » est « Nous »."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : qu'est-ce qui se lève ? le soleil.",
+        "C'est bien là ! Ce n'est pas la vallée qui résonne. Qu'est-ce qui résonne ? « un cor » : c'est le sujet, placé après le verbe. « Dans la vallée » est un complément de lieu.",
+        "Cette ligne est juste : qui est-ce qui hennit ? les chevaux de l'écurie ; tout le groupe est sujet.",
+        "Cette ligne est juste : « nous » est le sujet, d'où la terminaison -ons."
+      ],
+      "regle": "Le sujet peut être placé après le verbe (sujet inversé), surtout quand la phrase commence par un complément de lieu ou de temps. Pose la question « Qui est-ce qui… ? » ou « Qu'est-ce qui… ? ».",
+      "application": "Qu'est-ce qui résonne ? « un cor ». « Dans la vallée » commence la phrase, mais c'est un complément de lieu."
+    },
+    {
+      "id": "fonctions-fr-022",
+      "notion": "fn-cod-coi",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a analysé : « Le marchand propose une lanterne à la voyageuse et lui parle de ses aventures. » Où est son erreur ?",
+      "lignes": [
+        "« une lanterne » : COD de « propose ».",
+        "« à la voyageuse » : COI de « propose ».",
+        "« lui » : COD de « parle ».",
+        "« de ses aventures » : COI de « parle »."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : il propose quoi ? une lanterne, sans préposition.",
+        "Cette ligne est juste : il propose à qui ? à la voyageuse, avec la préposition « à ».",
+        "C'est bien là ! On parle à quelqu'un : « lui » signifie « à elle ». C'est un COI, pas un COD.",
+        "Cette ligne est juste : il parle de quoi ? de ses aventures, avec la préposition « de »."
+      ],
+      "regle": "« Lui » et « leur » remplacent un complément introduit par « à » : ce sont des COI. Un verbe peut avoir deux compléments d'objet, par exemple un COD et un COI.",
+      "application": "Il parle à qui ? à la voyageuse, remplacée par « lui » : COI."
+    },
+    {
+      "id": "fonctions-fr-023",
+      "notion": "fn-attribut",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a analysé quatre phrases sur le dragon de la montagne. Où est son erreur ?",
+      "lignes": [
+        "« Ce dragon paraît endormi » : « endormi » est attribut du sujet.",
+        "« Le dragon blessé gronde » : « blessé » est épithète de « dragon ».",
+        "« Les villageois jugent le dragon dangereux » : « dangereux » est attribut du sujet.",
+        "« Le dragon devient furieux » : « furieux » est attribut du sujet."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « paraître » est un verbe d'état ; « endormi » caractérise le sujet.",
+        "Cette ligne est juste : « blessé » est accolé au nom « dragon », sans verbe ni virgule.",
+        "C'est bien là ! Ce ne sont pas les villageois qui sont dangereux, c'est le dragon, COD de « jugent ». Test : « Les villageois le jugent dangereux ». « Dangereux » est attribut du COD.",
+        "Cette ligne est juste : « devenir » est un verbe d'état ; « furieux » caractérise le sujet."
+      ],
+      "regle": "L'attribut du sujet caractérise le sujet après un verbe d'état. L'attribut du COD caractérise le COD, avec des verbes comme juger, trouver, rendre, nommer.",
+      "application": "Ils jugent qui ? « le dragon » (COD). « Dangereux » dit comment ils jugent ce COD : attribut du COD."
+    },
+    {
+      "id": "fonctions-fr-024",
+      "notion": "fn-expansions",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram a analysé les expansions du nom dans « Le vieux marchand de la place, un homme bavard, vend des lanternes en cuivre. » Où est son erreur ?",
+      "lignes": [
+        "« vieux » : épithète de « marchand ».",
+        "« de la place » : complément du nom « marchand ».",
+        "« un homme bavard » : complément du nom « marchand ».",
+        "« en cuivre » : complément du nom « lanternes »."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « vieux » est un adjectif accolé au nom « marchand ».",
+        "Cette ligne est juste : « de la place » précise « marchand » avec la préposition « de ».",
+        "C'est bien là ! « Un homme bavard » est détaché par des virgules et désigne le marchand lui-même : c'est une apposition.",
+        "Cette ligne est juste : « en cuivre » précise « lanternes » avec la préposition « en »."
+      ],
+      "regle": "L'apposition est détachée par des virgules et désigne la même réalité que le nom. Le complément du nom, lui, est accolé au nom et souvent introduit par une préposition.",
+      "application": "« Un homme bavard » = le marchand, et il est détaché par des virgules : apposition."
+    },
+    {
+      "id": "fonctions-fr-025",
+      "notion": "fn-sujet",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Au loin gronde l'orage. » Remets dans l'ordre la méthode pour trouver le sujet de « gronde ».",
+      "elements": [
+        "Je repère le verbe conjugué : « gronde ».",
+        "Je pose la question : « Qu'est-ce qui gronde ? »",
+        "La réponse est « l'orage ».",
+        "Je vérifie : « C'est l'orage qui gronde. »",
+        "Je conclus : « l'orage » est le sujet, placé après le verbe."
+      ],
+      "explication": "On part toujours du verbe conjugué, puis on pose la question. On vérifie la réponse avec « C'est… qui » avant de conclure.",
+      "regle": "Pour trouver le sujet : repère le verbe conjugué, pose la question « Qui est-ce qui… ? » ou « Qu'est-ce qui… ? », puis vérifie avec « C'est… qui ».",
+      "application": "« C'est l'orage qui gronde » : « l'orage » est le sujet inversé. « Au loin » est un complément de lieu."
+    },
+    {
+      "id": "fonctions-fr-026",
+      "notion": "fn-cod-coi",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Le forgeron répare l'épée du capitaine. » Remets dans l'ordre la méthode pour trouver la fonction de « l'épée du capitaine ».",
+      "elements": [
+        "Je repère le verbe : « répare ».",
+        "Je trouve son sujet : « Le forgeron ».",
+        "Je pose la question : « Le forgeron répare quoi ? »",
+        "La réponse, « l'épée du capitaine », est reliée au verbe sans préposition.",
+        "Je conclus : c'est le COD de « répare »."
+      ],
+      "explication": "On repère le verbe et son sujet, puis on pose la question « quoi ? » après le verbe. L'absence de préposition permet de conclure : COD.",
+      "regle": "Le COD répond à « qui ? » ou « quoi ? » posé après le verbe et s'y rattache sans préposition.",
+      "application": "Le forgeron répare quoi ? « l'épée du capitaine », sans préposition : COD."
+    },
+    {
+      "id": "fonctions-fr-027",
+      "notion": "fn-attribut",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Au tournoi, « Les juges ont déclaré Bram vainqueur. » Remets dans l'ordre la méthode pour trouver la fonction de « vainqueur ».",
+      "elements": [
+        "Je repère le verbe : « ont déclaré ».",
+        "Je cherche le COD : les juges ont déclaré qui ? « Bram ».",
+        "Je remplace le COD par un pronom : « Les juges l'ont déclaré vainqueur ».",
+        "« Vainqueur » reste en dehors du pronom : il ne fait pas partie du COD.",
+        "« Vainqueur » dit ce qu'est Bram selon les juges : c'est un attribut du COD."
+      ],
+      "explication": "Il faut d'abord trouver le COD, puis le remplacer par un pronom. Ce qui reste et caractérise ce COD est un attribut du COD.",
+      "regle": "L'attribut du COD caractérise le COD. Si l'on remplace le COD par un pronom, l'attribut reste en dehors.",
+      "application": "« Les juges l'ont déclaré vainqueur » : « vainqueur » reste, il caractérise Bram. Attribut du COD."
+    },
+    {
+      "id": "fonctions-fr-028",
+      "notion": "fn-expansions",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram décrit la salle du trésor et analyse ses phrases. Où est son erreur ?",
+      "lignes": [
+        "« un coffre en chêne » : « en chêne » est complément du nom.",
+        "« la couronne du roi » : « du roi » est épithète.",
+        "« des pièces brillantes » : « brillantes » est épithète.",
+        "« Orla, gardienne du trésor, compte les pièces » : « gardienne du trésor » est une apposition."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : « en chêne » précise « coffre » avec la préposition « en ».",
+        "C'est bien là ! « Du roi » n'est pas un adjectif : c'est un nom introduit par « du » (= de + le). Il complète « couronne » : c'est un complément du nom.",
+        "Cette ligne est juste : « brillantes » est un adjectif accolé au nom « pièces ».",
+        "Cette ligne est juste : le groupe est détaché par des virgules et désigne Orla."
+      ],
+      "regle": "Seul un adjectif peut être épithète. Un nom (ou un pronom) introduit par une préposition qui complète un nom est un complément du nom.",
+      "application": "« La couronne du roi » : « roi » est un nom introduit par « du » ; le groupe complète « couronne » : complément du nom."
+    }
+  ]
+}

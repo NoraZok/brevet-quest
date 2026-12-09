@@ -1,0 +1,742 @@
+{
+  "zone": "maths-espace",
+  "questions": [
+    {
+      "id": "espace-001",
+      "notion": "esp-solides",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien une pyramide à base carrée a-t-elle de faces, d'arêtes et de sommets ?",
+      "choix": [
+        "6 faces, 12 arêtes, 8 sommets",
+        "5 faces, 8 arêtes, 5 sommets",
+        "4 faces, 6 arêtes, 4 sommets",
+        "5 faces, 9 arêtes, 6 sommets"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ce sont les nombres du cube (ou du pavé droit).",
+        "Oui : 1 base carrée + 4 triangles = 5 faces ; 4 arêtes de base + 4 arêtes latérales = 8 ; 4 sommets de base + le sommet principal = 5.",
+        "Ce sont les nombres d'une pyramide à base triangulaire (tétraèdre).",
+        "Ce sont les nombres d'un prisme droit à base triangulaire."
+      ],
+      "regle": "Un prisme droit a deux bases superposables et parallèles, et des faces latérales rectangulaires. Une pyramide a une base (un polygone) et des faces latérales triangulaires qui se rejoignent en un sommet. Un cylindre a deux bases en forme de disque ; un cône, une seule base en disque et un sommet.",
+      "application": "Base carrée : 4 sommets et 4 arêtes. On ajoute le sommet principal et 4 arêtes qui y mènent. Faces : la base et 4 triangles."
+    },
+    {
+      "id": "espace-002",
+      "notion": "esp-solides",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold vend une tente de voyage. Elle a deux faces triangulaires superposables et parallèles, reliées par trois faces rectangulaires. Quelle est sa forme ?",
+      "choix": [
+        "Une pyramide à base carrée",
+        "Un prisme droit à base triangulaire",
+        "Un cône",
+        "Un pavé droit"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une pyramide n'a qu'une base, et ses faces latérales sont des triangles qui se rejoignent en un sommet.",
+        "Oui : deux bases triangulaires parallèles et superposables, et des faces latérales rectangulaires : c'est un prisme droit à base triangulaire.",
+        "Un cône a une base en forme de disque et une surface courbe, sans face plane triangulaire.",
+        "Un pavé droit n'a que des faces rectangulaires."
+      ],
+      "regle": "Un prisme droit a deux bases superposables et parallèles, et des faces latérales rectangulaires. Une pyramide a une base (un polygone) et des faces latérales triangulaires qui se rejoignent en un sommet. Un cylindre a deux bases en forme de disque ; un cône, une seule base en disque et un sommet.",
+      "application": "Deux bases triangulaires + trois rectangles : prisme droit à base triangulaire."
+    },
+    {
+      "id": "espace-003",
+      "notion": "esp-solides",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Un cube a 8 sommets.",
+          "vrai": true,
+          "explication": "Vrai : 4 en bas et 4 en haut."
+        },
+        {
+          "texte": "Un cube a 12 arêtes.",
+          "vrai": true,
+          "explication": "Vrai : 4 en bas, 4 en haut et 4 verticales."
+        },
+        {
+          "texte": "Un cône a deux sommets.",
+          "vrai": false,
+          "explication": "Faux : un cône a un seul sommet."
+        },
+        {
+          "texte": "Les faces latérales d'une pyramide sont des triangles.",
+          "vrai": true,
+          "explication": "Vrai : elles se rejoignent toutes au sommet principal."
+        },
+        {
+          "texte": "Une boule a des arêtes.",
+          "vrai": false,
+          "explication": "Faux : sa surface est entièrement courbe, sans arête."
+        },
+        {
+          "texte": "Les faces latérales d'un prisme droit sont des triangles.",
+          "vrai": false,
+          "explication": "Faux : ce sont des rectangles."
+        },
+        {
+          "texte": "Une pyramide à base hexagonale a 6 faces.",
+          "vrai": false,
+          "explication": "Faux : 6 faces latérales + la base = 7 faces."
+        },
+        {
+          "texte": "Un cylindre a deux bases en forme de disque.",
+          "vrai": true,
+          "explication": "Vrai : elles sont parallèles et de même rayon."
+        },
+        {
+          "texte": "Un tétraèdre a 4 faces triangulaires.",
+          "vrai": true,
+          "explication": "Vrai : c'est une pyramide à base triangulaire."
+        }
+      ],
+      "regle": "Un prisme droit a deux bases superposables et parallèles, et des faces latérales rectangulaires. Une pyramide a une base (un polygone) et des faces latérales triangulaires qui se rejoignent en un sommet. Un cylindre a deux bases en forme de disque ; un cône, une seule base en disque et un sommet."
+    },
+    {
+      "id": "espace-004",
+      "notion": "esp-solides",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien un prisme droit à base hexagonale a-t-il de faces ?",
+      "choix": [
+        "6",
+        "7",
+        "8",
+        "12"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "6, ce sont seulement les faces latérales : il faut ajouter les deux bases.",
+        "7, c'est le nombre de faces d'une pyramide à base hexagonale (une seule base).",
+        "Oui : 6 faces latérales rectangulaires + 2 bases hexagonales = 8 faces.",
+        "12, c'est le nombre de sommets (6 en bas, 6 en haut), pas de faces."
+      ],
+      "regle": "Un prisme droit a deux bases superposables et parallèles, et des faces latérales rectangulaires. Une pyramide a une base (un polygone) et des faces latérales triangulaires qui se rejoignent en un sommet. Un cylindre a deux bases en forme de disque ; un cône, une seule base en disque et un sommet.",
+      "application": "Un prisme a deux bases, et autant de faces latérales que la base a de côtés : 2 + 6 = 8 faces."
+    },
+    {
+      "id": "espace-005",
+      "notion": "esp-solides",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai compté les éléments d'une pyramide à base pentagonale (5 côtés). Où est mon erreur ?",
+      "lignes": [
+        "La base est un pentagone : elle a 5 arêtes.",
+        "Chaque sommet de la base est relié au sommet principal : 5 arêtes de plus, soit 10 arêtes.",
+        "Faces : la base et 5 triangles, soit 6 faces.",
+        "Sommets : ceux de la base, soit 5 sommets."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : 5 + 5 = 10 arêtes.",
+        "Cette ligne est juste : 1 + 5 = 6 faces.",
+        "C'est bien là ! Bram a oublié le sommet principal de la pyramide : 5 + 1 = 6 sommets."
+      ],
+      "regle": "Un prisme droit a deux bases superposables et parallèles, et des faces latérales rectangulaires. Une pyramide a une base (un polygone) et des faces latérales triangulaires qui se rejoignent en un sommet. Un cylindre a deux bases en forme de disque ; un cône, une seule base en disque et un sommet.",
+      "application": "Pyramide à base pentagonale : 10 arêtes, 6 faces et 6 sommets (5 pour la base + le sommet principal)."
+    },
+    {
+      "id": "espace-006",
+      "notion": "esp-solides",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le chapeau pointu du mage est fermé en bas par un disque de feutre et se termine en pointe. Quel solide modélise ce chapeau ?",
+      "choix": [
+        "Un cylindre",
+        "Une pyramide",
+        "Un cône",
+        "Une boule"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Un cylindre a deux disques, en haut et en bas, et pas de pointe.",
+        "Une pyramide a une base polygonale (avec des côtés droits), pas un disque.",
+        "Oui : une base en forme de disque et un sommet, c'est un cône.",
+        "Une boule n'a ni base plane ni pointe."
+      ],
+      "regle": "Un prisme droit a deux bases superposables et parallèles, et des faces latérales rectangulaires. Une pyramide a une base (un polygone) et des faces latérales triangulaires qui se rejoignent en un sommet. Un cylindre a deux bases en forme de disque ; un cône, une seule base en disque et un sommet.",
+      "application": "Une base en disque reliée par une surface courbe à un sommet : c'est un cône."
+    },
+    {
+      "id": "espace-007",
+      "notion": "esp-patrons",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le patron d'un cylindre est formé de :",
+      "choix": [
+        "deux disques et un rectangle",
+        "deux disques et un triangle",
+        "un disque et un secteur de disque",
+        "un carré et quatre triangles"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : les deux disques sont les bases, et le rectangle s'enroule pour former la surface latérale.",
+        "Un triangle ne peut pas s'enrouler en surface latérale de cylindre.",
+        "Un disque et un secteur de disque forment le patron d'un cône.",
+        "Un carré et quatre triangles forment le patron d'une pyramide à base carrée."
+      ],
+      "regle": "Un patron est une surface plane qu'on peut plier pour fabriquer un solide, sans recouvrement. Patron d'un cylindre : deux disques et un rectangle dont une dimension est le périmètre du disque. En perspective cavalière, les arêtes cachées sont en pointillés et des arêtes parallèles restent parallèles.",
+      "application": "La surface latérale d'un cylindre, déroulée, est un rectangle ; on y ajoute les deux disques des bases."
+    },
+    {
+      "id": "espace-008",
+      "notion": "esp-patrons",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Tu fabriques le patron d'une boîte à potions cylindrique de rayon 3 cm et de hauteur 10 cm. La surface latérale est un rectangle de largeur 10 cm. Quelle est sa longueur, arrondie au millimètre ?",
+      "choix": [
+        "10 cm",
+        "environ 9,4 cm",
+        "environ 18,8 cm",
+        "environ 28,3 cm"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "10 cm est la hauteur du cylindre, c'est l'autre dimension du rectangle.",
+        "9,4 cm vient de π × 3 : c'est seulement la moitié du périmètre du disque. Le périmètre vaut 2 × π × r.",
+        "Oui : le rectangle s'enroule autour du disque, sa longueur est le périmètre du disque : 2 × π × 3 ≈ 18,8 cm.",
+        "28,3 cm vient de π × 3² : c'est l'aire du disque (en cm²), pas son périmètre."
+      ],
+      "regle": "Un patron est une surface plane qu'on peut plier pour fabriquer un solide, sans recouvrement. Patron d'un cylindre : deux disques et un rectangle dont une dimension est le périmètre du disque. En perspective cavalière, les arêtes cachées sont en pointillés et des arêtes parallèles restent parallèles.",
+      "application": "Longueur du rectangle = périmètre du disque = 2 × π × 3 = 6π ≈ 18,8 cm."
+    },
+    {
+      "id": "espace-009",
+      "notion": "esp-patrons",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "En perspective cavalière, les arêtes cachées sont dessinées en pointillés.",
+          "vrai": true,
+          "explication": "Vrai : on les voit quand même, mais en pointillés."
+        },
+        {
+          "texte": "En perspective cavalière, des arêtes parallèles dans la réalité sont dessinées parallèles.",
+          "vrai": true,
+          "explication": "Vrai : c'est une règle de la perspective cavalière."
+        },
+        {
+          "texte": "En perspective cavalière, tous les angles droits sont dessinés droits.",
+          "vrai": false,
+          "explication": "Faux : seuls ceux de la face avant le sont ; les autres sont déformés."
+        },
+        {
+          "texte": "En perspective cavalière, la face avant est dessinée en vraie grandeur.",
+          "vrai": true,
+          "explication": "Vrai : les faces parallèles au plan de la feuille gardent leurs dimensions."
+        },
+        {
+          "texte": "Un patron de cube est formé de 6 carrés.",
+          "vrai": true,
+          "explication": "Vrai : un par face."
+        },
+        {
+          "texte": "Tout assemblage de 6 carrés est un patron de cube.",
+          "vrai": false,
+          "explication": "Faux : par exemple, 6 carrés alignés ne se replient pas en cube."
+        },
+        {
+          "texte": "Le patron d'un cône contient un secteur de disque.",
+          "vrai": true,
+          "explication": "Vrai : la surface latérale déroulée est un secteur de disque."
+        },
+        {
+          "texte": "Le patron d'un pavé droit contient des triangles.",
+          "vrai": false,
+          "explication": "Faux : il est formé de 6 rectangles."
+        },
+        {
+          "texte": "Le patron d'une pyramide à base carrée contient 5 triangles.",
+          "vrai": false,
+          "explication": "Faux : il contient 1 carré et 4 triangles."
+        }
+      ],
+      "regle": "Un patron est une surface plane qu'on peut plier pour fabriquer un solide, sans recouvrement. Patron d'un cylindre : deux disques et un rectangle dont une dimension est le périmètre du disque. En perspective cavalière, les arêtes cachées sont en pointillés et des arêtes parallèles restent parallèles."
+    },
+    {
+      "id": "espace-010",
+      "notion": "esp-patrons",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes pour dessiner un pavé droit en perspective cavalière.",
+      "elements": [
+        "Dessiner la face avant en vraie grandeur.",
+        "Tracer, depuis les sommets de la face avant, des fuyantes parallèles entre elles.",
+        "Reporter sur chaque fuyante la même longueur réduite (par exemple la moitié de la profondeur).",
+        "Relier les extrémités des fuyantes pour dessiner la face arrière.",
+        "Repasser en pointillés les arêtes cachées."
+      ],
+      "explication": "On part de la face avant, on trace les fuyantes, on les coupe à la bonne longueur, on ferme la face arrière, puis on termine par les pointillés.",
+      "regle": "Un patron est une surface plane qu'on peut plier pour fabriquer un solide, sans recouvrement. Patron d'un cylindre : deux disques et un rectangle dont une dimension est le périmètre du disque. En perspective cavalière, les arêtes cachées sont en pointillés et des arêtes parallèles restent parallèles.",
+      "application": "La face avant reste un vrai rectangle ; les fuyantes sont parallèles et de même longueur ; les arêtes invisibles sont en pointillés."
+    },
+    {
+      "id": "espace-011",
+      "notion": "esp-patrons",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Pour le plan du Dôme, j'ai dessiné un cube en perspective cavalière. Où est mon erreur ?",
+      "lignes": [
+        "Je dessine la face avant en vraie grandeur : un carré.",
+        "Je trace les fuyantes, parallèles entre elles, en biais.",
+        "Je réduis leur longueur, par exemple de moitié.",
+        "Je trace en traits pleins toutes les arêtes, même celles qu'on ne voit pas."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : la face avant n'est pas déformée.",
+        "Cette ligne est juste : les arêtes parallèles restent parallèles sur le dessin.",
+        "Cette ligne est juste : c'est ce qui donne l'impression de profondeur.",
+        "C'est bien là ! Les arêtes cachées doivent être tracées en **pointillés**, sinon on ne comprend plus le dessin."
+      ],
+      "regle": "Un patron est une surface plane qu'on peut plier pour fabriquer un solide, sans recouvrement. Patron d'un cylindre : deux disques et un rectangle dont une dimension est le périmètre du disque. En perspective cavalière, les arêtes cachées sont en pointillés et des arêtes parallèles restent parallèles.",
+      "application": "Dans le dessin du cube, les trois arêtes qui partent du sommet caché (à l'arrière, en bas) sont en pointillés."
+    },
+    {
+      "id": "espace-012",
+      "notion": "esp-patrons",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold découpe le patron d'un dé : 4 carrés en colonne, numérotés 1, 2, 3, 4 de haut en bas, plus un carré A collé à gauche du carré 2 et un carré B collé à droite du carré 2. Une fois le cube plié, quelle face est opposée à la face 1 ?",
+      "choix": [
+        "La face 2",
+        "La face 3",
+        "La face 4",
+        "La face A"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "La face 2 touche la face 1 dans le patron : elles ont une arête commune, elles sont voisines.",
+        "Oui : dans une colonne de 4 carrés qui s'enroule, deux faces séparées par une seule autre sont opposées : 1 et 3, puis 2 et 4.",
+        "Les faces 1 et 4 deviennent voisines quand la colonne s'enroule : 4 se replie contre 1.",
+        "A est collé au carré 2 ; une fois plié, A est opposé à B, et il touche la face 1."
+      ],
+      "regle": "Un patron est une surface plane qu'on peut plier pour fabriquer un solide, sans recouvrement. Patron d'un cylindre : deux disques et un rectangle dont une dimension est le périmètre du disque. En perspective cavalière, les arêtes cachées sont en pointillés et des arêtes parallèles restent parallèles.",
+      "application": "La colonne 1-2-3-4 fait le tour du cube : 1 est opposée à 3, 2 est opposée à 4. Les faces A et B, de part et d'autre de 2, sont opposées entre elles."
+    },
+    {
+      "id": "espace-013",
+      "notion": "esp-reperage",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "ABCDEFGH est un pavé droit : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. On prend A comme origine, avec B(6 ; 0 ; 0), D(0 ; 4 ; 0) et E(0 ; 0 ; 3). Quelles sont les coordonnées de G ?",
+      "choix": [
+        "(6 ; 4 ; 3)",
+        "(6 ; 0 ; 3)",
+        "(0 ; 4 ; 3)",
+        "(6 ; 4 ; 0)"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : pour aller de A à G, on avance de 6 (vers B), de 4 (vers D) et on monte de 3.",
+        "(6 ; 0 ; 3) sont les coordonnées de F, au-dessus de B.",
+        "(0 ; 4 ; 3) sont les coordonnées de H, au-dessus de D.",
+        "(6 ; 4 ; 0) sont les coordonnées de C : G est au-dessus de C, son altitude est 3."
+      ],
+      "regle": "Dans un pavé droit, un point est repéré par trois nombres : (abscisse ; ordonnée ; altitude). Pour trouver ses coordonnées, on compte combien on avance selon chaque arête issue de l'origine.",
+      "application": "G est au-dessus de C(6 ; 4 ; 0), à l'altitude AE = 3 : G(6 ; 4 ; 3)."
+    },
+    {
+      "id": "espace-014",
+      "notion": "esp-reperage",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "ABCDEFGH est un pavé droit : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. On prend A comme origine, avec B(6 ; 0 ; 0), D(0 ; 4 ; 0) et E(0 ; 0 ; 3). Quel sommet a pour coordonnées (6 ; 0 ; 3) ?",
+      "choix": [
+        "B",
+        "E",
+        "F",
+        "G"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "B(6 ; 0 ; 0) est au sol : son altitude est 0, pas 3.",
+        "E(0 ; 0 ; 3) est au-dessus de A : son abscisse est 0.",
+        "Oui : on avance de 6 vers B, pas du tout vers D, et on monte de 3 : c'est F, au-dessus de B.",
+        "G(6 ; 4 ; 3) a une ordonnée de 4, pas 0."
+      ],
+      "regle": "Dans un pavé droit, un point est repéré par trois nombres : (abscisse ; ordonnée ; altitude). Pour trouver ses coordonnées, on compte combien on avance selon chaque arête issue de l'origine.",
+      "application": "(6 ; 0 ; 3) : on est au-dessus de B(6 ; 0 ; 0), à l'altitude 3 : c'est F."
+    },
+    {
+      "id": "espace-015",
+      "notion": "esp-reperage",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La salle du trésor est un pavé droit ABCDEFGH : ABCD est le sol et E, F, G, H sont au-dessus de A, B, C, D. Avec A pour origine : B(6 ; 0 ; 0), D(0 ; 4 ; 0) et E(0 ; 0 ; 3). Une luciole flotte exactement au milieu de [AG]. Quelles sont ses coordonnées ?",
+      "choix": [
+        "(6 ; 4 ; 3)",
+        "(3 ; 2 ; 1,5)",
+        "(3 ; 2 ; 3)",
+        "(1,5 ; 2 ; 3)"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "(6 ; 4 ; 3) sont les coordonnées de G, pas du milieu de [AG].",
+        "Oui : A(0 ; 0 ; 0) et G(6 ; 4 ; 3), donc le milieu est à la moitié de chaque coordonnée : (3 ; 2 ; 1,5). C'est le centre de la salle.",
+        "(3 ; 2 ; 3) est au plafond (altitude 3) : il faut aussi prendre la moitié de l'altitude.",
+        "(1,5 ; 2 ; 3) : l'abscisse et l'altitude ont été mélangées. Le milieu est (6 ÷ 2 ; 4 ÷ 2 ; 3 ÷ 2)."
+      ],
+      "regle": "Dans un pavé droit, un point est repéré par trois nombres : (abscisse ; ordonnée ; altitude). Pour trouver ses coordonnées, on compte combien on avance selon chaque arête issue de l'origine.",
+      "application": "Le milieu de [AG], avec A à l'origine, a pour coordonnées la moitié de celles de G(6 ; 4 ; 3) : (3 ; 2 ; 1,5)."
+    },
+    {
+      "id": "espace-016",
+      "notion": "esp-reperage",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "ABCDEFGH est un pavé droit : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. On prend A comme origine, avec B(6 ; 0 ; 0), D(0 ; 4 ; 0) et E(0 ; 0 ; 3). Quels sommets ont une altitude égale à 0 ?",
+      "choix": [
+        "A, B, C et D",
+        "E, F, G et H",
+        "A, B, F et E",
+        "A, D, H et E"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : ce sont les sommets de la face du bas, ABCD.",
+        "E, F, G et H sont en haut : leur altitude est 3.",
+        "A, B, F, E sont les sommets ayant une ordonnée nulle (la face avant), mais E et F sont à l'altitude 3.",
+        "A, D, H, E sont les sommets ayant une abscisse nulle, mais E et H sont à l'altitude 3."
+      ],
+      "regle": "Dans un pavé droit, un point est repéré par trois nombres : (abscisse ; ordonnée ; altitude). Pour trouver ses coordonnées, on compte combien on avance selon chaque arête issue de l'origine.",
+      "application": "L'altitude est le troisième nombre : elle vaut 0 pour les sommets du bas, A, B, C et D."
+    },
+    {
+      "id": "espace-017",
+      "notion": "esp-reperage",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Dans la tour, la pièce est un pavé droit ABCDEFGH (ABCD au sol, E, F, G, H au-dessus de A, B, C, D) avec AB = 6, AD = 4 et AE = 3. J'ai cherché les coordonnées de H. Où est mon erreur ?",
+      "lignes": [
+        "A est l'origine ; l'arête [AB] porte les abscisses, [AD] les ordonnées et [AE] les altitudes.",
+        "Donc B(6 ; 0 ; 0), D(0 ; 4 ; 0) et E(0 ; 0 ; 3).",
+        "H est au-dessus de D, à l'altitude 3.",
+        "D a pour coordonnées (4 ; 0 ; 0).",
+        "Donc H(4 ; 0 ; 3)."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : c'est le choix du repère.",
+        "Cette ligne est juste.",
+        "Cette ligne est juste : DH = AE = 3.",
+        "C'est bien là ! Bram contredit la ligne 2 : D est sur l'axe des ordonnées, donc D(0 ; 4 ; 0), pas (4 ; 0 ; 0).",
+        "Cette ligne découle de l'erreur précédente. Le bon résultat est H(0 ; 4 ; 3)."
+      ],
+      "regle": "Dans un pavé droit, un point est repéré par trois nombres : (abscisse ; ordonnée ; altitude). Pour trouver ses coordonnées, on compte combien on avance selon chaque arête issue de l'origine.",
+      "application": "D(0 ; 4 ; 0) et H est 3 au-dessus : H(0 ; 4 ; 3)."
+    },
+    {
+      "id": "espace-018",
+      "notion": "esp-reperage",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "ABCDEFGH est un pavé droit : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. On prend A comme origine, avec B(6 ; 0 ; 0), D(0 ; 4 ; 0) et E(0 ; 0 ; 3). Range ces points du plus bas au plus haut.",
+      "elements": [
+        "C(6 ; 4 ; 0)",
+        "M(1 ; 3 ; 0,5)",
+        "N(5 ; 2 ; 1,2)",
+        "P(0 ; 3 ; 2)",
+        "G(6 ; 4 ; 3)"
+      ],
+      "explication": "On compare uniquement le troisième nombre, l'altitude : 0 ; 0,5 ; 1,2 ; 2 ; 3.",
+      "regle": "Dans un pavé droit, un point est repéré par trois nombres : (abscisse ; ordonnée ; altitude). Pour trouver ses coordonnées, on compte combien on avance selon chaque arête issue de l'origine.",
+      "application": "La hauteur d'un point se lit dans sa troisième coordonnée, l'altitude."
+    },
+    {
+      "id": "espace-019",
+      "notion": "esp-sphere",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla a noté cinq points sur son globe. Range-les du plus au sud au plus au nord.",
+      "elements": [
+        "(60° S ; 10° E)",
+        "(15° S ; 100° O)",
+        "(0° ; 30° E)",
+        "(25° N ; 5° O)",
+        "(70° N ; 120° E)"
+      ],
+      "explication": "Seule la latitude (le premier nombre) compte : 60° S, 15° S, 0° (équateur), 25° N, 70° N.",
+      "regle": "Sur la sphère terrestre, la latitude mesure l'angle au nord ou au sud de l'équateur (de 0° à 90° N ou S) ; la longitude mesure l'angle à l'est ou à l'ouest du méridien de Greenwich (de 0° à 180° E ou O). On écrit (latitude ; longitude).",
+      "application": "Plus une latitude sud est grande, plus le point est au sud ; plus une latitude nord est grande, plus il est au nord. La longitude n'intervient pas."
+    },
+    {
+      "id": "espace-020",
+      "notion": "esp-sphere",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la latitude du pôle Nord ?",
+      "choix": [
+        "0°",
+        "90° N",
+        "180° N",
+        "90° E"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "0° est la latitude de l'équateur.",
+        "Oui : le pôle Nord est à 90° au nord de l'équateur, la latitude maximale.",
+        "Une latitude ne dépasse jamais 90°.",
+        "« Est » s'emploie pour la longitude, pas pour la latitude."
+      ],
+      "regle": "Sur la sphère terrestre, la latitude mesure l'angle au nord ou au sud de l'équateur (de 0° à 90° N ou S) ; la longitude mesure l'angle à l'est ou à l'ouest du méridien de Greenwich (de 0° à 180° E ou O). On écrit (latitude ; longitude).",
+      "application": "La latitude va de 0° (équateur) à 90° N (pôle Nord) ou 90° S (pôle Sud)."
+    },
+    {
+      "id": "espace-021",
+      "notion": "esp-sphere",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "La longitude se mesure à partir du méridien de Greenwich.",
+          "vrai": true,
+          "explication": "Vrai : c'est le méridien de longitude 0°."
+        },
+        {
+          "texte": "La latitude va de 0° à 90° nord ou sud.",
+          "vrai": true,
+          "explication": "Vrai : 0° à l'équateur, 90° aux pôles."
+        },
+        {
+          "texte": "La longitude va de 0° à 180° est ou ouest.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Un parallèle est un demi-cercle qui relie les deux pôles.",
+          "vrai": false,
+          "explication": "Faux : ça, c'est un méridien. Un parallèle est un cercle parallèle à l'équateur."
+        },
+        {
+          "texte": "Tous les points d'un même méridien ont la même longitude.",
+          "vrai": true,
+          "explication": "Vrai : un méridien est formé des points de même longitude."
+        },
+        {
+          "texte": "Tous les points d'un même parallèle ont la même longitude.",
+          "vrai": false,
+          "explication": "Faux : ils ont la même latitude."
+        },
+        {
+          "texte": "L'équateur est un parallèle.",
+          "vrai": true,
+          "explication": "Vrai : c'est le parallèle de latitude 0°."
+        },
+        {
+          "texte": "Une latitude de 120° N est possible.",
+          "vrai": false,
+          "explication": "Faux : la latitude ne dépasse pas 90°."
+        },
+        {
+          "texte": "Paris est dans l'hémisphère Sud.",
+          "vrai": false,
+          "explication": "Faux : Paris est environ à 49° N."
+        }
+      ],
+      "regle": "Sur la sphère terrestre, la latitude mesure l'angle au nord ou au sud de l'équateur (de 0° à 90° N ou S) ; la longitude mesure l'angle à l'est ou à l'ouest du méridien de Greenwich (de 0° à 180° E ou O). On écrit (latitude ; longitude)."
+    },
+    {
+      "id": "espace-022",
+      "notion": "esp-sphere",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Sur la Terre, les points A(40° N ; 10° E) et B(40° N ; 50° E) sont :",
+      "choix": [
+        "sur le même méridien",
+        "sur le même parallèle",
+        "symétriques par rapport à l'équateur",
+        "sur l'équateur"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le même méridien demanderait la même longitude : 10° E et 50° E sont différentes.",
+        "Oui : ils ont la même latitude, 40° N, donc ils sont sur le même parallèle.",
+        "Deux points symétriques par rapport à l'équateur auraient des latitudes l'une nord, l'autre sud.",
+        "Un point de l'équateur a une latitude de 0°, pas 40° N."
+      ],
+      "regle": "Sur la sphère terrestre, la latitude mesure l'angle au nord ou au sud de l'équateur (de 0° à 90° N ou S) ; la longitude mesure l'angle à l'est ou à l'ouest du méridien de Greenwich (de 0° à 180° E ou O). On écrit (latitude ; longitude).",
+      "application": "Même latitude (40° N) : A et B sont sur le même parallèle."
+    },
+    {
+      "id": "espace-023",
+      "notion": "esp-sphere",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai repéré l'île du Dragon sur le globe d'Orla. Où est mon erreur ?",
+      "lignes": [
+        "L'île est à 30° au nord de l'équateur.",
+        "Donc sa latitude est 30° N.",
+        "Elle est à 20° à l'ouest du méridien de Greenwich.",
+        "Donc sa longitude est 20° E.",
+        "Ses coordonnées sont donc (30° N ; 20° E)."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : la latitude se compte depuis l'équateur.",
+        "Cette ligne est juste.",
+        "C'est bien là ! À l'ouest de Greenwich, la longitude est ouest : 20° O.",
+        "Cette ligne découle de l'erreur précédente. Les bonnes coordonnées sont (30° N ; 20° O)."
+      ],
+      "regle": "Sur la sphère terrestre, la latitude mesure l'angle au nord ou au sud de l'équateur (de 0° à 90° N ou S) ; la longitude mesure l'angle à l'est ou à l'ouest du méridien de Greenwich (de 0° à 180° E ou O). On écrit (latitude ; longitude).",
+      "application": "30° au nord de l'équateur et 20° à l'ouest de Greenwich : (30° N ; 20° O)."
+    },
+    {
+      "id": "espace-024",
+      "notion": "esp-sections",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "On coupe un cylindre de révolution par un plan parallèle à ses bases. Quelle est la section ?",
+      "choix": [
+        "Un rectangle",
+        "Un disque de même rayon que les bases",
+        "Un disque plus petit que les bases",
+        "Un triangle"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un rectangle s'obtient avec un plan parallèle à l'axe du cylindre, pas aux bases.",
+        "Oui : le cylindre a la même largeur partout, la section est un disque identique aux bases.",
+        "Ce serait le cas pour un cône, qui se rétrécit vers son sommet ; un cylindre, non.",
+        "Aucune section d'un cylindre par un plan parallèle aux bases n'a de coins."
+      ],
+      "regle": "Section par un plan parallèle à une face ou à la base : pavé droit → rectangle identique à cette face ; cylindre → disque de même rayon ; pyramide ou cône → réduction de la base. La section d'une boule par un plan est un disque.",
+      "application": "Parallèle aux bases d'un cylindre : la section est un disque de même rayon."
+    },
+    {
+      "id": "espace-025",
+      "notion": "esp-sections",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une boule de cristal a un rayon de 5 cm. On la coupe par un plan situé à 3 cm de son centre. La section est un disque. Quel est son rayon ?",
+      "choix": [
+        "2 cm",
+        "4 cm",
+        "5 cm",
+        "environ 5,8 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "2 cm, c'est 5 − 3 : on ne soustrait pas les longueurs. Il y a un triangle rectangle caché.",
+        "Oui : le centre de la boule, le centre de la section et un point du bord forment un triangle rectangle d'hypoténuse 5 cm. r² = 5² − 3² = 16, donc r = 4 cm.",
+        "5 cm serait le rayon si le plan passait par le centre de la boule.",
+        "5,8 cm vient de √(25 + 9) : on a additionné les carrés, alors que 5 cm est l'hypoténuse. La section ne peut pas être plus large que la boule."
+      ],
+      "regle": "Section par un plan parallèle à une face ou à la base : pavé droit → rectangle identique à cette face ; cylindre → disque de même rayon ; pyramide ou cône → réduction de la base. La section d'une boule par un plan est un disque. Pour une boule de rayon R coupée à une distance d du centre, le rayon r de la section vérifie r² = R² − d² (théorème de Pythagore).",
+      "application": "r² = 5² − 3² = 25 − 9 = 16, donc r = 4 cm."
+    },
+    {
+      "id": "espace-026",
+      "notion": "esp-sections",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "La section d'un cube par un plan parallèle à une face est un carré.",
+          "vrai": true,
+          "explication": "Vrai : c'est un carré identique à cette face."
+        },
+        {
+          "texte": "La section d'un cylindre par un plan parallèle à son axe est un rectangle.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "La section d'un cône par un plan parallèle à sa base est un triangle.",
+          "vrai": false,
+          "explication": "Faux : c'est un disque, plus petit que la base."
+        },
+        {
+          "texte": "La section d'une pyramide par un plan parallèle à sa base est une réduction de la base.",
+          "vrai": true,
+          "explication": "Vrai : même forme, en plus petit."
+        },
+        {
+          "texte": "La section d'une boule par un plan a toujours le même rayon que la boule.",
+          "vrai": false,
+          "explication": "Faux : seulement si le plan passe par le centre."
+        },
+        {
+          "texte": "La section d'un pavé droit par un plan parallèle à une face est un rectangle.",
+          "vrai": true,
+          "explication": "Vrai : il est identique à cette face."
+        },
+        {
+          "texte": "La section d'un cylindre par un plan parallèle à ses bases est un carré.",
+          "vrai": false,
+          "explication": "Faux : c'est un disque."
+        },
+        {
+          "texte": "La section d'une pyramide à base carrée par un plan parallèle à la base est un triangle.",
+          "vrai": false,
+          "explication": "Faux : c'est un carré, plus petit que la base."
+        },
+        {
+          "texte": "Pour une boule, la section la plus grande est obtenue avec un plan qui passe par le centre.",
+          "vrai": true,
+          "explication": "Vrai : c'est un grand cercle, de même rayon que la boule."
+        }
+      ],
+      "regle": "Section par un plan parallèle à une face ou à la base : pavé droit → rectangle identique à cette face ; cylindre → disque de même rayon ; pyramide ou cône → réduction de la base. La section d'une boule par un plan est un disque."
+    },
+    {
+      "id": "espace-027",
+      "notion": "esp-sections",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Un cône de révolution de hauteur 12 cm a une base de rayon 6 cm. Je le coupe par un plan parallèle à la base, à 4 cm du sommet, pour tailler une pointe de flèche. Où est mon erreur ?",
+      "lignes": [
+        "La section est un disque.",
+        "Ce disque est une réduction de la base.",
+        "Le coefficient de réduction est 4 ÷ 12 = 1/3.",
+        "Le rayon de la section est 6 × 3 = 18 cm."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : le plan est parallèle à la base.",
+        "Cette ligne est juste : le petit cône au-dessus du plan est une réduction du grand.",
+        "Cette ligne est juste : on compare les hauteurs depuis le sommet.",
+        "C'est bien là ! Pour une réduction de coefficient 1/3, on multiplie par 1/3, donc on divise par 3 : 6 ÷ 3 = 2 cm. Un rayon de 18 cm, plus grand que la base, était absurde."
+      ],
+      "regle": "Section par un plan parallèle à une face ou à la base : pavé droit → rectangle identique à cette face ; cylindre → disque de même rayon ; pyramide ou cône → réduction de la base. La section d'une boule par un plan est un disque.",
+      "application": "Le petit cône est une réduction de coefficient 4/12 = 1/3 : rayon de la section = 6 × 1/3 = 2 cm."
+    },
+    {
+      "id": "espace-028",
+      "notion": "esp-sections",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un cube d'arête 5 cm est coupé par un plan parallèle à l'une de ses faces. Quelle est la section ?",
+      "choix": [
+        "Un carré de côté 5 cm",
+        "Un carré de côté 2,5 cm",
+        "Un rectangle de 5 cm sur 10 cm",
+        "Un triangle"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : un plan parallèle à une face coupe le cube selon un carré identique à cette face.",
+        "La section ne dépend pas de l'endroit où l'on coupe : elle a toujours la taille d'une face, 5 cm de côté.",
+        "Aucune dimension du cube ne mesure 10 cm : la section est contenue dans le cube.",
+        "Une section triangulaire s'obtient en coupant un coin du cube, pas avec un plan parallèle à une face."
+      ],
+      "regle": "Section par un plan parallèle à une face ou à la base : pavé droit → rectangle identique à cette face ; cylindre → disque de même rayon ; pyramide ou cône → réduction de la base. La section d'une boule par un plan est un disque.",
+      "application": "Parallèle à une face, la section d'un cube d'arête 5 cm est un carré de 5 cm de côté."
+    }
+  ]
+}

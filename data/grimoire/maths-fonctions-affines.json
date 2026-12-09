@@ -1,0 +1,44 @@
+{
+  "zone": "maths-fonctions-affines",
+  "titre": "Fonctions linéaires et affines",
+  "regles": [
+    {
+      "titre": "Fonction affine, fonction linéaire",
+      "texte": "Une fonction **affine** s'écrit **f(x) = ax + b**, où a et b sont des nombres fixés. Si b = 0, elle s'écrit **f(x) = ax** : elle est **linéaire**. Toute fonction linéaire est donc affine. Si a = 0, la fonction est **constante** : f(x) = b."
+    },
+    {
+      "titre": "Linéaire = proportionnalité",
+      "texte": "Une fonction linéaire f(x) = ax modélise une **situation de proportionnalité** : a est le **coefficient de proportionnalité**. Augmenter de t %, c'est appliquer x ↦ (1 + t/100)x ; baisser de t %, c'est appliquer x ↦ (1 − t/100)x."
+    },
+    {
+      "titre": "Les deux coefficients",
+      "texte": "Dans f(x) = ax + b, **a** est le **coefficient directeur** : quand x augmente de 1, f(x) augmente de a (ou diminue, si a est négatif). **b** est l'**ordonnée à l'origine** : **b = f(0)**."
+    },
+    {
+      "titre": "La représentation graphique",
+      "texte": "La courbe d'une fonction affine est une **droite**. Elle coupe l'axe des ordonnées au point **(0 ; b)**. Si a > 0, elle **monte** ; si a < 0, elle **descend** ; si a = 0, elle est horizontale. Une fonction linéaire est représentée par une droite qui **passe par l'origine**."
+    },
+    {
+      "titre": "Retrouver une fonction affine",
+      "texte": "Si on connaît deux images, **a = (différence des images) ÷ (différence des nombres de départ)**. Ensuite, on trouve **b** en remplaçant x par un nombre connu dans ax + b. Si f est linéaire, une seule image suffit : a = f(x) ÷ x."
+    }
+  ],
+  "methode": [
+    "Écris la forme de la fonction : f(x) = ax + b (ou f(x) = ax si elle est linéaire).",
+    "Calcule a : différence des images divisée par la différence des nombres de départ.",
+    "Remplace a, puis utilise une image connue pour trouver b.",
+    "Écris l'expression complète de f.",
+    "Vérifie avec l'autre image connue."
+  ],
+  "exemple": {
+    "enonce": "f est affine, avec f(1) = 4 et f(3) = 10. Trouve l'expression de f.",
+    "solution": [
+      "f est affine, donc f(x) = ax + b.",
+      "a = (10 − 4) ÷ (3 − 1) = 6 ÷ 2 = 3.",
+      "f(x) = 3x + b et f(1) = 4, donc 3 × 1 + b = 4, d'où b = 1.",
+      "Conclusion : f(x) = 3x + 1.",
+      "Vérification : f(3) = 3 × 3 + 1 = 10."
+    ]
+  },
+  "piege": "Lire a et b dans l'ordre d'écriture. Dans f(x) = 6 − 3x, le coefficient directeur est −3 (le nombre qui multiplie x, avec son signe) et l'ordonnée à l'origine est 6. Autre piège : croire qu'une situation « prix fixe + prix par unité » est proportionnelle. Elle est affine, pas linéaire."
+}

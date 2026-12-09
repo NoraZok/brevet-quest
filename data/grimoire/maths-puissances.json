@@ -1,0 +1,44 @@
+{
+  "zone": "maths-puissances",
+  "titre": "Puissances, notation scientifique et racine carrée",
+  "regles": [
+    {
+      "titre": "Puissance d'un nombre",
+      "texte": "Pour n entier, n ≥ 1 : **aⁿ = a × a × … × a (n facteurs)**. Exemple : 2⁵ = 2 × 2 × 2 × 2 × 2 = 32. L'exposant **compte les facteurs**, il ne multiplie pas : 2⁵ n'est pas 10. Avec une base négative, on applique la règle des signes : (−2)³ = −8."
+    },
+    {
+      "titre": "Puissances de 10",
+      "texte": "**10ⁿ = 1 suivi de n zéros** (10⁴ = 10 000). **10⁻ⁿ = 1/10ⁿ** : le 1 est au n-ième rang après la virgule (10⁻³ = 0,001). Et 10⁰ = 1. Pour calculer 10⁴ × 10³, reviens à la définition : 10 000 × 1 000 = 10⁷."
+    },
+    {
+      "titre": "Notation scientifique",
+      "texte": "Un nombre positif s'écrit **a × 10ⁿ avec 1 ≤ a < 10** : un seul chiffre non nul avant la virgule. 45 000 = 4,5 × 10⁴ et 0,00072 = 7,2 × 10⁻⁴. Un nombre plus petit que 1 a un **exposant négatif**."
+    },
+    {
+      "titre": "Préfixes",
+      "texte": "**giga (G) 10⁹**, **méga (M) 10⁶**, **kilo (k) 10³**, **milli (m) 10⁻³**, **micro (µ) 10⁻⁶**, **nano (n) 10⁻⁹**. Exemple : 7 µm = 7 × 10⁻⁶ m."
+    },
+    {
+      "titre": "Racine carrée",
+      "texte": "**√a est le nombre positif dont le carré vaut a** : √81 = 9. Connais les carrés parfaits jusqu'à 144. Pour encadrer √50 : 49 < 50 < 64, donc 7 < √50 < 8. Attention : **√(36 + 64) = √100 = 10**, pas √36 + √64."
+    }
+  ],
+  "methode": [
+    "Pour une puissance : écris le produit de facteurs, puis calcule.",
+    "Pour une puissance de 10 : compte les zéros (exposant positif) ou le rang du 1 après la virgule (exposant négatif).",
+    "Pour la notation scientifique : place la virgule après le premier chiffre non nul.",
+    "Compte de combien de rangs la virgule s'est déplacée : ce sera la valeur de l'exposant.",
+    "Choisis le signe de l'exposant : positif pour un nombre au moins égal à 10, négatif pour un nombre plus petit que 1.",
+    "Vérifie en recalculant a × 10ⁿ."
+  ],
+  "exemple": {
+    "enonce": "Écris 0,00038 en notation scientifique.",
+    "solution": [
+      "Premier chiffre non nul : 3, donc a = 3,8.",
+      "De 0,00038 à 3,8, la virgule se déplace de 4 rangs vers la droite.",
+      "0,00038 est plus petit que 1 : l'exposant est négatif.",
+      "0,00038 = 3,8 × 10⁻⁴. Vérification : 3,8 × 0,0001 = 0,00038."
+    ]
+  },
+  "piege": "Confondre puissance et multiplication : 2⁵ = 32, pas 10, et 10⁻³ = 0,001, pas −1 000 (un exposant négatif ne rend pas le nombre négatif). Autre piège : écrire 45 × 10³ en croyant que c'est la notation scientifique ; le nombre devant doit être entre 1 et 10."
+}

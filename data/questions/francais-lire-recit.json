@@ -1,0 +1,583 @@
+{
+  "zone": "francais-lire-recit",
+  "questions": [
+    {
+      "id": "lire-recit-001",
+      "notion": "rec-narrateur",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Ce matin-là, je compris que je ne reverrais jamais mon village. » Quel type de narrateur raconte cette histoire ?",
+      "choix": [
+        "Un narrateur extérieur à l'histoire",
+        "Forcément l'auteur du livre",
+        "Un narrateur personnage, qui raconte à la première personne",
+        "Il n'y a pas de narrateur"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Un narrateur extérieur ne participe pas à l'histoire et raconte avec « il » ou « elle ». Ici, celui qui raconte dit « je » et vit l'événement.",
+        "Le « je » d'un roman n'est pas forcément l'auteur : l'auteur peut inventer un personnage qui raconte. Seule une autobiographie garantit que c'est lui.",
+        "Oui : celui qui raconte dit « je » et vit lui-même ce qu'il raconte (il quitte son village). C'est un narrateur personnage.",
+        "Tout récit a un narrateur : c'est la voix qui raconte. Ici, cette voix dit « je »."
+      ],
+      "regle": "Le narrateur est la voix qui raconte. Il peut être personnage de l'histoire (il dit « je ») ou extérieur à l'histoire (il raconte avec « il » ou « elle »).",
+      "application": "« Je compris », « mon village » : celui qui raconte est aussi celui qui vit l'action. C'est un narrateur personnage."
+    },
+    {
+      "id": "lire-recit-002",
+      "notion": "rec-narrateur",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Qu'est-ce qui distingue l'auteur du narrateur ?",
+      "choix": [
+        "Ce sont toujours la même personne.",
+        "Le narrateur est toujours un personnage de l'histoire.",
+        "L'auteur est la personne réelle qui écrit le livre ; le narrateur est la voix qui raconte dans le texte.",
+        "L'auteur est forcément le personnage principal."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Pas toujours : dans un roman, l'auteur invente souvent un narrateur différent de lui. Ils ne se confondent que dans l'autobiographie.",
+        "Non : le narrateur peut être extérieur à l'histoire et raconter à la 3e personne, sans y participer.",
+        "Oui : l'auteur existe dans la réalité (son nom est sur la couverture) ; le narrateur n'existe que dans le texte.",
+        "Non : l'auteur écrit l'histoire, il n'en est pas forcément un personnage. Dans un roman, le héros est le plus souvent inventé."
+      ],
+      "regle": "L'auteur est une personne réelle qui écrit. Le narrateur est la voix qui raconte, à l'intérieur du texte. Ils ne sont la même personne que dans un récit autobiographique.",
+      "application": "Quand tu analyses un récit, parle du « narrateur » et non de l'auteur pour désigner celui qui raconte."
+    },
+    {
+      "id": "lire-recit-003",
+      "notion": "rec-narrateur",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla te tend un vieux manuscrit : « Le chevalier poussa la porte de la tour. Il ne vit personne et monta l'escalier en silence. » Qui raconte ?",
+      "choix": [
+        "Un narrateur personnage, car il raconte une action",
+        "Un narrateur extérieur à l'histoire, qui raconte à la 3e personne",
+        "Le chevalier lui-même, puisqu'il est le héros",
+        "L'auteur, qui raconte sa propre vie"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Raconter une action ne fait pas du narrateur un personnage. Ici, il ne dit jamais « je » et ne participe pas à la scène.",
+        "Oui : le chevalier est désigné par « il » ; celui qui raconte ne fait pas partie de la scène. C'est un narrateur extérieur.",
+        "Si le chevalier racontait, il dirait « je poussai la porte ». Ici, il est désigné par « il » : quelqu'un d'autre raconte.",
+        "Rien n'indique une autobiographie : le récit est à la 3e personne et raconte l'histoire d'un chevalier."
+      ],
+      "regle": "Un récit à la 3e personne (il, elle), dans lequel celui qui raconte n'apparaît pas, a un narrateur extérieur à l'histoire.",
+      "application": "« Le chevalier poussa », « il ne vit » : le héros est désigné à la 3e personne et le narrateur reste invisible. C'est un narrateur extérieur."
+    },
+    {
+      "id": "lire-recit-004",
+      "notion": "rec-narrateur",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans une autobiographie…",
+      "choix": [
+        "le narrateur est toujours extérieur à l'histoire.",
+        "l'auteur invente un héros qui n'a rien à voir avec lui.",
+        "le récit est forcément écrit à la 3e personne.",
+        "l'auteur, le narrateur et le personnage principal sont la même personne."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "C'est l'inverse : dans une autobiographie, le narrateur raconte sa propre vie, il en est donc le personnage principal.",
+        "Inventer un héros sans lien avec soi, c'est écrire un roman, pas une autobiographie.",
+        "L'autobiographie est en général écrite à la 1re personne : l'auteur dit « je » pour parler de lui.",
+        "Oui : dans une autobiographie, une personne réelle raconte sa propre vie. Auteur, narrateur et personnage se confondent."
+      ],
+      "regle": "L'autobiographie est le récit qu'une personne réelle fait de sa propre vie : l'auteur, le narrateur et le personnage principal sont la même personne.",
+      "application": "C'est le seul cas où l'on peut dire que le « je » qui raconte est bien l'auteur du livre."
+    },
+    {
+      "id": "lire-recit-005",
+      "notion": "rec-narrateur",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Auteur, narrateur, personnage : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Le narrateur est la voix qui raconte l'histoire.", "vrai": true, "explication": "Vrai : c'est sa définition." },
+        { "texte": "L'auteur et le narrateur sont toujours la même personne.", "vrai": false, "explication": "Faux : seulement dans l'autobiographie." },
+        { "texte": "Un narrateur extérieur raconte avec « il » ou « elle ».", "vrai": true, "explication": "Vrai : il ne participe pas à l'histoire." },
+        { "texte": "Dans une autobiographie, l'auteur raconte sa propre vie.", "vrai": true, "explication": "Vrai : auteur, narrateur et personnage se confondent." },
+        { "texte": "Le narrateur d'un roman est forcément le héros.", "vrai": false, "explication": "Faux : il peut être extérieur, ou être un simple témoin." },
+        { "texte": "Un narrateur témoin peut raconter l'histoire d'un autre personnage.", "vrai": true, "explication": "Vrai : il dit « je » mais raconte surtout ce qu'a vécu quelqu'un d'autre." },
+        { "texte": "L'auteur d'un roman est un personnage inventé.", "vrai": false, "explication": "Faux : l'auteur est une personne réelle. C'est le narrateur qui n'existe que dans le texte." },
+        { "texte": "Un récit à la 3e personne est forcément une autobiographie.", "vrai": false, "explication": "Faux : l'autobiographie est en général écrite à la 1re personne." },
+        { "texte": "Le nom de l'auteur figure sur la couverture du livre.", "vrai": true, "explication": "Vrai : l'auteur est la personne réelle qui signe l'œuvre." },
+        { "texte": "Un narrateur qui dit « je » ne peut pas mentir ni se tromper.", "vrai": false, "explication": "Faux : il ne voit que sa part de l'histoire et peut se tromper, ou même cacher des choses au lecteur." }
+      ],
+      "regle": "L'auteur écrit ; le narrateur raconte ; les personnages agissent. Seule l'autobiographie réunit les trois en une même personne."
+    },
+    {
+      "id": "lire-recit-006",
+      "notion": "rec-narrateur",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé le début d'un roman trouvé dans la bibliothèque de la tour : « J'avais douze ans quand mon oncle m'emmena pour la première fois sur son bateau. » Où est mon erreur ?",
+      "lignes": [
+        "Le narrateur dit « je » : il raconte à la première personne.",
+        "Il participe à l'histoire : c'est un narrateur personnage.",
+        "Comme le texte dit « je », le narrateur est forcément l'auteur du livre.",
+        "Donc ce roman est une autobiographie."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « j'avais », « m'emmena » sont à la première personne.",
+        "Cette ligne est juste : c'est lui qui monte sur le bateau, il vit l'histoire.",
+        "C'est là ! Un auteur de roman peut inventer un personnage qui dit « je ». Le « je » ne prouve pas que le narrateur soit l'auteur.",
+        "Cette ligne découle de l'erreur : rien ne prouve qu'il s'agisse de la vie de l'auteur. Ici, Bram parle même d'un roman, donc d'une fiction."
+      ],
+      "regle": "Un récit à la première personne a un narrateur personnage, mais ce narrateur n'est l'auteur que dans une autobiographie.",
+      "application": "Le narrateur est un personnage qui dit « je ». Pour savoir s'il s'agit de l'auteur, il faudrait d'autres indices, comme le mot « souvenirs » ou « autobiographie » sur la couverture."
+    },
+    {
+      "id": "lire-recit-007",
+      "notion": "rec-focalisation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Marc regardait la mer. Il se demandait si son père rentrerait avant la nuit ; il avait peur, mais il n'osait pas le dire. » Quel est le point de vue adopté ?",
+      "choix": [
+        "La focalisation externe",
+        "La focalisation interne",
+        "La focalisation omnisciente",
+        "Aucun point de vue : c'est un dialogue"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "En focalisation externe, on ne connaît pas les pensées des personnages. Or ici, on sait ce que Marc se demande et ce qu'il ressent.",
+        "Oui : on voit ce que voit Marc (la mer) et on connaît ses pensées et sa peur, et seulement les siennes. C'est la focalisation interne.",
+        "Le narrateur omniscient sait tout de tous les personnages, et parfois l'avenir. Ici, on reste dans la tête de Marc seul.",
+        "Il n'y a aucune réplique entre guillemets ni de tiret : c'est un passage de récit. Et tout récit adopte un point de vue."
+      ],
+      "regle": "En focalisation interne, le récit est vu à travers un seul personnage : on connaît ses perceptions, ses pensées et ses sentiments, mais pas ceux des autres.",
+      "application": "« Il se demandait », « il avait peur » : on entre dans la tête de Marc, et de lui seul. C'est une focalisation interne."
+    },
+    {
+      "id": "lire-recit-008",
+      "notion": "rec-focalisation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold raconte : « Un homme en manteau noir entra dans l'auberge. Il s'assit près du feu, commanda une soupe et posa son épée sur la table. Les clients se turent. » Quel est le point de vue adopté ?",
+      "choix": [
+        "La focalisation externe",
+        "La focalisation interne, celle de l'homme en noir",
+        "La focalisation omnisciente",
+        "La focalisation interne, celle des clients"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le narrateur décrit seulement ce qu'on voit, comme une caméra. On ne sait ni qui est l'homme, ni ce qu'il pense, ni ce que pensent les clients.",
+        "On ne connaît rien des pensées de l'homme en noir : on ne voit que ses gestes, de l'extérieur.",
+        "Un narrateur omniscient nous dirait qui est cet homme, ce qu'il veut et ce que pensent les autres. Ici, rien de tout cela.",
+        "On ne sait pas ce que ressentent les clients : on voit seulement qu'ils se taisent."
+      ],
+      "regle": "En focalisation externe, le narrateur décrit uniquement ce qu'un observateur extérieur pourrait voir et entendre, sans entrer dans les pensées. Cela crée souvent du mystère.",
+      "application": "Des gestes (entrer, s'asseoir, commander, poser l'épée), aucun sentiment, aucune pensée : c'est une focalisation externe, qui rend l'homme en noir mystérieux."
+    },
+    {
+      "id": "lire-recit-009",
+      "notion": "rec-focalisation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Le roi croyait son royaume en paix. Il ignorait qu'au même moment, son frère préparait une trahison, et que, dix ans plus tard, ce complot changerait tout. » Quel est le point de vue adopté ?",
+      "choix": [
+        "La focalisation interne",
+        "La focalisation externe",
+        "La focalisation omnisciente",
+        "Aucun point de vue : c'est un texte argumentatif"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "En focalisation interne, on ne sait que ce que sait le personnage. Or ici, le narrateur révèle ce que le roi **ignore**.",
+        "En focalisation externe, on ne connaît pas les pensées. Ici, on sait ce que croit le roi et ce que prépare son frère.",
+        "Oui : le narrateur sait ce que pense le roi, ce que fait son frère ailleurs au même moment, et même ce qui arrivera dix ans plus tard. Il sait tout.",
+        "Le texte ne défend pas une opinion : il raconte une histoire. C'est un récit."
+      ],
+      "regle": "Le narrateur omniscient sait tout : les pensées de plusieurs personnages, ce qui se passe en plusieurs lieux, le passé et l'avenir.",
+      "application": "« Il ignorait que », « au même moment », « dix ans plus tard » : le narrateur en sait plus que le roi. C'est une focalisation omnisciente."
+    },
+    {
+      "id": "lire-recit-010",
+      "notion": "rec-focalisation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla te met au défi : quel indice permet de reconnaître une focalisation externe ?",
+      "choix": [
+        "Le narrateur connaît les pensées de tous les personnages.",
+        "Le récit est écrit à la première personne.",
+        "Le narrateur révèle l'avenir des personnages.",
+        "Le narrateur ne décrit que ce qu'on voit et entend, sans entrer dans les pensées."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Connaître les pensées de tous les personnages, c'est le propre du narrateur omniscient.",
+        "Un récit à la première personne est le plus souvent en focalisation interne : on connaît les pensées de celui qui dit « je ».",
+        "Annoncer l'avenir est un indice de focalisation omnisciente.",
+        "Oui : en focalisation externe, le narrateur est comme une caméra. Il montre les gestes et les paroles, jamais les pensées."
+      ],
+      "regle": "Interne : à travers un personnage. Externe : de l'extérieur, sans les pensées. Omnisciente : le narrateur sait tout.",
+      "application": "L'absence de pensées et de sentiments exprimés est l'indice principal de la focalisation externe."
+    },
+    {
+      "id": "lire-recit-011",
+      "notion": "rec-focalisation",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Les points de vue : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "En focalisation interne, on voit l'histoire à travers les yeux d'un personnage.", "vrai": true, "explication": "Vrai : on partage ses perceptions et ses pensées." },
+        { "texte": "En focalisation externe, on connaît les pensées du héros.", "vrai": false, "explication": "Faux : en focalisation externe, on ne voit que l'extérieur." },
+        { "texte": "Le narrateur omniscient peut annoncer ce qui arrivera plus tard.", "vrai": true, "explication": "Vrai : il sait tout, y compris l'avenir." },
+        { "texte": "La phrase « Elle pensait à sa sœur » ne peut pas être en focalisation externe.", "vrai": true, "explication": "Vrai : elle révèle une pensée, ce que la focalisation externe ne fait pas." },
+        { "texte": "La focalisation externe dévoile les sentiments des personnages.", "vrai": false, "explication": "Faux : elle les laisse deviner par les gestes, sans les dire." },
+        { "texte": "Un récit à la 3e personne ne peut pas être en focalisation interne.", "vrai": false, "explication": "Faux : « Il avait peur, il se demandait… » est à la 3e personne et en focalisation interne." },
+        { "texte": "Le narrateur omniscient connaît les pensées de plusieurs personnages.", "vrai": true, "explication": "Vrai : c'est un de ses indices." },
+        { "texte": "En focalisation interne, le lecteur en sait plus que le personnage.", "vrai": false, "explication": "Faux : il en sait autant que lui, pas plus." },
+        { "texte": "Le point de vue ne peut jamais changer au cours d'un roman.", "vrai": false, "explication": "Faux : un roman peut passer d'un personnage à l'autre, ou d'une focalisation à une autre." },
+        { "texte": "La focalisation externe ressemble à une caméra qui filme de l'extérieur.", "vrai": true, "explication": "Vrai : elle montre les gestes et les paroles, pas les pensées." }
+      ],
+      "regle": "Interne : à travers un personnage. Externe : de l'extérieur, sans les pensées. Omnisciente : le narrateur sait tout."
+    },
+    {
+      "id": "lire-recit-012",
+      "notion": "rec-focalisation",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai étudié ce passage : « Léa ouvrit la lettre. Ses mains tremblaient : et si c'était un refus ? Elle n'osait pas lire la première ligne. » Où est mon erreur ?",
+      "lignes": [
+        "On suit Léa : le texte décrit ce qu'elle fait et ce qu'elle ressent.",
+        "La question « et si c'était un refus ? » est une pensée de Léa.",
+        "Le narrateur ne connaît donc que l'extérieur des personnages : c'est une focalisation externe.",
+        "Ce point de vue nous fait partager l'inquiétude de Léa."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : on suit Léa, ses gestes et son trouble (« ses mains tremblaient »).",
+        "Cette ligne est juste : cette question, c'est Léa qui se la pose.",
+        "C'est là ! Bram vient de repérer une pensée de Léa : le narrateur entre dans sa tête. C'est donc une focalisation **interne**, pas externe.",
+        "Cette ligne est juste : c'est justement l'effet de la focalisation interne. On vit l'attente avec Léa."
+      ],
+      "regle": "Dès que le récit révèle les pensées ou les sentiments d'un personnage, et seulement les siens, la focalisation est interne.",
+      "application": "« Et si c'était un refus ? » et « elle n'osait pas » révèlent l'intérieur de Léa : c'est une focalisation interne, qui fait partager son angoisse."
+    },
+    {
+      "id": "lire-recit-013",
+      "notion": "rec-enonciation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Je te rejoins ici demain. » Quels indices montrent que cet énoncé est ancré dans la situation d'énonciation ?",
+      "choix": [
+        "Le verbe au passé simple",
+        "Les pronoms « je » et « te » et les mots « ici » et « demain »",
+        "Les expressions « ce jour-là » et « le lendemain »",
+        "L'emploi de la 3e personne"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le verbe « rejoins » est au présent, pas au passé simple. Et le passé simple est justement le temps des récits coupés de la situation d'énonciation.",
+        "Oui : « je » et « te » désignent celui qui parle et celui qui écoute ; « ici » et « demain » se comprennent par rapport au lieu et au jour où l'on parle.",
+        "Ces expressions n'apparaissent pas dans la phrase, et ce sont des repères de récit coupé.",
+        "La phrase utilise la 1re et la 2e personne (je, te), pas la 3e."
+      ],
+      "regle": "Un énoncé est ancré dans la situation d'énonciation quand on ne le comprend qu'en sachant qui parle, à qui, où et quand : je/tu, ici, maintenant, hier, demain, présent, passé composé, futur.",
+      "application": "Pour savoir où est « ici » et quand est « demain », il faut connaître la situation de celui qui parle : l'énoncé est ancré."
+    },
+    {
+      "id": "lire-recit-014",
+      "notion": "rec-enonciation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Bram écrit la chronique de la tour, un récit au passé coupé de la situation d'énonciation : « Le messager arriva un soir d'hiver. Il repartit ___ à l'aube. » Quel indicateur de temps convient ?",
+      "choix": ["demain", "le lendemain", "hier", "aujourd'hui"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Demain » se comprend par rapport au jour où l'on parle : il appartient à un énoncé ancré, pas à une chronique au passé.",
+        "Oui : « le lendemain » se repère par rapport au soir d'hiver du récit, pas par rapport au moment où Bram écrit. C'est un repère de récit coupé.",
+        "« Hier » renvoie au jour qui précède celui où l'on parle, et il placerait le départ avant l'arrivée : impossible ici.",
+        "« Aujourd'hui » désigne le jour où l'on parle : il ne convient pas dans un récit au passé simple."
+      ],
+      "regle": "Dans un récit coupé de la situation d'énonciation, on emploie des repères liés au récit : la veille, le lendemain, ce jour-là, à ce moment-là, là-bas.",
+      "application": "Le messager repart le jour qui suit son arrivée : « le lendemain », repère interne au récit."
+    },
+    {
+      "id": "lire-recit-015",
+      "notion": "rec-enonciation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un récit coupé de la situation d'énonciation (un conte, un roman au passé), quels sont les deux temps principaux ?",
+      "choix": [
+        "Le présent et le passé composé",
+        "Le futur et le conditionnel",
+        "L'impératif et le subjonctif",
+        "Le passé simple et l'imparfait"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Le présent et le passé composé sont surtout les temps de l'énoncé ancré : une lettre, un dialogue, un journal.",
+        "Le futur se repère par rapport au moment où l'on parle : il appartient surtout à l'énoncé ancré. Le conditionnel n'est pas un temps de base du récit.",
+        "L'impératif et le subjonctif sont des modes, pas les temps de base d'un récit.",
+        "Oui : le passé simple pour les actions de premier plan, l'imparfait pour les descriptions et l'arrière-plan."
+      ],
+      "regle": "Récit coupé : passé simple et imparfait (avec plus-que-parfait), 3e personne, repères comme « ce jour-là ». Énoncé ancré : présent, passé composé, futur, « je/tu », « hier », « demain ».",
+      "application": "« Il était une fois un roi qui vivait… Un jour, il partit… » : imparfait et passé simple, temps du récit coupé."
+    },
+    {
+      "id": "lire-recit-016",
+      "notion": "rec-enonciation",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Orla teste tes réflexes : énoncé ancré ou coupé ? Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Je », « tu », « ici », « maintenant » renvoient à la situation d'énonciation.", "vrai": true, "explication": "Vrai : on ne les comprend qu'en sachant qui parle, où et quand." },
+        { "texte": "« La veille » est un repère d'énoncé ancré.", "vrai": false, "explication": "Faux : « la veille » se repère dans le récit, c'est un repère d'énoncé coupé. L'énoncé ancré dit « hier »." },
+        { "texte": "Une lettre est souvent un énoncé ancré dans la situation d'énonciation.", "vrai": true, "explication": "Vrai : quelqu'un s'adresse à quelqu'un, en disant « je » et « tu »." },
+        { "texte": "Le passé simple est le temps typique d'un énoncé ancré.", "vrai": false, "explication": "Faux : c'est le temps du récit coupé. L'énoncé ancré emploie plutôt le passé composé." },
+        { "texte": "« Hier » désigne le jour qui précède celui où l'on parle.", "vrai": true, "explication": "Vrai : c'est un repère de l'énoncé ancré." },
+        { "texte": "Un récit à la 3e personne au passé simple est coupé de la situation d'énonciation.", "vrai": true, "explication": "Vrai : on le comprend sans savoir qui le raconte, ni quand." },
+        { "texte": "« Demain » appartient à un énoncé coupé de la situation d'énonciation.", "vrai": false, "explication": "Faux : « demain » dépend du jour où l'on parle. Le récit coupé dit « le lendemain »." },
+        { "texte": "L'impératif ne s'emploie jamais dans un énoncé ancré.", "vrai": false, "explication": "Faux : un ordre s'adresse à quelqu'un, c'est typique de l'énoncé ancré." },
+        { "texte": "Dans un dialogue, on ne trouve jamais de « je ».", "vrai": false, "explication": "Faux : les personnages qui dialoguent disent « je » et « tu »." },
+        { "texte": "« Ce jour-là » est un repère du récit coupé.", "vrai": true, "explication": "Vrai : il se repère par rapport au récit." }
+      ],
+      "regle": "Énoncé ancré : je/tu, ici, maintenant, hier, demain, présent, passé composé, futur. Énoncé coupé : il/elle, ce jour-là, la veille, le lendemain, passé simple, imparfait."
+    },
+    {
+      "id": "lire-recit-017",
+      "notion": "rec-enonciation",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé ce billet d'Orla : « Cher Bram, je t'écris de la bibliothèque. Hier, j'ai trouvé un grimoire étrange ; je te le montrerai demain. » Où est mon erreur ?",
+      "lignes": [
+        "C'est un billet : Orla s'adresse directement à Bram.",
+        "Les pronoms « je » et « te » désignent celle qui écrit et celui qui lit.",
+        "« Hier » et « demain » se comprennent par rapport au jour où Orla écrit.",
+        "Les temps employés (présent, passé composé, futur) sont ceux du récit coupé.",
+        "Ce texte est donc coupé de la situation d'énonciation."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « Cher Bram » montre qu'Orla s'adresse à lui.",
+        "Cette ligne est juste : « je » = Orla, « te » = Bram.",
+        "Cette ligne est juste : ce sont des repères liés au moment où l'on écrit.",
+        "C'est là ! Le présent, le passé composé et le futur sont les temps de l'énoncé **ancré**. Le récit coupé emploie le passé simple et l'imparfait.",
+        "Cette ligne découle de l'erreur : tous les indices (je/tu, hier, demain, temps) montrent que le billet est ancré dans la situation d'énonciation."
+      ],
+      "regle": "Une lettre ou un billet est un énoncé ancré : on y trouve je/tu, des repères comme hier et demain, et les temps présent, passé composé et futur.",
+      "application": "« J'écris » (présent), « j'ai trouvé » (passé composé), « je montrerai » (futur), « hier », « demain » : le billet est ancré dans la situation d'énonciation."
+    },
+    {
+      "id": "lire-recit-018",
+      "notion": "rec-implicite",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Quand Lucas rentra, la cuisine était couverte de farine. Le paquet gisait, éventré, sous la table, et le chien, blanc des oreilles à la queue, remuait joyeusement la queue. » Que peut-on comprendre ?",
+      "choix": [
+        "Lucas avait préparé un gâteau avant de partir.",
+        "Le chien est naturellement blanc.",
+        "Le chien a joué avec le paquet de farine.",
+        "Un voleur est entré dans la maison."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Rien ne l'indique : Lucas découvre le désordre en rentrant, il en est surpris.",
+        "Le texte insiste sur la farine partout : si le chien est blanc « des oreilles à la queue », c'est qu'il en est couvert.",
+        "Oui : le paquet éventré, la farine partout, le chien tout blanc et content… Le texte ne le dit pas, mais les indices désignent le coupable.",
+        "Aucun indice ne parle d'un voleur : rien ne manque, et tout renvoie au chien et à la farine."
+      ],
+      "regle": "Comprendre l'implicite, c'est déduire ce que le texte ne dit pas directement, à partir d'indices précis.",
+      "application": "Indices : paquet « éventré », farine partout, chien « blanc des oreilles à la queue » et joyeux. Déduction : c'est le chien qui a renversé la farine."
+    },
+    {
+      "id": "lire-recit-019",
+      "notion": "rec-implicite",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Bram arrive en retard pour la troisième fois de la semaine. Orla le regarde et dit : « Bravo, quelle ponctualité ! » Que veut-elle dire ?",
+      "choix": [
+        "Elle le félicite sincèrement d'être à l'heure.",
+        "Elle lui reproche son retard en disant le contraire de ce qu'elle pense.",
+        "Elle ne s'est pas rendu compte qu'il était en retard.",
+        "Elle parle d'un autre apprenti."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Bram est en retard pour la troisième fois : il serait étonnant qu'Orla le félicite sincèrement pour sa ponctualité.",
+        "Oui : c'est de l'ironie. Orla dit le contraire de ce qu'elle pense pour se moquer gentiment de Bram et lui faire un reproche.",
+        "Elle le regarde et parle de ponctualité justement parce qu'elle a remarqué son retard.",
+        "Elle regarde Bram en parlant : c'est bien à lui qu'elle s'adresse."
+      ],
+      "regle": "L'ironie consiste à dire le contraire de ce qu'on pense, en comptant sur le contexte pour que l'autre comprenne. C'est une forme d'implicite.",
+      "application": "Le contexte (troisième retard) montre qu'Orla pense l'inverse de ce qu'elle dit : « Bravo » est un reproche ironique."
+    },
+    {
+      "id": "lire-recit-020",
+      "notion": "rec-implicite",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Grimbold détailla les bottes trouées et le manteau rapiécé du voyageur, puis, sans un mot, lui montra seulement les dagues les moins chères. » Que pense Grimbold, sans le dire ?",
+      "choix": [
+        "Il pense que le voyageur n'a pas les moyens de s'offrir mieux.",
+        "Il veut faire un cadeau au voyageur.",
+        "Il n'a plus d'autres armes à vendre.",
+        "Il trouve les vêtements du voyageur élégants."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : il observe des vêtements usés, puis ne propose que les dagues bon marché. Il en déduit, sans le dire, que le voyageur est pauvre.",
+        "Rien n'évoque un cadeau : il lui montre des dagues à vendre, simplement les moins chères.",
+        "Le texte dit qu'il montre « seulement » les moins chères : c'est donc qu'il en a d'autres.",
+        "« Trouées » et « rapiécé » décrivent des vêtements usés, pas élégants."
+      ],
+      "regle": "Les gestes et les regards d'un personnage révèlent souvent ses pensées. Pour les interpréter, relie chaque indice du texte à ce qu'il suggère.",
+      "application": "Grimbold regarde les vêtements (« trouées », « rapiécé »), puis choisit « seulement les dagues les moins chères » : il juge le voyageur pauvre."
+    },
+    {
+      "id": "lire-recit-021",
+      "notion": "rec-implicite",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Le soir, Inès contemplait enfin la médaille posée sur son bureau. Trois mois plus tôt, elle s'était inscrite au club de natation sans savoir nager le crawl. Elle avait passé tout l'été à s'entraîner. Le matin même, elle avait remporté la course. » Remets les événements dans l'ordre où ils se sont réellement produits.",
+      "elements": [
+        "Inès s'inscrit au club de natation.",
+        "Inès s'entraîne tout l'été.",
+        "Inès remporte la course.",
+        "Inès contemple sa médaille."
+      ],
+      "explication": "Le texte commence par la fin (le soir, la médaille), puis revient en arrière grâce au plus-que-parfait et aux repères « trois mois plus tôt » et « le matin même ». Dans la réalité : l'inscription, l'entraînement, la course, puis la médaille le soir.",
+      "regle": "Un récit ne suit pas toujours l'ordre chronologique : un retour en arrière (souvent au plus-que-parfait) raconte des faits antérieurs. Les indicateurs de temps permettent de reconstituer l'ordre réel.",
+      "application": "« Trois mois plus tôt » (inscription), « tout l'été » (entraînement), « le matin même » (course), « le soir » (médaille)."
+    },
+    {
+      "id": "lire-recit-022",
+      "notion": "rec-implicite",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Au brevet, une question te demande d'interpréter ce que ressent un personnage. Remets dans l'ordre les étapes d'une réponse bien construite.",
+      "elements": [
+        "Je relis la question et je repère ce qu'elle demande.",
+        "Je réponds par une phrase complète qui donne mon interprétation.",
+        "Je cite entre guillemets un passage du texte qui la justifie.",
+        "J'explique en quoi cette citation prouve ma réponse."
+      ],
+      "explication": "On comprend d'abord la question, on affirme sa réponse, on la prouve par une citation, puis on explique le lien entre la citation et la réponse. Une citation seule, sans explication, ne suffit pas.",
+      "regle": "Une bonne réponse de compréhension suit trois temps : j'affirme, je cite, j'explique.",
+      "application": "Exemple : « Thomas est en colère. Il ferme la porte "d'un coup sec". Ce geste brusque montre son agacement. »"
+    },
+    {
+      "id": "lire-recit-023",
+      "notion": "rec-implicite",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai interprété ce passage : « Thomas ferma la porte d'un coup sec, jeta son sac dans un coin et monta dans sa chambre sans dire bonsoir. » Où est mon erreur ?",
+      "lignes": [
+        "Le narrateur ne dit pas directement ce que ressent Thomas.",
+        "Mais ses gestes sont des indices : porte fermée d'un coup sec, sac jeté, pas de bonsoir.",
+        "J'en déduis que Thomas est de très bonne humeur.",
+        "Pour le prouver, je cite « d'un coup sec » et « sans dire bonsoir »."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : aucun mot comme « colère » ou « tristesse » n'apparaît.",
+        "Cette ligne est juste : Bram a bien relevé les indices.",
+        "C'est là ! Des gestes brusques et l'absence de salut ne traduisent pas la bonne humeur, mais la **colère** ou la **contrariété**.",
+        "Cette ligne découle de l'erreur : les citations sont bien choisies, mais elles prouvent l'inverse de ce que dit Bram."
+      ],
+      "regle": "Une interprétation doit s'appuyer sur les indices du texte et être cohérente avec eux.",
+      "application": "Porte claquée, sac jeté, pas de bonsoir : Thomas est contrarié ou en colère, même si le texte ne le dit pas."
+    },
+    {
+      "id": "lire-recit-024",
+      "notion": "rec-genres",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel genre désigne un récit bref, centré sur peu de personnages, qui se termine souvent par une fin surprenante (une chute) ?",
+      "choix": ["Le roman", "La nouvelle", "La fable", "La pièce de théâtre"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le roman est un récit long, avec souvent de nombreux personnages et plusieurs intrigues.",
+        "Oui : la nouvelle est un récit court, concentré sur une action, qui se termine souvent par une chute. Maupassant en a écrit plus de trois cents.",
+        "La fable est un court récit, souvent en vers, qui met en scène des animaux et se termine par une morale.",
+        "Le théâtre n'est pas un récit raconté par un narrateur : il est écrit pour être joué, sous forme de répliques."
+      ],
+      "regle": "Les grands genres : le roman (long), la nouvelle (court, souvent avec une chute), le conte, la fable (avec une morale), le théâtre (pour être joué), la poésie, l'autobiographie.",
+      "application": "Brièveté, peu de personnages et fin surprenante : ce sont les marques de la nouvelle."
+    },
+    {
+      "id": "lire-recit-025",
+      "notion": "rec-genres",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla résume un récit : « Chaque matin, la carafe d'eau posée près du lit du héros est vide. Il dort seul, porte fermée à clé. Il se demande s'il devient fou ou si un être invisible boit son eau. » À quel registre appartient ce récit ?",
+      "choix": ["Le merveilleux", "Le comique", "L'épique", "Le fantastique"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Dans le merveilleux (les contes de fées), le surnaturel est accepté sans étonnement. Ici, le héros doute et s'inquiète.",
+        "Rien ne cherche à faire rire : le héros a peur de devenir fou.",
+        "L'épique raconte des exploits héroïques et des combats grandioses, ce qui n'est pas le cas ici.",
+        "Oui : un phénomène étrange survient dans un monde réaliste, et le héros hésite entre une explication rationnelle (la folie) et une explication surnaturelle (un être invisible). C'est le fantastique."
+      ],
+      "regle": "Le fantastique fait surgir un phénomène étrange dans un cadre réaliste et laisse hésiter, le personnage comme le lecteur, entre une explication rationnelle et une explication surnaturelle.",
+      "application": "Folie ou être invisible ? Cette hésitation est la marque du fantastique. C'est l'intrigue du « Horla » de Maupassant."
+    },
+    {
+      "id": "lire-recit-026",
+      "notion": "rec-genres",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Genres et registres : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Le registre comique cherche à faire rire.", "vrai": true, "explication": "Vrai : par des situations, des mots ou des personnages ridicules." },
+        { "texte": "Dans le merveilleux, le surnaturel est accepté comme normal.", "vrai": true, "explication": "Vrai : dans un conte, personne ne s'étonne qu'une fée apparaisse." },
+        { "texte": "Le fantastique fait hésiter entre une explication rationnelle et une explication surnaturelle.", "vrai": true, "explication": "Vrai : c'est sa marque principale." },
+        { "texte": "Une fable ne contient jamais de morale.", "vrai": false, "explication": "Faux : la fable délivre en général une morale, comme chez La Fontaine." },
+        { "texte": "Le registre lyrique exprime surtout des sentiments personnels.", "vrai": true, "explication": "Vrai : souvent à la 1re personne, en poésie notamment." },
+        { "texte": "Le registre épique raconte des actions ordinaires et banales.", "vrai": false, "explication": "Faux : l'épique raconte des exploits héroïques, avec exagération." },
+        { "texte": "Le registre pathétique cherche à faire rire le lecteur.", "vrai": false, "explication": "Faux : il cherche à émouvoir, à provoquer la pitié." },
+        { "texte": "Un roman est toujours plus court qu'une nouvelle.", "vrai": false, "explication": "Faux : c'est l'inverse, la nouvelle est un récit bref." },
+        { "texte": "Le théâtre est écrit pour être joué sur scène.", "vrai": true, "explication": "Vrai : il se compose de répliques et de didascalies." },
+        { "texte": "Dans un conte merveilleux, les animaux qui parlent étonnent tous les personnages.", "vrai": false, "explication": "Faux : dans le merveilleux, le surnaturel paraît normal, personne ne s'en étonne." }
+      ],
+      "regle": "Genre = forme du texte (roman, nouvelle, conte, fable, théâtre, poésie). Registre = effet recherché (comique, pathétique, lyrique, épique, fantastique…)."
+    },
+    {
+      "id": "lire-recit-027",
+      "notion": "rec-genres",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai rangé les livres de la bibliothèque de la tour selon leur genre ou leur registre. Une de mes étiquettes est fausse : laquelle ?",
+      "lignes": [
+        "Un récit long, avec de nombreux personnages et plusieurs intrigues : un roman.",
+        "Un poème où l'auteur exprime sa tristesse à la première personne : registre épique.",
+        "Une histoire où une fée transforme une citrouille en carrosse, sans que personne ne s'en étonne : du merveilleux.",
+        "Le récit des exploits d'un héros qui affronte seul une armée entière : registre épique."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : longueur, nombreux personnages, intrigues multiples, ce sont les marques du roman.",
+        "C'est là ! Exprimer ses sentiments personnels, à la première personne, c'est le registre **lyrique**. L'épique raconte des exploits.",
+        "Cette ligne est juste : le surnaturel est accepté comme normal, c'est le merveilleux.",
+        "Cette ligne est juste : un héros surhumain qui affronte une armée, c'est l'épique."
+      ],
+      "regle": "Le registre lyrique exprime des émotions personnelles (amour, tristesse, nostalgie) ; le registre épique célèbre des exploits héroïques en les grandissant.",
+      "application": "Un poète qui dit sa tristesse à la première personne : registre lyrique."
+    },
+    {
+      "id": "lire-recit-028",
+      "notion": "rec-genres",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla te raconte un conte de la Forêt des Mots. Remets les étapes du schéma narratif dans l'ordre.",
+      "elements": [
+        "Situation initiale : un jeune forgeron vit paisiblement dans son village.",
+        "Élément perturbateur : un dragon vole la grande cloche du village.",
+        "Péripéties : le forgeron traverse la forêt et surmonte plusieurs épreuves.",
+        "Élément de résolution : il ruse avec le dragon et récupère la cloche.",
+        "Situation finale : le village fête son retour et la cloche sonne de nouveau."
+      ],
+      "explication": "Le schéma narratif d'un conte suit cinq étapes : un équilibre de départ, un événement qui le rompt, des aventures, un événement qui règle le problème, puis un nouvel équilibre.",
+      "regle": "Schéma narratif : situation initiale, élément perturbateur, péripéties, élément de résolution, situation finale.",
+      "application": "Le vol de la cloche rompt la paix du village ; la ruse du forgeron résout le problème et ramène un nouvel équilibre."
+    }
+  ]
+}

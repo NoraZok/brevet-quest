@@ -1,0 +1,47 @@
+{
+  "zone": "maths-aires-volumes",
+  "titre": "Aires et volumes",
+  "regles": [
+    {
+      "titre": "Les aires à connaître",
+      "texte": "Rectangle : **L × l**. Triangle : **base × hauteur ÷ 2**. Parallélogramme : **base × hauteur**. Disque : **π × r²**. Une aire s'exprime en unités carrées : 1 m² = 10 000 cm²."
+    },
+    {
+      "titre": "Prisme droit et cylindre",
+      "texte": "**V = aire de la base × hauteur**. Pour un pavé droit : L × l × h. Pour un cylindre : **π × r² × h**."
+    },
+    {
+      "titre": "Pyramide et cône",
+      "texte": "**V = aire de la base × hauteur ÷ 3**. Pour un cône : **π × r² × h ÷ 3**. Une pyramide (ou un cône) a un volume **3 fois plus petit** que le prisme (ou le cylindre) de même base et de même hauteur."
+    },
+    {
+      "titre": "Sphère et boule",
+      "texte": "La sphère est la surface, la boule est le solide plein. Aire de la sphère : **4 × π × r²**. Volume de la boule : **4/3 × π × r³**."
+    },
+    {
+      "titre": "Unités de volume",
+      "texte": "**1 dm³ = 1 L**, 1 cm³ = 1 mL, **1 m³ = 1 000 L**. Chaque unité de volume vaut 1 000 fois la suivante : 1 m³ = 1 000 dm³ = 1 000 000 cm³."
+    },
+    {
+      "titre": "Agrandissement et réduction",
+      "texte": "Si toutes les longueurs sont multipliées par k : les longueurs sont multipliées par **k**, les aires par **k²**, les volumes par **k³**. Les angles ne changent pas. Si k > 1, c'est un agrandissement ; si 0 < k < 1, une réduction."
+    }
+  ],
+  "methode": [
+    "Reconnais le solide (prisme, cylindre, pyramide, cône, boule) et écris sa formule.",
+    "Repère les mesures utiles : rayon (et non diamètre), hauteur perpendiculaire à la base.",
+    "Calcule l'aire de la base si besoin, puis le volume ; garde π dans le calcul jusqu'à la fin.",
+    "Arrondis seulement à la fin, avec l'unité (cm², cm³…).",
+    "Convertis si on te demande des litres : 1 dm³ = 1 L."
+  ],
+  "exemple": {
+    "enonce": "Un cône a un rayon de 3 cm et une hauteur de 10 cm. Calcule son volume, puis le volume d'un agrandissement de ce cône de rapport 2.",
+    "solution": [
+      "V = π × r² × h ÷ 3 = π × 3² × 10 ÷ 3 = 30π cm³.",
+      "30π ≈ 94,2 cm³.",
+      "Agrandissement de rapport 2 : les volumes sont multipliés par 2³ = 8.",
+      "V' = 8 × 30π = 240π ≈ 754 cm³."
+    ]
+  },
+  "piege": "Prendre le diamètre à la place du rayon, ou oublier le « ÷ 3 » de la pyramide et du cône. Autre piège : dans un agrandissement de rapport 2, le volume n'est pas multiplié par 2 mais par 2³ = 8."
+}

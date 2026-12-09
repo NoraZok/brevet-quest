@@ -1,0 +1,42 @@
+{
+  "zone": "francais-figures",
+  "titre": "Les figures de style",
+  "regles": [
+    {
+      "titre": "Rapprocher : comparaison, métaphore, personnification",
+      "texte": "La **comparaison** rapproche un comparé et un comparant avec un **outil** (comme, tel, pareil à, ainsi que, ressembler à, sembler…) : « Ses yeux brillaient comme deux étoiles ». La **métaphore** fait ce rapprochement **sans outil** : « La mer est un miroir ». La **personnification** prête des traits humains à une chose, un animal ou une idée : « Le vent hurlait sa colère »."
+    },
+    {
+      "titre": "Exagérer ou atténuer : hyperbole, litote, euphémisme",
+      "texte": "L'**hyperbole** exagère pour frapper ou amuser : « Je te l'ai dit mille fois ». La **litote** dit moins pour faire entendre plus, souvent avec une négation : « Ce n'est pas mauvais » pour « c'est délicieux ». L'**euphémisme** adoucit une réalité pénible : « Il nous a quittés » pour « il est mort »."
+    },
+    {
+      "titre": "Opposer : antithèse et oxymore",
+      "texte": "L'**antithèse** oppose deux mots ou deux idées dans la phrase ou le passage : « Le jour, le désert brûle ; la nuit, il glace ». L'**oxymore** réunit deux termes contraires **dans le même groupe de mots** : « un silence assourdissant », « cette obscure clarté » (Corneille)."
+    },
+    {
+      "titre": "Répéter et accumuler : anaphore, énumération, gradation",
+      "texte": "L'**anaphore** répète un mot ou un groupe de mots **au début** de plusieurs phrases ou vers : « Je veux voyager. Je veux apprendre. Je veux vivre. » L'**énumération** est une liste. La **gradation** est une liste rangée par **intensité** croissante ou décroissante : « Va, cours, vole » (Corneille)."
+    },
+    {
+      "titre": "Toujours dire l'effet",
+      "texte": "Au brevet, nommer la figure ne rapporte qu'une partie des points : il faut **expliquer son effet**. Une métaphore crée une image, une hyperbole insiste ou fait rire, une antithèse met un contraste en relief, une anaphore martèle une idée, une gradation fait monter la tension."
+    }
+  ],
+  "methode": [
+    "Repère l'expression qui sort de l'ordinaire et cite-la entre guillemets.",
+    "Observe sa construction : y a-t-il un rapprochement, une exagération, une opposition, une répétition ?",
+    "Cherche l'indice décisif : un outil de comparaison, une négation, deux contraires dans le même groupe, un mot répété en tête…",
+    "Nomme précisément la figure.",
+    "Explique l'effet produit sur le lecteur et ce qu'il révèle du texte ou du personnage."
+  ],
+  "exemple": {
+    "enonce": "Analyse la phrase : « La ville était une fourmilière : partout des cris, partout des pas pressés, partout des visages inquiets. »",
+    "solution": [
+      "« La ville était une fourmilière » : la ville est rapprochée d'une fourmilière sans outil de comparaison. C'est une métaphore.",
+      "« partout des cris, partout des pas pressés, partout des visages inquiets » : le mot « partout » est répété en tête de chaque groupe. C'est une anaphore, qui accompagne une énumération.",
+      "Effet : la métaphore montre une foule nombreuse et agitée, comme des fourmis ; l'anaphore et l'énumération donnent l'impression que l'agitation est partout et rythment la phrase."
+    ]
+  },
+  "piege": "Confondre comparaison et métaphore : cherche toujours l'outil de comparaison, et pense à « tel », « pareil à », « ressembler à », pas seulement à « comme ». Autre piège : appeler oxymore une simple antithèse. Si les deux contraires sont dans des groupes de mots différents, c'est une antithèse."
+}

@@ -1,0 +1,735 @@
+{
+  "zone": "francais-subordonnees",
+  "questions": [
+    {
+      "id": "subordonnees-001",
+      "notion": "sub-relative",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Le guide qui nous accompagne connaît la forêt », quelle est la fonction du pronom relatif « qui » ?",
+      "choix": [
+        "Sujet de « accompagne »",
+        "COD de « accompagne »",
+        "Sujet de « connaît »",
+        "Complément de l'antécédent « guide »"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : qui est-ce qui nous accompagne ? « qui », c'est-à-dire le guide.",
+        "Le COD de « accompagne » est « nous » (il accompagne qui ? nous). « Qui » est le sujet.",
+        "Le sujet de « connaît » est « le guide », dans la principale. Le pronom « qui » a sa fonction dans la relative, auprès de « accompagne ».",
+        "C'est la fonction de la subordonnée relative entière (« qui nous accompagne »), pas celle du pronom à l'intérieur de la relative."
+      ],
+      "regle": "Le pronom relatif reprend son antécédent et a une **fonction dans la subordonnée relative** : « qui » est sujet, « que » est COD, « dont » remplace un complément construit avec « de », « où » est complément circonstanciel de lieu ou de temps. Pour la trouver, remplace le pronom par son antécédent dans la relative.",
+      "application": "Dans la relative, on remplace « qui » par l'antécédent : « le guide nous accompagne ». « Qui » est donc sujet de « accompagne »."
+    },
+    {
+      "id": "subordonnees-002",
+      "notion": "sub-relative",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla pointe sa carte : « Voici la grotte où dort le dragon. » Quelle est la fonction de « où » dans la relative ?",
+      "choix": [
+        "Complément circonstanciel de lieu de « dort »",
+        "Sujet de « dort »",
+        "COD de « dort »",
+        "Adverbe interrogatif"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le dragon dort où ? dans la grotte. « Où » reprend « grotte » et indique le lieu.",
+        "Le sujet de « dort » est « le dragon », placé après le verbe. Qui est-ce qui dort ? le dragon.",
+        "« Dormir » n'a pas de COD. « Où » indique le lieu où se passe l'action.",
+        "Aucune question n'est posée : « où » reprend l'antécédent « grotte ». C'est un pronom relatif."
+      ],
+      "regle": "Le pronom relatif reprend son antécédent et a une **fonction dans la subordonnée relative** : « qui » est sujet, « que » est COD, « dont » remplace un complément construit avec « de », « où » est complément circonstanciel de lieu ou de temps. Pour la trouver, remplace le pronom par son antécédent dans la relative.",
+      "application": "On remplace « où » par l'antécédent : « le dragon dort dans la grotte ». « Où » est complément circonstanciel de lieu de « dort »."
+    },
+    {
+      "id": "subordonnees-003",
+      "notion": "sub-relative",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Les amis que j'ai invités arrivent ce soir », quelle est la fonction de « que » ?",
+      "choix": [
+        "COD de « ai invités »",
+        "Sujet de « ai invités »",
+        "Sujet de « arrivent »",
+        "Aucune : c'est une conjonction de subordination"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : j'ai invité qui ? « que », c'est-à-dire les amis. C'est d'ailleurs pour cela que « invités » s'accorde.",
+        "Le sujet de « ai invités » est « j' » : qui est-ce qui a invité ? moi.",
+        "Le sujet de « arrivent » est « les amis », dans la principale.",
+        "Ce « que » reprend l'antécédent « amis » : c'est un pronom relatif, il a donc une fonction."
+      ],
+      "regle": "Le pronom relatif reprend son antécédent et a une **fonction dans la subordonnée relative** : « qui » est sujet, « que » est COD, « dont » remplace un complément construit avec « de », « où » est complément circonstanciel de lieu ou de temps. Pour la trouver, remplace le pronom par son antécédent dans la relative.",
+      "application": "On remplace « que » par l'antécédent : « j'ai invité les amis ». « Que » est COD de « ai invités »."
+    },
+    {
+      "id": "subordonnees-004",
+      "notion": "sub-relative",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans le registre de Grimbold : « C'est un client dont je connais le père. » Quelle est la fonction de « dont » ?",
+      "choix": [
+        "Complément du nom « père »",
+        "COD de « connais »",
+        "Sujet de « connais »",
+        "COI de « connais »"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : je connais le père de ce client. « Dont » remplace « de ce client », qui complète le nom « père ».",
+        "Le COD de « connais » est « le père » : je connais qui ? le père.",
+        "Le sujet de « connais » est « je ».",
+        "« Connaître » se construit sans préposition (connaître quelqu'un) : il n'a pas de COI."
+      ],
+      "regle": "Le pronom relatif reprend son antécédent et a une **fonction dans la subordonnée relative** : « qui » est sujet, « que » est COD, « dont » remplace un complément construit avec « de », « où » est complément circonstanciel de lieu ou de temps. Pour la trouver, remplace le pronom par son antécédent dans la relative.",
+      "application": "On remplace « dont » par « de ce client » : « je connais le père de ce client ». « Dont » est complément du nom « père »."
+    },
+    {
+      "id": "subordonnees-005",
+      "notion": "sub-relative",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Fonction du pronom relatif : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« L'arbre qui tombe » : « qui » est sujet de « tombe ».",
+          "vrai": true,
+          "explication": "Vrai : l'arbre tombe."
+        },
+        {
+          "texte": "« Le film que je regarde » : « que » est sujet de « regarde ».",
+          "vrai": false,
+          "explication": "Faux : je regarde le film. « Que » est COD."
+        },
+        {
+          "texte": "« La ville où j'habite » : « où » est complément circonstanciel de lieu.",
+          "vrai": true,
+          "explication": "Vrai : j'habite dans la ville."
+        },
+        {
+          "texte": "« Le livre dont je parle » : « dont » est COD de « parle ».",
+          "vrai": false,
+          "explication": "Faux : je parle du livre. « Dont » est COI."
+        },
+        {
+          "texte": "« Le jour où il est parti » : « où » est complément circonstanciel de temps.",
+          "vrai": true,
+          "explication": "Vrai : il est parti ce jour-là."
+        },
+        {
+          "texte": "« La fille que je vois » : « que » est COD de « vois ».",
+          "vrai": true,
+          "explication": "Vrai : je vois la fille."
+        },
+        {
+          "texte": "« Le chat qui dort » : « qui » est COD de « dort ».",
+          "vrai": false,
+          "explication": "Faux : le chat dort. « Qui » est sujet."
+        },
+        {
+          "texte": "Le pronom relatif a toujours une fonction dans la subordonnée.",
+          "vrai": true,
+          "explication": "Vrai : c'est ce qui le distingue de la conjonction « que »."
+        },
+        {
+          "texte": "« L'outil avec lequel il travaille » : « lequel » est sujet de « travaille ».",
+          "vrai": false,
+          "explication": "Faux : le sujet est « il ». « Avec lequel » est complément circonstanciel de moyen."
+        }
+      ],
+      "regle": "Le pronom relatif reprend son antécédent et a une **fonction dans la subordonnée relative** : « qui » est sujet, « que » est COD, « dont » remplace un complément construit avec « de », « où » est complément circonstanciel de lieu ou de temps. Pour la trouver, remplace le pronom par son antécédent dans la relative."
+    },
+    {
+      "id": "subordonnees-006",
+      "notion": "sub-relative",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé « La potion que le mage a préparée guérit les blessures. » Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "La subordonnée relative est « que le mage a préparée ».",
+        "Son antécédent est le nom « potion ».",
+        "Le pronom relatif « que » est sujet de « a préparée ».",
+        "C'est pour cela que « préparée » s'accorde avec « que »."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : elle commence par le pronom relatif « que » et complète le nom « potion ».",
+        "Cette ligne est juste : « que » reprend « potion ».",
+        "C'est bien là ! Le sujet de « a préparée » est « le mage ». Le mage a préparé quoi ? la potion, reprise par « que » : « que » est COD.",
+        "Cette ligne découle de l'erreur : l'accord avec « que » est juste, mais il s'explique parce que « que » est un COD placé avant le verbe conjugué avec « avoir », pas parce qu'il serait sujet."
+      ],
+      "regle": "Le pronom relatif reprend son antécédent et a une **fonction dans la subordonnée relative** : « qui » est sujet, « que » est COD, « dont » remplace un complément construit avec « de », « où » est complément circonstanciel de lieu ou de temps. Pour la trouver, remplace le pronom par son antécédent dans la relative.",
+      "application": "« Le mage a préparé la potion » : « que » (= la potion) est COD de « a préparée »."
+    },
+    {
+      "id": "subordonnees-007",
+      "notion": "sub-circonstancielles",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Les spectateurs se levèrent dès que le rideau tomba. » Que exprime la subordonnée ?",
+      "choix": [
+        "Le temps",
+        "La cause",
+        "Le but",
+        "La conséquence"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « dès que » indique le moment où les spectateurs se lèvent (aussitôt après la chute du rideau).",
+        "Pour la cause, on aurait « parce que » ou « puisque ». « Dès que » situe l'action dans le temps.",
+        "Le but, c'est ce qu'on cherche à obtenir (« pour que », « afin que »). Ici, on indique seulement quand.",
+        "Pour la conséquence, on aurait « si bien que ». Ici, « dès que » indique le moment."
+      ],
+      "regle": "Une subordonnée conjonctive peut être **complément circonstanciel** (on dit souvent « circonstancielle »). Son sens dépend de la conjonction : **temps** (quand, lorsque, dès que, avant que, après que, pendant que), **cause** (parce que, puisque, comme, étant donné que), **conséquence** (si bien que, si… que, tellement… que), **but** (pour que, afin que, de peur que).",
+      "application": "« Dès que » est une conjonction de temps : la subordonnée est complément circonstanciel de temps."
+    },
+    {
+      "id": "subordonnees-008",
+      "notion": "sub-circonstancielles",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le capitaine ordonne : « Allumez les torches pour que les éclaireurs nous voient. » Que exprime la subordonnée ?",
+      "choix": [
+        "Le but",
+        "La cause",
+        "La conséquence",
+        "Le temps"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « pour que » indique l'objectif visé, quelque chose qui n'est pas encore réalisé. Il est suivi du subjonctif (« voient »).",
+        "La cause explique pourquoi une chose est arrivée. Ici, on dit ce qu'on veut obtenir : c'est un but.",
+        "La conséquence est un résultat réel (« si bien que » + indicatif). Le but est un résultat souhaité (« pour que » + subjonctif).",
+        "« Pour que » n'indique pas un moment, mais un objectif."
+      ],
+      "regle": "Une subordonnée conjonctive peut être **complément circonstanciel** (on dit souvent « circonstancielle »). Son sens dépend de la conjonction : **temps** (quand, lorsque, dès que, avant que, après que, pendant que), **cause** (parce que, puisque, comme, étant donné que), **conséquence** (si bien que, si… que, tellement… que), **but** (pour que, afin que, de peur que). Le but est suivi du subjonctif.",
+      "application": "« Pour que les éclaireurs nous voient » indique l'objectif : c'est une subordonnée complément circonstanciel de but."
+    },
+    {
+      "id": "subordonnees-009",
+      "notion": "sub-circonstancielles",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Il a plu toute la nuit, si bien que la rivière a débordé. » Que exprime la subordonnée « si bien que la rivière a débordé » ?",
+      "choix": [
+        "La conséquence",
+        "La cause",
+        "Le but",
+        "Le temps"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le débordement est le résultat de la pluie. « Si bien que » introduit une conséquence.",
+        "La cause, c'est la pluie, dans la principale. La subordonnée donne le résultat.",
+        "Personne n'a cherché à faire déborder la rivière : c'est un résultat réel, pas un objectif.",
+        "« Si bien que » n'indique pas un moment, mais un résultat."
+      ],
+      "regle": "Une subordonnée conjonctive peut être **complément circonstanciel** (on dit souvent « circonstancielle »). Son sens dépend de la conjonction : **temps** (quand, lorsque, dès que, avant que, après que, pendant que), **cause** (parce que, puisque, comme, étant donné que), **conséquence** (si bien que, si… que, tellement… que), **but** (pour que, afin que, de peur que).",
+      "application": "« Si bien que » exprime la conséquence : le débordement résulte de la pluie."
+    },
+    {
+      "id": "subordonnees-010",
+      "notion": "sub-circonstancielles",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla complète la chronique : « ___ la porte était verrouillée, le voleur passa par la fenêtre. » Quelle conjonction exprime la cause ?",
+      "choix": [
+        "Puisque",
+        "Afin que",
+        "Si bien que",
+        "Après que"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « puisque » exprime la cause. La porte verrouillée explique pourquoi le voleur passe par la fenêtre.",
+        "« Afin que » exprime le but, et il serait suivi du subjonctif (« soit »), pas de « était ».",
+        "« Si bien que » exprime la conséquence et ne se place pas en tête de phrase.",
+        "« Après que » exprime le temps : la phrase dirait seulement quand le voleur est passé, pas pourquoi."
+      ],
+      "regle": "Une subordonnée conjonctive peut être **complément circonstanciel** (on dit souvent « circonstancielle »). Son sens dépend de la conjonction : **temps** (quand, lorsque, dès que, avant que, après que, pendant que), **cause** (parce que, puisque, comme, étant donné que), **conséquence** (si bien que, si… que, tellement… que), **but** (pour que, afin que, de peur que).",
+      "application": "« Puisque la porte était verrouillée » explique pourquoi : c'est une subordonnée complément circonstanciel de cause."
+    },
+    {
+      "id": "subordonnees-011",
+      "notion": "sub-circonstancielles",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai classé ces subordonnées selon leur sens. Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "« Je rentre quand la cloche sonne » : temps.",
+        "« Je rentre parce qu'il fait froid » : cause.",
+        "« Je rentre pour que tu sois tranquille » : conséquence.",
+        "« Il fait froid, si bien que je rentre » : conséquence."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « quand » indique le moment.",
+        "Cette ligne est juste : « parce que » explique pourquoi.",
+        "C'est bien là ! « Pour que » + subjonctif exprime le but : c'est ce que je cherche à obtenir en rentrant, pas un résultat déjà réel.",
+        "Cette ligne est juste : « si bien que » introduit le résultat."
+      ],
+      "regle": "Une subordonnée conjonctive peut être **complément circonstanciel** (on dit souvent « circonstancielle »). Son sens dépend de la conjonction : **temps** (quand, lorsque, dès que, avant que, après que, pendant que), **cause** (parce que, puisque, comme, étant donné que), **conséquence** (si bien que, si… que, tellement… que), **but** (pour que, afin que, de peur que).",
+      "application": "« Pour que tu sois tranquille » est une subordonnée complément circonstanciel de but."
+    },
+    {
+      "id": "subordonnees-012",
+      "notion": "sub-circonstancielles",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Pour analyser la subordonnée de « Nous sommes rentrés parce que l'orage menaçait », remets les étapes dans l'ordre.",
+      "elements": [
+        "Je repère le mot qui introduit la subordonnée : « parce que ».",
+        "Ce mot ne reprend aucun nom : c'est une conjonction de subordination.",
+        "La subordonnée est donc conjonctive ; je vérifie qu'on peut la déplacer ou la supprimer : elle est complément circonstanciel.",
+        "Enfin, je précise le sens donné par « parce que » : complément circonstanciel de cause."
+      ],
+      "explication": "On part du mot subordonnant : sa nature donne le type de subordonnée (ici conjonctive). Les tests de déplacement et de suppression montrent qu'elle est complément circonstanciel ; la conjonction en donne enfin le sens.",
+      "regle": "Une subordonnée conjonctive peut être **complément circonstanciel** (on dit souvent « circonstancielle »). Son sens dépend de la conjonction : **temps** (quand, lorsque, dès que, avant que, après que, pendant que), **cause** (parce que, puisque, comme, étant donné que), **conséquence** (si bien que, si… que, tellement… que), **but** (pour que, afin que, de peur que).",
+      "application": "« Parce que l'orage menaçait » est une subordonnée conjonctive, complément circonstanciel de cause de « sommes rentrés »."
+    },
+    {
+      "id": "subordonnees-013",
+      "notion": "sub-concession-condition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la course des messagers du royaume : « Bien qu'il soit fatigué, le messager accélère. » Que exprime la subordonnée ?",
+      "choix": [
+        "La concession",
+        "La cause",
+        "La condition",
+        "Le but"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la fatigue devrait le ralentir, et pourtant il accélère. « Bien que » + subjonctif exprime la concession.",
+        "La fatigue n'explique pas pourquoi il accélère : au contraire, elle aurait dû l'en empêcher.",
+        "Le messager est déjà fatigué : ce n'est pas une condition à remplir, c'est un fait.",
+        "La fatigue n'est pas un objectif à atteindre."
+      ],
+      "regle": "La **concession** présente un fait qui aurait dû empêcher l'action principale, mais ne l'empêche pas : **bien que**, **quoique** (+ subjonctif), **même si** (+ indicatif). L'**opposition** met deux faits en contraste : **alors que**, **tandis que**. La **condition** pose ce qui doit se réaliser pour que l'action ait lieu : **si** (jamais suivi du conditionnel), **à condition que** (+ subjonctif), **au cas où** (+ conditionnel).",
+      "application": "« Bien qu'il soit fatigué » : un obstacle qui n'empêche pas l'action. C'est une subordonnée complément circonstanciel de concession."
+    },
+    {
+      "id": "subordonnees-014",
+      "notion": "sub-concession-condition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold prévient : « Je te vends cette lanterne à condition que tu me rapportes l'ancienne. » Que exprime la subordonnée ?",
+      "choix": [
+        "La condition",
+        "La concession",
+        "Le temps",
+        "La conséquence"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la vente n'aura lieu que si tu rapportes l'ancienne lanterne. « À condition que » est suivi du subjonctif.",
+        "La concession présente un obstacle qui n'empêche pas l'action. Ici, c'est une exigence à remplir pour que l'action ait lieu.",
+        "« À condition que » n'indique pas un moment, mais ce qui doit se réaliser.",
+        "La subordonnée ne présente pas un résultat de la vente, mais ce qu'il faut faire avant."
+      ],
+      "regle": "La **concession** présente un fait qui aurait dû empêcher l'action principale, mais ne l'empêche pas : **bien que**, **quoique** (+ subjonctif), **même si** (+ indicatif). L'**opposition** met deux faits en contraste : **alors que**, **tandis que**. La **condition** pose ce qui doit se réaliser pour que l'action ait lieu : **si** (jamais suivi du conditionnel), **à condition que** (+ subjonctif), **au cas où** (+ conditionnel).",
+      "application": "« À condition que tu me rapportes l'ancienne » pose une exigence : c'est une subordonnée complément circonstanciel de condition."
+    },
+    {
+      "id": "subordonnees-015",
+      "notion": "sub-concession-condition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la forme correcte : « Bien que la nuit ___ tombée, nous continuons à marcher. »",
+      "choix": [
+        "soit",
+        "est",
+        "sera",
+        "serait"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « bien que » est toujours suivi du subjonctif. « Soit tombée » est le subjonctif passé.",
+        "« Est » est à l'indicatif. Après « bien que », il faut le subjonctif.",
+        "« Sera » est au futur de l'indicatif. Après « bien que », il faut le subjonctif.",
+        "« Serait » est au conditionnel. Après « bien que », il faut le subjonctif."
+      ],
+      "regle": "La **concession** présente un fait qui aurait dû empêcher l'action principale, mais ne l'empêche pas : **bien que**, **quoique** (+ subjonctif), **même si** (+ indicatif). L'**opposition** met deux faits en contraste : **alors que**, **tandis que**. La **condition** pose ce qui doit se réaliser pour que l'action ait lieu : **si** (jamais suivi du conditionnel), **à condition que** (+ subjonctif), **au cas où** (+ conditionnel).",
+      "application": "« Bien que » + subjonctif : « Bien que la nuit soit tombée, nous continuons à marcher. »"
+    },
+    {
+      "id": "subordonnees-016",
+      "notion": "sub-concession-condition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Bram écrit dans son journal : « Si j'aurais su, je serais venu. » Orla fronce les sourcils. Quelle phrase est correcte ?",
+      "choix": [
+        "Si j'avais su, je serais venu.",
+        "Si j'aurais su, je serais venu.",
+        "Si j'aurai su, je serais venu."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : après « si » de condition, on met le plus-que-parfait quand la principale est au conditionnel passé.",
+        "Après « si » de condition, on ne met jamais le conditionnel. « J'aurais su » est un conditionnel passé.",
+        "Après « si » de condition, on ne met pas non plus le futur : « j'aurai su » est un futur antérieur."
+      ],
+      "regle": "La **concession** présente un fait qui aurait dû empêcher l'action principale, mais ne l'empêche pas : **bien que**, **quoique** (+ subjonctif), **même si** (+ indicatif). L'**opposition** met deux faits en contraste : **alors que**, **tandis que**. La **condition** pose ce qui doit se réaliser pour que l'action ait lieu : **si** (jamais suivi du conditionnel), **à condition que** (+ subjonctif), **au cas où** (+ conditionnel). Avec une principale au conditionnel passé, la subordonnée en « si » est au plus-que-parfait.",
+      "application": "Principale au conditionnel passé (« je serais venu ») → subordonnée au plus-que-parfait : « Si j'avais su »."
+    },
+    {
+      "id": "subordonnees-017",
+      "notion": "sub-concession-condition",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Opposition, concession, condition : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« Bien que » est suivi du subjonctif.",
+          "vrai": true,
+          "explication": "Vrai : « bien qu'il pleuve »."
+        },
+        {
+          "texte": "« Même si » est suivi du subjonctif.",
+          "vrai": false,
+          "explication": "Faux : « même si » est suivi de l'indicatif : « même s'il pleut »."
+        },
+        {
+          "texte": "« Si tu viens, je serai content » exprime une condition.",
+          "vrai": true,
+          "explication": "Vrai : ma joie dépend de ta venue."
+        },
+        {
+          "texte": "Après « si » de condition, on peut employer le conditionnel.",
+          "vrai": false,
+          "explication": "Faux : jamais de conditionnel après « si » de condition."
+        },
+        {
+          "texte": "« Mon frère adore le sport alors que je le déteste » exprime une opposition.",
+          "vrai": true,
+          "explication": "Vrai : deux faits mis en contraste."
+        },
+        {
+          "texte": "« Quoique » a le même sens que « bien que ».",
+          "vrai": true,
+          "explication": "Vrai : les deux expriment la concession, avec le subjonctif."
+        },
+        {
+          "texte": "« À condition que » est suivi de l'indicatif.",
+          "vrai": false,
+          "explication": "Faux : il est suivi du subjonctif : « à condition que tu viennes »."
+        },
+        {
+          "texte": "« Au cas où » est suivi du conditionnel.",
+          "vrai": true,
+          "explication": "Vrai : « au cas où il pleuvrait »."
+        },
+        {
+          "texte": "« Bien qu'il pleuve, je sors » exprime la cause.",
+          "vrai": false,
+          "explication": "Faux : la pluie n'empêche pas de sortir. C'est une concession."
+        }
+      ],
+      "regle": "La **concession** présente un fait qui aurait dû empêcher l'action principale, mais ne l'empêche pas : **bien que**, **quoique** (+ subjonctif), **même si** (+ indicatif). L'**opposition** met deux faits en contraste : **alors que**, **tandis que**. La **condition** pose ce qui doit se réaliser pour que l'action ait lieu : **si** (jamais suivi du conditionnel), **à condition que** (+ subjonctif), **au cas où** (+ conditionnel)."
+    },
+    {
+      "id": "subordonnees-018",
+      "notion": "sub-infinitive-participiale",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans quelle phrase y a-t-il une subordonnée infinitive ?",
+      "choix": [
+        "J'entends les loups hurler.",
+        "Je veux partir avant l'aube.",
+        "Il est sorti pour chercher du bois.",
+        "Il faut partir maintenant."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : ce sont les loups qui hurlent, pas moi. L'infinitif « hurler » a son propre sujet, « les loups ».",
+        "Celui qui part, c'est « je », le sujet de « veux ». L'infinitif n'a pas de sujet propre : ce n'est pas une infinitive.",
+        "Celui qui cherche du bois est « il », le sujet de « est sorti ». « Pour chercher du bois » est un groupe infinitif complément de but, pas une subordonnée infinitive.",
+        "« Partir » n'a pas de sujet propre exprimé : il n'y a pas de subordonnée infinitive."
+      ],
+      "regle": "La **subordonnée infinitive** a pour noyau un infinitif qui a **son propre sujet**, différent de celui du verbe principal. On la trouve surtout après les verbes de perception (voir, regarder, entendre, écouter, sentir) : « J'entends **les loups hurler** ». La **subordonnée participiale** a pour noyau un participe qui a **son propre sujet**, différent de celui de la principale : « **Le soleil couché**, les gardes rentrèrent ». Aucune des deux n'a de mot subordonnant.",
+      "application": "« Hurler » a son propre sujet, « les loups », différent de « j' » : « les loups hurler » est une subordonnée infinitive."
+    },
+    {
+      "id": "subordonnees-019",
+      "notion": "sub-infinitive-participiale",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la chronique des remparts : « Le soleil couché, les gardes allumèrent les torches. » Comment s'appelle la proposition « Le soleil couché » ?",
+      "choix": [
+        "Subordonnée participiale",
+        "Subordonnée infinitive",
+        "Subordonnée relative",
+        "Proposition principale"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : son noyau est le participe passé « couché », qui a son propre sujet, « le soleil ». Ce ne sont pas les gardes qui se couchent.",
+        "Il n'y a pas d'infinitif ici : « couché » est un participe passé.",
+        "Il n'y a pas de pronom relatif (qui, que, dont, où…).",
+        "La principale est « les gardes allumèrent les torches », avec le verbe conjugué « allumèrent »."
+      ],
+      "regle": "La **subordonnée infinitive** a pour noyau un infinitif qui a **son propre sujet**, différent de celui du verbe principal. On la trouve surtout après les verbes de perception (voir, regarder, entendre, écouter, sentir) : « J'entends **les loups hurler** ». La **subordonnée participiale** a pour noyau un participe qui a **son propre sujet**, différent de celui de la principale : « **Le soleil couché**, les gardes rentrèrent ». Aucune des deux n'a de mot subordonnant.",
+      "application": "« Couché » est un participe avec son propre sujet, « le soleil » : c'est une subordonnée participiale."
+    },
+    {
+      "id": "subordonnees-020",
+      "notion": "sub-infinitive-participiale",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Pour analyser « J'entends le vent siffler », remets les étapes dans l'ordre.",
+      "elements": [
+        "Je repère l'infinitif : « siffler ».",
+        "Je cherche qui fait l'action de siffler : « le vent ».",
+        "« Le vent » est différent du sujet de « entends » (« j' ») : l'infinitif a donc son propre sujet.",
+        "J'en conclus que « le vent siffler » est une subordonnée infinitive, COD de « entends »."
+      ],
+      "explication": "On part de l'infinitif, on cherche son sujet, puis on vérifie qu'il est différent de celui du verbe principal. Seulement alors, on peut conclure à une infinitive.",
+      "regle": "La **subordonnée infinitive** a pour noyau un infinitif qui a **son propre sujet**, différent de celui du verbe principal. On la trouve surtout après les verbes de perception (voir, regarder, entendre, écouter, sentir) : « J'entends **les loups hurler** ». La **subordonnée participiale** a pour noyau un participe qui a **son propre sujet**, différent de celui de la principale : « **Le soleil couché**, les gardes rentrèrent ». Aucune des deux n'a de mot subordonnant.",
+      "application": "« Le vent » fait l'action de siffler, « je » fait l'action d'entendre : « le vent siffler » est une subordonnée infinitive."
+    },
+    {
+      "id": "subordonnees-021",
+      "notion": "sub-infinitive-participiale",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle phrase contient une subordonnée participiale ?",
+      "choix": [
+        "La tempête passée, les marins réparèrent les voiles.",
+        "Épuisés, les marins s'endormirent.",
+        "Les marins, voyant la tempête, rentrèrent au port.",
+        "Les marins virent la tempête arriver."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « passée » a son propre sujet, « la tempête », différent du sujet de la principale (« les marins »).",
+        "« Épuisés » se rapporte aux marins, le sujet de la principale : c'est une apposition, pas une participiale.",
+        "« Voyant » se rapporte aux marins, le sujet de la principale : le participe n'a pas son propre sujet.",
+        "« La tempête arriver » est une subordonnée infinitive : son noyau est un infinitif."
+      ],
+      "regle": "La **subordonnée infinitive** a pour noyau un infinitif qui a **son propre sujet**, différent de celui du verbe principal. On la trouve surtout après les verbes de perception (voir, regarder, entendre, écouter, sentir) : « J'entends **les loups hurler** ». La **subordonnée participiale** a pour noyau un participe qui a **son propre sujet**, différent de celui de la principale : « **Le soleil couché**, les gardes rentrèrent ». Aucune des deux n'a de mot subordonnant.",
+      "application": "Dans « La tempête passée », le participe a son propre sujet, « la tempête » : c'est une subordonnée participiale."
+    },
+    {
+      "id": "subordonnees-022",
+      "notion": "sub-infinitive-participiale",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Infinitive ou participiale : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Une participiale a son propre sujet, différent de celui de la principale.",
+          "vrai": true,
+          "explication": "Vrai : « Le travail fini, nous sortons. »"
+        },
+        {
+          "texte": "« Fatiguée, Léa s'assit. » contient une participiale.",
+          "vrai": false,
+          "explication": "Faux : « fatiguée » se rapporte à Léa, sujet de la principale. C'est une apposition."
+        },
+        {
+          "texte": "« J'écoute la pluie tomber. » contient une infinitive.",
+          "vrai": true,
+          "explication": "Vrai : la pluie est le sujet de « tomber »."
+        },
+        {
+          "texte": "« Je veux dormir. » contient une infinitive.",
+          "vrai": false,
+          "explication": "Faux : « dormir » n'a pas de sujet propre ; c'est moi qui dors."
+        },
+        {
+          "texte": "« Le travail terminé, nous sortirons. » contient une participiale.",
+          "vrai": true,
+          "explication": "Vrai : « le travail » est le sujet de « terminé »."
+        },
+        {
+          "texte": "On trouve souvent l'infinitive après voir, entendre ou sentir.",
+          "vrai": true,
+          "explication": "Vrai : ce sont des verbes de perception."
+        },
+        {
+          "texte": "Une participiale commence par une conjonction de subordination.",
+          "vrai": false,
+          "explication": "Faux : elle n'a aucun mot subordonnant."
+        },
+        {
+          "texte": "« La nuit tombant, le village s'endormit. » contient une participiale.",
+          "vrai": true,
+          "explication": "Vrai : « la nuit » est le sujet de « tombant »."
+        },
+        {
+          "texte": "Dans « J'entends les oiseaux chanter », l'infinitive est sujet de « entends ».",
+          "vrai": false,
+          "explication": "Faux : le sujet est « j' ». L'infinitive est COD."
+        }
+      ],
+      "regle": "La **subordonnée infinitive** a pour noyau un infinitif qui a **son propre sujet**, différent de celui du verbe principal. On la trouve surtout après les verbes de perception (voir, regarder, entendre, écouter, sentir) : « J'entends **les loups hurler** ». La **subordonnée participiale** a pour noyau un participe qui a **son propre sujet**, différent de celui de la principale : « **Le soleil couché**, les gardes rentrèrent ». Aucune des deux n'a de mot subordonnant."
+    },
+    {
+      "id": "subordonnees-023",
+      "notion": "sub-infinitive-participiale",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé « L'orage approchant, les bergers rentrèrent leurs moutons. » Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "Le seul verbe conjugué est « rentrèrent ».",
+        "« Approchant » est un participe présent.",
+        "« L'orage approchant » a son propre sujet, « l'orage » : c'est une subordonnée participiale.",
+        "Cette subordonnée est COD de « rentrèrent »."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « approchant » n'est pas conjugué.",
+        "Cette ligne est juste : il se termine par -ant.",
+        "Cette ligne est juste : ce n'est pas le berger qui approche, c'est l'orage.",
+        "C'est bien là ! Le COD de « rentrèrent » est « leurs moutons ». La participiale est complément circonstanciel : elle indique dans quelles circonstances les bergers rentrent leurs moutons (parce que l'orage approchait)."
+      ],
+      "regle": "La **subordonnée infinitive** a pour noyau un infinitif qui a **son propre sujet**, différent de celui du verbe principal. On la trouve surtout après les verbes de perception (voir, regarder, entendre, écouter, sentir) : « J'entends **les loups hurler** ». La **subordonnée participiale** a pour noyau un participe qui a **son propre sujet**, différent de celui de la principale : « **Le soleil couché**, les gardes rentrèrent ». Aucune des deux n'a de mot subordonnant. La participiale est complément circonstanciel (souvent de temps ou de cause).",
+      "application": "« L'orage approchant » est une subordonnée participiale, complément circonstanciel ; le COD de « rentrèrent » est « leurs moutons »."
+    },
+    {
+      "id": "subordonnees-024",
+      "notion": "sub-fonction",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Je crois que la reine reviendra », quelle est la fonction de la subordonnée « que la reine reviendra » ?",
+      "choix": [
+        "COD de « crois »",
+        "Complément circonstanciel",
+        "Sujet de « crois »",
+        "Complément de l'antécédent"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : je crois quoi ? que la reine reviendra. On pourrait la remplacer par « cela » : je crois cela.",
+        "On ne peut ni la déplacer ni la supprimer : « Je crois » seul est incomplet. Elle est essentielle au verbe.",
+        "Le sujet de « crois » est « je ».",
+        "« Que » ne reprend aucun nom ici : il n'y a pas d'antécédent. C'est une conjonctive, pas une relative."
+      ],
+      "regle": "Chaque subordonnée a une **fonction** dans la phrase, comme un groupe de mots. La **relative** est **complément de l'antécédent**. La **conjonctive introduite par « que »** est souvent **COD** du verbe principal (je crois que…). L'**interrogative indirecte** est souvent **COD** (je me demande si…). L'**infinitive** est **COD** du verbe de perception. Les **circonstancielles** et la **participiale** sont **compléments circonstanciels** : on peut souvent les déplacer ou les supprimer.",
+      "application": "Je crois quoi ? « que la reine reviendra » : la subordonnée conjonctive est COD de « crois »."
+    },
+    {
+      "id": "subordonnees-025",
+      "notion": "sub-fonction",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla prépare l'assaut : « Quand l'aube se lèvera, nous attaquerons la tour. » Quelle est la fonction de la subordonnée ?",
+      "choix": [
+        "Complément circonstanciel de temps",
+        "COD de « attaquerons »",
+        "Sujet de « attaquerons »",
+        "Complément de l'antécédent « aube »"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : elle indique quand aura lieu l'attaque. On peut la déplacer (« Nous attaquerons la tour quand l'aube se lèvera ») ou la supprimer.",
+        "Le COD de « attaquerons » est « la tour » : nous attaquerons quoi ? la tour.",
+        "Le sujet de « attaquerons » est « nous ».",
+        "« Quand » est une conjonction de subordination, pas un pronom relatif. Et « aube » fait partie de la subordonnée."
+      ],
+      "regle": "Chaque subordonnée a une **fonction** dans la phrase, comme un groupe de mots. La **relative** est **complément de l'antécédent**. La **conjonctive introduite par « que »** est souvent **COD** du verbe principal (je crois que…). L'**interrogative indirecte** est souvent **COD** (je me demande si…). L'**infinitive** est **COD** du verbe de perception. Les **circonstancielles** et la **participiale** sont **compléments circonstanciels** : on peut souvent les déplacer ou les supprimer.",
+      "application": "« Quand l'aube se lèvera » répond à la question « quand ? » : complément circonstanciel de temps de « attaquerons »."
+    },
+    {
+      "id": "subordonnees-026",
+      "notion": "sub-fonction",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Fonction de la subordonnée : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Une subordonnée relative est complément de son antécédent.",
+          "vrai": true,
+          "explication": "Vrai : « le livre que je lis » complète « livre »."
+        },
+        {
+          "texte": "Dans « Je sais qu'il viendra », la subordonnée est COD de « sais ».",
+          "vrai": true,
+          "explication": "Vrai : je sais quoi ? qu'il viendra."
+        },
+        {
+          "texte": "Dans « Je sortirai quand il fera beau », la subordonnée est COD.",
+          "vrai": false,
+          "explication": "Faux : elle répond à « quand ? ». Elle est complément circonstanciel de temps."
+        },
+        {
+          "texte": "Une subordonnée circonstancielle peut souvent être déplacée ou supprimée.",
+          "vrai": true,
+          "explication": "Vrai : c'est le test du complément circonstanciel."
+        },
+        {
+          "texte": "Dans « Je me demande s'il viendra », la subordonnée est sujet.",
+          "vrai": false,
+          "explication": "Faux : le sujet est « je ». L'interrogative indirecte est COD."
+        },
+        {
+          "texte": "Dans « Je vois les nuages passer », l'infinitive est COD de « vois ».",
+          "vrai": true,
+          "explication": "Vrai : je vois quoi ? les nuages passer."
+        },
+        {
+          "texte": "Dans « Je veux que tu viennes », on peut supprimer la subordonnée sans rendre la phrase incomplète.",
+          "vrai": false,
+          "explication": "Faux : « Je veux » seul est incomplet. La subordonnée est COD."
+        },
+        {
+          "texte": "Dans « Le chemin que je prends est court », la subordonnée complète l'antécédent « chemin ».",
+          "vrai": true,
+          "explication": "Vrai : c'est une relative, complément de l'antécédent."
+        },
+        {
+          "texte": "Une subordonnée participiale est le plus souvent COD.",
+          "vrai": false,
+          "explication": "Faux : elle est complément circonstanciel."
+        }
+      ],
+      "regle": "Chaque subordonnée a une **fonction** dans la phrase, comme un groupe de mots. La **relative** est **complément de l'antécédent**. La **conjonctive introduite par « que »** est souvent **COD** du verbe principal (je crois que…). L'**interrogative indirecte** est souvent **COD** (je me demande si…). L'**infinitive** est **COD** du verbe de perception. Les **circonstancielles** et la **participiale** sont **compléments circonstanciels** : on peut souvent les déplacer ou les supprimer."
+    },
+    {
+      "id": "subordonnees-027",
+      "notion": "sub-fonction",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le héraut annonce : « Le roi ordonne que les portes restent ouvertes. » Pour trouver la fonction de la subordonnée, remets les étapes dans l'ordre.",
+      "elements": [
+        "Je délimite la subordonnée : « que les portes restent ouvertes ».",
+        "« Que » ne reprend aucun nom : c'est une conjonction, la subordonnée est conjonctive.",
+        "Je pose la question après le verbe de la principale : « Le roi ordonne quoi ? »",
+        "La réponse est la subordonnée : elle est COD de « ordonne »."
+      ],
+      "explication": "On délimite d'abord la subordonnée, puis on identifie sa nature grâce au mot subordonnant. Pour la fonction, on pose la question après le verbe principal ; la réponse donne la fonction.",
+      "regle": "Chaque subordonnée a une **fonction** dans la phrase, comme un groupe de mots. La **relative** est **complément de l'antécédent**. La **conjonctive introduite par « que »** est souvent **COD** du verbe principal (je crois que…). L'**interrogative indirecte** est souvent **COD** (je me demande si…). L'**infinitive** est **COD** du verbe de perception. Les **circonstancielles** et la **participiale** sont **compléments circonstanciels** : on peut souvent les déplacer ou les supprimer.",
+      "application": "Le roi ordonne quoi ? « que les portes restent ouvertes » : la subordonnée conjonctive est COD de « ordonne »."
+    },
+    {
+      "id": "subordonnees-028",
+      "notion": "sub-fonction",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai cherché la fonction des subordonnées dans « Quand le marchand arrivera, je lui dirai que la lanterne est cassée. » Touche la ligne où je me suis trompé.",
+      "lignes": [
+        "Il y a trois verbes conjugués : « arrivera », « dirai » et « est ».",
+        "La principale est « je lui dirai ».",
+        "« Quand le marchand arrivera » est complément circonstanciel de temps.",
+        "« que la lanterne est cassée » est aussi complément circonstanciel.",
+        "Les deux subordonnées peuvent donc être supprimées."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : trois verbes conjugués, donc trois propositions.",
+        "Cette ligne est juste : c'est la proposition dont dépendent les deux subordonnées.",
+        "Cette ligne est juste : elle répond à « quand ? » et peut être déplacée.",
+        "C'est bien là ! Je lui dirai quoi ? « que la lanterne est cassée ». Cette subordonnée conjonctive est COD de « dirai ».",
+        "Cette ligne découle de l'erreur : seule la subordonnée de temps peut être supprimée. Sans le COD, « je lui dirai » serait incomplet."
+      ],
+      "regle": "Chaque subordonnée a une **fonction** dans la phrase, comme un groupe de mots. La **relative** est **complément de l'antécédent**. La **conjonctive introduite par « que »** est souvent **COD** du verbe principal (je crois que…). L'**interrogative indirecte** est souvent **COD** (je me demande si…). L'**infinitive** est **COD** du verbe de perception. Les **circonstancielles** et la **participiale** sont **compléments circonstanciels** : on peut souvent les déplacer ou les supprimer.",
+      "application": "« Quand le marchand arrivera » : complément circonstanciel de temps. « que la lanterne est cassée » : COD de « dirai »."
+    }
+  ]
+}

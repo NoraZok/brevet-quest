@@ -1,0 +1,749 @@
+{
+  "zone": "maths-quadrilateres",
+  "questions": [
+    {
+      "id": "quadrilateres-001",
+      "notion": "quad-proprietes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le bouclier du Bastion a la forme d'un parallélogramme ABCD, avec AB = 7 cm et BC = 4 cm. Combien mesure le côté [CD] ?",
+      "choix": [
+        "7 cm",
+        "4 cm",
+        "11 cm",
+        "3 cm"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : [CD] est le côté opposé à [AB]. Dans un parallélogramme, les côtés opposés ont la même longueur, donc CD = AB = 7 cm.",
+        "4 cm, c'est la longueur de [BC], le côté qui touche [CD] en C. Ce n'est pas le côté opposé à [CD] : le côté opposé, c'est [AB].",
+        "11 cm, c'est 7 + 4 : tu as additionné deux côtés. Le côté [CD] a simplement la même longueur que son côté opposé [AB].",
+        "3 cm, c'est 7 − 4 : il n'y a aucune soustraction à faire. Le côté [CD] a la même longueur que son côté opposé [AB]."
+      ],
+      "regle": "Dans un parallélogramme, les côtés opposés sont parallèles et ont la même longueur.",
+      "application": "Dans ABCD, le côté opposé à [CD] est [AB]. Donc CD = AB = 7 cm."
+    },
+    {
+      "id": "quadrilateres-002",
+      "notion": "quad-proprietes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "ABCD est un parallélogramme de centre O. Ses diagonales mesurent AC = 10 cm et BD = 6 cm. Combien mesure OA ?",
+      "choix": [
+        "10 cm",
+        "5 cm",
+        "3 cm",
+        "8 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "10 cm, c'est la diagonale [AC] entière. Or O est son milieu : OA n'en est que la moitié.",
+        "Oui : les diagonales d'un parallélogramme se coupent en leur milieu. O est le milieu de [AC], donc OA = 10 ÷ 2 = 5 cm.",
+        "3 cm, c'est la moitié de [BD], donc la longueur OB. Mais A est une extrémité de [AC], pas de [BD].",
+        "8 cm, c'est (10 + 6) ÷ 2 : tu as fait la moyenne des deux diagonales. On ne mélange pas les diagonales : OA est la moitié de AC."
+      ],
+      "regle": "Les diagonales d'un parallélogramme se coupent en leur milieu. Ce point est le centre du parallélogramme.",
+      "application": "O est le milieu de [AC], donc OA = AC ÷ 2 = 10 ÷ 2 = 5 cm."
+    },
+    {
+      "id": "quadrilateres-003",
+      "notion": "quad-proprietes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "ABCD est un parallélogramme. L'angle DAB mesure 65°. Combien mesure l'angle ABC ?",
+      "choix": [
+        "65°",
+        "25°",
+        "115°",
+        "295°"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "65° serait la mesure de l'angle opposé à DAB, c'est-à-dire BCD. Or les angles en A et en B sont consécutifs, pas opposés.",
+        "25°, c'est 90° − 65° : tu as pris le complément à 90°. Deux angles consécutifs d'un parallélogramme ont une somme de 180°, pas de 90°.",
+        "Oui : deux angles consécutifs d'un parallélogramme ont une somme de 180°. Donc ABC = 180° − 65° = 115°.",
+        "295°, c'est 360° − 65° : ce serait la somme des trois autres angles réunis, pas la mesure d'un seul."
+      ],
+      "regle": "Dans un parallélogramme, deux angles opposés ont la même mesure et deux angles consécutifs ont une somme de 180°.",
+      "application": "Les angles en A et en B sont consécutifs : ABC = 180° − 65° = 115°."
+    },
+    {
+      "id": "quadrilateres-004",
+      "notion": "quad-proprietes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold vend un tapis en forme de parallélogramme dont les côtés mesurent 2,5 m et 1,5 m. Quelle longueur de galon faut-il pour border tout le tapis ?",
+      "choix": [
+        "4 m",
+        "3,75 m",
+        "6,5 m",
+        "8 m"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "4 m, c'est 2,5 + 1,5 : tu n'as compté que deux côtés. Un parallélogramme en a quatre.",
+        "3,75 m, c'est 2,5 × 1,5 : multiplier deux longueurs ne donne pas le tour d'une figure. Pour border, on additionne les quatre côtés.",
+        "6,5 m, c'est 2,5 + 2,5 + 1,5 : il manque un côté de 1,5 m.",
+        "Oui : les côtés opposés ont la même longueur, donc le périmètre vaut 2 × (2,5 + 1,5) = 2 × 4 = 8 m."
+      ],
+      "regle": "Le périmètre d'un parallélogramme est égal à 2 × (longueur d'un côté + longueur d'un côté voisin), car les côtés opposés ont la même longueur.",
+      "application": "Périmètre = 2,5 + 1,5 + 2,5 + 1,5 = 2 × (2,5 + 1,5) = 8 m."
+    },
+    {
+      "id": "quadrilateres-005",
+      "notion": "quad-proprietes",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Il s'agit de parallélogrammes quelconques.",
+      "affirmations": [
+        {
+          "texte": "Les côtés opposés d'un parallélogramme sont parallèles.",
+          "vrai": true,
+          "explication": "Vrai : c'est même sa définition."
+        },
+        {
+          "texte": "Les côtés opposés d'un parallélogramme ont la même longueur.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété de tout parallélogramme."
+        },
+        {
+          "texte": "Les diagonales d'un parallélogramme ont toujours la même longueur.",
+          "vrai": false,
+          "explication": "Faux : c'est vrai seulement pour le rectangle (et donc le carré)."
+        },
+        {
+          "texte": "Les diagonales d'un parallélogramme se coupent en leur milieu.",
+          "vrai": true,
+          "explication": "Vrai : leur point d'intersection est le centre du parallélogramme."
+        },
+        {
+          "texte": "Les diagonales d'un parallélogramme sont toujours perpendiculaires.",
+          "vrai": false,
+          "explication": "Faux : c'est vrai seulement pour le losange (et donc le carré)."
+        },
+        {
+          "texte": "Deux angles opposés d'un parallélogramme ont la même mesure.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété de tout parallélogramme."
+        },
+        {
+          "texte": "Deux angles consécutifs d'un parallélogramme ont la même mesure.",
+          "vrai": false,
+          "explication": "Faux : leur somme vaut 180°. Ils ne sont égaux que dans un rectangle."
+        },
+        {
+          "texte": "Deux angles consécutifs d'un parallélogramme ont une somme de 180°.",
+          "vrai": true,
+          "explication": "Vrai : par exemple 70° et 110°."
+        },
+        {
+          "texte": "Un parallélogramme a toujours un axe de symétrie.",
+          "vrai": false,
+          "explication": "Faux : un parallélogramme quelconque n'a aucun axe de symétrie. Il a un centre de symétrie."
+        },
+        {
+          "texte": "Un parallélogramme a toujours quatre côtés de même longueur.",
+          "vrai": false,
+          "explication": "Faux : seulement le losange. En général, deux côtés voisins ont des longueurs différentes."
+        }
+      ],
+      "regle": "Dans un parallélogramme : côtés opposés parallèles et de même longueur, diagonales qui se coupent en leur milieu, angles opposés égaux, angles consécutifs de somme 180°."
+    },
+    {
+      "id": "quadrilateres-006",
+      "notion": "quad-proprietes",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Sur le plan de la forteresse, EFGH est un parallélogramme et l'angle en E mesure 50°. Bram a calculé les autres angles. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Dans un parallélogramme, les angles opposés ont la même mesure.",
+        "Donc l'angle en G mesure 50°.",
+        "Deux angles consécutifs d'un parallélogramme ont une somme de 90°.",
+        "Donc l'angle en F mesure 90° − 50° = 40°.",
+        "De même, l'angle en H mesure 40°."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est une propriété de tout parallélogramme.",
+        "Cette ligne est juste : G est le sommet opposé à E.",
+        "C'est bien là ! Deux angles consécutifs d'un parallélogramme ont une somme de 180°, pas de 90°.",
+        "Cette ligne découle de l'erreur précédente. Avec la bonne règle : F = 180° − 50° = 130°.",
+        "Cette ligne découle aussi de l'erreur. En réalité, H = 130°. Vérification : 50 + 130 + 50 + 130 = 360°."
+      ],
+      "regle": "Dans un parallélogramme, deux angles opposés ont la même mesure et deux angles consécutifs ont une somme de 180°.",
+      "application": "E = G = 50° et F = H = 180° − 50° = 130°. La somme des quatre angles fait bien 360°."
+    },
+    {
+      "id": "quadrilateres-007",
+      "notion": "quad-proprietes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un parallélogramme ABCD a un périmètre de 30 cm, et AB = 9 cm. Combien mesure BC ?",
+      "choix": [
+        "21 cm",
+        "6 cm",
+        "12 cm",
+        "7,5 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "21 cm, c'est 30 − 9 : tu as retiré un seul côté de 9 cm, alors qu'il y en a deux (AB et CD).",
+        "Oui : AB + CD = 9 + 9 = 18 cm, il reste 30 − 18 = 12 cm pour BC et AD, donc BC = 12 ÷ 2 = 6 cm.",
+        "12 cm, c'est la somme BC + AD. Il faut encore diviser par 2.",
+        "7,5 cm, c'est 30 ÷ 4 : ce serait vrai si les quatre côtés étaient égaux, comme dans un losange. Ici AB = 9 cm."
+      ],
+      "regle": "Dans un parallélogramme, les côtés opposés sont parallèles et ont la même longueur. Le périmètre vaut donc 2 × (AB + BC).",
+      "application": "2 × (9 + BC) = 30, donc 9 + BC = 15 et BC = 6 cm."
+    },
+    {
+      "id": "quadrilateres-008",
+      "notion": "quad-demontrer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Les diagonales [AC] et [BD] du quadrilatère ABCD se coupent en leur milieu. Que peux-tu affirmer avec certitude ?",
+      "choix": [
+        "ABCD est un rectangle.",
+        "ABCD est un losange.",
+        "ABCD est un parallélogramme.",
+        "On ne peut rien affirmer."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Pour un rectangle, il faudrait en plus que les diagonales aient la même longueur.",
+        "Pour un losange, il faudrait en plus que les diagonales soient perpendiculaires.",
+        "Oui : si les diagonales d'un quadrilatère ont le même milieu, alors c'est un parallélogramme.",
+        "Si, on peut affirmer quelque chose : des diagonales qui ont le même milieu, c'est la marque du parallélogramme."
+      ],
+      "regle": "Si les diagonales d'un quadrilatère se coupent en leur milieu, alors ce quadrilatère est un parallélogramme.",
+      "application": "Les diagonales [AC] et [BD] ont le même milieu, donc ABCD est un parallélogramme."
+    },
+    {
+      "id": "quadrilateres-009",
+      "notion": "quad-demontrer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la carte au trésor, le quadrilatère MNPQ est non croisé, (MN) // (PQ) et MN = PQ = 5 cm. MNPQ est-il un parallélogramme ?",
+      "choix": [
+        "Oui, car deux côtés opposés sont parallèles et de même longueur.",
+        "Non, il faudrait aussi savoir que (NP) // (MQ).",
+        "Non, il faudrait un angle droit.",
+        "On ne peut pas savoir sans mesurer NP et MQ."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : un quadrilatère non croisé qui a deux côtés opposés parallèles et de même longueur est un parallélogramme.",
+        "Ce n'est pas nécessaire : deux côtés opposés à la fois parallèles et de même longueur suffisent (pour un quadrilatère non croisé).",
+        "Un angle droit servirait à prouver que c'est un rectangle. Pour un simple parallélogramme, ce n'est pas utile.",
+        "Pas besoin : avec [MN] et [PQ] parallèles et de même longueur, on peut déjà conclure."
+      ],
+      "regle": "Si un quadrilatère non croisé a deux côtés opposés parallèles et de même longueur, alors c'est un parallélogramme.",
+      "application": "MNPQ est non croisé, (MN) // (PQ) et MN = PQ, donc MNPQ est un parallélogramme."
+    },
+    {
+      "id": "quadrilateres-010",
+      "notion": "quad-demontrer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le quadrilatère non croisé ABCD, (AB) // (CD) et AD = BC. ABCD est-il forcément un parallélogramme ?",
+      "choix": [
+        "Oui, toujours.",
+        "Non : ce peut être un trapèze isocèle.",
+        "Oui, car il est non croisé.",
+        "Non : ce ne peut jamais être un parallélogramme."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Non : ici, les côtés parallèles ([AB] et [CD]) ne sont pas ceux qui ont la même longueur ([AD] et [BC]). Le trapèze isocèle vérifie ces conditions sans être un parallélogramme.",
+        "Oui : un trapèze isocèle a deux côtés parallèles et deux autres côtés de même longueur, sans être un parallélogramme.",
+        "Être non croisé ne suffit pas : un trapèze isocèle est non croisé et vérifie ces conditions sans être un parallélogramme.",
+        "Trop fort : un parallélogramme vérifie aussi ces conditions. Le problème, c'est qu'on ne peut pas être sûr."
+      ],
+      "regle": "Pour prouver qu'un quadrilatère est un parallélogramme, les deux côtés opposés parallèles doivent être aussi ceux qui ont la même longueur.",
+      "application": "Ici, [AB] et [CD] sont parallèles, mais ce sont [AD] et [BC] qui ont la même longueur : on ne peut pas conclure."
+    },
+    {
+      "id": "quadrilateres-011",
+      "notion": "quad-demontrer",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Les diagonales du quadrilatère ABCD se coupent en I, et I est le milieu de [AC] et de [BD]. Remets dans l'ordre la démonstration qui prouve que AB = CD.",
+      "elements": [
+        "On sait que I est le milieu de [AC] et de [BD].",
+        "Or, si les diagonales d'un quadrilatère ont le même milieu, alors c'est un parallélogramme.",
+        "Donc ABCD est un parallélogramme.",
+        "Or, dans un parallélogramme, les côtés opposés ont la même longueur.",
+        "Donc AB = CD."
+      ],
+      "explication": "On part des données, puis on enchaîne deux fois « propriété → conclusion » : d'abord on prouve que ABCD est un parallélogramme, ensuite on utilise une propriété du parallélogramme.",
+      "regle": "Une démonstration suit le schéma : je sais que… Or (propriété)… Donc… La conclusion d'une étape sert de donnée à la suivante.",
+      "application": "La première conclusion (ABCD est un parallélogramme) devient la donnée qui permet d'obtenir AB = CD."
+    },
+    {
+      "id": "quadrilateres-012",
+      "notion": "quad-demontrer",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Dans le quadrilatère ABCD, O est le milieu de [AC], et OB = OD = 3 cm. Bram affirme que ABCD est un parallélogramme. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "On sait que O est le milieu de [AC].",
+        "On sait aussi que OB = OD = 3 cm.",
+        "Donc O est le milieu de [BD].",
+        "Les diagonales ont le même milieu, donc ABCD est un parallélogramme."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est une donnée de l'énoncé.",
+        "Cette ligne est juste : c'est aussi une donnée.",
+        "C'est bien là ! OB = OD ne suffit pas : il faut aussi que B, O et D soient alignés. Sinon, O est seulement à égale distance de B et D, sans être le milieu de [BD].",
+        "Cette ligne découle de l'erreur précédente : on ne sait pas que O est le milieu de [BD], donc on ne peut pas conclure."
+      ],
+      "regle": "Un point M est le milieu de [AB] s'il est sur le segment [AB] et à égale distance de A et de B. L'égalité MA = MB seule ne suffit pas.",
+      "application": "Sans savoir que B, O et D sont alignés, OB = OD ne prouve pas que O est le milieu de [BD]."
+    },
+    {
+      "id": "quadrilateres-013",
+      "notion": "quad-demontrer",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Ces conditions suffisent-elles pour prouver qu'un quadrilatère est un parallélogramme ?",
+      "affirmations": [
+        {
+          "texte": "Ses diagonales ont le même milieu.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété caractéristique du parallélogramme."
+        },
+        {
+          "texte": "Ses côtés opposés sont parallèles deux à deux.",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition du parallélogramme."
+        },
+        {
+          "texte": "Il a deux côtés opposés parallèles.",
+          "vrai": false,
+          "explication": "Faux : ce peut être un trapèze. Il faut que les deux paires de côtés opposés soient parallèles."
+        },
+        {
+          "texte": "Il est non croisé et ses côtés opposés ont deux à deux la même longueur.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété caractéristique du parallélogramme."
+        },
+        {
+          "texte": "Ses diagonales ont la même longueur.",
+          "vrai": false,
+          "explication": "Faux : un trapèze isocèle a des diagonales de même longueur sans être un parallélogramme."
+        },
+        {
+          "texte": "Il est non croisé et a deux côtés opposés parallèles et de même longueur.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété caractéristique du parallélogramme."
+        },
+        {
+          "texte": "Ses diagonales sont perpendiculaires.",
+          "vrai": false,
+          "explication": "Faux : un cerf-volant a des diagonales perpendiculaires sans être un parallélogramme."
+        },
+        {
+          "texte": "Il a l'air d'un parallélogramme sur la figure.",
+          "vrai": false,
+          "explication": "Faux : une figure ne prouve rien. Il faut s'appuyer sur des données et des propriétés."
+        }
+      ],
+      "regle": "Pour prouver qu'un quadrilatère est un parallélogramme : côtés opposés parallèles deux à deux, ou diagonales de même milieu, ou (s'il est non croisé) côtés opposés de même longueur deux à deux, ou deux côtés opposés parallèles et de même longueur."
+    },
+    {
+      "id": "quadrilateres-014",
+      "notion": "quad-demontrer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla te demande quelle information suffit, à elle seule, pour prouver que le quadrilatère EFGH est un parallélogramme.",
+      "choix": [
+        "(EF) // (GH)",
+        "EF = FG",
+        "(EF) // (GH) et (FG) // (HE)",
+        "EG = FH"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Une seule paire de côtés parallèles ne suffit pas : EFGH pourrait être un trapèze.",
+        "[EF] et [FG] sont deux côtés consécutifs : leur égalité ne dit rien sur le parallélisme.",
+        "Oui : les côtés opposés sont parallèles deux à deux. C'est la définition du parallélogramme.",
+        "Des diagonales de même longueur ne suffisent pas : un trapèze isocèle a cette propriété sans être un parallélogramme."
+      ],
+      "regle": "Un parallélogramme est un quadrilatère dont les côtés opposés sont parallèles deux à deux.",
+      "application": "Les côtés opposés de EFGH sont [EF] et [GH], [FG] et [HE] : s'ils sont parallèles deux à deux, EFGH est un parallélogramme."
+    },
+    {
+      "id": "quadrilateres-015",
+      "notion": "quad-particuliers",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un parallélogramme a des diagonales de même longueur. Que peux-tu affirmer avec certitude ?",
+      "choix": [
+        "C'est un losange.",
+        "C'est un rectangle.",
+        "C'est un carré.",
+        "C'est un trapèze qui n'est pas un parallélogramme."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le losange se reconnaît à ses diagonales perpendiculaires, pas à des diagonales de même longueur.",
+        "Oui : un parallélogramme dont les diagonales ont la même longueur est un rectangle.",
+        "C'est possible, mais pas certain : pour un carré, il faudrait aussi des diagonales perpendiculaires.",
+        "L'énoncé dit que c'est un parallélogramme : on ne peut pas conclure le contraire."
+      ],
+      "regle": "Si un parallélogramme a ses diagonales de même longueur, alors c'est un rectangle.",
+      "application": "Ce parallélogramme a des diagonales de même longueur, donc c'est un rectangle."
+    },
+    {
+      "id": "quadrilateres-016",
+      "notion": "quad-particuliers",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le vitrail de la tour d'Orla est un parallélogramme dont les diagonales sont perpendiculaires. Quelle est sa nature ?",
+      "choix": [
+        "Un rectangle",
+        "Un losange",
+        "Un carré",
+        "Un parallélogramme sans autre propriété"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le rectangle se reconnaît à ses diagonales de même longueur, pas à des diagonales perpendiculaires.",
+        "Oui : un parallélogramme dont les diagonales sont perpendiculaires est un losange.",
+        "Pas forcément : pour un carré, il faudrait aussi des diagonales de même longueur.",
+        "Si : des diagonales perpendiculaires, c'est une propriété en plus, qui en fait un losange."
+      ],
+      "regle": "Si un parallélogramme a ses diagonales perpendiculaires, alors c'est un losange.",
+      "application": "Le vitrail est un parallélogramme à diagonales perpendiculaires, donc c'est un losange."
+    },
+    {
+      "id": "quadrilateres-017",
+      "notion": "quad-particuliers",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle propriété a toujours un losange, mais pas toujours un rectangle ?",
+      "choix": [
+        "Les diagonales se coupent en leur milieu.",
+        "Les côtés opposés sont parallèles.",
+        "Les diagonales sont perpendiculaires.",
+        "Les quatre angles sont droits."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Les deux l'ont : ce sont deux parallélogrammes, et les diagonales de tout parallélogramme se coupent en leur milieu.",
+        "Les deux l'ont : ce sont deux parallélogrammes.",
+        "Oui : un losange a toujours des diagonales perpendiculaires, alors qu'un rectangle seulement s'il est un carré.",
+        "C'est l'inverse : c'est le rectangle qui a quatre angles droits. Un losange en a seulement s'il est un carré."
+      ],
+      "regle": "Rectangle : parallélogramme à angles droits, diagonales de même longueur. Losange : parallélogramme à quatre côtés égaux, diagonales perpendiculaires.",
+      "application": "Seul le losange a toujours des diagonales perpendiculaires."
+    },
+    {
+      "id": "quadrilateres-018",
+      "notion": "quad-particuliers",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Dans l'armurerie, la plaque RSTU est un quadrilatère non croisé avec RS = TU = 6 cm et ST = UR = 4 cm. Bram veut prouver que c'est un rectangle. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "RSTU est non croisé et ses côtés opposés ont deux à deux la même longueur.",
+        "Donc RSTU est un parallélogramme.",
+        "Ses côtés mesurent 6 cm et 4 cm : ils ne sont pas tous de même longueur.",
+        "Donc RSTU est un rectangle."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : ce sont les données.",
+        "Cette ligne est juste : un quadrilatère non croisé dont les côtés opposés ont deux à deux la même longueur est un parallélogramme.",
+        "Cette ligne est juste : 6 cm et 4 cm, ce n'est pas pareil. RSTU n'est donc pas un losange.",
+        "C'est bien là ! Ne pas être un losange ne fait pas un rectangle. Il faudrait un angle droit, ou des diagonales de même longueur."
+      ],
+      "regle": "Pour prouver qu'un parallélogramme est un rectangle, il faut montrer qu'il a un angle droit ou que ses diagonales ont la même longueur.",
+      "application": "On sait seulement que RSTU est un parallélogramme. Sans angle droit ni diagonales égales, on ne peut pas dire que c'est un rectangle."
+    },
+    {
+      "id": "quadrilateres-019",
+      "notion": "quad-particuliers",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Un carré est un rectangle.",
+          "vrai": true,
+          "explication": "Vrai : il a quatre angles droits."
+        },
+        {
+          "texte": "Un rectangle est toujours un carré.",
+          "vrai": false,
+          "explication": "Faux : ses côtés voisins peuvent avoir des longueurs différentes."
+        },
+        {
+          "texte": "Un losange a quatre côtés de même longueur.",
+          "vrai": true,
+          "explication": "Vrai : c'est sa définition."
+        },
+        {
+          "texte": "Les diagonales d'un rectangle ont la même longueur.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété du rectangle."
+        },
+        {
+          "texte": "Les diagonales d'un losange ont toujours la même longueur.",
+          "vrai": false,
+          "explication": "Faux : seulement si c'est un carré. Les diagonales d'un losange sont perpendiculaires."
+        },
+        {
+          "texte": "Les diagonales d'un losange sont perpendiculaires.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété du losange."
+        },
+        {
+          "texte": "Un carré est un losange.",
+          "vrai": true,
+          "explication": "Vrai : il a quatre côtés de même longueur."
+        },
+        {
+          "texte": "Un losange a toujours quatre angles droits.",
+          "vrai": false,
+          "explication": "Faux : seulement si c'est un carré."
+        },
+        {
+          "texte": "Un rectangle est un parallélogramme.",
+          "vrai": true,
+          "explication": "Vrai : ses côtés opposés sont parallèles."
+        },
+        {
+          "texte": "Un parallélogramme qui a un angle droit est un losange.",
+          "vrai": false,
+          "explication": "Faux : c'est un rectangle."
+        }
+      ],
+      "regle": "Le carré est à la fois un rectangle et un losange. Rectangle : angles droits, diagonales de même longueur. Losange : côtés égaux, diagonales perpendiculaires."
+    },
+    {
+      "id": "quadrilateres-020",
+      "notion": "quad-particuliers",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le sceau du royaume est un quadrilatère qui est à la fois un rectangle et un losange. Quelle est sa nature ?",
+      "choix": [
+        "Un carré",
+        "C'est impossible",
+        "Un trapèze",
+        "Un parallélogramme qui n'est ni rectangle ni losange"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : un quadrilatère à la fois rectangle (quatre angles droits) et losange (quatre côtés égaux) est un carré.",
+        "C'est possible : le carré est justement à la fois un rectangle et un losange.",
+        "Un rectangle a ses côtés opposés parallèles deux à deux : c'est un parallélogramme, et même un carré ici.",
+        "Contradiction : l'énoncé dit justement qu'il est rectangle et losange."
+      ],
+      "regle": "Un carré est un quadrilatère qui est à la fois un rectangle et un losange.",
+      "application": "Le sceau a quatre angles droits et quatre côtés égaux : c'est un carré."
+    },
+    {
+      "id": "quadrilateres-021",
+      "notion": "quad-particuliers",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Range ces figures de la plus générale à la plus particulière (chacune est un cas particulier de la précédente).",
+      "elements": [
+        "Quadrilatère",
+        "Parallélogramme",
+        "Rectangle",
+        "Carré"
+      ],
+      "explication": "Tout parallélogramme est un quadrilatère, tout rectangle est un parallélogramme, tout carré est un rectangle. Mais l'inverse est faux : un quadrilatère n'est pas forcément un parallélogramme, etc.",
+      "regle": "Un carré est un rectangle particulier (côtés égaux), un rectangle est un parallélogramme particulier (angles droits), un parallélogramme est un quadrilatère particulier (côtés opposés parallèles).",
+      "application": "Du plus général au plus particulier : quadrilatère, parallélogramme, rectangle, carré."
+    },
+    {
+      "id": "quadrilateres-022",
+      "notion": "quad-symetrie",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "A' est le symétrique du point A par rapport au point O. Que peux-tu dire ?",
+      "choix": [
+        "O est le milieu de [AA'].",
+        "(AA') est perpendiculaire à une droite passant par O.",
+        "OA' = 2 × OA.",
+        "O, A et A' ne sont pas alignés."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : c'est la définition du symétrique d'un point par rapport à un point.",
+        "Tu confonds avec la symétrie axiale, où l'axe est la médiatrice de [AA']. Ici, le centre O est le milieu de [AA'].",
+        "Non : OA' = OA. C'est AA' qui vaut 2 × OA.",
+        "Au contraire : O est le milieu de [AA'], donc A, O et A' sont alignés."
+      ],
+      "regle": "A' est le symétrique de A par rapport au point O signifie que O est le milieu du segment [AA'].",
+      "application": "O est le milieu de [AA'] : A, O, A' sont alignés et OA = OA'."
+    },
+    {
+      "id": "quadrilateres-023",
+      "notion": "quad-symetrie",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a construit l'image du triangle ABC par la symétrie de centre O, avec AB = 4 cm et l'angle BAC = 40°. Il en tire des conclusions. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "La symétrie centrale conserve les longueurs.",
+        "Donc A'B' = 4 cm.",
+        "Une symétrie centrale fait faire un demi-tour à la figure, donc elle change la mesure des angles.",
+        "Donc l'angle B'A'C' mesure 180° − 40° = 140°."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : une symétrie centrale conserve les longueurs.",
+        "Cette ligne est juste : [A'B'] est l'image de [AB], elle a la même longueur.",
+        "C'est bien là ! La figure fait bien un demi-tour, mais elle garde sa forme : une symétrie centrale conserve les angles.",
+        "Cette ligne découle de l'erreur précédente. En réalité, l'angle B'A'C' mesure 40°, comme BAC."
+      ],
+      "regle": "La symétrie centrale conserve les longueurs, les angles, l'alignement et le parallélisme.",
+      "application": "A'B' = AB = 4 cm et l'angle B'A'C' = l'angle BAC = 40°."
+    },
+    {
+      "id": "quadrilateres-024",
+      "notion": "quad-symetrie",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel est le centre de symétrie d'un parallélogramme ?",
+      "choix": [
+        "Le milieu d'un de ses côtés",
+        "Un de ses sommets",
+        "Le point d'intersection de ses diagonales",
+        "Il n'en a pas"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Par rapport au milieu de [AB], A et B s'échangent, mais les symétriques de C et D tombent en dehors du parallélogramme : ce n'est pas un centre de symétrie.",
+        "Le symétrique des autres sommets par rapport à un sommet sortirait de la figure.",
+        "Oui : les diagonales se coupent en leur milieu, donc ce point envoie A sur C et B sur D. C'est le centre de symétrie.",
+        "Tout parallélogramme a un centre de symétrie. C'est l'axe de symétrie qu'il n'a pas toujours."
+      ],
+      "regle": "Un parallélogramme a un centre de symétrie : le point d'intersection de ses diagonales.",
+      "application": "Dans ABCD, le centre O est le milieu de [AC] et de [BD] : C est le symétrique de A, et D celui de B."
+    },
+    {
+      "id": "quadrilateres-025",
+      "notion": "quad-symetrie",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un enchanteur trace une ligne d'énergie d, puis son image d' par la symétrie de centre O. Que peux-tu affirmer ?",
+      "choix": [
+        "d' est perpendiculaire à d.",
+        "d' est parallèle à d.",
+        "d et d' se coupent toujours en O.",
+        "d' est toujours exactement la droite d."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "La symétrie centrale ne fait pas tourner les droites d'un quart de tour : elle les fait tourner d'un demi-tour.",
+        "Oui : l'image d'une droite par une symétrie centrale est une droite parallèle. Si d passe par O, d' est même confondue avec d.",
+        "Seulement si d passe par O. Sinon, d et d' sont parallèles et ne se coupent pas.",
+        "Seulement si d passe par O. Sinon, d' est une autre droite, parallèle à d."
+      ],
+      "regle": "Par une symétrie centrale, l'image d'une droite est une droite parallèle (confondue avec elle si elle passe par le centre).",
+      "application": "d' est parallèle à d."
+    },
+    {
+      "id": "quadrilateres-026",
+      "notion": "quad-symetrie",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la salle des runes, A et B sont deux points, et O un point qui n'est pas sur la droite (AB). A' et B' sont les symétriques de A et B par rapport à O. Quelle est la nature du quadrilatère ABA'B' ?",
+      "choix": [
+        "Un parallélogramme",
+        "Un rectangle",
+        "Un losange",
+        "Un trapèze qui n'est pas un parallélogramme"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : ses diagonales [AA'] et [BB'] ont le même milieu O, donc ABA'B' est un parallélogramme.",
+        "Pour un rectangle, il faudrait que [AA'] et [BB'] aient la même longueur, ce qu'on ne sait pas.",
+        "Pour un losange, il faudrait que [AA'] et [BB'] soient perpendiculaires, ce qu'on ne sait pas.",
+        "Ses diagonales ont le même milieu : c'est forcément un parallélogramme."
+      ],
+      "regle": "Si les diagonales d'un quadrilatère ont le même milieu, c'est un parallélogramme. La symétrie centrale fabrique donc des parallélogrammes.",
+      "application": "O est le milieu de [AA'] et de [BB'], les diagonales de ABA'B' : c'est un parallélogramme."
+    },
+    {
+      "id": "quadrilateres-027",
+      "notion": "quad-symetrie",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? On parle de symétrie centrale.",
+      "affirmations": [
+        {
+          "texte": "Elle conserve les longueurs.",
+          "vrai": true,
+          "explication": "Vrai : un segment et son image ont la même longueur."
+        },
+        {
+          "texte": "Elle conserve les angles.",
+          "vrai": true,
+          "explication": "Vrai : un angle et son image ont la même mesure."
+        },
+        {
+          "texte": "L'image d'une droite est une droite parallèle.",
+          "vrai": true,
+          "explication": "Vrai : elle peut même être confondue si la droite passe par le centre."
+        },
+        {
+          "texte": "Le centre de symétrie est son propre symétrique.",
+          "vrai": true,
+          "explication": "Vrai : c'est le seul point qui ne bouge pas."
+        },
+        {
+          "texte": "Elle double les longueurs.",
+          "vrai": false,
+          "explication": "Faux : elle conserve les longueurs."
+        },
+        {
+          "texte": "Un parallélogramme a un centre de symétrie.",
+          "vrai": true,
+          "explication": "Vrai : le point d'intersection de ses diagonales."
+        },
+        {
+          "texte": "Le centre de symétrie d'un parallélogramme est l'un de ses sommets.",
+          "vrai": false,
+          "explication": "Faux : c'est le point d'intersection des diagonales."
+        },
+        {
+          "texte": "Un triangle peut avoir un centre de symétrie.",
+          "vrai": false,
+          "explication": "Faux : un triangle n'a jamais de centre de symétrie."
+        },
+        {
+          "texte": "Un segment de 5 cm a pour image un segment de 2,5 cm.",
+          "vrai": false,
+          "explication": "Faux : l'image mesure aussi 5 cm."
+        },
+        {
+          "texte": "Elle revient à faire un demi-tour autour du centre.",
+          "vrai": true,
+          "explication": "Vrai : c'est une rotation d'un demi-tour."
+        }
+      ],
+      "regle": "La symétrie centrale est un demi-tour autour du centre : elle conserve les longueurs, les angles, l'alignement et le parallélisme."
+    },
+    {
+      "id": "quadrilateres-028",
+      "notion": "quad-symetrie",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Sur la carte, A' et B' sont les symétriques des points A et B par rapport à O, et O n'est pas sur la droite (AB). Remets dans l'ordre la démonstration qui prouve que (AB) // (A'B').",
+      "elements": [
+        "O est le milieu de [AA'] et de [BB'].",
+        "Les diagonales du quadrilatère ABA'B' ont donc le même milieu.",
+        "Donc ABA'B' est un parallélogramme.",
+        "Or, dans un parallélogramme, les côtés opposés sont parallèles.",
+        "Donc (AB) // (A'B')."
+      ],
+      "explication": "On traduit d'abord la symétrie (O milieu), on en déduit que ABA'B' est un parallélogramme, puis on utilise sa propriété sur les côtés opposés.",
+      "regle": "Si A' et B' sont les symétriques de A et B par rapport à O, alors ABA'B' est un parallélogramme (diagonales de même milieu O).",
+      "application": "Dans ABA'B', [AB] et [A'B'] sont des côtés opposés, donc ils sont parallèles."
+    }
+  ]
+}

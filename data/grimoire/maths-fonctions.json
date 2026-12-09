@@ -1,0 +1,47 @@
+{
+  "zone": "maths-fonctions",
+  "titre": "La notion de fonction",
+  "regles": [
+    {
+      "titre": "Fonction, image, antécédent",
+      "texte": "Une **fonction** f associe à chaque nombre x **un seul** nombre, noté **f(x)** : c'est l'**image** de x. Si f(a) = b, alors b est l'image de a, et a est **un antécédent** de b."
+    },
+    {
+      "titre": "Les notations",
+      "texte": "f(x) se lit « f de x ». On écrit aussi **f : x ↦ 3x − 4**, qui se lit « f est la fonction qui à x associe 3x − 4 ». Attention : f(4) ne veut pas dire f × 4, c'est l'image de 4."
+    },
+    {
+      "titre": "Une image, mais parfois plusieurs antécédents",
+      "texte": "Un nombre a **une seule image**. Mais un nombre peut avoir **plusieurs antécédents**, un seul, ou **aucun**. Avec f(x) = x² : 9 a deux antécédents (3 et −3), et −1 n'en a aucun."
+    },
+    {
+      "titre": "Le tableau de valeurs",
+      "texte": "La ligne du haut contient les nombres x, la ligne du bas leurs images f(x). **Image** : on part de la ligne des x et on lit en dessous. **Antécédents** : on part de la ligne des f(x) et on relève **toutes** les cases qui conviennent."
+    },
+    {
+      "titre": "La représentation graphique",
+      "texte": "La courbe de f est formée des points de coordonnées **(x ; f(x))**. **Image** : on part de l'axe des **abscisses** (horizontal) et on lit sur l'axe des ordonnées. **Antécédents** : on part de l'axe des **ordonnées** (vertical), on trace une horizontale et on lit les abscisses de **tous** les points d'intersection avec la courbe."
+    },
+    {
+      "titre": "Avec une formule",
+      "texte": "**Image** : on remplace x par le nombre (entre parenthèses s'il est négatif) et on calcule en respectant les priorités. **Antécédent** de b : on **résout l'équation f(x) = b**, puis on vérifie."
+    }
+  ],
+  "methode": [
+    "Repère ce qu'on te demande : une image (tu connais x) ou un antécédent (tu connais f(x)).",
+    "Repère comment la fonction est donnée : formule, tableau ou graphique.",
+    "Pour une image : remplace x dans la formule, ou lis la case sous x, ou pars de l'axe des abscisses.",
+    "Pour un antécédent : résous f(x) = b, ou cherche b dans la ligne des f(x), ou pars de l'axe des ordonnées.",
+    "Vérifie : calcule l'image de ta réponse et contrôle que tu retrouves le bon nombre."
+  ],
+  "exemple": {
+    "enonce": "f(x) = 3x − 5. Calcule l'image de −2, puis l'antécédent de 7.",
+    "solution": [
+      "Image de −2 : f(−2) = 3 × (−2) − 5 = −6 − 5 = −11.",
+      "Antécédent de 7 : on résout l'équation 3x − 5 = 7.",
+      "3x = 7 + 5 = 12, donc x = 12 ÷ 3 = 4.",
+      "Vérification : f(4) = 3 × 4 − 5 = 12 − 5 = 7. L'antécédent de 7 est 4."
+    ]
+  },
+  "piege": "Confondre image et antécédent. Dans f(3) = 7, le nombre entre parenthèses (3) est l'antécédent et le résultat (7) est l'image. Autre piège : oublier les parenthèses avec un nombre négatif. Avec f(x) = x², f(−3) = (−3)² = 9, pas −9."
+}

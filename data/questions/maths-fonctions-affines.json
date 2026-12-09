@@ -1,0 +1,752 @@
+{
+  "zone": "maths-fonctions-affines",
+  "questions": [
+    {
+      "id": "fonctions-affines-001",
+      "notion": "aff-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces fonctions est linéaire ?",
+      "choix": [
+        "g(x) = 4x + 1",
+        "f(x) = −4x",
+        "h(x) = x²",
+        "k(x) = 4/x"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "g est affine, mais pas linéaire : il y a un « + 1 », donc b = 1 et non 0.",
+        "Oui : f(x) = −4x est de la forme ax, avec a = −4.",
+        "x² = x × x : ce n'est pas de la forme ax. h n'est ni linéaire, ni affine.",
+        "Ici, x est au dénominateur : ce n'est pas de la forme ax. k n'est ni linéaire, ni affine."
+      ],
+      "regle": "Une fonction affine s'écrit f(x) = ax + b, avec a et b deux nombres fixés. Si b = 0, elle s'écrit f(x) = ax : elle est linéaire. Une fonction linéaire est donc un cas particulier de fonction affine.",
+      "application": "f(x) = −4x est de la forme ax avec a = −4 : f est linéaire."
+    },
+    {
+      "id": "fonctions-affines-002",
+      "notion": "aff-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces fonctions est affine ?",
+      "choix": [
+        "g(x) = 2x² + 3",
+        "h(x) = 5/x + 1",
+        "f(x) = 3 − 2x",
+        "k(x) = x(x + 1)"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "2x² contient x au carré : ce n'est pas de la forme ax + b.",
+        "x est au dénominateur : ce n'est pas de la forme ax + b.",
+        "Oui : f(x) = 3 − 2x = −2x + 3, de la forme ax + b avec a = −2 et b = 3.",
+        "En développant, x(x + 1) = x² + x : il y a un x², donc k n'est pas affine."
+      ],
+      "regle": "Une fonction affine s'écrit f(x) = ax + b, avec a et b deux nombres fixés. Si b = 0, elle s'écrit f(x) = ax : elle est linéaire. Une fonction linéaire est donc un cas particulier de fonction affine.",
+      "application": "f(x) = 3 − 2x s'écrit −2x + 3 : c'est la forme ax + b avec a = −2 et b = 3."
+    },
+    {
+      "id": "fonctions-affines-003",
+      "notion": "aff-reconnaitre",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "f(x) = 7x est une fonction linéaire.",
+          "vrai": true,
+          "explication": "Vrai : c'est la forme ax, avec a = 7."
+        },
+        {
+          "texte": "Toute fonction linéaire est aussi affine.",
+          "vrai": true,
+          "explication": "Vrai : ax, c'est ax + b avec b = 0."
+        },
+        {
+          "texte": "Toute fonction affine est linéaire.",
+          "vrai": false,
+          "explication": "Faux : f(x) = 2x + 1 est affine mais pas linéaire."
+        },
+        {
+          "texte": "f(x) = 5 est une fonction affine.",
+          "vrai": true,
+          "explication": "Vrai : c'est 0x + 5, une fonction constante (a = 0, b = 5)."
+        },
+        {
+          "texte": "f(x) = x² + 1 est affine.",
+          "vrai": false,
+          "explication": "Faux : x² n'est pas de la forme ax."
+        },
+        {
+          "texte": "f(x) = 3(x + 2) est affine.",
+          "vrai": true,
+          "explication": "Vrai : en développant, f(x) = 3x + 6."
+        },
+        {
+          "texte": "f(x) = 1/x est linéaire.",
+          "vrai": false,
+          "explication": "Faux : x est au dénominateur, ce n'est pas de la forme ax."
+        },
+        {
+          "texte": "f(x) = −x est linéaire.",
+          "vrai": true,
+          "explication": "Vrai : c'est la forme ax, avec a = −1."
+        },
+        {
+          "texte": "f(x) = x + 5 est linéaire.",
+          "vrai": false,
+          "explication": "Faux : elle est affine, avec b = 5 et non 0."
+        },
+        {
+          "texte": "f(x) = x ÷ 4 est linéaire.",
+          "vrai": true,
+          "explication": "Vrai : x ÷ 4 = 0,25x, de la forme ax."
+        }
+      ],
+      "regle": "Une fonction affine s'écrit f(x) = ax + b, avec a et b deux nombres fixés. Si b = 0, elle s'écrit f(x) = ax : elle est linéaire. Une fonction linéaire est donc un cas particulier de fonction affine."
+    },
+    {
+      "id": "fonctions-affines-004",
+      "notion": "aff-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le forgeron demande 15 écus pour se déplacer, plus 8 écus par épée réparée. Quelle fonction donne le prix P(x), en écus, pour x épées réparées ?",
+      "choix": [
+        "P(x) = 15x + 8",
+        "P(x) = 8x + 15",
+        "P(x) = 23x",
+        "P(x) = 8x"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ici, c'est le déplacement qui serait payé pour chaque épée, et le prix d'une réparation une seule fois : les rôles sont inversés.",
+        "Oui : 8 écus par épée donnent 8x, et on ajoute une seule fois les 15 écus du déplacement.",
+        "23x ferait payer le déplacement pour chaque épée. Or il n'est payé qu'une fois.",
+        "8x oublie les 15 écus de déplacement."
+      ],
+      "regle": "Un prix « partie fixe + prix par unité × quantité » se modélise par une fonction affine : P(x) = (prix par unité) × x + (partie fixe).",
+      "application": "Prix par épée : 8 écus ; partie fixe : 15 écus. Donc P(x) = 8x + 15 : c'est une fonction affine."
+    },
+    {
+      "id": "fonctions-affines-005",
+      "notion": "aff-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "La fonction f(x) = 2(x − 3) + 6 est :",
+      "choix": [
+        "affine mais pas linéaire",
+        "linéaire",
+        "ni affine ni linéaire"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "En développant : 2(x − 3) + 6 = 2x − 6 + 6 = 2x. Le « + 6 » est compensé par le « − 6 » : b = 0.",
+        "Oui : 2(x − 3) + 6 = 2x − 6 + 6 = 2x. C'est de la forme ax, avec a = 2.",
+        "Les parenthèses ne changent rien : après développement, on obtient 2x, qui est de la forme ax."
+      ],
+      "regle": "Pour reconnaître une fonction, on développe et on réduit son expression, puis on la compare aux formes ax (linéaire) et ax + b (affine).",
+      "application": "2(x − 3) + 6 = 2x − 6 + 6 = 2x : f est linéaire (donc aussi affine)."
+    },
+    {
+      "id": "fonctions-affines-006",
+      "notion": "aff-proportionnalite",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Chez Grimbold, le prix des gemmes est proportionnel à leur nombre : 3 gemmes coûtent 12 écus. Quelle fonction donne le prix p(x), en écus, de x gemmes ?",
+      "choix": [
+        "p(x) = 12x",
+        "p(x) = 4x",
+        "p(x) = x + 9",
+        "p(x) = 3x"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "12x ferait payer 12 écus chaque gemme. Or 12 écus, c'est le prix de 3 gemmes.",
+        "Oui : une gemme coûte 12 ÷ 3 = 4 écus, donc p(x) = 4x.",
+        "Avec x + 9, on a bien p(3) = 12, mais ce n'est pas proportionnel : p(6) = 15 au lieu de 24.",
+        "3 est le nombre de gemmes, pas le prix d'une gemme. Avec 3x, 3 gemmes coûteraient 9 écus."
+      ],
+      "regle": "Une fonction linéaire f(x) = ax modélise une situation de proportionnalité : a est le coefficient de proportionnalité, et les images sont proportionnelles aux nombres de départ.",
+      "application": "Prix d'une gemme : 12 ÷ 3 = 4 écus. Le prix est proportionnel au nombre de gemmes, donc p(x) = 4x."
+    },
+    {
+      "id": "fonctions-affines-007",
+      "notion": "aff-proportionnalite",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f est une fonction linéaire et f(5) = 20. Que vaut f(15) ?",
+      "choix": [
+        "30",
+        "35",
+        "60",
+        "300"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as ajouté 10 à 20 parce que 15 = 5 + 10. Mais avec la proportionnalité, on multiplie : 15 = 5 × 3.",
+        "Tu as fait 20 + 15. On ne peut pas ajouter un antécédent et une image.",
+        "Oui : 15 = 3 × 5, donc f(15) = 3 × f(5) = 3 × 20 = 60. On peut aussi trouver f(x) = 4x, et 4 × 15 = 60.",
+        "Tu as fait 20 × 15. Il fallait multiplier 20 par 3, car 15 = 3 × 5."
+      ],
+      "regle": "Une fonction linéaire f(x) = ax modélise une situation de proportionnalité : a est le coefficient de proportionnalité, et les images sont proportionnelles aux nombres de départ.",
+      "application": "f(x) = ax avec a = 20 ÷ 5 = 4. Donc f(15) = 4 × 15 = 60."
+    },
+    {
+      "id": "fonctions-affines-008",
+      "notion": "aff-proportionnalite",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Une calèche coûte 5 écus de prise en charge, plus 2 écus par kilomètre. Bram affirme que le prix est proportionnel à la distance. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "Pour x km, le prix est p(x) = 2x + 5.",
+        "p(1) = 2 × 1 + 5 = 7 écus.",
+        "p(2) = 2 × 2 + 5 = 9 écus.",
+        "La distance double, donc le prix double : c'est une situation de proportionnalité.",
+        "Donc p est une fonction linéaire."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : 2 écus par km, plus 5 écus une seule fois.",
+        "Cette ligne est juste : 2 + 5 = 7.",
+        "Cette ligne est juste : 4 + 5 = 9.",
+        "C'est bien là ! La distance double, mais le prix passe de 7 à 9 écus, pas à 14. Ce n'est pas proportionnel, à cause des 5 écus fixes.",
+        "Cette ligne découle de l'erreur précédente. p(x) = 2x + 5 est affine, mais pas linéaire, car b = 5."
+      ],
+      "regle": "Une fonction linéaire f(x) = ax modélise une situation de proportionnalité : a est le coefficient de proportionnalité, et les images sont proportionnelles aux nombres de départ.",
+      "application": "p(2) = 9 alors que 2 × p(1) = 14 : le prix ne double pas. p(x) = 2x + 5 est affine, pas linéaire."
+    },
+    {
+      "id": "fonctions-affines-009",
+      "notion": "aff-proportionnalite",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Une fonction linéaire modélise une situation de proportionnalité.",
+          "vrai": true,
+          "explication": "Vrai : avec f(x) = ax, les images sont proportionnelles aux nombres de départ."
+        },
+        {
+          "texte": "Pour toute fonction linéaire, f(0) = 0.",
+          "vrai": true,
+          "explication": "Vrai : a × 0 = 0."
+        },
+        {
+          "texte": "Si f(x) = ax, alors a est le coefficient de proportionnalité.",
+          "vrai": true,
+          "explication": "Vrai : on passe de x à f(x) en multipliant par a."
+        },
+        {
+          "texte": "Un abonnement à 10 € plus 2 € par séance est proportionnel au nombre de séances.",
+          "vrai": false,
+          "explication": "Faux : à cause des 10 € fixes, c'est affine (2x + 10), pas linéaire."
+        },
+        {
+          "texte": "Si f est linéaire et f(2) = 10, alors f(4) = 20.",
+          "vrai": true,
+          "explication": "Vrai : 4 = 2 × 2, donc f(4) = 2 × 10 = 20."
+        },
+        {
+          "texte": "Si f est linéaire et f(1) = 3, alors f(10) = 13.",
+          "vrai": false,
+          "explication": "Faux : f(x) = 3x, donc f(10) = 30."
+        },
+        {
+          "texte": "Augmenter un prix de 20 %, c'est le multiplier par 1,2.",
+          "vrai": true,
+          "explication": "Vrai : 1 + 20/100 = 1,2."
+        },
+        {
+          "texte": "Baisser un prix de 30 %, c'est le multiplier par 0,3.",
+          "vrai": false,
+          "explication": "Faux : on le multiplie par 1 − 0,3 = 0,7."
+        },
+        {
+          "texte": "La fonction x ↦ x + 5 est linéaire.",
+          "vrai": false,
+          "explication": "Faux : elle est affine, avec b = 5."
+        },
+        {
+          "texte": "La fonction x ↦ 0,8x correspond à une baisse de 20 %.",
+          "vrai": true,
+          "explication": "Vrai : 0,8 = 1 − 0,2."
+        }
+      ],
+      "regle": "Une fonction linéaire f(x) = ax modélise une situation de proportionnalité : a est le coefficient de proportionnalité, et les images sont proportionnelles aux nombres de départ. Augmenter de t %, c'est multiplier par 1 + t/100 ; baisser de t %, c'est multiplier par 1 − t/100."
+    },
+    {
+      "id": "fonctions-affines-010",
+      "notion": "aff-proportionnalite",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le prix d'une armure de 45 écus augmente de 20 %. Remets dans l'ordre les étapes du calcul du nouveau prix avec une fonction linéaire.",
+      "elements": [
+        "Augmenter de 20 %, c'est multiplier par 1 + 20/100 = 1,2.",
+        "Le nouveau prix est donné par la fonction linéaire f(x) = 1,2x.",
+        "On calcule l'image de 45 : f(45) = 1,2 × 45 = 54.",
+        "Le nouveau prix de l'armure est 54 écus."
+      ],
+      "explication": "On trouve d'abord le coefficient multiplicateur, puis on écrit la fonction linéaire, on calcule l'image du prix de départ, et on conclut.",
+      "regle": "Augmenter de t %, c'est appliquer la fonction linéaire x ↦ (1 + t/100)x : le coefficient multiplicateur est 1 + t/100.",
+      "application": "Coefficient : 1 + 20/100 = 1,2. f(45) = 1,2 × 45 = 54 écus."
+    },
+    {
+      "id": "fonctions-affines-011",
+      "notion": "aff-coefficients",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f(x) = −3x + 7. Quels sont son coefficient directeur a et son ordonnée à l'origine b ?",
+      "choix": [
+        "a = 7 et b = −3",
+        "a = −3 et b = 7",
+        "a = 3 et b = 7",
+        "a = −3 et b = −7"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as inversé : a est le nombre qui multiplie x (−3), b est le nombre seul (7).",
+        "Oui : f(x) = ax + b avec a = −3 (devant x) et b = 7.",
+        "Le signe fait partie du coefficient : a = −3, pas 3.",
+        "b = 7 : le « + 7 » est positif. Le signe moins appartient à −3x."
+      ],
+      "regle": "Dans f(x) = ax + b, a est le coefficient directeur (le nombre qui multiplie x, avec son signe) et b est l'ordonnée à l'origine : b = f(0). Quand x augmente de 1, f(x) varie de a.",
+      "application": "Dans −3x + 7, le nombre devant x est −3 : a = −3. Le nombre seul est 7 : b = 7."
+    },
+    {
+      "id": "fonctions-affines-012",
+      "notion": "aff-coefficients",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "g(x) = 4 − 2x. Sous la forme ax + b, on a :",
+      "choix": [
+        "a = 4 et b = −2",
+        "a = 2 et b = 4",
+        "a = −2 et b = 4"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as lu les nombres dans l'ordre d'écriture. Le coefficient directeur est celui qui multiplie x : −2.",
+        "Le signe compte : on retire 2x, donc a = −2.",
+        "Oui : 4 − 2x = −2x + 4, donc a = −2 et b = 4."
+      ],
+      "regle": "Dans f(x) = ax + b, a est le coefficient directeur (le nombre qui multiplie x, avec son signe) et b est l'ordonnée à l'origine : b = f(0). Quand x augmente de 1, f(x) varie de a.",
+      "application": "On réécrit : g(x) = −2x + 4. Donc a = −2 et b = 4."
+    },
+    {
+      "id": "fonctions-affines-013",
+      "notion": "aff-coefficients",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "L'eau du puits du donjon baisse. Sa hauteur, en cm, après t minutes est h(t) = −4t + 120. Que représente le nombre 120 ?",
+      "choix": [
+        "La hauteur d'eau au départ, en cm",
+        "La baisse de hauteur à chaque minute",
+        "Le temps, en minutes, pour vider le puits",
+        "La hauteur après 4 minutes"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 120 est l'ordonnée à l'origine, h(0) = 120. À t = 0, l'eau mesure 120 cm.",
+        "La baisse par minute est donnée par le coefficient directeur −4 : l'eau baisse de 4 cm par minute.",
+        "Le puits est vide quand h(t) = 0, soit −4t + 120 = 0 : t = 30 minutes. Ce n'est pas 120.",
+        "Après 4 minutes, h(4) = −16 + 120 = 104 cm."
+      ],
+      "regle": "Dans f(x) = ax + b, a est le coefficient directeur (le nombre qui multiplie x, avec son signe) et b est l'ordonnée à l'origine : b = f(0). Quand x augmente de 1, f(x) varie de a.",
+      "application": "h(0) = −4 × 0 + 120 = 120 : l'ordonnée à l'origine 120 est la hauteur au départ. Le coefficient −4 indique une baisse de 4 cm par minute."
+    },
+    {
+      "id": "fonctions-affines-014",
+      "notion": "aff-coefficients",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f(x) = 2,5x − 1. Quand x augmente de 1, f(x) :",
+      "choix": [
+        "augmente de 1,5",
+        "augmente de 2,5",
+        "diminue de 1",
+        "est multiplié par 2,5"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as fait 2,5 − 1. Le « − 1 » est l'ordonnée à l'origine : il ne joue pas sur la variation.",
+        "Oui : le coefficient directeur est 2,5. Par exemple f(0) = −1 et f(1) = 1,5 : f(x) a augmenté de 2,5.",
+        "−1 est l'ordonnée à l'origine, f(0) = −1. Ce n'est pas la variation.",
+        "f(x) n'est pas multiplié : on lui ajoute 2,5 à chaque fois que x augmente de 1."
+      ],
+      "regle": "Dans f(x) = ax + b, a est le coefficient directeur (le nombre qui multiplie x, avec son signe) et b est l'ordonnée à l'origine : b = f(0). Quand x augmente de 1, f(x) varie de a.",
+      "application": "Le coefficient directeur est 2,5 : quand x augmente de 1, f(x) augmente de 2,5. Exemple : f(2) = 4 et f(3) = 6,5."
+    },
+    {
+      "id": "fonctions-affines-015",
+      "notion": "aff-coefficients",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram étudie la ligne de ley de la fonction f(x) = 6 − 3x. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "J'écris f sous la forme ax + b : f(x) = −3x + 6.",
+        "Le coefficient directeur est a = −3.",
+        "L'ordonnée à l'origine est b = −6.",
+        "La droite coupe donc l'axe des ordonnées au point (0 ; −6)."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 6 − 3x = −3x + 6.",
+        "Cette ligne est juste : le nombre qui multiplie x est −3.",
+        "C'est bien là ! Le nombre seul est + 6 : b = 6. D'ailleurs f(0) = 6 − 0 = 6.",
+        "Cette ligne découle de l'erreur précédente : la droite coupe l'axe des ordonnées en (0 ; 6)."
+      ],
+      "regle": "Dans f(x) = ax + b, a est le coefficient directeur (le nombre qui multiplie x, avec son signe) et b est l'ordonnée à l'origine : b = f(0). Quand x augmente de 1, f(x) varie de a.",
+      "application": "f(x) = −3x + 6 : a = −3 et b = 6. La droite passe par (0 ; 6)."
+    },
+    {
+      "id": "fonctions-affines-016",
+      "notion": "aff-coefficients",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? f(x) = −2x + 5.",
+      "affirmations": [
+        {
+          "texte": "Le coefficient directeur de f est −2.",
+          "vrai": true,
+          "explication": "Vrai : c'est le nombre qui multiplie x."
+        },
+        {
+          "texte": "L'ordonnée à l'origine de f est 5.",
+          "vrai": true,
+          "explication": "Vrai : f(0) = 5."
+        },
+        {
+          "texte": "Quand x augmente de 1, f(x) augmente de 2.",
+          "vrai": false,
+          "explication": "Faux : a = −2, donc f(x) diminue de 2."
+        },
+        {
+          "texte": "La droite de f monte de gauche à droite.",
+          "vrai": false,
+          "explication": "Faux : a est négatif, la droite descend."
+        },
+        {
+          "texte": "f(1) = 3",
+          "vrai": true,
+          "explication": "Vrai : −2 + 5 = 3."
+        },
+        {
+          "texte": "L'ordonnée à l'origine est −2.",
+          "vrai": false,
+          "explication": "Faux : −2 est le coefficient directeur ; l'ordonnée à l'origine est 5."
+        },
+        {
+          "texte": "f(x) = 5 − 2x est une autre écriture de la même fonction.",
+          "vrai": true,
+          "explication": "Vrai : −2x + 5 = 5 − 2x."
+        },
+        {
+          "texte": "Le coefficient directeur est 5.",
+          "vrai": false,
+          "explication": "Faux : 5 est l'ordonnée à l'origine."
+        },
+        {
+          "texte": "f(3) = −1",
+          "vrai": true,
+          "explication": "Vrai : −6 + 5 = −1."
+        }
+      ],
+      "regle": "Dans f(x) = ax + b, a est le coefficient directeur (le nombre qui multiplie x, avec son signe) et b est l'ordonnée à l'origine : b = f(0). Quand x augmente de 1, f(x) varie de a."
+    },
+    {
+      "id": "fonctions-affines-017",
+      "notion": "aff-graphique",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Comment est la représentation graphique d'une fonction linéaire ?",
+      "choix": [
+        "Une droite qui ne passe pas par l'origine",
+        "Une droite qui passe par l'origine du repère",
+        "Une courbe arrondie",
+        "Une droite parallèle à l'axe des ordonnées"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Pour une fonction linéaire, f(0) = a × 0 = 0 : le point (0 ; 0) est toujours sur la droite.",
+        "Oui : c'est une droite (car la fonction est affine) et elle passe par l'origine, car f(0) = 0.",
+        "Une fonction linéaire est représentée par une droite, pas par une courbe arrondie.",
+        "Une droite verticale ne représente aucune fonction : un même x aurait une infinité d'images."
+      ],
+      "regle": "La représentation graphique d'une fonction affine f(x) = ax + b est une droite. Elle coupe l'axe des ordonnées au point (0 ; b). Elle monte si a > 0, descend si a < 0. Un point (x ; y) est sur la droite si et seulement si f(x) = y.",
+      "application": "f(x) = ax est affine, donc sa courbe est une droite ; et f(0) = 0, donc elle passe par l'origine (0 ; 0)."
+    },
+    {
+      "id": "fonctions-affines-018",
+      "notion": "aff-graphique",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel point appartient à la droite qui représente f(x) = 2x − 3 ?",
+      "choix": [
+        "(5 ; 4)",
+        "(4 ; 5)",
+        "(0 ; 3)",
+        "(2 ; 7)"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "f(5) = 10 − 3 = 7, pas 4. Tu as sans doute inversé abscisse et ordonnée : c'est (4 ; 5) qui convient.",
+        "Oui : f(4) = 2 × 4 − 3 = 5, donc le point (4 ; 5) est sur la droite.",
+        "f(0) = −3 : la droite coupe l'axe des ordonnées en (0 ; −3), pas en (0 ; 3).",
+        "f(2) = 4 − 3 = 1. Le 7 vient de 4 + 3 : le signe de − 3 a été changé."
+      ],
+      "regle": "La représentation graphique d'une fonction affine f(x) = ax + b est une droite. Elle coupe l'axe des ordonnées au point (0 ; b). Elle monte si a > 0, descend si a < 0. Un point (x ; y) est sur la droite si et seulement si f(x) = y.",
+      "application": "On teste chaque point : f(4) = 2 × 4 − 3 = 5. L'ordonnée du point vaut bien 5, donc (4 ; 5) est sur la droite."
+    },
+    {
+      "id": "fonctions-affines-019",
+      "notion": "aff-graphique",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la carte d'Orla, une ligne de ley suit la droite de la fonction f(x) = −0,5x + 4. Comment est cette droite ?",
+      "choix": [
+        "Elle monte de gauche à droite et coupe l'axe des ordonnées en 4",
+        "Elle descend de gauche à droite et coupe l'axe des ordonnées en 4",
+        "Elle descend de gauche à droite et coupe l'axe des ordonnées en −0,5",
+        "Elle monte de gauche à droite et passe par l'origine"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le coefficient directeur −0,5 est négatif : la droite descend.",
+        "Oui : a = −0,5 < 0, donc la droite descend ; b = 4, donc elle passe par (0 ; 4).",
+        "−0,5 est le coefficient directeur. L'ordonnée à l'origine est 4 : f(0) = 4.",
+        "Elle ne passe pas par l'origine, car f(0) = 4 ; et elle descend, car a < 0."
+      ],
+      "regle": "La représentation graphique d'une fonction affine f(x) = ax + b est une droite. Elle coupe l'axe des ordonnées au point (0 ; b). Elle monte si a > 0, descend si a < 0. Un point (x ; y) est sur la droite si et seulement si f(x) = y.",
+      "application": "a = −0,5 est négatif : la droite descend. b = 4 : elle coupe l'axe des ordonnées au point (0 ; 4)."
+    },
+    {
+      "id": "fonctions-affines-020",
+      "notion": "aff-graphique",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes pour tracer la représentation graphique de f(x) = 3x − 1.",
+      "elements": [
+        "f est affine : sa représentation graphique est une droite, deux points suffisent.",
+        "On choisit un premier nombre, x = 0 : f(0) = −1, d'où un premier point A(0 ; −1).",
+        "On choisit un deuxième nombre, x = 2 : f(2) = 5, d'où un deuxième point B(2 ; 5).",
+        "On place les points A et B dans le repère.",
+        "On trace la droite (AB)."
+      ],
+      "explication": "On reconnaît d'abord une fonction affine (donc une droite), on calcule deux points, on les place, puis on trace la droite qui les relie.",
+      "regle": "La représentation graphique d'une fonction affine f(x) = ax + b est une droite. Elle coupe l'axe des ordonnées au point (0 ; b). Elle monte si a > 0, descend si a < 0. Un point (x ; y) est sur la droite si et seulement si f(x) = y.",
+      "application": "f(0) = 3 × 0 − 1 = −1 et f(2) = 3 × 2 − 1 = 5 : la droite passe par A(0 ; −1) et B(2 ; 5)."
+    },
+    {
+      "id": "fonctions-affines-021",
+      "notion": "aff-graphique",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "La droite d représente f(x) = −2x + 3. Bram veut savoir si le point M(−1 ; 1) est sur d. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "Pour savoir si M(−1 ; 1) est sur d, je calcule f(−1).",
+        "f(−1) = −2 × (−1) + 3",
+        "f(−1) = −2 + 3",
+        "f(−1) = 1",
+        "f(−1) est égal à l'ordonnée de M, donc M est sur d."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : M est sur d si l'image de son abscisse est égale à son ordonnée.",
+        "Cette ligne est juste : Bram a bien remplacé x par (−1).",
+        "C'est bien là ! −2 × (−1) = +2 (moins par moins donne plus). Il fallait écrire 2 + 3.",
+        "Cette ligne découle de l'erreur précédente : en réalité f(−1) = 5.",
+        "Cette ligne découle de l'erreur précédente. Comme f(−1) = 5 et que l'ordonnée de M est 1, M n'est pas sur d."
+      ],
+      "regle": "La représentation graphique d'une fonction affine f(x) = ax + b est une droite. Elle coupe l'axe des ordonnées au point (0 ; b). Elle monte si a > 0, descend si a < 0. Un point (x ; y) est sur la droite si et seulement si f(x) = y.",
+      "application": "f(−1) = −2 × (−1) + 3 = 2 + 3 = 5 ≠ 1 : le point M(−1 ; 1) n'est pas sur la droite d."
+    },
+    {
+      "id": "fonctions-affines-022",
+      "notion": "aff-graphique",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "La représentation graphique d'une fonction affine est une droite.",
+          "vrai": true,
+          "explication": "Vrai : c'est une propriété des fonctions affines."
+        },
+        {
+          "texte": "La droite de f(x) = 3x passe par l'origine.",
+          "vrai": true,
+          "explication": "Vrai : f est linéaire, f(0) = 0."
+        },
+        {
+          "texte": "La droite de f(x) = x + 2 passe par l'origine.",
+          "vrai": false,
+          "explication": "Faux : f(0) = 2, elle passe par (0 ; 2)."
+        },
+        {
+          "texte": "La droite de f(x) = −x + 1 descend de gauche à droite.",
+          "vrai": true,
+          "explication": "Vrai : le coefficient directeur −1 est négatif."
+        },
+        {
+          "texte": "La droite de f(x) = 4 est horizontale.",
+          "vrai": true,
+          "explication": "Vrai : a = 0, toutes les images valent 4."
+        },
+        {
+          "texte": "La droite de f(x) = 2x + 5 coupe l'axe des ordonnées en (0 ; 2).",
+          "vrai": false,
+          "explication": "Faux : elle le coupe en (0 ; 5), car f(0) = 5."
+        },
+        {
+          "texte": "Le point (1 ; 5) est sur la droite de f(x) = 2x + 3.",
+          "vrai": true,
+          "explication": "Vrai : f(1) = 2 + 3 = 5."
+        },
+        {
+          "texte": "Le point (2 ; 0) est sur la droite de f(x) = x + 2.",
+          "vrai": false,
+          "explication": "Faux : f(2) = 4, pas 0."
+        },
+        {
+          "texte": "La droite de f(x) = −3x monte de gauche à droite.",
+          "vrai": false,
+          "explication": "Faux : a = −3 est négatif, elle descend."
+        },
+        {
+          "texte": "Pour tracer une droite, deux points suffisent.",
+          "vrai": true,
+          "explication": "Vrai : par deux points distincts passe une seule droite."
+        }
+      ],
+      "regle": "La représentation graphique d'une fonction affine f(x) = ax + b est une droite. Elle coupe l'axe des ordonnées au point (0 ; b). Elle monte si a > 0, descend si a < 0. Un point (x ; y) est sur la droite si et seulement si f(x) = y."
+    },
+    {
+      "id": "fonctions-affines-023",
+      "notion": "aff-determiner",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f est une fonction affine telle que f(0) = 3 et f(2) = 11. Quelle est son expression ?",
+      "choix": [
+        "f(x) = 8x + 3",
+        "f(x) = 4x + 3",
+        "f(x) = 3x + 4",
+        "f(x) = 4x + 11"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as oublié de diviser par 2 : les images augmentent de 8 quand x augmente de 2, donc de 4 quand x augmente de 1.",
+        "Oui : b = f(0) = 3 et a = (11 − 3) ÷ (2 − 0) = 4. Vérification : f(2) = 8 + 3 = 11.",
+        "Tu as inversé a et b. Avec 3x + 4, on aurait f(0) = 4, pas 3.",
+        "11 est l'image de 2, pas de 0 : l'ordonnée à l'origine est f(0) = 3."
+      ],
+      "regle": "Si f est affine et qu'on connaît deux images, alors a = (différence des images) ÷ (différence des nombres de départ). On trouve ensuite b en remplaçant x par un nombre connu dans ax + b.",
+      "application": "b = f(0) = 3 ; a = (11 − 3) ÷ (2 − 0) = 8 ÷ 2 = 4. Donc f(x) = 4x + 3."
+    },
+    {
+      "id": "fonctions-affines-024",
+      "notion": "aff-determiner",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la carte d'Orla, une ligne de ley est la droite qui représente une fonction affine f. Elle passe par les points (0 ; 2) et (3 ; 8). Quelle est l'expression de f ?",
+      "choix": [
+        "f(x) = 6x + 2",
+        "f(x) = 2x + 8",
+        "f(x) = 2x + 2",
+        "f(x) = 3x + 2"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as oublié de diviser par 3 : de x = 0 à x = 3, l'ordonnée monte de 6, soit 6 ÷ 3 = 2 par unité.",
+        "L'ordonnée à l'origine est l'ordonnée du point d'abscisse 0 : c'est 2, pas 8.",
+        "Oui : b = 2 (point (0 ; 2)) et a = (8 − 2) ÷ (3 − 0) = 2. Vérification : f(3) = 6 + 2 = 8.",
+        "Tu as pris l'abscisse 3 comme coefficient. Avec 3x + 2, on aurait f(3) = 11, pas 8."
+      ],
+      "regle": "Si f est affine et qu'on connaît deux images, alors a = (différence des images) ÷ (différence des nombres de départ). On trouve ensuite b en remplaçant x par un nombre connu dans ax + b.",
+      "application": "b = f(0) = 2 ; a = (8 − 2) ÷ (3 − 0) = 6 ÷ 3 = 2. Donc f(x) = 2x + 2."
+    },
+    {
+      "id": "fonctions-affines-025",
+      "notion": "aff-determiner",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "f est affine, avec f(1) = 5 et f(4) = −1. Bram cherche son expression. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "a = (f(4) − f(1)) ÷ (4 − 1)",
+        "a = (−1 − 5) ÷ 3 = −6 ÷ 3 = −2",
+        "f(x) = −2x + b et f(1) = 5, donc −2 × 1 + b = 5.",
+        "b = 5 − 2 = 3",
+        "f(x) = −2x + 3"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : a = différence des images ÷ différence des nombres de départ.",
+        "Cette ligne est juste : −1 − 5 = −6 et −6 ÷ 3 = −2.",
+        "Cette ligne est juste : on remplace x par 1 et f(1) par 5.",
+        "C'est bien là ! −2 + b = 5, donc b = 5 + 2 = 7. Pour isoler b, on ajoute 2.",
+        "Cette ligne découle de l'erreur précédente. La bonne réponse est f(x) = −2x + 7 ; vérification : f(4) = −8 + 7 = −1."
+      ],
+      "regle": "Si f est affine et qu'on connaît deux images, alors a = (différence des images) ÷ (différence des nombres de départ). On trouve ensuite b en remplaçant x par un nombre connu dans ax + b.",
+      "application": "a = (−1 − 5) ÷ (4 − 1) = −2. Puis −2 × 1 + b = 5, donc b = 7. f(x) = −2x + 7."
+    },
+    {
+      "id": "fonctions-affines-026",
+      "notion": "aff-determiner",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "f est affine, avec f(2) = 1 et f(5) = 10. Remets dans l'ordre les étapes pour trouver son expression.",
+      "elements": [
+        "f est affine, donc f(x) = ax + b.",
+        "On calcule a = (f(5) − f(2)) ÷ (5 − 2) = (10 − 1) ÷ 3 = 3.",
+        "On remplace a : f(x) = 3x + b.",
+        "On utilise f(2) = 1 : 3 × 2 + b = 1, donc b = −5.",
+        "Conclusion : f(x) = 3x − 5."
+      ],
+      "explication": "On pose la forme ax + b, on calcule a avec les deux images, on remplace a, on trouve b avec une image connue, puis on conclut.",
+      "regle": "Si f est affine et qu'on connaît deux images, alors a = (différence des images) ÷ (différence des nombres de départ). On trouve ensuite b en remplaçant x par un nombre connu dans ax + b.",
+      "application": "a = 9 ÷ 3 = 3, puis 6 + b = 1 donne b = −5. Vérification : f(5) = 15 − 5 = 10."
+    },
+    {
+      "id": "fonctions-affines-027",
+      "notion": "aff-determiner",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f est une fonction linéaire telle que f(4) = −10. Quelle est son expression ?",
+      "choix": [
+        "f(x) = −40x",
+        "f(x) = −0,4x",
+        "f(x) = −2,5x",
+        "f(x) = x − 14"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as multiplié 4 par −10. Il faut diviser l'image par le nombre de départ : a = −10 ÷ 4.",
+        "Tu as fait 4 ÷ (−10). C'est l'inverse : a = f(4) ÷ 4 = −10 ÷ 4.",
+        "Oui : f(x) = ax avec a = −10 ÷ 4 = −2,5. Vérification : −2,5 × 4 = −10.",
+        "x − 14 donne bien −10 pour x = 4, mais ce n'est pas une fonction linéaire (il y a un « − 14 »)."
+      ],
+      "regle": "Si f est linéaire, f(x) = ax, et a = f(x) ÷ x pour n'importe quel x non nul connu.",
+      "application": "a = f(4) ÷ 4 = −10 ÷ 4 = −2,5. Donc f(x) = −2,5x."
+    },
+    {
+      "id": "fonctions-affines-028",
+      "notion": "aff-determiner",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "À la salle d'armes, deux tarifs : tarif A, 5 écus par séance ; tarif B, 30 écus d'inscription puis 2 écus par séance. Pour combien de séances les deux tarifs coûtent-ils le même prix ?",
+      "choix": [
+        "6 séances",
+        "10 séances",
+        "15 séances"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "30 ÷ 5 = 6 oublie les 2 écus par séance du tarif B. Pour 6 séances : A coûte 30 écus, B coûte 30 + 12 = 42 écus.",
+        "Oui : A(x) = 5x et B(x) = 2x + 30. 5x = 2x + 30 donne 3x = 30, donc x = 10. Les deux coûtent 50 écus.",
+        "30 ÷ 2 = 15 ne compare pas les deux tarifs. Pour 15 séances : A coûte 75 écus, B coûte 60 écus."
+      ],
+      "regle": "Pour comparer deux tarifs, on les modélise par des fonctions (ici A linéaire, B affine), puis on résout l'équation A(x) = B(x).",
+      "application": "A(x) = 5x, B(x) = 2x + 30. 5x = 2x + 30, donc 3x = 30 et x = 10. A(10) = B(10) = 50 écus."
+    }
+  ]
+}

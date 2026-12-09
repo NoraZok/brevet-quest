@@ -1,0 +1,527 @@
+{
+  "zone": "francais-circonstanciels",
+  "questions": [
+    {
+      "id": "circonstanciels-001",
+      "notion": "cc-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Chaque matin, le boulanger prépare le pain. », quel groupe est un complément circonstanciel ?",
+      "choix": ["le boulanger", "Chaque matin", "le pain", "prépare"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Le boulanger » est le sujet : qui est-ce qui prépare ? le boulanger.",
+        "Oui : « Chaque matin » indique quand l'action a lieu. On peut le déplacer (« Le boulanger prépare le pain chaque matin ») ou le supprimer : c'est un complément circonstanciel de temps.",
+        "« Le pain » est le COD : le boulanger prépare quoi ? le pain. On ne peut pas le déplacer en tête de phrase.",
+        "« Prépare » est le verbe : ce n'est pas un complément."
+      ],
+      "regle": "Le complément circonstanciel indique les circonstances de l'action (temps, lieu, cause, but…). En général, on peut le déplacer et le supprimer.",
+      "application": "« Chaque matin » se déplace et se supprime : « Le boulanger prépare le pain. » C'est un complément circonstanciel de temps, sans préposition."
+    },
+    {
+      "id": "circonstanciels-002",
+      "notion": "cc-temps-lieu",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Les oiseaux migrent vers le sud à l'automne. », quelle est la fonction de « à l'automne » ?",
+      "choix": ["Complément circonstanciel de lieu", "COI", "Complément circonstanciel de temps", "Complément circonstanciel de manière"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le lieu répond à « où ? ». Ici, c'est « vers le sud » qui indique la direction. « À l'automne » répond à « quand ? ».",
+        "Un COI complète un verbe qui se construit avec une préposition (« parler à »). « À l'automne » peut être déplacé et supprimé : c'est un complément circonstanciel.",
+        "Oui : quand les oiseaux migrent-ils ? « à l'automne ». C'est un complément circonstanciel de temps.",
+        "La manière répond à « comment ? ». « À l'automne » ne dit pas comment ils migrent, mais quand."
+      ],
+      "regle": "Le complément circonstanciel de temps répond à la question « quand ? » (ou « combien de temps ? »). Celui de lieu répond à « où ? ».",
+      "application": "Quand migrent-ils ? « à l'automne » : complément circonstanciel de temps. « Vers le sud » est un complément circonstanciel de lieu."
+    },
+    {
+      "id": "circonstanciels-003",
+      "notion": "cc-cause-consequence",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Le match a été reporté à cause de la neige. », quelle est la fonction de « à cause de la neige » ?",
+      "choix": ["Complément circonstanciel de cause", "Complément circonstanciel de conséquence", "Complément circonstanciel de temps", "Complément du nom « match »"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : pourquoi le match a-t-il été reporté ? « à cause de la neige ». La neige est la raison : c'est un complément circonstanciel de cause.",
+        "La conséquence est le résultat. Ici, le résultat est le report du match ; la neige en est la cause.",
+        "Le groupe ne dit pas quand le match a été reporté, mais pourquoi.",
+        "Le groupe ne complète pas le nom « match » : on peut le déplacer en tête de phrase (« À cause de la neige, le match a été reporté »)."
+      ],
+      "regle": "Le complément circonstanciel de cause indique la raison de l'action. Il répond à « pourquoi ? ». Il peut être introduit par « à cause de », « en raison de », « faute de », « parce que », « puisque », « comme »…",
+      "application": "Pourquoi le match a-t-il été reporté ? « à cause de la neige » : complément circonstanciel de cause."
+    },
+    {
+      "id": "circonstanciels-004",
+      "notion": "cc-but-moyen-maniere",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Il s'entraîne chaque jour pour gagner la course. », quelle est la fonction de « pour gagner la course » ?",
+      "choix": ["Complément circonstanciel de cause", "COD", "Complément circonstanciel de conséquence", "Complément circonstanciel de but"],
+      "bonne_reponse": 3,
+      "explications": [
+        "La cause est ce qui provoque l'action, ce qui existe déjà. « Gagner la course » n'est pas encore arrivé : c'est l'objectif.",
+        "Le COD n'a pas de préposition. Ici, le groupe commence par « pour » et peut être déplacé : « Pour gagner la course, il s'entraîne chaque jour ».",
+        "La conséquence est un résultat réel. Gagner la course est un objectif visé, rien ne dit qu'il est atteint.",
+        "Oui : dans quel but s'entraîne-t-il ? « pour gagner la course ». C'est l'objectif visé : complément circonstanciel de but."
+      ],
+      "regle": "Le complément circonstanciel de but indique l'objectif visé, l'intention. Il répond à « dans quel but ? ». Il est souvent introduit par « pour », « afin de », « pour que », « afin que ».",
+      "application": "Dans quel but s'entraîne-t-il ? « pour gagner la course » : complément circonstanciel de but (groupe infinitif introduit par « pour »)."
+    },
+    {
+      "id": "circonstanciels-005",
+      "notion": "cc-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la tour, les apprentis chuchotent : « Bram travaille la nuit. » Quelle est la fonction de « la nuit » ?",
+      "choix": ["COD", "Complément circonstanciel de temps", "Sujet", "Attribut du sujet"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« La nuit » n'a pas de préposition, mais ce n'est pas un COD : Bram ne travaille pas « quoi ? » la nuit. Le groupe dit quand il travaille, et on peut le déplacer : « La nuit, Bram travaille ».",
+        "Oui : quand Bram travaille-t-il ? « la nuit ». Ce groupe nominal sans préposition se déplace et se supprime : complément circonstanciel de temps.",
+        "Le sujet est « Bram » : c'est lui qui travaille.",
+        "« Travailler » n'est pas un verbe d'état : il n'y a pas d'attribut."
+      ],
+      "regle": "Un complément circonstanciel peut être un groupe nominal sans préposition (la nuit, chaque matin, ce soir). Ne le confonds pas avec un COD : teste le déplacement.",
+      "application": "« La nuit, Bram travaille » : le groupe se déplace et répond à « quand ? ». C'est un complément circonstanciel de temps, pas un COD."
+    },
+    {
+      "id": "circonstanciels-006",
+      "notion": "cc-temps-lieu",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une légende de la forêt dit : « Sous le vieux pont dort un troll. » Quelle est la fonction de « Sous le vieux pont » ?",
+      "choix": ["Sujet", "Complément circonstanciel de lieu", "Complément circonstanciel de temps", "COD"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le sujet est « un troll », placé après le verbe : qui est-ce qui dort ? un troll.",
+        "Oui : où dort le troll ? « sous le vieux pont ». C'est un complément circonstanciel de lieu, placé en tête de phrase.",
+        "Le groupe ne dit pas quand le troll dort, mais où.",
+        "« Dormir » n'a pas de COD, et le groupe commence par la préposition « sous »."
+      ],
+      "regle": "Le complément circonstanciel de lieu répond à « où ? » (ou « d'où ? », « par où ? »). Placé en tête de phrase, il entraîne parfois l'inversion du sujet.",
+      "application": "Où dort le troll ? « Sous le vieux pont » : complément circonstanciel de lieu. Le sujet « un troll » est inversé."
+    },
+    {
+      "id": "circonstanciels-007",
+      "notion": "cc-cause-consequence",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla raconte : « Le pont s'est effondré, si bien que les voyageurs ont dû faire un détour. » Quelle est la fonction de « si bien que les voyageurs ont dû faire un détour » ?",
+      "choix": ["Complément circonstanciel de cause", "Complément circonstanciel de but", "Complément circonstanciel de conséquence", "Complément circonstanciel de temps"],
+      "bonne_reponse": 2,
+      "explications": [
+        "La cause, c'est l'effondrement du pont. Le détour est ce qui en résulte.",
+        "Le but est une intention. Les voyageurs n'ont pas voulu le détour : c'est un résultat qu'ils ont subi. Après « si bien que », le verbe est d'ailleurs à l'indicatif.",
+        "Oui : le détour est le résultat de l'effondrement du pont. « Si bien que » introduit une conséquence.",
+        "La proposition ne dit pas quand le pont s'est effondré, mais ce qui en a résulté."
+      ],
+      "regle": "Le complément circonstanciel de conséquence indique le résultat de l'action. Il peut être introduit par « si bien que », « à tel point que », « au point de »…",
+      "application": "Le pont s'effondre → résultat : les voyageurs font un détour. « Si bien que… » est un complément circonstanciel de conséquence."
+    },
+    {
+      "id": "circonstanciels-008",
+      "notion": "cc-but-moyen-maniere",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au fond de la crypte, « Bram ouvre le coffre avec une vieille clé. » Quelle est la fonction de « avec une vieille clé » ?",
+      "choix": ["Complément circonstanciel de manière", "Complément circonstanciel de moyen", "Complément du nom « coffre »", "COI"],
+      "bonne_reponse": 1,
+      "explications": [
+        "La manière dit comment se fait l'action (avec soin, en silence). Ici, la clé est un objet, un instrument : c'est un moyen.",
+        "Oui : avec quoi Bram ouvre-t-il le coffre ? « avec une vieille clé ». C'est l'instrument utilisé : complément circonstanciel de moyen.",
+        "Le groupe ne décrit pas le coffre : on peut le déplacer (« Avec une vieille clé, Bram ouvre le coffre »). Il complète l'action.",
+        "« Ouvrir » ne se construit pas avec « avec » : on ouvre quelque chose. Le groupe se déplace et se supprime : c'est un complément circonstanciel."
+      ],
+      "regle": "Le complément circonstanciel de moyen indique l'instrument ou le moyen utilisé (avec quoi ? par quel moyen ?). Celui de manière indique la façon d'agir (comment ?).",
+      "application": "Avec quoi ouvre-t-il le coffre ? « avec une vieille clé », un instrument : complément circonstanciel de moyen."
+    },
+    {
+      "id": "circonstanciels-009",
+      "notion": "cc-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Elle parle à sa sœur avec douceur. », quel groupe est un complément circonstanciel ?",
+      "choix": ["à sa sœur", "Elle", "avec douceur", "sa sœur"],
+      "bonne_reponse": 2,
+      "explications": [
+        "On parle à quelqu'un : « à sa sœur » complète le verbe « parler », c'est un COI. On peut le remplacer par « lui » : « Elle lui parle ».",
+        "« Elle » est le sujet du verbe « parle ».",
+        "Oui : « avec douceur » dit comment elle parle. On peut le déplacer (« Avec douceur, elle parle à sa sœur ») et le supprimer : complément circonstanciel de manière.",
+        "« Sa sœur » fait partie du COI « à sa sœur » ; seul, ce n'est pas un complément circonstanciel."
+      ],
+      "regle": "Un COI est appelé par le verbe (parler à quelqu'un) et se remplace par un pronom (lui, leur, en, y). Un complément circonstanciel précise une circonstance et se déplace facilement.",
+      "application": "« À sa sœur » : COI de « parle ». « Avec douceur » : complément circonstanciel de manière (comment ?)."
+    },
+    {
+      "id": "circonstanciels-010",
+      "notion": "cc-temps-lieu",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces compléments circonstanciels de temps est une proposition subordonnée ?",
+      "choix": ["pendant la nuit", "quand la nuit tomba", "cette nuit-là", "tard"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Pendant la nuit » est un groupe nominal introduit par la préposition « pendant ». Il n'y a pas de verbe conjugué.",
+        "Oui : « quand la nuit tomba » contient un verbe conjugué, « tomba », et commence par la conjonction de subordination « quand ». C'est une proposition subordonnée.",
+        "« Cette nuit-là » est un groupe nominal, sans verbe.",
+        "« Tard » est un adverbe, pas une proposition."
+      ],
+      "regle": "Un complément circonstanciel peut être un groupe nominal (avec ou sans préposition), un adverbe ou une proposition subordonnée, qui contient un verbe conjugué.",
+      "application": "« Quand la nuit tomba » : conjonction « quand » + verbe conjugué « tomba » : proposition subordonnée complément circonstanciel de temps."
+    },
+    {
+      "id": "circonstanciels-011",
+      "notion": "cc-cause-consequence",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle phrase contient un complément circonstanciel de cause ?",
+      "choix": [
+        "Elle s'est réveillée tard, si bien qu'elle a manqué le train.",
+        "Elle s'est levée tôt pour prendre le train.",
+        "Elle a manqué le train parce qu'elle s'est réveillée tard.",
+        "Elle a pris le train à sept heures."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Si bien qu'elle a manqué le train » indique le résultat du réveil tardif : c'est une conséquence.",
+        "« Pour prendre le train » indique l'objectif : c'est un complément circonstanciel de but.",
+        "Oui : pourquoi a-t-elle manqué le train ? « parce qu'elle s'est réveillée tard ». C'est la cause.",
+        "« À sept heures » indique quand : c'est un complément circonstanciel de temps."
+      ],
+      "regle": "La cause est ce qui provoque l'action (pourquoi ?). La conséquence est ce qui en résulte. Le but est ce que l'on cherche à obtenir.",
+      "application": "« Parce qu'elle s'est réveillée tard » explique pourquoi le train a été manqué : complément circonstanciel de cause."
+    },
+    {
+      "id": "circonstanciels-012",
+      "notion": "cc-but-moyen-maniere",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Les enfants traversent la rue avec prudence. », quelle est la fonction de « avec prudence » ?",
+      "choix": ["Complément circonstanciel de moyen", "Complément circonstanciel de manière", "Complément circonstanciel de but", "Complément circonstanciel de lieu"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le moyen est un instrument (avec quoi ?). La prudence n'est pas un outil : c'est une façon d'agir.",
+        "Oui : comment les enfants traversent-ils ? « avec prudence ». C'est la façon d'agir : complément circonstanciel de manière.",
+        "Le but est un objectif (pour quoi faire ?). « Avec prudence » décrit la façon de traverser.",
+        "Le lieu, c'est « la rue », qui est ici le COD de « traversent ». « Avec prudence » répond à « comment ? »."
+      ],
+      "regle": "Le complément circonstanciel de manière indique la façon dont se fait l'action. Il répond à « comment ? » : avec prudence, sans bruit, à voix basse…",
+      "application": "Comment traversent-ils ? « avec prudence » : complément circonstanciel de manière."
+    },
+    {
+      "id": "circonstanciels-013",
+      "notion": "cc-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "À l'auberge du Sanglier, « Les voyageurs se reposent près du feu. » Quelle transformation montre que « près du feu » est un complément circonstanciel ?",
+      "choix": [
+        "Les voyageurs se reposent-ils près du feu ?",
+        "Les voyageurs ne se reposent pas près du feu.",
+        "Ils se reposent près du feu.",
+        "Près du feu, les voyageurs se reposent."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Transformer en question ne dit rien sur la fonction de « près du feu » : le groupe n'a pas bougé.",
+        "La négation change le sens de la phrase, mais ne teste pas le complément.",
+        "On a remplacé le sujet par un pronom. Cela ne teste pas « près du feu ».",
+        "Oui : on a déplacé « près du feu » en tête de phrase et la phrase reste correcte. Ce test du déplacement est typique du complément circonstanciel."
+      ],
+      "regle": "Pour reconnaître un complément circonstanciel, on fait deux tests : le déplacement (en tête de phrase) et la suppression. En général, il les accepte tous les deux.",
+      "application": "« Près du feu, les voyageurs se reposent » et « Les voyageurs se reposent » sont correctes : « près du feu » est un complément circonstanciel de lieu."
+    },
+    {
+      "id": "circonstanciels-014",
+      "notion": "cc-temps-lieu",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla écrit au capitaine : « Nous partirons dès que la tempête cessera. » Quelle est la fonction de « dès que la tempête cessera » ?",
+      "choix": ["Complément circonstanciel de cause", "Complément circonstanciel de temps", "Complément circonstanciel de lieu", "COD"],
+      "bonne_reponse": 1,
+      "explications": [
+        "La proposition ne dit pas pourquoi ils partiront, mais à quel moment.",
+        "Oui : quand partiront-ils ? « dès que la tempête cessera ». « Dès que » introduit une subordonnée complément circonstanciel de temps.",
+        "Elle ne dit pas où ils partiront, mais quand.",
+        "« Partir » n'a pas de COD. La proposition peut être déplacée : « Dès que la tempête cessera, nous partirons »."
+      ],
+      "regle": "Les conjonctions « quand », « lorsque », « dès que », « avant que », « après que », « pendant que » introduisent des subordonnées compléments circonstanciels de temps.",
+      "application": "Quand partiront-ils ? « dès que la tempête cessera » : complément circonstanciel de temps."
+    },
+    {
+      "id": "circonstanciels-015",
+      "notion": "cc-cause-consequence",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold explique son retard : « Comme la route était inondée, la caravane a dû faire demi-tour. » Quelle est la fonction de « Comme la route était inondée » ?",
+      "choix": ["Complément circonstanciel de conséquence", "Complément circonstanciel de but", "Complément circonstanciel de manière", "Complément circonstanciel de cause"],
+      "bonne_reponse": 3,
+      "explications": [
+        "La conséquence, c'est le demi-tour. L'inondation de la route est ce qui l'a provoqué.",
+        "Personne ne voulait que la route soit inondée : ce n'est pas un objectif, c'est la raison du demi-tour.",
+        "« Comme » peut parfois exprimer une comparaison ou une manière, mais ici il annonce une raison : pourquoi la caravane a-t-elle fait demi-tour ?",
+        "Oui : pourquoi la caravane a-t-elle fait demi-tour ? « Comme la route était inondée ». En tête de phrase, « comme » exprime souvent la cause."
+      ],
+      "regle": "« Comme », « puisque », « parce que », « étant donné que » introduisent des subordonnées compléments circonstanciels de cause. « Comme » de cause se place en général en tête de phrase.",
+      "application": "La route inondée est la raison du demi-tour : « Comme la route était inondée » est un complément circonstanciel de cause."
+    },
+    {
+      "id": "circonstanciels-016",
+      "notion": "cc-but-moyen-maniere",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la bibliothèque, Orla chuchote : « Parle à voix basse afin que personne ne nous entende. » Quelle est la fonction de « afin que personne ne nous entende » ?",
+      "choix": ["Complément circonstanciel de but", "Complément circonstanciel de conséquence", "Complément circonstanciel de cause", "Complément circonstanciel de manière"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : dans quel but faut-il parler bas ? « afin que personne ne nous entende ». C'est l'intention d'Orla. Après « afin que », le verbe est au subjonctif (« entende »).",
+        "Une conséquence est un résultat réel, introduit par exemple par « si bien que » + indicatif. Ici, c'est un objectif visé, avec le subjonctif.",
+        "La cause explique ce qui a déjà provoqué l'action. Ici, il s'agit de ce qu'Orla veut obtenir.",
+        "La manière de parler, c'est « à voix basse ». La proposition introduite par « afin que » indique l'objectif."
+      ],
+      "regle": "Le but est introduit par « pour que » ou « afin que » suivis du subjonctif, ou par « pour » ou « afin de » suivis de l'infinitif.",
+      "application": "« Afin que » + subjonctif « entende » : complément circonstanciel de but. « À voix basse » est un complément circonstanciel de manière."
+    },
+    {
+      "id": "circonstanciels-017",
+      "notion": "cc-reconnaitre",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Un complément circonstanciel peut souvent être déplacé.", "vrai": true, "explication": "Vrai : « Hier, il a plu » / « Il a plu hier »." },
+        { "texte": "Un complément circonstanciel peut souvent être supprimé.", "vrai": true, "explication": "Vrai : la phrase reste correcte sans lui." },
+        { "texte": "Un complément circonstanciel est toujours un groupe nominal.", "vrai": false, "explication": "Faux : ce peut être un adverbe, un groupe infinitif ou une proposition subordonnée." },
+        { "texte": "Un adverbe peut être complément circonstanciel.", "vrai": true, "explication": "Vrai : « Demain, nous partirons »." },
+        { "texte": "Une phrase ne peut contenir qu'un seul complément circonstanciel.", "vrai": false, "explication": "Faux : « Hier, dans la forêt, nous avons vu un cerf » en contient deux." },
+        { "texte": "Dans « Il mange une pomme », « une pomme » est un complément circonstanciel.", "vrai": false, "explication": "Faux : il mange quoi ? une pomme. C'est le COD." },
+        { "texte": "Une proposition subordonnée peut être complément circonstanciel.", "vrai": true, "explication": "Vrai : « Quand il pleut, je lis »." },
+        { "texte": "Dans « Hier, il a plu », « Hier » est un complément circonstanciel de temps.", "vrai": true, "explication": "Vrai : il répond à « quand ? »." },
+        { "texte": "Le complément circonstanciel complète un nom.", "vrai": false, "explication": "Faux : il précise les circonstances de l'action de la phrase. Celui qui complète un nom est le complément du nom." },
+        { "texte": "Dans « Elle chante avec joie », « avec joie » est un complément circonstanciel.", "vrai": true, "explication": "Vrai : il indique la manière et peut être supprimé." }
+      ],
+      "regle": "Le complément circonstanciel précise les circonstances de l'action. En général, on peut le déplacer et le supprimer. Il peut être un groupe nominal, un adverbe, un groupe infinitif ou une proposition subordonnée."
+    },
+    {
+      "id": "circonstanciels-018",
+      "notion": "cc-temps-lieu",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Dans « Autrefois, des dragons survolaient ces montagnes », « Autrefois » est un CC de temps.", "vrai": true, "explication": "Vrai : il répond à « quand ? »." },
+        { "texte": "Le complément circonstanciel de lieu répond à la question « où ? ».", "vrai": true, "explication": "Vrai : « dans la forêt », « sous le pont »." },
+        { "texte": "Le complément circonstanciel de temps peut indiquer une durée.", "vrai": true, "explication": "Vrai : « pendant trois jours » répond à « combien de temps ? »." },
+        { "texte": "Dans « Il nage dans le lac », « dans le lac » est un CC de lieu.", "vrai": true, "explication": "Vrai : où nage-t-il ? dans le lac." },
+        { "texte": "« Lorsque » introduit un complément circonstanciel de lieu.", "vrai": false, "explication": "Faux : « lorsque » introduit un complément circonstanciel de temps." },
+        { "texte": "Dans « Pendant la nuit, la neige tomba », « Pendant la nuit » est un CC de temps.", "vrai": true, "explication": "Vrai : il indique quand la neige tomba." },
+        { "texte": "Dans « Partout, on fêtait la victoire », « Partout » est un CC de temps.", "vrai": false, "explication": "Faux : « partout » répond à « où ? » : CC de lieu." },
+        { "texte": "Dans « Ils se battirent jusqu'à l'aube », « jusqu'à l'aube » est un CC de lieu.", "vrai": false, "explication": "Faux : « l'aube » est un moment de la journée : CC de temps." },
+        { "texte": "Un CC de temps peut être un adverbe comme « demain ».", "vrai": true, "explication": "Vrai : « Demain, nous partirons »." },
+        { "texte": "Dans « Sous la table dort un chat », « Sous la table » est le sujet.", "vrai": false, "explication": "Faux : le sujet est « un chat » ; « Sous la table » est un CC de lieu." }
+      ],
+      "regle": "Le complément circonstanciel de temps répond à « quand ? » ou « combien de temps ? ». Celui de lieu répond à « où ? », « d'où ? », « par où ? »."
+    },
+    {
+      "id": "circonstanciels-019",
+      "notion": "cc-cause-consequence",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Parce que » introduit une cause.", "vrai": true, "explication": "Vrai : « Il tremble parce qu'il a froid »." },
+        { "texte": "« Si bien que » introduit une conséquence.", "vrai": true, "explication": "Vrai : « Il a plu, si bien que la rivière a débordé »." },
+        { "texte": "« Puisque » introduit une conséquence.", "vrai": false, "explication": "Faux : « puisque » introduit une cause (« Puisque tu insistes, je viens »)." },
+        { "texte": "Dans « Il tremble de froid », « de froid » exprime la cause.", "vrai": true, "explication": "Vrai : pourquoi tremble-t-il ? de froid." },
+        { "texte": "La conséquence indique le résultat d'une action.", "vrai": true, "explication": "Vrai : elle dit ce qui en découle." },
+        { "texte": "« Faute de temps » exprime la conséquence.", "vrai": false, "explication": "Faux : « faute de » exprime la cause (« Faute de temps, il a abandonné »)." },
+        { "texte": "« Il a tant couru qu'il est épuisé » exprime une conséquence.", "vrai": true, "explication": "Vrai : l'épuisement est le résultat de la course." },
+        { "texte": "« À cause de » introduit une conséquence.", "vrai": false, "explication": "Faux : « à cause de » introduit une cause." },
+        { "texte": "« Par peur » peut exprimer la cause.", "vrai": true, "explication": "Vrai : « Il s'est caché par peur »." },
+        { "texte": "La cause se produit après la conséquence.", "vrai": false, "explication": "Faux : la cause vient d'abord, elle provoque la conséquence." }
+      ],
+      "regle": "La cause est ce qui provoque l'action (parce que, puisque, comme, à cause de, faute de, par). La conséquence est ce qui en résulte (si bien que, à tel point que, au point de)."
+    },
+    {
+      "id": "circonstanciels-020",
+      "notion": "cc-but-moyen-maniere",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Pour que » introduit un but.", "vrai": true, "explication": "Vrai : « Je parle fort pour que tu m'entendes »." },
+        { "texte": "« Afin de » introduit un moyen.", "vrai": false, "explication": "Faux : « afin de » introduit un but (« afin de gagner »)." },
+        { "texte": "Dans « Il écrit avec un stylo », « avec un stylo » est un CC de moyen.", "vrai": true, "explication": "Vrai : c'est l'instrument utilisé (avec quoi ?)." },
+        { "texte": "Dans « Il écrit avec soin », « avec soin » est un CC de moyen.", "vrai": false, "explication": "Faux : le soin n'est pas un instrument, c'est une façon d'agir : CC de manière." },
+        { "texte": "Dans « Elle parle à voix basse », « à voix basse » est un CC de manière.", "vrai": true, "explication": "Vrai : comment parle-t-elle ? à voix basse." },
+        { "texte": "Le CC de but répond à la question « dans quel but ? ».", "vrai": true, "explication": "Vrai : il indique l'objectif visé." },
+        { "texte": "Dans « Ils traversent le lac en barque », « en barque » est un CC de moyen.", "vrai": true, "explication": "Vrai : la barque est le moyen de transport utilisé." },
+        { "texte": "Dans « Elle marche sans bruit », « sans bruit » est un CC de but.", "vrai": false, "explication": "Faux : il dit comment elle marche : CC de manière." },
+        { "texte": "Après « pour que », le verbe est au subjonctif.", "vrai": true, "explication": "Vrai : « pour qu'il vienne », « pour que tu saches »." },
+        { "texte": "Le CC de manière répond à la question « avec quoi ? ».", "vrai": false, "explication": "Faux : la manière répond à « comment ? ». « Avec quoi ? » correspond au moyen." }
+      ],
+      "regle": "Le but indique l'objectif (pour, afin de, pour que, afin que + subjonctif). Le moyen indique l'instrument (avec quoi ?). La manière indique la façon d'agir (comment ?)."
+    },
+    {
+      "id": "circonstanciels-021",
+      "notion": "cc-reconnaitre",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a relevé les compléments de « Le soir, Orla raconte des légendes aux apprentis dans la bibliothèque. » Où est son erreur ?",
+      "lignes": [
+        "« Le soir » est un complément circonstanciel : on peut le déplacer ou le supprimer.",
+        "« des légendes » est un complément circonstanciel : il répond à la question « quoi ? ».",
+        "« aux apprentis » n'est pas un complément circonstanciel : c'est un COI.",
+        "« dans la bibliothèque » est un complément circonstanciel de lieu."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : « Le soir » indique quand ; « Orla raconte des légendes le soir » est correct.",
+        "C'est bien là ! La question « quoi ? » posée après le verbe sert à trouver le COD. Orla raconte quoi ? des légendes : c'est le COD, il n'est pas circonstanciel.",
+        "Cette ligne est juste : on raconte quelque chose à quelqu'un ; « aux apprentis » se remplace par « leur » : COI.",
+        "Cette ligne est juste : où raconte-t-elle ? dans la bibliothèque. Le groupe se déplace et se supprime."
+      ],
+      "regle": "Le complément circonstanciel précise une circonstance (quand ? où ? pourquoi ? comment ?…). Le groupe qui répond à « quoi ? » après le verbe est le COD.",
+      "application": "Orla raconte quoi ? « des légendes » : COD. Les compléments circonstanciels sont « Le soir » (temps) et « dans la bibliothèque » (lieu)."
+    },
+    {
+      "id": "circonstanciels-022",
+      "notion": "cc-temps-lieu",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram a analysé « Dimanche, sur la place du marché, les musiciens joueront jusqu'à minuit. » Où est son erreur ?",
+      "lignes": [
+        "« Dimanche » : complément circonstanciel de temps.",
+        "« sur la place du marché » : complément circonstanciel de lieu.",
+        "« du marché » : complément du nom « place », ce n'est pas un complément circonstanciel.",
+        "« jusqu'à minuit » : complément circonstanciel de lieu."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : quand joueront-ils ? dimanche.",
+        "Cette ligne est juste : où joueront-ils ? sur la place du marché.",
+        "Cette ligne est juste : « du marché » précise de quelle place il s'agit ; il complète le nom « place ».",
+        "C'est bien là ! « Minuit » est une heure : « jusqu'à minuit » dit jusqu'à quand ils joueront. C'est un complément circonstanciel de temps."
+      ],
+      "regle": "Une même préposition (« jusqu'à », « à », « dans »…) peut introduire un complément de temps ou de lieu. C'est le sens du groupe qui compte : « quand ? » ou « où ? ».",
+      "application": "Jusqu'à quand joueront-ils ? « jusqu'à minuit » : complément circonstanciel de temps."
+    },
+    {
+      "id": "circonstanciels-023",
+      "notion": "cc-cause-consequence",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a cherché la circonstance exprimée dans quatre phrases du journal de garde. Où est son erreur ?",
+      "lignes": [
+        "« Le garde a glissé sur le rempart à cause du verglas » : « à cause du verglas » exprime la cause.",
+        "« Puisque tu insistes, je t'emmène » : « Puisque tu insistes » exprime la cause.",
+        "« Faute d'or, Bram n'a rien acheté » : « Faute d'or » exprime la cause.",
+        "« La neige tombait fort, si bien que le col a été fermé » : « si bien que le col a été fermé » exprime la cause."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : pourquoi a-t-il glissé ? à cause du verglas.",
+        "Cette ligne est juste : « puisque » donne la raison pour laquelle je t'emmène.",
+        "Cette ligne est juste : pourquoi Bram n'a-t-il rien acheté ? faute d'or, c'est-à-dire parce qu'il n'avait pas d'or.",
+        "C'est bien là ! La fermeture du col est le résultat de la neige. « Si bien que » introduit une conséquence, pas une cause."
+      ],
+      "regle": "La cause provoque l'action (à cause de, puisque, faute de…). La conséquence en est le résultat (si bien que, à tel point que…).",
+      "application": "La neige tombe → le col est fermé. « Si bien que le col a été fermé » exprime la conséquence."
+    },
+    {
+      "id": "circonstanciels-024",
+      "notion": "cc-but-moyen-maniere",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a analysé « Pour impressionner Orla, Bram a recopié le grimoire avec une plume d'oie, avec un soin infini. » Où est son erreur ?",
+      "lignes": [
+        "« Pour impressionner Orla » : complément circonstanciel de but.",
+        "« le grimoire » : COD de « a recopié ».",
+        "« avec une plume d'oie » : complément circonstanciel de manière.",
+        "« avec un soin infini » : complément circonstanciel de manière."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : dans quel but a-t-il recopié le grimoire ? pour impressionner Orla.",
+        "Cette ligne est juste : il a recopié quoi ? le grimoire, sans préposition.",
+        "C'est bien là ! La plume d'oie est un instrument : avec quoi a-t-il recopié ? avec une plume d'oie. C'est un complément circonstanciel de moyen.",
+        "Cette ligne est juste : comment a-t-il recopié ? avec un soin infini. Le soin est une façon d'agir."
+      ],
+      "regle": "Une même préposition « avec » peut introduire un moyen (un instrument : avec quoi ?) ou une manière (une façon d'agir : comment ?).",
+      "application": "« Avec une plume d'oie » : un instrument, donc CC de moyen. « Avec un soin infini » : une façon d'agir, donc CC de manière."
+    },
+    {
+      "id": "circonstanciels-025",
+      "notion": "cc-reconnaitre",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Le guide avance avec prudence. » Remets dans l'ordre la méthode pour analyser « avec prudence ».",
+      "elements": [
+        "Je repère le groupe à analyser : « avec prudence ».",
+        "Je teste le déplacement et la suppression : « Avec prudence, le guide avance » et « Le guide avance » sont correctes.",
+        "J'en conclus que c'est un complément circonstanciel.",
+        "Je pose la question « comment ? » : c'est un complément circonstanciel de manière."
+      ],
+      "explication": "On repère d'abord le groupe, puis on le teste (déplacement, suppression). Une fois sûr que c'est un complément circonstanciel, on cherche quelle circonstance il exprime.",
+      "regle": "Pour analyser un complément circonstanciel : tester le déplacement et la suppression, puis poser la question qui donne la circonstance (quand ? où ? pourquoi ? comment ?…).",
+      "application": "« Avec prudence » se déplace et se supprime, et répond à « comment ? » : complément circonstanciel de manière."
+    },
+    {
+      "id": "circonstanciels-026",
+      "notion": "cc-temps-lieu",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Une journée à la forge. Range les actions de Bram dans l'ordre chronologique grâce aux compléments circonstanciels de temps.",
+      "elements": [
+        "Avant l'aube, Bram allume la forge.",
+        "Dès le lever du soleil, il chauffe le métal.",
+        "À midi, il trempe la lame dans l'eau.",
+        "Quand le soir tombe, il polit l'épée.",
+        "Après minuit, il s'endort enfin."
+      ],
+      "explication": "Les compléments circonstanciels de temps situent chaque action : avant l'aube, au lever du soleil, à midi, le soir, après minuit.",
+      "regle": "Le complément circonstanciel de temps situe l'action dans le temps. Il peut être un groupe nominal (« Avant l'aube ») ou une proposition subordonnée (« Quand le soir tombe »).",
+      "application": "Avant l'aube → lever du soleil → midi → soir → après minuit."
+    },
+    {
+      "id": "circonstanciels-027",
+      "notion": "cc-cause-consequence",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Un incident à l'atelier ! Remets les événements dans l'ordre : chacun est la cause du suivant.",
+      "elements": [
+        "Bram oublie d'éteindre la forge.",
+        "Une braise tombe sur la paille.",
+        "Le feu prend dans l'atelier.",
+        "Les gardes accourent avec des seaux d'eau.",
+        "Grimbold exige que Bram nettoie tout."
+      ],
+      "explication": "La forge allumée laisse tomber une braise, qui met le feu ; l'incendie fait venir les gardes ; les dégâts poussent Grimbold à exiger le nettoyage. Chaque événement est la conséquence du précédent.",
+      "regle": "La cause vient avant la conséquence. On peut relier deux événements par « parce que » (cause) ou par « si bien que » (conséquence).",
+      "application": "« Une braise est tombée sur la paille, si bien que le feu a pris dans l'atelier » ; « Le feu a pris parce qu'une braise est tombée sur la paille »."
+    },
+    {
+      "id": "circonstanciels-028",
+      "notion": "cc-but-moyen-maniere",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a analysé quatre phrases entendues au marché. Où est son erreur ?",
+      "lignes": [
+        "« Grimbold baisse ses prix pour attirer les clients » : « pour attirer les clients » est un complément circonstanciel de cause.",
+        "« Le messager galope à toute vitesse » : « à toute vitesse » est un complément circonstanciel de manière.",
+        "« Il a ouvert la porte à l'aide d'un levier » : « à l'aide d'un levier » est un complément circonstanciel de moyen.",
+        "« Orla répond avec calme » : « avec calme » est un complément circonstanciel de manière."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "C'est bien là ! Attirer les clients est l'objectif de Grimbold, pas la raison qui l'a poussé : dans quel but baisse-t-il ses prix ? C'est un complément circonstanciel de but.",
+        "Cette ligne est juste : comment galope-t-il ? à toute vitesse.",
+        "Cette ligne est juste : avec quoi a-t-il ouvert la porte ? avec un levier, un instrument.",
+        "Cette ligne est juste : comment répond-elle ? avec calme, une façon d'agir."
+      ],
+      "regle": "« Pour » suivi d'un infinitif exprime le but : l'objectif que l'on cherche à atteindre.",
+      "application": "Dans quel but Grimbold baisse-t-il ses prix ? « pour attirer les clients » : complément circonstanciel de but."
+    }
+  ]
+}

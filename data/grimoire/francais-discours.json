@@ -1,0 +1,44 @@
+{
+  "zone": "francais-discours",
+  "titre": "Le discours rapporté",
+  "regles": [
+    {
+      "titre": "Le discours direct",
+      "texte": "On cite les paroles **telles qu'elles ont été prononcées**, entre **guillemets**, souvent après un **deux-points**. Dans un dialogue, chaque changement de personnage est marqué par un **tiret**. L'**incise** (« dit-il », « répondit Orla ») indique qui parle : son sujet est **inversé**. Si le verbe finit par une voyelle, on ajoute un « t » : « demanda-**t**-il »."
+    },
+    {
+      "titre": "Le discours indirect",
+      "texte": "Les paroles sont intégrées au récit, **sans guillemets**, après un verbe introducteur. Affirmation → **que** (« il dit qu'il a faim ») ; question fermée → **si** (« il demande si j'ai faim ») ; question ouverte → **mot interrogatif** sans inversion (« où je vais ») ; « que » ou « qu'est-ce que » → **ce que** ; ordre à l'impératif → **de + infinitif** (« il m'ordonne de partir »)."
+    },
+    {
+      "titre": "La concordance des temps",
+      "texte": "Si le verbe introducteur est au **présent**, les temps ne changent pas. S'il est au **passé** : présent → **imparfait** ; passé composé → **plus-que-parfait** ; futur → **conditionnel présent** ; futur antérieur → **conditionnel passé**. L'imparfait et le plus-que-parfait restent inchangés."
+    },
+    {
+      "titre": "Pronoms, temps et lieux",
+      "texte": "Les mots qui dépendent de celui qui parle changent : je/tu → **il, elle** ; mon/ton → **son** ; aujourd'hui → **ce jour-là** ; hier → **la veille** ; demain → **le lendemain** ; maintenant → **à ce moment-là** ; ici → **là** ; la semaine prochaine → **la semaine suivante**."
+    },
+    {
+      "titre": "Le discours indirect libre",
+      "texte": "Il n'a **ni guillemets ni verbe introducteur**. Il emploie les **pronoms et les temps du récit**, mais garde la **ponctuation et le ton du personnage** (questions, exclamations). Exemple : « Il regarda la carte. Où était donc ce trésor ? » On entend la pensée du personnage sans quitter le récit."
+    }
+  ],
+  "methode": [
+    "Repère qui parle, à qui, et le temps du verbe introducteur.",
+    "Supprime les guillemets et le deux-points, puis relie les paroles avec que, si, un mot interrogatif ou de + infinitif.",
+    "Change les pronoms et les possessifs selon qui parle et à qui.",
+    "Si le verbe introducteur est au passé, applique la concordance des temps.",
+    "Remplace les indicateurs de temps et de lieu (demain, hier, ici…), puis relis ta phrase."
+  ],
+  "exemple": {
+    "enonce": "Passe au discours indirect : « Demain, je t'apporterai ma carte », promit Orla à Bram.",
+    "solution": [
+      "Le verbe introducteur « promit » est au passé simple : la concordance s'applique.",
+      "C'est une affirmation : on relie avec « que ».",
+      "« je » (Orla) → « elle » ; « t' » (Bram) → « lui » ; « ma carte » → « sa carte ».",
+      "Futur « apporterai » → conditionnel présent « apporterait » ; « demain » → « le lendemain ».",
+      "Orla promit à Bram qu'elle lui apporterait sa carte le lendemain."
+    ]
+  },
+  "piege": "Oublier de changer un élément : on transforme les pronoms mais pas les temps, ou l'inverse. Autre piège : garder « qu'est-ce que » ou l'inversion du sujet dans une question indirecte. On écrit « il me demande ce que je veux », jamais « il me demande qu'est-ce que je veux »."
+}

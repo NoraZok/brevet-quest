@@ -1,0 +1,43 @@
+{
+  "zone": "maths-evolutions",
+  "titre": "Taux d'évolution et coefficient multiplicateur",
+  "regles": [
+    {
+      "titre": "Le coefficient multiplicateur",
+      "texte": "Augmenter de t %, c'est multiplier par **1 + t/100**. Diminuer de t %, c'est multiplier par **1 − t/100**. Exemples : +20 % → ×1,2 ; −35 % → ×0,65 ; +5 % → ×1,05. Un coefficient **supérieur à 1** traduit une hausse, un coefficient **entre 0 et 1** une baisse."
+    },
+    {
+      "titre": "Appliquer une évolution",
+      "texte": "Nouvelle valeur = **valeur de départ × coefficient multiplicateur**. Exemple : 240 € augmenté de 15 % donne 240 × 1,15 = 276 €."
+    },
+    {
+      "titre": "Calculer un taux d'évolution",
+      "texte": "Taux = **(valeur d'arrivée − valeur de départ) ÷ valeur de départ**, puis × 100. On peut aussi calculer le coefficient c = arrivée ÷ départ : le taux est alors **(c − 1) × 100 %**. On divise toujours par la **valeur de départ**."
+    },
+    {
+      "titre": "Évolutions successives",
+      "texte": "Pour enchaîner des évolutions, on **multiplie les coefficients**. On n'additionne jamais les pourcentages. Exemple : +10 % puis −10 % donne 1,1 × 0,9 = 0,99, soit **−1 %**."
+    },
+    {
+      "titre": "Retrouver la valeur de départ",
+      "texte": "Valeur de départ = **valeur d'arrivée ÷ coefficient multiplicateur**. Exemple : après une hausse de 25 %, un prix vaut 75 € ; il valait 75 ÷ 1,25 = 60 €."
+    }
+  ],
+  "methode": [
+    "Traduis chaque pourcentage en coefficient multiplicateur (1 + t/100 ou 1 − t/100).",
+    "Repère ce qu'on cherche : la valeur d'arrivée, le taux ou la valeur de départ.",
+    "Valeur d'arrivée : multiplie. Valeur de départ : divise. Plusieurs évolutions : multiplie les coefficients.",
+    "Pour un taux, calcule arrivée ÷ départ, puis retire 1 et multiplie par 100.",
+    "Vérifie en refaisant le calcul dans l'autre sens et conclus avec l'unité."
+  ],
+  "exemple": {
+    "enonce": "Un prix de 150 € baisse de 20 %, puis augmente de 30 %. Quel est le prix final ? Quelle est l'évolution globale ?",
+    "solution": [
+      "Baisse de 20 % : coefficient 0,8. Hausse de 30 % : coefficient 1,3.",
+      "Coefficient global : 0,8 × 1,3 = 1,04.",
+      "Prix final : 150 × 1,04 = 156 €.",
+      "1,04 = 1 + 0,04 : c'est une hausse globale de 4 %."
+    ]
+  },
+  "piege": "Additionner les pourcentages (−20 % puis +30 % ne fait pas +10 %), ou croire qu'une baisse de 10 % annule une hausse de 10 %. Autre piège : pour retrouver un prix de départ, enlever le pourcentage au prix d'arrivée au lieu de diviser par le coefficient."
+}

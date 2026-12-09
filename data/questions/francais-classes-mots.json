@@ -1,0 +1,520 @@
+{
+  "zone": "francais-classes-mots",
+  "questions": [
+    {
+      "id": "classes-mots-001",
+      "notion": "cm-variables",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Les loups hurlent sous la lune. », quelle est la classe du mot « hurlent » ?",
+      "choix": ["Un verbe", "Un nom", "Un adjectif", "Un adverbe"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « hurlent » est le verbe hurler conjugué au présent, à la 3e personne du pluriel. Change le temps : « Les loups hurlaient ». Le mot varie, c'est un verbe.",
+        "Un nom désigne un être, une chose ou une idée et se trouve souvent après un déterminant (« le hurlement »). Ici, « hurlent » est conjugué : c'est un verbe.",
+        "Un adjectif qualifie un nom (« un loup affamé »). « Hurlent » ne qualifie rien : il dit ce que font les loups.",
+        "Un adverbe est invariable. Or « hurlent » change selon le temps et la personne (hurle, hurlaient…) : c'est un verbe."
+      ],
+      "regle": "Le verbe est le seul mot qui se conjugue : il change selon la personne, le temps et le mode.",
+      "application": "« Les loups hurlent » devient « Les loups hurlaient » à l'imparfait : « hurlent » se conjugue, c'est un verbe."
+    },
+    {
+      "id": "classes-mots-002",
+      "notion": "cm-determinants",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Je voudrais du pain. », quelle est la classe du mot « du » ?",
+      "choix": ["Un article défini contracté", "Un article partitif", "Une préposition", "Un déterminant possessif"],
+      "bonne_reponse": 1,
+      "explications": [
+        "L'article contracté « du » vaut « de + le » : « Je reviens du marché » (= de le marché). Ici, on ne peut pas dire « je voudrais de le pain ».",
+        "Oui : « du » désigne une quantité de pain qu'on ne compte pas (« un peu de pain »). C'est un article partitif.",
+        "« Du » est placé devant le nom « pain » et le détermine : c'est un déterminant, pas une préposition.",
+        "Un déterminant possessif indique à qui appartient la chose (mon, ton, son…). « Du » n'indique aucun possesseur."
+      ],
+      "regle": "L'article partitif (du, de la, de l') s'emploie devant un nom qu'on ne compte pas, pour une quantité non précisée : du pain, de la farine, de l'eau.",
+      "application": "« Du pain » = une certaine quantité de pain, qu'on ne compte pas : « du » est un article partitif."
+    },
+    {
+      "id": "classes-mots-003",
+      "notion": "cm-pronoms",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Ce livre est le mien. », quelle est la classe de « le mien » ?",
+      "choix": ["Un pronom possessif", "Un déterminant possessif", "Un pronom personnel", "Un article suivi d'un nom"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « le mien » remplace « mon livre ». Il indique le possesseur et remplace le nom : c'est un pronom possessif.",
+        "Un déterminant possessif (mon, ma, mes) se place devant un nom : « mon livre ». « Le mien » n'accompagne aucun nom, il le remplace.",
+        "Les pronoms personnels sont je, tu, il, le, lui, leur… « Le mien » indique en plus à qui appartient l'objet : c'est un pronom possessif.",
+        "« Mien » n'est pas un nom : « le mien » forme un seul pronom, qui remplace « mon livre »."
+      ],
+      "regle": "Le pronom possessif (le mien, la tienne, les siens, le nôtre, les leurs…) remplace un nom précédé d'un déterminant possessif.",
+      "application": "« Ce livre est le mien » = « Ce livre est mon livre » : « le mien » remplace « mon livre », c'est un pronom possessif."
+    },
+    {
+      "id": "classes-mots-004",
+      "notion": "cm-invariables",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Le messager arrivera bientôt. », quelle est la classe du mot « bientôt » ?",
+      "choix": ["Une préposition", "Un adjectif", "Un adverbe", "Une conjonction de coordination"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Une préposition introduit un complément (« avant l'aube », « dans la forêt »). « Bientôt » n'introduit rien : il est seul.",
+        "Un adjectif qualifie un nom et s'accorde. « Bientôt » est invariable et précise le verbe « arrivera ».",
+        "Oui : « bientôt » est invariable et précise le moment de l'action « arrivera ». C'est un adverbe.",
+        "Les conjonctions de coordination (mais, ou, et, or, ni, car) relient deux éléments. « Bientôt » ne relie rien."
+      ],
+      "regle": "L'adverbe est un mot invariable qui modifie le sens d'un verbe, d'un adjectif, d'un autre adverbe ou de toute la phrase : bientôt, hier, très, vite, souvent…",
+      "application": "« Bientôt » est invariable et précise quand le messager arrivera : c'est un adverbe."
+    },
+    {
+      "id": "classes-mots-005",
+      "notion": "cm-variables",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold vante sa marchandise : « Cette cape légère protège du froid. » Quelle est la classe du mot « légère » ?",
+      "choix": ["Un nom", "Un adjectif", "Un verbe", "Un adverbe"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un nom désigne un être ou une chose et a souvent un déterminant. « Légère » n'a pas de déterminant : il dit comment est la cape.",
+        "Oui : « légère » qualifie le nom « cape » et s'accorde avec lui (féminin singulier). C'est un adjectif.",
+        "« Légère » ne se conjugue pas : on ne peut pas dire « je légère ». Le verbe de la phrase est « protège ».",
+        "Un adverbe est invariable. Or « légère » varie : un manteau léger, des capes légères. C'est un adjectif."
+      ],
+      "regle": "L'adjectif qualifie un nom : il en donne une caractéristique et s'accorde avec lui en genre et en nombre.",
+      "application": "« Légère » qualifie « cape » et prend sa marque du féminin : c'est un adjectif."
+    },
+    {
+      "id": "classes-mots-006",
+      "notion": "cm-determinants",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "En voyant ta bourse pleine d'écus, Grimbold s'écrie : « Quelle affaire ! » Quelle est la classe de « Quelle » ?",
+      "choix": ["Un déterminant interrogatif", "Un pronom interrogatif", "Un déterminant exclamatif", "Un adjectif qualificatif"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Quel » est interrogatif quand il sert à poser une question (« Quelle épée choisis-tu ? »). Ici, la phrase se termine par un point d'exclamation : Grimbold s'exclame.",
+        "« Quelle » est placé devant le nom « affaire » : il l'accompagne, il ne le remplace pas. Ce n'est donc pas un pronom.",
+        "Oui : « Quelle » accompagne le nom « affaire » et sert à s'exclamer. C'est un déterminant exclamatif.",
+        "« Quelle » ne donne aucune caractéristique de l'affaire : il introduit le nom et marque l'exclamation. C'est un déterminant."
+      ],
+      "regle": "Quel, quelle, quels, quelles sont des déterminants : interrogatifs dans une question, exclamatifs dans une exclamation.",
+      "application": "« Quelle affaire ! » est une exclamation, et « Quelle » accompagne le nom « affaire » : déterminant exclamatif."
+    },
+    {
+      "id": "classes-mots-007",
+      "notion": "cm-pronoms",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla pose deux grimoires devant toi : « Prends celui-ci, il est plus clair. » Quelle est la classe de « celui-ci » ?",
+      "choix": ["Un déterminant démonstratif", "Un pronom démonstratif", "Un pronom personnel", "Un adverbe"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un déterminant démonstratif (ce, cet, cette, ces) se place devant un nom : « ce grimoire ». « Celui-ci » n'est suivi d'aucun nom.",
+        "Oui : « celui-ci » remplace « ce grimoire-ci » et montre lequel prendre. C'est un pronom démonstratif.",
+        "Le pronom personnel de la phrase est « il ». « Celui-ci » sert à désigner, à montrer : c'est un pronom démonstratif.",
+        "« Celui-ci » varie (celle-ci, ceux-ci) et remplace un nom : ce n'est pas un adverbe."
+      ],
+      "regle": "Le pronom démonstratif (celui, celle, ceux, celui-ci, celle-là, cela, ça…) remplace un nom en le désignant, en le montrant.",
+      "application": "« Prends celui-ci » = « Prends ce grimoire-ci » : « celui-ci » remplace un nom, c'est un pronom démonstratif."
+    },
+    {
+      "id": "classes-mots-008",
+      "notion": "cm-invariables",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Bram soupire : « Je voulais ouvrir le coffre, mais la clé a disparu. » Quelle est la classe de « mais » ?",
+      "choix": ["Une conjonction de subordination", "Une conjonction de coordination", "Une préposition", "Un adverbe"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une conjonction de subordination (que, quand, si, parce que…) rattache une proposition à une autre, qui la commande. Ici, les deux propositions sont sur le même plan.",
+        "Oui : « mais » relie deux propositions de même niveau et exprime une opposition. C'est une conjonction de coordination.",
+        "Une préposition introduit un complément (« avec la clé »). « Mais » relie deux propositions qui ont chacune leur verbe.",
+        "« Mais » ne modifie pas le sens d'un mot : il relie deux propositions. C'est une conjonction de coordination."
+      ],
+      "regle": "Les conjonctions de coordination (mais, ou, et, or, ni, car) relient deux mots, deux groupes ou deux propositions de même fonction.",
+      "application": "« Je voulais ouvrir le coffre » et « la clé a disparu » sont reliées par « mais », qui exprime l'opposition : conjonction de coordination."
+    },
+    {
+      "id": "classes-mots-009",
+      "notion": "cm-variables",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Courage » est un nom.", "vrai": true, "explication": "Vrai : il désigne une qualité et peut prendre un déterminant (« le courage »)." },
+        { "texte": "« Courageux » est un verbe.", "vrai": false, "explication": "Faux : il ne se conjugue pas. C'est un adjectif (« un chevalier courageux »)." },
+        { "texte": "Un verbe change selon la personne et le temps.", "vrai": true, "explication": "Vrai : c'est le seul mot qui se conjugue." },
+        { "texte": "L'adjectif s'accorde avec le nom qu'il qualifie.", "vrai": true, "explication": "Vrai : « une lame brillante », « des lames brillantes »." },
+        { "texte": "Dans « le rire du géant », « rire » est un verbe.", "vrai": false, "explication": "Faux : précédé du déterminant « le », c'est un nom." },
+        { "texte": "Dans « Il faut rire », « rire » est un verbe.", "vrai": true, "explication": "Vrai : c'est le verbe rire à l'infinitif." },
+        { "texte": "« Rapidement » est un adjectif.", "vrai": false, "explication": "Faux : c'est un adverbe, invariable, formé sur l'adjectif « rapide »." },
+        { "texte": "« Forêt » est un nom commun.", "vrai": true, "explication": "Vrai : il désigne une chose et s'emploie avec un déterminant (« la forêt »)." },
+        { "texte": "Un nom propre commence par une minuscule.", "vrai": false, "explication": "Faux : un nom propre prend une majuscule (Orla, Paris)." },
+        { "texte": "Dans « un bouclier solide », « solide » est un adjectif.", "vrai": true, "explication": "Vrai : il qualifie le nom « bouclier »." }
+      ],
+      "regle": "Le nom désigne un être, une chose ou une idée ; le verbe se conjugue ; l'adjectif qualifie un nom et s'accorde avec lui. Un même mot peut changer de classe selon la phrase."
+    },
+    {
+      "id": "classes-mots-010",
+      "notion": "cm-determinants",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a analysé les déterminants de la phrase « Ces deux guerriers ont bu de l'eau avec leurs amis. » Où est son erreur ?",
+      "lignes": [
+        "« Ces » : déterminant démonstratif.",
+        "« deux » : déterminant numéral.",
+        "« de l' » : article défini.",
+        "« leurs » : déterminant possessif."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « ces » montre les guerriers dont on parle, c'est un déterminant démonstratif.",
+        "Cette ligne est juste : « deux » indique le nombre précis de guerriers, c'est un déterminant numéral.",
+        "C'est bien là ! « De l'eau » désigne une quantité d'eau qu'on ne compte pas : « de l' » est un article partitif, comme « du pain » ou « de la farine ».",
+        "Cette ligne est juste : « leurs » indique à qui sont les amis (à eux) et se place devant le nom : déterminant possessif."
+      ],
+      "regle": "L'article partitif (du, de la, de l') s'emploie devant un nom qu'on ne compte pas, pour une quantité non précisée.",
+      "application": "Ils ont bu une certaine quantité d'eau, qu'on ne compte pas : « de l' » est un article partitif."
+    },
+    {
+      "id": "classes-mots-011",
+      "notion": "cm-pronoms",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Je leur ai donné la carte. », quelle est la classe de « leur » ?",
+      "choix": ["Un déterminant possessif", "Un pronom possessif", "Un pronom personnel"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le déterminant possessif « leur » se place devant un nom (« leur carte »). Ici, « leur » est placé devant le verbe « ai donné ».",
+        "Le pronom possessif est « le leur » ou « la leur », avec un article. Ici, « leur » est seul, devant le verbe.",
+        "Oui : « leur » est placé devant le verbe et signifie « à eux » : j'ai donné la carte à eux. C'est un pronom personnel. Il ne prend jamais de -s."
+      ],
+      "regle": "Devant un verbe, « leur » est un pronom personnel (= à eux, à elles) et reste invariable. Devant un nom, c'est un déterminant possessif, qui prend -s au pluriel.",
+      "application": "« Je leur ai donné la carte » = j'ai donné la carte à eux : « leur » est un pronom personnel."
+    },
+    {
+      "id": "classes-mots-012",
+      "notion": "cm-invariables",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Le chat dort sous la table. », quelle est la classe du mot « sous » ?",
+      "choix": ["Un adverbe", "Une préposition", "Une conjonction de coordination", "Un déterminant"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un adverbe s'emploie seul, sans complément. Comparer : « Le chat dort dessous » (adverbe) et « sous la table » (préposition suivie d'un groupe nominal).",
+        "Oui : « sous » est invariable et introduit le groupe nominal « la table ». C'est une préposition.",
+        "Une conjonction de coordination (mais, ou, et, or, ni, car) relie deux éléments de même fonction. « Sous » introduit un complément.",
+        "Le déterminant du nom « table » est « la ». « Sous » est placé avant le déterminant et introduit tout le groupe."
+      ],
+      "regle": "La préposition est un mot invariable qui introduit un complément : à, de, pour, sans, avec, dans, par, sur, sous, chez, vers, contre…",
+      "application": "« Sous » introduit le groupe nominal « la table » : c'est une préposition."
+    },
+    {
+      "id": "classes-mots-013",
+      "notion": "cm-variables",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « Le marcheur avance malgré le froid. », quelle est la classe du mot « froid » ?",
+      "choix": ["Un adjectif", "Un verbe", "Un adverbe", "Un nom"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Froid » peut être un adjectif (« un vent froid »). Mais ici, il est précédé du déterminant « le » et ne qualifie aucun nom : c'est un nom.",
+        "« Froid » ne se conjugue pas. Le verbe de la phrase est « avance ».",
+        "« Froid » varie (« les grands froids ») et il est précédé d'un déterminant : ce n'est pas un adverbe.",
+        "Oui : précédé du déterminant « le », « froid » désigne une chose (la température basse). Ici, c'est un nom."
+      ],
+      "regle": "Un même mot peut changer de classe selon la phrase. Précédé d'un déterminant, il est en général employé comme nom.",
+      "application": "« Le froid » : « froid » a un déterminant et désigne une chose. Ici, c'est un nom, pas un adjectif."
+    },
+    {
+      "id": "classes-mots-014",
+      "notion": "cm-determinants",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « La porte des remparts est fermée. », quelle est la classe de « des » ?",
+      "choix": ["Un article indéfini", "Un article partitif", "Un article défini contracté", "Un déterminant démonstratif"],
+      "bonne_reponse": 2,
+      "explications": [
+        "L'article indéfini « des » est le pluriel de « un » : « des gardes arrivent » → « un garde arrive ». Ici, au singulier, on dirait « la porte du rempart », pas « la porte un rempart ».",
+        "L'article partitif s'emploie devant ce qu'on ne compte pas (« du pain »). Les remparts se comptent.",
+        "Oui : « des » = « de + les ». « La porte des remparts » = « la porte de les remparts ». C'est un article défini contracté.",
+        "Le déterminant démonstratif est « ces » (« ces remparts »), qui sert à montrer. « Des » ne montre rien."
+      ],
+      "regle": "Les articles définis contractés réunissent une préposition et un article défini : au = à + le, aux = à + les, du = de + le, des = de + les.",
+      "application": "« La porte des remparts » = « la porte de les remparts » ; au singulier, on dirait « la porte du rempart » : article défini contracté."
+    },
+    {
+      "id": "classes-mots-015",
+      "notion": "cm-pronoms",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Grimbold dit à Bram : « Ta lanterne est éteinte ? Prends la mienne et rends-la-moi demain. » Bram a analysé la phrase. Où est son erreur ?",
+      "lignes": [
+        "« Ta » : déterminant possessif.",
+        "« la mienne » : pronom possessif.",
+        "« la », dans « rends-la-moi » : article défini.",
+        "« moi » : pronom personnel.",
+        "« demain » : adverbe."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « ta » est placé devant le nom « lanterne » et indique le possesseur.",
+        "Cette ligne est juste : « la mienne » remplace « ma lanterne ».",
+        "C'est bien là ! « La » est placé après le verbe « rends » et n'accompagne aucun nom : il remplace « la mienne » (la lanterne). C'est un pronom personnel.",
+        "Cette ligne est juste : « moi » désigne celui qui parle, Grimbold.",
+        "Cette ligne est juste : « demain » est invariable et précise le moment de l'action."
+      ],
+      "regle": "« Le, la, les » sont des articles définis devant un nom, mais des pronoms personnels quand ils accompagnent un verbe et remplacent un nom.",
+      "application": "Dans « rends-la-moi », « la » accompagne le verbe et remplace la lanterne : pronom personnel."
+    },
+    {
+      "id": "classes-mots-016",
+      "notion": "cm-invariables",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Car » est une conjonction de coordination.", "vrai": true, "explication": "Vrai : mais, ou, et, or, ni, car." },
+        { "texte": "« Parce que » est une conjonction de coordination.", "vrai": false, "explication": "Faux : c'est une conjonction de subordination (locution conjonctive)." },
+        { "texte": "« Très » est un adverbe.", "vrai": true, "explication": "Vrai : il modifie un adjectif ou un adverbe (« très tôt »)." },
+        { "texte": "Un adverbe s'accorde avec le verbe.", "vrai": false, "explication": "Faux : l'adverbe est invariable." },
+        { "texte": "« Avec » est une préposition.", "vrai": true, "explication": "Vrai : il introduit un complément (« avec Orla »)." },
+        { "texte": "« Ni » est une conjonction de coordination.", "vrai": true, "explication": "Vrai : « ni or ni argent »." },
+        { "texte": "« Lorsque » est une préposition.", "vrai": false, "explication": "Faux : c'est une conjonction de subordination, suivie d'un verbe conjugué." },
+        { "texte": "« Pour » est une préposition.", "vrai": true, "explication": "Vrai : « pour toi », « pour gagner »." },
+        { "texte": "« Lentement » est un adjectif.", "vrai": false, "explication": "Faux : c'est un adverbe, formé sur l'adjectif « lent » avec le suffixe -ment." },
+        { "texte": "Dans « Si tu viens, je t'attendrai », « si » est une conjonction de subordination.", "vrai": true, "explication": "Vrai : il introduit la proposition « si tu viens »." }
+      ],
+      "regle": "Les mots invariables sont l'adverbe (modifie un mot ou la phrase), la préposition (introduit un complément) et les conjonctions de coordination (mais, ou, et, or, ni, car) et de subordination (que, quand, si, lorsque, parce que…)."
+    },
+    {
+      "id": "classes-mots-017",
+      "notion": "cm-variables",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a donné la classe des mots de « Le jeune dragon garde son trésor. » Où est son erreur ?",
+      "lignes": [
+        "« Le » : déterminant (article défini).",
+        "« jeune » : adjectif.",
+        "« dragon » : nom commun.",
+        "« garde » : nom commun.",
+        "« trésor » : nom commun."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « le » est placé devant le nom « dragon ».",
+        "Cette ligne est juste : « jeune » qualifie le nom « dragon ».",
+        "Cette ligne est juste : « dragon » désigne un être et a un déterminant.",
+        "C'est bien là ! « Garde » peut être un nom (« la garde du château »), mais ici c'est le verbe garder conjugué : « Le jeune dragon gardait son trésor ».",
+        "Cette ligne est juste : « trésor » désigne une chose et a un déterminant, « son »."
+      ],
+      "regle": "Pour reconnaître un verbe, change le temps de la phrase : si le mot change, c'est un verbe conjugué.",
+      "application": "« Le jeune dragon garde » devient « gardait » à l'imparfait : « garde » est un verbe."
+    },
+    {
+      "id": "classes-mots-018",
+      "notion": "cm-determinants",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Dans « ma cape », « ma » est un déterminant possessif.", "vrai": true, "explication": "Vrai : il indique à qui est la cape." },
+        { "texte": "Dans « cette tour », « cette » est un déterminant démonstratif.", "vrai": true, "explication": "Vrai : ce, cet, cette, ces." },
+        { "texte": "Dans « Quel chemin prends-tu ? », « Quel » est exclamatif.", "vrai": false, "explication": "Faux : la phrase est une question, c'est un déterminant interrogatif." },
+        { "texte": "Dans « Il boit de l'eau », « de l' » est un article partitif.", "vrai": true, "explication": "Vrai : quantité d'eau non précisée, qu'on ne compte pas." },
+        { "texte": "Dans « plusieurs épées », « plusieurs » est un déterminant indéfini.", "vrai": true, "explication": "Vrai : il indique une quantité imprécise." },
+        { "texte": "Un déterminant se place après le nom.", "vrai": false, "explication": "Faux : il se place devant le nom (« la forêt »)." },
+        { "texte": "« Au » remplace « à le ».", "vrai": true, "explication": "Vrai : c'est un article défini contracté (« au château »)." },
+        { "texte": "Dans « Je le vois », « le » est un article défini.", "vrai": false, "explication": "Faux : il accompagne le verbe et remplace un nom, c'est un pronom personnel." },
+        { "texte": "Dans « leurs boucliers », « leurs » est un déterminant possessif.", "vrai": true, "explication": "Vrai : devant un nom, « leur » est un déterminant possessif et prend -s au pluriel." },
+        { "texte": "Dans « un loup hurle », « un » est un article défini.", "vrai": false, "explication": "Faux : « un » est un article indéfini, il présente un loup non précisé." }
+      ],
+      "regle": "Le déterminant se place devant le nom. On distingue les articles (définis, indéfinis, partitifs) et les déterminants possessifs, démonstratifs, interrogatifs, exclamatifs, indéfinis et numéraux."
+    },
+    {
+      "id": "classes-mots-019",
+      "notion": "cm-pronoms",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au matin, Bram découvre l'atelier en désordre : « Qui a laissé la porte ouverte ? » Quelle est la classe de « Qui » ?",
+      "choix": ["Un pronom relatif", "Un déterminant interrogatif", "Une conjonction de subordination", "Un pronom interrogatif"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Un pronom relatif reprend un nom placé avant lui, son antécédent (« le garde qui veille »). Ici, « Qui » ne reprend aucun nom : il pose une question.",
+        "Le déterminant interrogatif « quel » accompagne un nom (« Quel garde… ? »). « Qui » est seul : il remplace la personne inconnue.",
+        "Les conjonctions de subordination (que, quand, si…) introduisent une proposition subordonnée. « Qui » est ici le sujet de « a laissé ».",
+        "Oui : « Qui » sert à poser une question et remplace la personne qu'on cherche. C'est un pronom interrogatif."
+      ],
+      "regle": "Le pronom interrogatif (qui ? que ? quoi ? lequel ?) sert à poser une question. Le pronom relatif reprend un antécédent et introduit une proposition subordonnée relative.",
+      "application": "« Qui a laissé la porte ouverte ? » est une question et « Qui » n'a pas d'antécédent : pronom interrogatif."
+    },
+    {
+      "id": "classes-mots-020",
+      "notion": "cm-invariables",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla te prévient : « Rentre au refuge avant que la nuit tombe. » Quelle est la classe de « avant que » ?",
+      "choix": ["Une préposition", "Une conjonction de subordination (locution conjonctive)", "Une conjonction de coordination", "Un adverbe"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Avant » seul est une préposition (« avant la nuit »). Mais « avant que » introduit une proposition avec un verbe conjugué, « tombe ».",
+        "Oui : « avant que » introduit la proposition subordonnée « la nuit tombe », qui dépend de « Rentre au refuge ». C'est une locution conjonctive de subordination.",
+        "Les conjonctions de coordination sont mais, ou, et, or, ni, car. « Avant que » rattache une proposition subordonnée à la principale.",
+        "Un adverbe ne relie pas deux propositions. « Avant que » rattache « la nuit tombe » à « Rentre au refuge »."
+      ],
+      "regle": "La conjonction de subordination (que, quand, si, comme, lorsque, puisque, parce que, avant que…) introduit une proposition subordonnée et la rattache à la proposition principale.",
+      "application": "« Avant que » introduit « la nuit tombe », proposition qui dépend de « Rentre au refuge » : conjonction de subordination."
+    },
+    {
+      "id": "classes-mots-021",
+      "notion": "cm-variables",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla note dans son registre : « La sage chouette observe le ciel étoilé. » Combien cette phrase contient-elle d'adjectifs ?",
+      "choix": ["Un", "Deux", "Trois", "Quatre"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Il y en a un autre. « Sage » qualifie « chouette » et « étoilé » qualifie « ciel ».",
+        "Oui : « sage » qualifie le nom « chouette » et « étoilé » qualifie le nom « ciel ».",
+        "Tu as sans doute compté « chouette ». Ici, il est précédé du déterminant « la » : c'est un nom.",
+        "Tu as sans doute compté « chouette » et « observe ». « Chouette » est un nom (il a un déterminant) et « observe » est un verbe conjugué."
+      ],
+      "regle": "L'adjectif qualifie un nom et s'accorde avec lui. Un mot précédé d'un déterminant est en général un nom.",
+      "application": "« La sage chouette » : « sage » qualifie « chouette », qui est un nom. « Le ciel étoilé » : « étoilé » qualifie « ciel ». Deux adjectifs."
+    },
+    {
+      "id": "classes-mots-022",
+      "notion": "cm-determinants",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur une carte au trésor, tu lis : « Compte douze pas depuis le vieux chêne. » Quelle est la classe de « douze » ?",
+      "choix": ["Un déterminant indéfini", "Un adjectif qualificatif", "Un nom", "Un déterminant numéral"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Un déterminant indéfini indique une quantité imprécise (quelques, plusieurs). « Douze » donne un nombre exact.",
+        "« Douze » ne donne pas une qualité des pas : il en indique le nombre et se place devant le nom, comme un déterminant.",
+        "« Douze » est placé devant le nom « pas » et l'introduit : il n'est pas lui-même le nom.",
+        "Oui : « douze » introduit le nom « pas » et indique un nombre précis. C'est un déterminant numéral."
+      ],
+      "regle": "Le déterminant numéral (deux, trois, douze, cent…) introduit un nom en indiquant un nombre précis.",
+      "application": "« Douze pas » : « douze » introduit le nom et donne un nombre exact, c'est un déterminant numéral."
+    },
+    {
+      "id": "classes-mots-023",
+      "notion": "cm-pronoms",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Dans « Personne n'est venu », « Personne » est un pronom indéfini.", "vrai": true, "explication": "Vrai : il désigne une personne de façon imprécise (ici, aucune)." },
+        { "texte": "« Nous » est un pronom personnel.", "vrai": true, "explication": "Vrai : il désigne celui qui parle et d'autres personnes." },
+        { "texte": "Dans « la clé que j'ai trouvée », « que » est un pronom relatif.", "vrai": true, "explication": "Vrai : il reprend son antécédent « la clé »." },
+        { "texte": "Un pronom remplace toujours un nom déjà cité.", "vrai": false, "explication": "Faux : « je » ou « tu » désignent celui qui parle ou qui écoute, sans reprendre de nom." },
+        { "texte": "« Celle-là » est un déterminant démonstratif.", "vrai": false, "explication": "Faux : il n'accompagne pas de nom, il le remplace. C'est un pronom démonstratif." },
+        { "texte": "Dans « Je la connais », « la » est un pronom personnel.", "vrai": true, "explication": "Vrai : il accompagne le verbe et remplace un nom." },
+        { "texte": "« Les tiens » est un pronom possessif.", "vrai": true, "explication": "Vrai : il remplace par exemple « tes amis »." },
+        { "texte": "Dans « leur épée », « leur » est un pronom personnel.", "vrai": false, "explication": "Faux : devant un nom, « leur » est un déterminant possessif." },
+        { "texte": "« Chacun » est un pronom indéfini.", "vrai": true, "explication": "Vrai : « Chacun reçoit sa part »." },
+        { "texte": "Dans « Lequel veux-tu ? », « Lequel » est un pronom relatif.", "vrai": false, "explication": "Faux : il pose une question, c'est un pronom interrogatif." }
+      ],
+      "regle": "Les pronoms peuvent être personnels, possessifs, démonstratifs, relatifs, interrogatifs ou indéfinis. Un pronom remplace un nom ou désigne une personne, sans l'accompagner."
+    },
+    {
+      "id": "classes-mots-024",
+      "notion": "cm-invariables",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram a donné la classe des mots invariables de « Il partira demain avec Orla, car la route est très longue. » Où est son erreur ?",
+      "lignes": [
+        "« demain » : adverbe.",
+        "« avec » : préposition.",
+        "« car » : conjonction de subordination.",
+        "« très » : adverbe."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « demain » est invariable et précise le moment du départ.",
+        "Cette ligne est juste : « avec » introduit le complément « Orla ».",
+        "C'est bien là ! « Car » est une conjonction de coordination (mais, ou, et, or, ni, car). Il relie deux propositions de même niveau ; on ne peut pas déplacer « car la route est très longue » en tête de phrase.",
+        "Cette ligne est juste : « très » modifie l'adjectif « longue »."
+      ],
+      "regle": "Les conjonctions de coordination sont mais, ou, et, or, ni, car. « Car » exprime la cause mais reste une conjonction de coordination, contrairement à « parce que ».",
+      "application": "« Car » relie « Il partira demain avec Orla » et « la route est très longue » : conjonction de coordination."
+    },
+    {
+      "id": "classes-mots-025",
+      "notion": "cm-variables",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Notre jeune héros traverse lentement la forêt. » Range les classes des cinq premiers mots dans l'ordre où elles apparaissent.",
+      "elements": [
+        "Déterminant possessif",
+        "Adjectif",
+        "Nom commun",
+        "Verbe",
+        "Adverbe"
+      ],
+      "explication": "« Notre » (déterminant possessif) introduit « héros » (nom), qualifié par « jeune » (adjectif). « Traverse » se conjugue (verbe) et « lentement », invariable, précise comment il traverse (adverbe).",
+      "regle": "Pour trouver la classe d'un mot, observe son rôle dans la phrase : devant un nom (déterminant), qualifie un nom (adjectif), se conjugue (verbe), invariable et modifie un verbe (adverbe).",
+      "application": "Notre (déterminant possessif) – jeune (adjectif) – héros (nom commun) – traverse (verbe) – lentement (adverbe)."
+    },
+    {
+      "id": "classes-mots-026",
+      "notion": "cm-determinants",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Notre marchand verse du cidre dans cette chope pour quelques clients. » Range les déterminants dans l'ordre où ils apparaissent.",
+      "elements": [
+        "Déterminant possessif",
+        "Article partitif",
+        "Déterminant démonstratif",
+        "Déterminant indéfini"
+      ],
+      "explication": "« Notre » indique le possesseur (possessif). « Du » cidre : quantité qu'on ne compte pas (partitif). « Cette » chope : on la montre (démonstratif). « Quelques » clients : nombre imprécis (indéfini).",
+      "regle": "Chaque déterminant apporte une information sur le nom : possesseur (possessif), quantité non comptée (partitif), désignation (démonstratif), quantité imprécise (indéfini).",
+      "application": "Notre (possessif) – du (partitif) – cette (démonstratif) – quelques (indéfini)."
+    },
+    {
+      "id": "classes-mots-027",
+      "notion": "cm-pronoms",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Celui-ci, je le garde : personne ne prendra le mien. » Range les pronoms dans l'ordre où ils apparaissent.",
+      "elements": [
+        "Pronom démonstratif",
+        "Pronom personnel sujet",
+        "Pronom personnel objet",
+        "Pronom indéfini",
+        "Pronom possessif"
+      ],
+      "explication": "« Celui-ci » désigne un objet (démonstratif). « Je » est sujet de « garde ». « Le » complète le verbe « garde » (personnel objet). « Personne » désigne une personne de façon indéfinie. « Le mien » remplace un nom en indiquant le possesseur (possessif).",
+      "regle": "Les pronoms se classent selon ce qu'ils expriment : désignation (démonstratif), personne grammaticale (personnel), quantité ou identité imprécise (indéfini), possession (possessif).",
+      "application": "Celui-ci (démonstratif) – je (personnel sujet) – le (personnel objet) – personne (indéfini) – le mien (possessif)."
+    },
+    {
+      "id": "classes-mots-028",
+      "notion": "cm-invariables",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Les gardes du rempart ont un rituel : « Quand la cloche sonne, ils ferment vite les portes et allument les torches. » Bram a analysé la phrase. Où est son erreur ?",
+      "lignes": [
+        "« Quand » : conjonction de subordination.",
+        "« vite » : adjectif.",
+        "« et » : conjonction de coordination.",
+        "« les » (devant « torches ») : article défini."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : « quand » introduit la proposition subordonnée « la cloche sonne ».",
+        "C'est bien là ! « Vite » est invariable et précise comment ils ferment les portes : il modifie le verbe « ferment ». C'est un adverbe.",
+        "Cette ligne est juste : « et » relie « ferment vite les portes » et « allument les torches ».",
+        "Cette ligne est juste : « les » est placé devant le nom « torches »."
+      ],
+      "regle": "L'adverbe est invariable et modifie le sens d'un verbe, d'un adjectif, d'un autre adverbe ou de la phrase. L'adjectif, lui, qualifie un nom et s'accorde.",
+      "application": "« Ils ferment vite » : « vite » modifie le verbe et ne s'accorde pas avec « portes » : c'est un adverbe."
+    }
+  ]
+}

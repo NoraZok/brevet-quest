@@ -1,0 +1,44 @@
+{
+  "zone": "maths-equations",
+  "titre": "Les équations du premier degré",
+  "regles": [
+    {
+      "titre": "Solution d'une équation",
+      "texte": "Une **équation** est une égalité qui contient une inconnue, souvent notée x. Un nombre est **solution** si, en remplaçant x par ce nombre, les **deux membres sont égaux**. Exemple : 3 est solution de 2x + 5 = 11, car 2 × 3 + 5 = 11."
+    },
+    {
+      "titre": "Les transformations permises",
+      "texte": "On ne change pas les solutions d'une équation en **ajoutant ou soustrayant** un même nombre (ou un même terme en x) **aux deux membres**, ni en les **multipliant ou divisant** par un même nombre **non nul**."
+    },
+    {
+      "titre": "Résoudre ax + b = c",
+      "texte": "On **soustrait b** aux deux membres, puis on **divise par a** : 3x + 7 = 22 donne 3x = 15, puis x = 5. Attention : dans 5x = 20, on divise par 5, on ne soustrait pas 5."
+    },
+    {
+      "titre": "L'inconnue des deux côtés",
+      "texte": "On regroupe les **termes en x dans un membre** et les **nombres dans l'autre**. Exemple : 5x + 3 = 2x + 15 ; on soustrait 2x et 3 aux deux membres : 3x = 12, donc x = 4. S'il y a des parenthèses, on développe d'abord."
+    },
+    {
+      "titre": "Mettre un problème en équation",
+      "texte": "**1.** Choisir l'inconnue. **2.** Traduire l'énoncé par une équation. **3.** La résoudre. **4.** Vérifier que la solution convient (une longueur est positive, un nombre d'objets est entier…). **5.** Répondre par une phrase."
+    }
+  ],
+  "methode": [
+    "Si l'équation contient des parenthèses, développe et réduis chaque membre.",
+    "Regroupe les termes en x dans un membre en ajoutant ou soustrayant le même terme des deux côtés.",
+    "Regroupe les nombres dans l'autre membre de la même façon.",
+    "Divise les deux membres par le coefficient de x.",
+    "Vérifie en remplaçant x par ta solution dans l'équation de départ."
+  ],
+  "exemple": {
+    "enonce": "Résous l'équation 4(x − 1) = x + 11.",
+    "solution": [
+      "On développe : 4x − 4 = x + 11.",
+      "On soustrait x aux deux membres : 3x − 4 = 11.",
+      "On ajoute 4 aux deux membres : 3x = 15.",
+      "On divise par 3 : x = 5.",
+      "Vérification : 4 × (5 − 1) = 16 et 5 + 11 = 16. La solution est 5."
+    ]
+  },
+  "piege": "Soustraire au lieu de diviser : 5x = 20 donne x = 20 ÷ 5 = 4, pas 20 − 5. Autre piège, les signes : pour faire disparaître − 4, on ajoute 4 aux deux membres. Et −4x = 20 donne x = −5, pas 5. Vérifie toujours ta solution."
+}
