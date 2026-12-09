@@ -1,0 +1,755 @@
+{
+  "zone": "francais-temps-simples",
+  "questions": [
+    {
+      "id": "temps-simples-001",
+      "notion": "ts-present",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla déroule un parchemin : « Ce soir, nous ___ la carte du royaume. » Complète avec le verbe « faire » au présent.",
+      "choix": [
+        "faisons",
+        "fesons",
+        "faisont",
+        "faitons"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « nous faisons ». On l'écrit avec « ai », même si on le prononce souvent « fe ».",
+        "On prononce « fe », mais on écrit « ai » comme dans « faire » : nous faisons.",
+        "« -ont » est la terminaison de « ils font ». Avec « nous », la terminaison est « -ons » : nous faisons.",
+        "Il n'y a pas de « t » dans le radical : nous faisons, vous faites, ils font."
+      ],
+      "regle": "Le verbe « faire » au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font. « Faisons » s'écrit avec « ai ».",
+      "application": "Avec « nous », on écrit « faisons » : nous faisons la carte."
+    },
+    {
+      "id": "temps-simples-002",
+      "notion": "ts-present",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec le verbe « dire » au présent : « Vous ___ toujours la vérité. »",
+      "choix": [
+        "disez",
+        "dites",
+        "dîtes",
+        "disiez"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'erreur la plus fréquente : on pense à « vous lisez ». Mais « dire » fait « vous dites », comme « vous faites » et « vous êtes ».",
+        "Oui : « vous dites ». Avec « faire » et « être », c'est l'un des trois verbes en « -tes » avec « vous » au présent.",
+        "Avec un accent circonflexe, « vous dîtes » est le passé simple. Au présent, pas d'accent : vous dites.",
+        "« Vous disiez » est l'imparfait. La phrase demande le présent : vous dites."
+      ],
+      "regle": "Au présent, trois verbes font « -tes » avec « vous » : vous êtes, vous faites, vous dites.",
+      "application": "« Dire » au présent avec « vous » : vous dites, sans accent."
+    },
+    {
+      "id": "temps-simples-003",
+      "notion": "ts-present",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au tournoi, le chevalier ___ son épée et salue la foule. Complète avec « prendre » au présent.",
+      "choix": [
+        "prend",
+        "prent",
+        "prends",
+        "prenne"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « prendre », comme la plupart des verbes en « -dre », garde le « d » : il prend, il répond, il vend.",
+        "Le radical de « prendre » garde son « d » à la 3e personne : il prend. Le « t » n'apparaît pas.",
+        "« Prends » s'emploie avec « je » ou « tu ». Le sujet « le chevalier » est à la 3e personne du singulier : il prend.",
+        "« Qu'il prenne » est le subjonctif. Ici, on décrit simplement ce qui se passe : présent de l'indicatif, il prend."
+      ],
+      "regle": "Au présent, la plupart des verbes en « -dre » (prendre, rendre, répondre…) se terminent par « -ds, -ds, -d » au singulier : je prends, tu prends, il prend.",
+      "application": "« Le chevalier » = il : il prend son épée."
+    },
+    {
+      "id": "temps-simples-004",
+      "notion": "ts-present",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Ces formes sont-elles bien écrites au présent ?",
+      "affirmations": [
+        {
+          "texte": "Je peux",
+          "vrai": true,
+          "explication": "Vrai : je peux, tu peux, il peut."
+        },
+        {
+          "texte": "Tu veus",
+          "vrai": false,
+          "explication": "Faux : tu veux, avec un « x », comme « je peux »."
+        },
+        {
+          "texte": "Ils vont",
+          "vrai": true,
+          "explication": "Vrai : « aller » au présent donne ils vont."
+        },
+        {
+          "texte": "Vous faisez",
+          "vrai": false,
+          "explication": "Faux : vous faites, comme vous dites et vous êtes."
+        },
+        {
+          "texte": "Nous disons",
+          "vrai": true,
+          "explication": "Vrai : nous disons, mais vous dites."
+        },
+        {
+          "texte": "Il cour",
+          "vrai": false,
+          "explication": "Faux : il court. Le radical « cour- » + « t »."
+        },
+        {
+          "texte": "Je sais",
+          "vrai": true,
+          "explication": "Vrai : je sais, tu sais, il sait."
+        },
+        {
+          "texte": "Tu peut",
+          "vrai": false,
+          "explication": "Faux : avec « tu », c'est « tu peux »."
+        },
+        {
+          "texte": "Ils viennent",
+          "vrai": true,
+          "explication": "Vrai : deux « n » quand la terminaison est muette : ils viennent."
+        },
+        {
+          "texte": "Ils prenent",
+          "vrai": false,
+          "explication": "Faux : ils prennent, avec deux « n »."
+        }
+      ],
+      "regle": "Au présent, les verbes irréguliers sont à connaître par cœur. Avec « je » et « tu », la terminaison est souvent « -s » ou « -x » ; avec « il », « -t », « -d » ou « -e »."
+    },
+    {
+      "id": "temps-simples-005",
+      "notion": "ts-present",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai écrit le récit de ma journée à la forge, au présent. Il y a une faute de conjugaison : où ?",
+      "lignes": [
+        "Chaque matin, je pars vers la forge.",
+        "Le forgeron sait déjà ce qu'il veut.",
+        "Nous voyons les étincelles jaillir.",
+        "Les apprentis prenent leurs marteaux.",
+        "Ils frappent le métal rouge."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « partir » au présent donne je pars.",
+        "Cette ligne est juste : il sait, il veut.",
+        "Cette ligne est juste : « voir » donne nous voyons, avec un « y ».",
+        "C'est bien là ! « Prendre » double le « n » devant une terminaison muette : ils prennent.",
+        "Cette ligne est juste : « frapper » est un verbe en -er, ils frappent."
+      ],
+      "regle": "Au présent, « prendre » s'écrit avec deux « n » à la 3e personne du pluriel : ils prennent (comme ils viennent).",
+      "application": "« Les apprentis » = ils : ils prennent leurs marteaux."
+    },
+    {
+      "id": "temps-simples-006",
+      "notion": "ts-imparfait",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec le verbe « crier » à l'imparfait : « Nous ___ dans la tempête. »",
+      "choix": [
+        "crions",
+        "criions",
+        "criyons",
+        "crîons"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Nous crions » est le présent. À l'imparfait, on ajoute « -ions » au radical « cri- ».",
+        "Oui : radical « cri- » + terminaison « -ions » = criions, avec deux « i ».",
+        "Il n'y a pas de « y » dans « crier » : le radical est « cri- ».",
+        "Il n'y a jamais d'accent circonflexe dans les terminaisons de l'imparfait."
+      ],
+      "regle": "À l'imparfait, les terminaisons sont « -ais, -ais, -ait, -ions, -iez, -aient » pour tous les verbes. Avec un radical en « i » (crier, étudier), on obtient deux « i » : nous criions, vous criiez.",
+      "application": "Radical « cri- » + « -ions » : nous criions."
+    },
+    {
+      "id": "temps-simples-007",
+      "notion": "ts-imparfait",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Il y a mille ans, les dragons ___ au-dessus de la tour. Complète avec « voler » à l'imparfait.",
+      "choix": [
+        "volaient",
+        "volait",
+        "volèrent",
+        "volent"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « les dragons » = ils, et la terminaison de l'imparfait est « -aient ».",
+        "« -ait » correspond à « il » ou « elle ». Le sujet « les dragons » est au pluriel : volaient.",
+        "« Volèrent » est le passé simple. La consigne demande l'imparfait : volaient.",
+        "« Volent » est le présent. Or l'action se passe « il y a mille ans » et on demande l'imparfait."
+      ],
+      "regle": "À l'imparfait, la 3e personne du pluriel se termine toujours par « -aient ».",
+      "application": "« Les dragons » = ils : ils volaient."
+    },
+    {
+      "id": "temps-simples-008",
+      "notion": "ts-imparfait",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « être » à l'imparfait : « Vous ___ épuisés après le combat. »",
+      "choix": [
+        "étiez",
+        "êtiez",
+        "étaient",
+        "êtes"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : à l'imparfait, « être » a pour radical « ét- », avec un accent aigu : vous étiez.",
+        "L'accent circonflexe est celui de « vous êtes » (présent). À l'imparfait, c'est un accent aigu : vous étiez.",
+        "« Étaient » va avec « ils » ou « elles ». Avec « vous », la terminaison est « -iez ».",
+        "« Vous êtes » est le présent. La consigne demande l'imparfait : vous étiez."
+      ],
+      "regle": "« Être » à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient (radical « ét- », accent aigu).",
+      "application": "Avec « vous » : vous étiez."
+    },
+    {
+      "id": "temps-simples-009",
+      "notion": "ts-imparfait",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre la méthode pour conjuguer « finir » à l'imparfait.",
+      "elements": [
+        "Je conjugue le verbe au présent avec « nous » : nous finissons.",
+        "J'enlève la terminaison « -ons » : il reste le radical « finiss- ».",
+        "J'ajoute la terminaison de l'imparfait qui correspond à la personne.",
+        "J'obtiens par exemple : je finissais, nous finissions."
+      ],
+      "explication": "Le radical de l'imparfait se trouve à partir de « nous » au présent. On ne peut ajouter la terminaison qu'une fois le radical isolé.",
+      "regle": "Pour presque tous les verbes, l'imparfait se forme sur le radical du présent avec « nous » : nous finiss-ons → je finiss-ais. Seule exception : « être » (j'étais).",
+      "application": "Nous finissons → radical « finiss- » → je finissais, tu finissais, il finissait, nous finissions, vous finissiez, ils finissaient."
+    },
+    {
+      "id": "temps-simples-010",
+      "notion": "ts-imparfait",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai raconté la vie au village d'autrefois, à l'imparfait. Une faute s'est glissée : laquelle ?",
+      "lignes": [
+        "Autrefois, le village vivait en paix.",
+        "Les enfants jouaient près du puits.",
+        "Nous mangions du pain chaud chaque soir.",
+        "Les marchands commencaient à arriver dès l'aube.",
+        "Le soir, nous chantions autour du feu."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « vivre » à l'imparfait donne il vivait.",
+        "Cette ligne est juste : ils jouaient, terminaison « -aient ».",
+        "Cette ligne est juste : devant « i », le « g » se prononce déjà « je », donc pas de « e » : nous mangions.",
+        "C'est bien là ! Devant « a », le « c » doit garder le son « s » : il faut une cédille. On écrit « commençaient ».",
+        "Cette ligne est juste : nous chantions, terminaison « -ions »."
+      ],
+      "regle": "Pour les verbes en « -cer », on met une cédille devant « a » et « o » (je commençais). Pour les verbes en « -ger », on ajoute un « e » devant « a » et « o » (je mangeais).",
+      "application": "« Commencer » devant « -aient » : le « c » prend une cédille, ils commençaient."
+    },
+    {
+      "id": "temps-simples-011",
+      "notion": "ts-imparfait",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Ces formes sont-elles bien écrites à l'imparfait ?",
+      "affirmations": [
+        {
+          "texte": "Nous étudiions",
+          "vrai": true,
+          "explication": "Vrai : radical « étudi- » + « -ions », d'où deux « i »."
+        },
+        {
+          "texte": "Je commencais",
+          "vrai": false,
+          "explication": "Faux : il faut une cédille devant « a » : je commençais."
+        },
+        {
+          "texte": "Ils lançaient",
+          "vrai": true,
+          "explication": "Vrai : cédille devant « a » : ils lançaient."
+        },
+        {
+          "texte": "Tu faisait",
+          "vrai": false,
+          "explication": "Faux : avec « tu », la terminaison est « -ais » : tu faisais."
+        },
+        {
+          "texte": "Vous voyiez",
+          "vrai": true,
+          "explication": "Vrai : nous voyions, vous voyiez, avec « y » puis « i »."
+        },
+        {
+          "texte": "Il allais",
+          "vrai": false,
+          "explication": "Faux : avec « il », la terminaison est « -ait » : il allait."
+        },
+        {
+          "texte": "Nous payions",
+          "vrai": true,
+          "explication": "Vrai : radical « pay- » + « -ions »."
+        },
+        {
+          "texte": "Vous criez (à l'imparfait)",
+          "vrai": false,
+          "explication": "Faux : « vous criez » est le présent. À l'imparfait : vous criiez."
+        },
+        {
+          "texte": "Elles disaient",
+          "vrai": true,
+          "explication": "Vrai : radical « dis- » + « -aient »."
+        },
+        {
+          "texte": "Tous les verbes ont les mêmes terminaisons à l'imparfait",
+          "vrai": true,
+          "explication": "Vrai : -ais, -ais, -ait, -ions, -iez, -aient."
+        }
+      ],
+      "regle": "À l'imparfait, les terminaisons sont les mêmes pour tous les verbes : -ais, -ais, -ait, -ions, -iez, -aient."
+    },
+    {
+      "id": "temps-simples-012",
+      "notion": "ts-passe-simple",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le chevalier ___ sa lance et chargea le troll. Complète avec « prendre » au passé simple.",
+      "choix": [
+        "prit",
+        "prenda",
+        "prend",
+        "prendit"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « prendre » au passé simple : je pris, tu pris, il prit.",
+        "« -a » est la terminaison des verbes en « -er » (il chanta). « Prendre » prend un passé simple en « i » : il prit.",
+        "« Il prend » est le présent. Le récit est au passé simple (« chargea ») : il prit.",
+        "Le radical se raccourcit au passé simple : on ne dit pas « prendit » mais « prit »."
+      ],
+      "regle": "Au passé simple, les verbes en « -er » ont des terminaisons en « a » (il chanta) ; les autres en « i » (il prit, il fit) ou en « u » (il voulut, il sut).",
+      "application": "« Prendre » fait son passé simple en « i » : il prit."
+    },
+    {
+      "id": "temps-simples-013",
+      "notion": "ts-passe-simple",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « aller » au passé simple : « Ils ___ jusqu'au col. »",
+      "choix": [
+        "allèrent",
+        "allairent",
+        "allirent",
+        "allaient"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « aller » se conjugue au passé simple comme un verbe en « -er » : ils allèrent.",
+        "Cette terminaison n'existe pas. Pour les verbes en « -er », la 3e personne du pluriel est « -èrent ».",
+        "« -irent » vaut pour des verbes comme « finir » (ils finirent). « Aller » fait « allèrent ».",
+        "« Allaient » est l'imparfait. On demande le passé simple : ils allèrent."
+      ],
+      "regle": "Au passé simple, les verbes en « -er », y compris « aller », se terminent par -ai, -as, -a, -âmes, -âtes, -èrent.",
+      "application": "« Aller » avec « ils » : ils allèrent."
+    },
+    {
+      "id": "temps-simples-014",
+      "notion": "ts-passe-simple",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « chanter » au passé simple : « Ce soir-là, je ___ jusqu'à l'aube. »",
+      "choix": [
+        "chantais",
+        "chantai",
+        "chanta",
+        "chanterai"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Je chantais » est l'imparfait (terminaison « -ais »). Au passé simple, pas de « s » avec « je » pour les verbes en « -er ».",
+        "Oui : pour les verbes en « -er », le passé simple avec « je » se termine par « -ai » : je chantai.",
+        "« Chanta » va avec « il » ou « elle ». Avec « je » : je chantai.",
+        "« Je chanterai » est le futur. Le récit est au passé : je chantai."
+      ],
+      "regle": "Pour les verbes en « -er », le passé simple avec « je » se termine par « -ai » (je chantai), sans « s » : ne le confonds pas avec l'imparfait « -ais ».",
+      "application": "« Chanter » avec « je » : je chantai."
+    },
+    {
+      "id": "temps-simples-015",
+      "notion": "ts-passe-simple",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au crépuscule, la reine ___ en personne au château. Complète avec « venir » au passé simple.",
+      "choix": [
+        "venit",
+        "vint",
+        "vena",
+        "vînt"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le radical change au passé simple : « venir » donne « vin- ». On écrit « elle vint ».",
+        "Oui : « venir » au passé simple : je vins, tu vins, elle vint, nous vînmes, vous vîntes, elles vinrent.",
+        "« -a » est la terminaison des verbes en « -er ». « Venir » a un passé simple en « in » : elle vint.",
+        "Avec un accent circonflexe, « qu'elle vînt » est un autre temps (le subjonctif imparfait). Au passé simple, pas d'accent avec « elle » : elle vint."
+      ],
+      "regle": "« Venir » a un passé simple particulier : je vins, tu vins, il vint, nous vînmes, vous vîntes, ils vinrent.",
+      "application": "Avec « la reine » (= elle) : elle vint."
+    },
+    {
+      "id": "temps-simples-016",
+      "notion": "ts-passe-simple",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai écrit l'attaque du dragon au passé simple, comme dans les vieilles chroniques. Où est mon erreur ?",
+      "lignes": [
+        "Soudain, le dragon surgit de la brume.",
+        "Les archers firent un pas en arrière.",
+        "Le capitaine dit : « Tenez bon ! »",
+        "Nous voyâmes alors ses ailes immenses.",
+        "Puis la bête s'envola vers le nord."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « surgir » au passé simple donne il surgit.",
+        "Cette ligne est juste : « faire » donne ils firent.",
+        "Cette ligne est juste : « dire » au passé simple donne il dit.",
+        "C'est bien là ! « Voir » fait son passé simple en « i » : nous vîmes.",
+        "Cette ligne est juste : « s'envoler » est en -er, elle s'envola."
+      ],
+      "regle": "« Voir » au passé simple : je vis, tu vis, il vit, nous vîmes, vous vîtes, ils virent.",
+      "application": "Avec « nous » : nous vîmes, avec un accent circonflexe sur le « i »."
+    },
+    {
+      "id": "temps-simples-017",
+      "notion": "ts-passe-simple",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre la méthode pour conjuguer un verbe au passé simple.",
+      "elements": [
+        "Je repère l'infinitif du verbe.",
+        "Je choisis la voyelle de la terminaison : « a » pour les verbes en -er, « i » ou « u » pour les autres.",
+        "J'ajoute la terminaison qui correspond à la personne.",
+        "Je relis : avec « nous » et « vous », je n'oublie pas l'accent circonflexe (-âmes, -îtes…)."
+      ],
+      "explication": "On part de l'infinitif, qui indique la famille de terminaisons. Ensuite seulement on écrit la terminaison de la personne, puis on vérifie les accents.",
+      "regle": "Au passé simple, les terminaisons sont en « a » pour les verbes en -er, en « i » ou en « u » pour les autres. « Nous » et « vous » prennent un accent circonflexe.",
+      "application": "« Courir » n'est pas en -er, son passé simple est en « u » : il courut, nous courûmes."
+    },
+    {
+      "id": "temps-simples-018",
+      "notion": "ts-futur",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Demain, à l'aube, nous ___ jusqu'au phare. Complète avec « courir » au futur.",
+      "choix": [
+        "courons",
+        "courrons",
+        "courirons",
+        "courerons"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Nous courons » est le présent, avec un seul « r ». Au futur, on en entend deux : nous courrons.",
+        "Oui : au futur, « courir » prend deux « r » : je courrai, nous courrons.",
+        "On ne garde pas le « i » de l'infinitif : le radical du futur de « courir » est « courr- ».",
+        "Il n'y a pas de « e » : le radical du futur de « courir » est « courr- »."
+      ],
+      "regle": "Au futur, « courir », « mourir », « pouvoir », « voir » (et « envoyer ») ont deux « r » : je courrai, je pourrai, je verrai.",
+      "application": "Avec « nous » : nous courrons, deux « r »."
+    },
+    {
+      "id": "temps-simples-019",
+      "notion": "ts-futur",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « voir » au futur : « Bientôt, tu ___ la mer. »",
+      "choix": [
+        "voiras",
+        "verras",
+        "verra",
+        "voirras"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le radical du futur de « voir » n'est pas « voir- » mais « verr- » : tu verras.",
+        "Oui : « voir » au futur : je verrai, tu verras, il verra.",
+        "« Verra » va avec « il » ou « elle ». Avec « tu », on ajoute un « s » : tu verras.",
+        "Au futur, « voir » change de radical : « verr- ». On écrit tu verras."
+      ],
+      "regle": "« Voir » au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront.",
+      "application": "Avec « tu » : tu verras."
+    },
+    {
+      "id": "temps-simples-020",
+      "notion": "ts-futur",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « pouvoir » au futur : « Vous ___ entrer dans la salle du trône. »",
+      "choix": [
+        "pourrez",
+        "pouvrez",
+        "pourez",
+        "pourriez"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « pouvoir » au futur : je pourrai, vous pourrez, avec deux « r ».",
+        "Le « v » disparaît au futur : le radical est « pourr- ».",
+        "Il faut deux « r » : vous pourrez.",
+        "« Vous pourriez » est le conditionnel (terminaison « -iez »). Au futur, la terminaison est « -ez » : vous pourrez."
+      ],
+      "regle": "« Pouvoir » au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront.",
+      "application": "Avec « vous » : vous pourrez."
+    },
+    {
+      "id": "temps-simples-021",
+      "notion": "ts-futur",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Si nous gagnons la bataille, je ___ victoire du haut des remparts ! » Complète avec « crier » au futur.",
+      "choix": [
+        "crirai",
+        "crierai",
+        "criai",
+        "crierais"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le « e » de l'infinitif ne s'entend pas, mais il s'écrit : je crierai.",
+        "Oui : pour les verbes en « -er », le futur se forme sur l'infinitif complet : crier + ai = je crierai.",
+        "« Je criai » est le passé simple. On parle d'une action à venir : je crierai.",
+        "« Je crierais » est le conditionnel. Après « si » + présent (« si nous gagnons »), on emploie le futur."
+      ],
+      "regle": "Pour les verbes en « -er », le futur garde tout l'infinitif, même le « e » muet : crier → je crierai, jouer → je jouerai.",
+      "application": "Crier + -ai = je crierai."
+    },
+    {
+      "id": "temps-simples-022",
+      "notion": "ts-futur",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Ces formes sont-elles bien écrites au futur ?",
+      "affirmations": [
+        {
+          "texte": "Je serai",
+          "vrai": true,
+          "explication": "Vrai : « être » au futur : je serai."
+        },
+        {
+          "texte": "Vous allerez",
+          "vrai": false,
+          "explication": "Faux : « aller » change de radical au futur : vous irez."
+        },
+        {
+          "texte": "Tu fairas",
+          "vrai": false,
+          "explication": "Faux : « faire » au futur : tu feras."
+        },
+        {
+          "texte": "Ils iront",
+          "vrai": true,
+          "explication": "Vrai : « aller » au futur : ils iront."
+        },
+        {
+          "texte": "Vous saurez",
+          "vrai": true,
+          "explication": "Vrai : « savoir » au futur : vous saurez."
+        },
+        {
+          "texte": "Il voudra",
+          "vrai": true,
+          "explication": "Vrai : « vouloir » au futur : il voudra."
+        },
+        {
+          "texte": "Je venirai",
+          "vrai": false,
+          "explication": "Faux : « venir » au futur : je viendrai."
+        },
+        {
+          "texte": "Nous pouvrons",
+          "vrai": false,
+          "explication": "Faux : nous pourrons, avec deux « r »."
+        },
+        {
+          "texte": "Tu prendras",
+          "vrai": true,
+          "explication": "Vrai : « prendre » perd son « e » : tu prendras."
+        },
+        {
+          "texte": "Elles diront",
+          "vrai": true,
+          "explication": "Vrai : « dire » au futur : elles diront."
+        }
+      ],
+      "regle": "Au futur, les terminaisons sont toujours -rai, -ras, -ra, -rons, -rez, -ront. Certains verbes changent de radical : aller → ir-, faire → fe-, venir → viend-, savoir → sau-."
+    },
+    {
+      "id": "temps-simples-023",
+      "notion": "ts-futur",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Je me suis entraîné à écrire une prophétie au futur. Une forme est fausse : laquelle ?",
+      "lignes": [
+        "Dans dix ans, tu deviendras chevalier.",
+        "Tu auras une armure d'argent.",
+        "Les bardes chanterons tes exploits.",
+        "Tu iras jusqu'aux montagnes de l'Est."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « devenir » au futur : tu deviendras.",
+        "Cette ligne est juste : « avoir » au futur : tu auras.",
+        "C'est bien là ! « Les bardes » = ils : la terminaison est « -ront ». Il faut écrire « chanteront ».",
+        "Cette ligne est juste : « aller » au futur : tu iras."
+      ],
+      "regle": "Au futur, avec « ils » ou « elles », la terminaison est « -ront » ; avec « nous », c'est « -rons ».",
+      "application": "« Les bardes » = ils : les bardes chanteront."
+    },
+    {
+      "id": "temps-simples-024",
+      "notion": "ts-futur-conditionnel",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla promet : « Demain, je te ___ le passage secret. » Complète avec « montrer ».",
+      "choix": [
+        "montrerais",
+        "montrerai",
+        "montrerait"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« -rais » est le conditionnel. Or la promesse porte sur un fait sûr, à venir : c'est le futur. Remplace par « nous » : « nous te montrerons », donc « -rai ».",
+        "Oui : c'est une action à venir, présentée comme sûre. Avec « nous », on dirait « nous te montrerons » : c'est le futur, « je montrerai ».",
+        "« -rait » va avec « il » ou « elle ». Le sujet est « je »."
+      ],
+      "regle": "Pour choisir entre « -rai » (futur) et « -rais » (conditionnel) avec « je », remplace « je » par « nous » : « -rons » → futur, « -rions » → conditionnel.",
+      "application": "« Demain, nous te montrerons » : on entend « -rons », c'est le futur, j'écris « je te montrerai »."
+    },
+    {
+      "id": "temps-simples-025",
+      "notion": "ts-futur-conditionnel",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « voler » : « Si j'avais des ailes, je ___ au-dessus des nuages. »",
+      "choix": [
+        "volerai",
+        "volerais",
+        "volais"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Volerai » est le futur. Après « si » + imparfait (« si j'avais »), on emploie le conditionnel.",
+        "Oui : « si » + imparfait, puis conditionnel. Avec « nous » : « si nous avions des ailes, nous volerions ».",
+        "« Volais » est l'imparfait. Il va dans la partie avec « si », pas dans la conséquence."
+      ],
+      "regle": "Avec « si » + imparfait, le verbe de la conséquence se met au conditionnel : si j'avais…, je ferais…",
+      "application": "« Si j'avais des ailes » (imparfait), donc conditionnel : je volerais."
+    },
+    {
+      "id": "temps-simples-026",
+      "notion": "ts-futur-conditionnel",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Avec « je », quelle astuce est la plus sûre pour choisir entre « -rai » et « -rais » ?",
+      "choix": [
+        "Mettre « -rais » dès que la phrase contient « si »",
+        "Remplacer « je » par « nous » et écouter la terminaison",
+        "Se fier à la prononciation de « je »"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux : avec « si » + présent, on emploie le futur. « Si tu viens, je t'attendrai. »",
+        "Oui : « -rons » signale le futur (j'écris « -rai ») ; « -rions » signale le conditionnel (j'écris « -rais »).",
+        "Beaucoup de gens prononcent « -rai » et « -rais » de la même façon : l'oreille ne suffit pas."
+      ],
+      "regle": "Remplace « je » par « nous » : si tu entends « -rons », c'est le futur (« -rai ») ; si tu entends « -rions », c'est le conditionnel (« -rais »).",
+      "application": "« Je viendrai demain » → « nous viendrons » : futur. « Je viendrais si je pouvais » → « nous viendrions » : conditionnel."
+    },
+    {
+      "id": "temps-simples-027",
+      "notion": "ts-futur-conditionnel",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le verbe est-il bien écrit ?",
+      "affirmations": [
+        {
+          "texte": "Demain, j'irai au marché.",
+          "vrai": true,
+          "explication": "Vrai : fait à venir, c'est le futur (« nous irons »)."
+        },
+        {
+          "texte": "Si j'étais roi, je construirai un pont.",
+          "vrai": false,
+          "explication": "Faux : « si » + imparfait, donc conditionnel : je construirais."
+        },
+        {
+          "texte": "J'aimerais un nouveau bouclier, s'il vous plaît.",
+          "vrai": true,
+          "explication": "Vrai : conditionnel de politesse (« nous aimerions »)."
+        },
+        {
+          "texte": "Si tu m'aides, je te paierais.",
+          "vrai": false,
+          "explication": "Faux : « si » + présent, donc futur : je te paierai."
+        },
+        {
+          "texte": "Je voudrais un verre d'eau.",
+          "vrai": true,
+          "explication": "Vrai : conditionnel de politesse."
+        },
+        {
+          "texte": "Demain, je t'appellerais sans faute.",
+          "vrai": false,
+          "explication": "Faux : promesse sûre, c'est le futur : je t'appellerai."
+        },
+        {
+          "texte": "Quand je serai grand, je deviendrai forgeron.",
+          "vrai": true,
+          "explication": "Vrai : deux actions à venir, au futur."
+        },
+        {
+          "texte": "Si nous avions le temps, nous partirions.",
+          "vrai": true,
+          "explication": "Vrai : « si » + imparfait, puis conditionnel."
+        },
+        {
+          "texte": "Je te promets que je viendrais demain.",
+          "vrai": false,
+          "explication": "Faux : une promesse sûre, c'est le futur : je viendrai."
+        },
+        {
+          "texte": "Il a dit qu'il viendrait.",
+          "vrai": true,
+          "explication": "Vrai : dans un récit au passé, le futur devient « -rait »."
+        }
+      ],
+      "regle": "Futur (-rai) : un fait à venir présenté comme sûr. Conditionnel (-rais) : une action soumise à une condition (si + imparfait), une demande polie, un souhait."
+    },
+    {
+      "id": "temps-simples-028",
+      "notion": "ts-futur-conditionnel",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Si je trouvais le trésor, je le (partager). » Remets dans l'ordre la méthode pour choisir la bonne terminaison.",
+      "elements": [
+        "Je repère le verbe qui hésite entre « -rai » et « -rais » : « partager ».",
+        "Je remplace « je » par « nous » : « si nous trouvions le trésor, nous le partagerions ».",
+        "J'écoute la terminaison : j'entends « -rions ».",
+        "« -rions », c'est le conditionnel : j'écris « je le partagerais »."
+      ],
+      "explication": "On repère d'abord le verbe, puis on fait le test avec « nous », on écoute, et on conclut. La conclusion vient forcément en dernier.",
+      "regle": "Avec « je », remplace par « nous » : « -rons » → futur (-rai) ; « -rions » → conditionnel (-rais).",
+      "application": "« Nous le partagerions » → conditionnel → « je le partagerais ». C'est logique : « si » + imparfait (« si je trouvais ») appelle le conditionnel."
+    }
+  ]
+}

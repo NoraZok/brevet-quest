@@ -1,0 +1,43 @@
+{
+  "zone": "francais-temps-simples",
+  "titre": "Les temps simples de l'indicatif",
+  "regles": [
+    {
+      "titre": "Le présent",
+      "texte": "Les verbes en -er se terminent par **-e, -es, -e, -ons, -ez, -ent**. Les autres verbes ont souvent **-s, -s, -t** au singulier (je finis, il voit) ou **-x, -x, -t** (je peux, je veux). La plupart des verbes en -dre gardent le d : **il prend, il répond**. À connaître : **vous êtes, vous faites, vous dites** ; ils vont, ils font, ils prennent, ils viennent."
+    },
+    {
+      "titre": "L'imparfait",
+      "texte": "Les terminaisons sont les mêmes pour tous les verbes : **-ais, -ais, -ait, -ions, -iez, -aient**. Le radical est celui de « nous » au présent (nous finiss-ons → je finiss-ais), sauf **être** : j'étais. Attention aux deux i : **nous criions, vous étudiiez**. Avec -cer et -ger : je commen**ç**ais, je mang**e**ais."
+    },
+    {
+      "titre": "Le passé simple",
+      "texte": "Verbes en -er (et aller) : **-ai, -as, -a, -âmes, -âtes, -èrent** (j'allai, ils chantèrent). Autres verbes : en **i** (je fis, je pris, je dis, je vis) ou en **u** (je voulus, je pus, je sus, je fus, j'eus). Cas particulier : **venir** → je vins, il vint. Accent circonflexe avec nous et vous : nous fîmes, vous fûtes."
+    },
+    {
+      "titre": "Le futur simple",
+      "texte": "Terminaisons : **-rai, -ras, -ra, -rons, -rez, -ront**. Les verbes en -er gardent tout l'infinitif : je crier**ai**. Radicaux à retenir : je **serai**, j'**aurai**, j'**irai**, je **ferai**, je **viendrai**, je **pourrai**, je **verrai**, je **voudrai**, je **saurai**, je **courrai**."
+    },
+    {
+      "titre": "Futur ou conditionnel ?",
+      "texte": "Avec « je », « -rai » (futur) et « -rais » (conditionnel) se prononcent souvent pareil. **Remplace « je » par « nous »** : « -rons » → futur, j'écris **-rai** ; « -rions » → conditionnel, j'écris **-rais**. Après « si » + imparfait, c'est le conditionnel."
+    }
+  ],
+  "methode": [
+    "Repère le sujet et sa personne (je, tu, il, nous, vous, ils).",
+    "Trouve l'infinitif du verbe et demande-toi s'il est en -er ou s'il est irrégulier.",
+    "Choisis le temps grâce au sens de la phrase (habitude passée, action brève du récit, action à venir…).",
+    "Écris le radical, puis la terminaison du temps et de la personne.",
+    "Relis : accents, cédille, « e » après g, double consonne, -rai ou -rais."
+  ],
+  "exemple": {
+    "enonce": "Conjugue « faire » avec « nous » au présent, à l'imparfait, au passé simple et au futur.",
+    "solution": [
+      "Présent : nous faisons (on écrit « ai » même si on prononce « fe »).",
+      "Imparfait : radical de « nous faisons » → nous faisions.",
+      "Passé simple, en i : nous fîmes, avec un accent circonflexe.",
+      "Futur, radical « fe- » : nous ferons."
+    ]
+  },
+  "piege": "Confondre « je chantai » (passé simple) et « je chantais » (imparfait), ou « je chanterai » (futur) et « je chanterais » (conditionnel). Pour trancher, remplace « je » par « il » (il chanta / il chantait) ou par « nous » (nous chanterons / nous chanterions)."
+}

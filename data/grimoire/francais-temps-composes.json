@@ -1,0 +1,43 @@
+{
+  "zone": "francais-temps-composes",
+  "titre": "Les temps composés de l'indicatif",
+  "regles": [
+    {
+      "titre": "Comment se forme un temps composé",
+      "texte": "Un temps composé = **auxiliaire (avoir ou être) + participe passé**. C'est le **temps de l'auxiliaire** qui donne le nom du temps composé. Un temps composé exprime une action **accomplie**, terminée."
+    },
+    {
+      "titre": "Avoir ou être ?",
+      "texte": "La plupart des verbes prennent **avoir**. Prennent **être** : les **verbes pronominaux** (se lever) et quelques verbes de mouvement ou de changement d'état : aller, venir, partir, arriver, entrer, sortir, monter, descendre, tomber, rester, naître, mourir, devenir… Être et avoir prennent avoir : **j'ai été, j'ai eu**. Avec un COD, monter, descendre, sortir prennent avoir : **il a descendu les tonneaux**."
+    },
+    {
+      "titre": "Les quatre correspondances",
+      "texte": "Présent → **passé composé** (j'ai fini) ; imparfait → **plus-que-parfait** (j'avais fini) ; passé simple → **passé antérieur** (j'eus fini) ; futur → **futur antérieur** (j'aurai fini)."
+    },
+    {
+      "titre": "Les participes passés à connaître",
+      "texte": "été, eu, fait, allé, dit, venu, pu, vu, voulu, pris, su. Pour trouver la lettre finale, **mets au féminin** : prise → pris, dite → dit, faite → fait."
+    },
+    {
+      "titre": "À quoi servent-ils ?",
+      "texte": "Ils marquent souvent l'**antériorité** : une action terminée avant une autre. « Il **avait fini** quand on frappa. » « Quand tu **auras fini**, tu partiras. » « Dès qu'il **fut sorti**, la porte se referma. »"
+    }
+  ],
+  "methode": [
+    "Repère le temps simple qui correspond (ou celui de l'autre verbe de la phrase).",
+    "Choisis l'auxiliaire : être pour les pronominaux et la liste des verbes de mouvement, avoir sinon.",
+    "Conjugue l'auxiliaire à ce temps simple, à la bonne personne.",
+    "Ajoute le participe passé (vérifie sa fin en le mettant au féminin).",
+    "Avec être, accorde le participe avec le sujet."
+  ],
+  "exemple": {
+    "enonce": "Mets « elles partent » au plus-que-parfait.",
+    "solution": [
+      "Le plus-que-parfait correspond à l'imparfait : l'auxiliaire sera à l'imparfait.",
+      "« Partir » se conjugue avec être.",
+      "« Être » à l'imparfait avec « elles » : elles étaient.",
+      "Participe passé « parti », accordé avec « elles » (féminin pluriel) : elles étaient parties."
+    ]
+  },
+  "piege": "Prendre « il eut fini » pour un plus-que-parfait, ou « il a pris » pour le temps composé de « il prit ». Regarde toujours le temps de l'auxiliaire : a → présent, avait → imparfait, eut → passé simple, aura → futur. Et attention : « être » se conjugue avec avoir (j'ai été, jamais « je suis été »)."
+}
