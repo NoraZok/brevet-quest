@@ -495,9 +495,9 @@
         "Une braise tombe sur la paille.",
         "Le feu prend dans l'atelier.",
         "Les gardes accourent avec des seaux d'eau.",
-        "Grimbold exige que Bram nettoie tout."
+        "L'eau des seaux inonde l'atelier."
       ],
-      "explication": "La forge allumée laisse tomber une braise, qui met le feu ; l'incendie fait venir les gardes ; les dégâts poussent Grimbold à exiger le nettoyage. Chaque événement est la conséquence du précédent.",
+      "explication": "La forge allumée laisse tomber une braise, qui met le feu ; l'incendie fait venir les gardes avec leurs seaux ; l'eau de ces seaux inonde l'atelier. Chaque événement est la conséquence du précédent.",
       "regle": "La cause vient avant la conséquence. On peut relier deux événements par « parce que » (cause) ou par « si bien que » (conséquence).",
       "application": "« Une braise est tombée sur la paille, si bien que le feu a pris dans l'atelier » ; « Le feu a pris parce qu'une braise est tombée sur la paille »."
     },

@@ -177,10 +177,10 @@
       "bonne_reponse": 0,
       "explications": [
         "Oui : seul un point-virgule relie les deux propositions. Aucun mot de liaison : c'est une juxtaposition.",
-        "Pour une coordination, il faudrait une conjonction de coordination (mais, ou, et, donc, or, ni, car). Ici, il n'y a qu'un point-virgule.",
+        "Pour une coordination, il faudrait une conjonction de coordination (mais, ou, et, or, ni, car). Ici, il n'y a qu'un point-virgule.",
         "Pour une subordination, il faudrait un mot subordonnant (quand, que, qui, parce que…). Ici, les deux propositions sont sur le même plan."
       ],
-      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car).",
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, or, ni, car).",
       "application": "Les propositions « Le ciel s'assombrit » et « l'orage approche » sont reliées par un point-virgule, sans mot de liaison : elles sont juxtaposées."
     },
     {
@@ -200,7 +200,7 @@
         "Il y a bien une virgule, mais c'est « mais » qui relie les propositions. Dès qu'une conjonction de coordination est présente, on parle de coordination.",
         "« Mais » n'est pas un mot subordonnant : c'est une conjonction de coordination. Chaque proposition pourrait former une phrase seule."
       ],
-      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car). La virgule placée avant « mais » ne change rien : c'est la conjonction qui compte.",
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, or, ni, car). La virgule placée avant « mais » ne change rien : c'est la conjonction qui compte.",
       "application": "« Mon échoppe est petite » et « mes prix sont honnêtes » sont reliées par la conjonction de coordination « mais » : elles sont coordonnées."
     },
     {
@@ -210,42 +210,42 @@
       "habillage": false,
       "enonce": "Quelle liste ne contient que des conjonctions de coordination ?",
       "choix": [
-        "mais, ou, et, donc, or, ni, car",
-        "mais, ou, et, quand, or, ni, car",
-        "mais, puisque, et, donc, or, ni, car",
-        "mais, ou, et, donc, que, ni, car"
+        "mais, ou, et, or, ni, car",
+        "mais, ou, et, quand, ni, car",
+        "mais, puisque, et, or, ni, car",
+        "mais, ou, et, que, ni, car"
       ],
       "bonne_reponse": 0,
       "explications": [
-        "Oui : ce sont les sept conjonctions de coordination. Moyen mnémotechnique : « Mais où est donc Ornicar ? »",
+        "Oui : ce sont les six conjonctions de coordination. Attention : « donc », longtemps rangé avec elles (« Mais où est donc Ornicar ? »), est aujourd'hui classé parmi les adverbes : il peut se déplacer (« Il est donc parti »).",
         "« Quand » est une conjonction de subordination : elle introduit une subordonnée de temps.",
         "« Puisque » est une conjonction de subordination : elle introduit une subordonnée de cause.",
         "« Que » est une conjonction de subordination (ou un pronom relatif), jamais une conjonction de coordination."
       ],
-      "regle": "Les conjonctions de coordination sont : mais, ou, et, donc, or, ni, car. Elles relient des éléments de même niveau.",
-      "application": "Dans la bonne liste, on retrouve exactement « Mais où est donc Ornicar ? » : mais, ou, et, donc, or, ni, car."
+      "regle": "Les conjonctions de coordination sont : mais, ou, et, or, ni, car. Elles relient des éléments de même niveau. « Donc » est un adverbe de liaison.",
+      "application": "La bonne liste contient exactement les six conjonctions de coordination : mais, ou, et, or, ni, car."
     },
     {
       "id": "phrase-complexe-010",
       "notion": "pc-juxtaposition-coordination",
       "format": "qcm",
       "habillage": true,
-      "enonce": "Orla veut relier « Le pont est effondré » et « nous passerons par la montagne » par une **coordination** qui exprime la **conséquence**. Quelle phrase choisir ?",
+      "enonce": "Orla veut relier « Nous passerons par la montagne » et « le pont est effondré » par une **coordination** qui exprime la **cause**. Quelle phrase choisir ?",
       "choix": [
-        "Le pont est effondré, donc nous passerons par la montagne.",
-        "Le pont est effondré, car nous passerons par la montagne.",
-        "Le pont est effondré, mais nous passerons par la montagne.",
-        "Le pont est effondré : nous passerons par la montagne."
+        "Nous passerons par la montagne, car le pont est effondré.",
+        "Nous passerons par la montagne, mais le pont est effondré.",
+        "Nous passerons par la montagne parce que le pont est effondré.",
+        "Nous passerons par la montagne : le pont est effondré."
       ],
       "bonne_reponse": 0,
       "explications": [
-        "Oui : « donc » est une conjonction de coordination qui exprime la conséquence.",
-        "« Car » exprime la cause : la phrase voudrait dire que le pont s'est effondré parce que vous passerez par la montagne. C'est l'inverse !",
-        "« Mais » exprime l'opposition, pas la conséquence.",
-        "Les deux-points font comprendre la conséquence, mais c'est une juxtaposition : il n'y a pas de conjonction de coordination."
+        "Oui : « car » est une conjonction de coordination qui exprime la cause : le pont effondré explique le détour.",
+        "« Mais » est bien une conjonction de coordination, mais il exprime l'opposition, pas la cause.",
+        "« Parce que » exprime bien la cause, mais c'est une conjonction de subordination : la phrase contient une subordonnée, pas une coordination.",
+        "Les deux-points font comprendre la cause, mais c'est une juxtaposition : il n'y a pas de conjonction de coordination."
       ],
-      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car). Chaque conjonction a un sens : « donc » marque la conséquence, « car » la cause, « mais » l'opposition.",
-      "application": "Il faut une conjonction de coordination de conséquence : « donc ». « Le pont est effondré, donc nous passerons par la montagne. »"
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, or, ni, car). Chaque conjonction a un sens : « car » marque la cause, « mais » l'opposition, « ou » le choix.",
+      "application": "Il faut une conjonction de coordination de cause : « car ». « Nous passerons par la montagne, car le pont est effondré. »"
     },
     {
       "id": "phrase-complexe-011",
@@ -260,14 +260,14 @@
           "explication": "Vrai : seule une virgule les relie."
         },
         {
-          "texte": "« Il pleut, donc je reste. » : les propositions sont juxtaposées.",
+          "texte": "« Il pleut, mais je sors. » : les propositions sont juxtaposées.",
           "vrai": false,
-          "explication": "Faux : « donc » est une conjonction de coordination. Elles sont coordonnées."
+          "explication": "Faux : « mais » est une conjonction de coordination. Elles sont coordonnées."
         },
         {
           "texte": "« Car » est une conjonction de coordination.",
           "vrai": true,
-          "explication": "Vrai : mais, ou, et, donc, or, ni, car."
+          "explication": "Vrai : mais, ou, et, or, ni, car."
         },
         {
           "texte": "Deux propositions séparées par un point-virgule sont coordonnées.",
@@ -300,7 +300,7 @@
           "explication": "Vrai : seul un signe de ponctuation les sépare."
         }
       ],
-      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car)."
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, or, ni, car)."
     },
     {
       "id": "phrase-complexe-012",
@@ -321,7 +321,7 @@
         "C'est bien là ! « Car » est une conjonction de coordination : les deux propositions sont coordonnées, même s'il y a une virgule avant « car ».",
         "Cette ligne est juste : les deux-points relient les propositions sans conjonction."
       ],
-      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car).",
+      "regle": "Deux propositions de même niveau peuvent être **juxtaposées** (reliées seulement par un signe de ponctuation : virgule, point-virgule, deux-points) ou **coordonnées** (reliées par une conjonction de coordination : mais, ou, et, or, ni, car).",
       "application": "« Nous avancions vite » et « l'ennemi nous suivait » sont reliées par « car » : c'est une coordination."
     },
     {
