@@ -1,0 +1,706 @@
+{
+  "zone": "maths-statistiques",
+  "questions": [
+    {
+      "id": "statistiques-001",
+      "notion": "stat-effectifs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans une guilde de 25 aventuriers, 8 sont des mages. Quelle est la fréquence des mages ?",
+      "choix": [
+        "0,8",
+        "0,32",
+        "3,125",
+        "8/17"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "0,8, c'est 8 ÷ 10 : comme si la guilde comptait 10 membres. L'effectif total est 25.",
+        "Oui : 8 ÷ 25 = 0,32, soit 32 % des aventuriers.",
+        "Tu as fait 25 ÷ 8. C'est l'inverse : effectif ÷ effectif total. Une fréquence ne dépasse jamais 1.",
+        "17 est le nombre d'aventuriers qui ne sont pas mages. On divise par l'effectif total, 25."
+      ],
+      "regle": "Fréquence d'une valeur = effectif de cette valeur ÷ effectif total. C'est un nombre entre 0 et 1, qu'on peut écrire en pourcentage en le multipliant par 100.",
+      "application": "Fréquence des mages = 8 ÷ 25 = 0,32, soit 32 %."
+    },
+    {
+      "id": "statistiques-002",
+      "notion": "stat-effectifs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans une classe de 40 élèves, 14 viennent à vélo. Quel pourcentage des élèves vient à vélo ?",
+      "choix": [
+        "14 %",
+        "26 %",
+        "35 %",
+        "0,35 %"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "14 est l'effectif, pas le pourcentage : 14 % de 40, ce serait 5,6 élèves.",
+        "26 est le nombre d'élèves qui ne viennent pas à vélo (40 − 14).",
+        "Oui : 14 ÷ 40 = 0,35, soit 35 %.",
+        "0,35 est la fréquence. En pourcentage, on multiplie par 100 : 35 %."
+      ],
+      "regle": "Fréquence d'une valeur = effectif de cette valeur ÷ effectif total. C'est un nombre entre 0 et 1, qu'on peut écrire en pourcentage en le multipliant par 100.",
+      "application": "14 ÷ 40 = 0,35 = 35 %."
+    },
+    {
+      "id": "statistiques-003",
+      "notion": "stat-effectifs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla a compté les potions de chaque aventurier de l'auberge. Nombre de potions : 0 ; 1 ; 2 ; 3. Effectifs : 4 ; 7 ; 6 ; 3. Combien d'aventuriers Orla a-t-elle interrogés ?",
+      "choix": [
+        "6",
+        "20",
+        "28",
+        "4"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "6, c'est 0 + 1 + 2 + 3 : tu as additionné les valeurs, pas les effectifs.",
+        "Oui : l'effectif total est 4 + 7 + 6 + 3 = 20 aventuriers.",
+        "28 est le nombre total de potions (0 × 4 + 1 × 7 + 2 × 6 + 3 × 3), pas le nombre d'aventuriers.",
+        "4 est le nombre de colonnes du tableau, ou l'effectif de la valeur 0."
+      ],
+      "regle": "L'effectif total est la somme de tous les effectifs.",
+      "application": "4 + 7 + 6 + 3 = 20 : Orla a interrogé 20 aventuriers."
+    },
+    {
+      "id": "statistiques-004",
+      "notion": "stat-effectifs",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Sur 50 dragons recensés, 12 sont rouges, 18 sont verts et les autres sont noirs. Bram calcule le pourcentage de dragons noirs. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "Dragons noirs : 50 − 12 − 18 = 20.",
+        "Fréquence des dragons noirs : 20 ÷ 50 = 0,4.",
+        "En pourcentage : 0,4 %.",
+        "Donc moins d'un dragon sur 100 est noir."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 50 − 30 = 20.",
+        "Cette ligne est juste : 20 ÷ 50 = 0,4.",
+        "C'est bien là ! Pour passer en pourcentage, on multiplie la fréquence par 100 : 0,4 = 40 %.",
+        "Cette ligne découle de l'erreur précédente. En réalité, 40 dragons sur 100 sont noirs."
+      ],
+      "regle": "Fréquence d'une valeur = effectif de cette valeur ÷ effectif total. C'est un nombre entre 0 et 1, qu'on peut écrire en pourcentage en le multipliant par 100.",
+      "application": "Fréquence : 20 ÷ 50 = 0,4 = 40/100 = 40 %."
+    },
+    {
+      "id": "statistiques-005",
+      "notion": "stat-effectifs",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "La fréquence d'une valeur est son effectif divisé par l'effectif total.",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition."
+        },
+        {
+          "texte": "Une fréquence peut être supérieure à 1.",
+          "vrai": false,
+          "explication": "Faux : l'effectif d'une valeur ne dépasse pas l'effectif total."
+        },
+        {
+          "texte": "La somme de toutes les fréquences d'une série vaut 1.",
+          "vrai": true,
+          "explication": "Vrai : soit 100 %."
+        },
+        {
+          "texte": "Une fréquence de 0,25 correspond à 25 %.",
+          "vrai": true,
+          "explication": "Vrai : 0,25 × 100 = 25."
+        },
+        {
+          "texte": "Si 3 élèves sur 12 portent des lunettes, la fréquence est 0,4.",
+          "vrai": false,
+          "explication": "Faux : 3 ÷ 12 = 0,25."
+        },
+        {
+          "texte": "Une fréquence de 0,5 signifie que la moitié de l'effectif est concernée.",
+          "vrai": true,
+          "explication": "Vrai : 0,5 = 50 %."
+        },
+        {
+          "texte": "L'effectif total est la somme de tous les effectifs.",
+          "vrai": true,
+          "explication": "Vrai : c'est sa définition."
+        },
+        {
+          "texte": "15 % de 200, c'est 15.",
+          "vrai": false,
+          "explication": "Faux : 0,15 × 200 = 30."
+        },
+        {
+          "texte": "Une fréquence de 3/4, c'est 75 %.",
+          "vrai": true,
+          "explication": "Vrai : 3 ÷ 4 = 0,75."
+        },
+        {
+          "texte": "Si 9 personnes sur 30 ont un chat, cela fait 9 %.",
+          "vrai": false,
+          "explication": "Faux : 9 ÷ 30 = 0,3 = 30 %."
+        }
+      ],
+      "regle": "Fréquence d'une valeur = effectif de cette valeur ÷ effectif total. C'est un nombre entre 0 et 1, qu'on peut écrire en pourcentage en le multipliant par 100."
+    },
+    {
+      "id": "statistiques-006",
+      "notion": "stat-effectifs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un groupe de 60 personnes, la fréquence des gauchers est 0,15. Combien y a-t-il de gauchers ?",
+      "choix": [
+        "15",
+        "9",
+        "400",
+        "45"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "0,15, ce n'est pas 15 personnes : c'est 15 %. Il faut calculer 15 % de 60.",
+        "Oui : effectif = fréquence × effectif total = 0,15 × 60 = 9.",
+        "Tu as divisé 60 par 0,15. Il faut multiplier : 400 dépasse d'ailleurs l'effectif total.",
+        "Tu as fait 60 − 15. Il faut multiplier : 0,15 × 60 = 9."
+      ],
+      "regle": "Effectif d'une valeur = fréquence × effectif total.",
+      "application": "0,15 × 60 = 9 gauchers."
+    },
+    {
+      "id": "statistiques-007",
+      "notion": "stat-moyenne",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Tu as obtenu 12 ; 8 ; 15 et 9 à tes contrôles. Quelle est ta moyenne ?",
+      "choix": [
+        "44",
+        "8,8",
+        "10,5",
+        "11"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "44 est la somme des notes. Il faut encore la diviser par le nombre de notes, 4.",
+        "Tu as divisé par 5. Il n'y a que 4 notes : 44 ÷ 4 = 11.",
+        "10,5 est la médiane : (9 + 12) ÷ 2. La moyenne se calcule avec toutes les notes.",
+        "Oui : (12 + 8 + 15 + 9) ÷ 4 = 44 ÷ 4 = 11."
+      ],
+      "regle": "Moyenne = somme des valeurs ÷ nombre de valeurs. Avec des effectifs ou des coefficients (moyenne pondérée), on multiplie chaque valeur par son effectif ou son coefficient, on additionne, puis on divise par l'effectif total ou la somme des coefficients.",
+      "application": "Somme : 12 + 8 + 15 + 9 = 44. Moyenne : 44 ÷ 4 = 11."
+    },
+    {
+      "id": "statistiques-008",
+      "notion": "stat-moyenne",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "À l'académie des mages, tu as 14 en sortilèges (coefficient 2), 8 en histoire de la magie (coefficient 1) et 11 en alchimie (coefficient 3). Quelle est ta moyenne ?",
+      "choix": [
+        "11",
+        "11,5",
+        "23"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "11, c'est (14 + 8 + 11) ÷ 3 : tu as oublié les coefficients.",
+        "Oui : (14 × 2 + 8 × 1 + 11 × 3) ÷ (2 + 1 + 3) = 69 ÷ 6 = 11,5.",
+        "Tu as divisé 69 par 3, le nombre de matières. Il faut diviser par la somme des coefficients, 6."
+      ],
+      "regle": "Moyenne = somme des valeurs ÷ nombre de valeurs. Avec des effectifs ou des coefficients (moyenne pondérée), on multiplie chaque valeur par son effectif ou son coefficient, on additionne, puis on divise par l'effectif total ou la somme des coefficients.",
+      "application": "(28 + 8 + 33) ÷ 6 = 69 ÷ 6 = 11,5."
+    },
+    {
+      "id": "statistiques-009",
+      "notion": "stat-moyenne",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla a compté les potions de 20 aventuriers. Nombre de potions : 0 ; 1 ; 2 ; 3. Effectifs : 4 ; 7 ; 6 ; 3. Remets dans l'ordre le calcul du nombre moyen de potions par aventurier.",
+      "elements": [
+        "On multiplie chaque valeur par son effectif : 0 × 4 = 0 ; 1 × 7 = 7 ; 2 × 6 = 12 ; 3 × 3 = 9.",
+        "On additionne ces produits : 0 + 7 + 12 + 9 = 28.",
+        "On divise par l'effectif total : 28 ÷ 20 = 1,4.",
+        "En moyenne, un aventurier possède 1,4 potion."
+      ],
+      "explication": "On multiplie chaque valeur par son effectif, on additionne pour obtenir le nombre total de potions, puis on divise par le nombre d'aventuriers.",
+      "regle": "Moyenne = somme des valeurs ÷ nombre de valeurs. Avec des effectifs ou des coefficients (moyenne pondérée), on multiplie chaque valeur par son effectif ou son coefficient, on additionne, puis on divise par l'effectif total ou la somme des coefficients.",
+      "application": "Total des potions : 28 ; nombre d'aventuriers : 20 ; moyenne : 28 ÷ 20 = 1,4."
+    },
+    {
+      "id": "statistiques-010",
+      "notion": "stat-moyenne",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a accompli 3 quêtes à 40 écus et 2 quêtes à 90 écus. Il calcule son gain moyen par quête. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "Je dois diviser le gain total par le nombre de quêtes.",
+        "Nombre de quêtes : 3 + 2 = 5.",
+        "Gain total : 40 + 90 = 130 écus.",
+        "Gain moyen : 130 ÷ 5 = 26 écus."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est la définition de la moyenne.",
+        "Cette ligne est juste : il y a 5 quêtes.",
+        "C'est bien là ! Il y a 3 quêtes à 40 écus et 2 à 90 écus : gain total = 3 × 40 + 2 × 90 = 120 + 180 = 300 écus.",
+        "Cette ligne découle de l'erreur précédente. Le bon gain moyen est 300 ÷ 5 = 60 écus. Avec 26 écus, la moyenne serait d'ailleurs plus petite que toutes les récompenses : impossible."
+      ],
+      "regle": "Moyenne = somme des valeurs ÷ nombre de valeurs. Avec des effectifs ou des coefficients (moyenne pondérée), on multiplie chaque valeur par son effectif ou son coefficient, on additionne, puis on divise par l'effectif total ou la somme des coefficients.",
+      "application": "Gain total : 3 × 40 + 2 × 90 = 300 écus. Gain moyen : 300 ÷ 5 = 60 écus."
+    },
+    {
+      "id": "statistiques-011",
+      "notion": "stat-moyenne",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Tu as eu 10, 13 et 11 à tes trois premiers duels d'escrime. Quelle note te faut-il au 4e duel pour avoir exactement 12 de moyenne ? Remets les étapes dans l'ordre.",
+      "elements": [
+        "Total visé pour 12 de moyenne sur 4 duels : 4 × 12 = 48 points ; total actuel : 10 + 13 + 11 = 34 points.",
+        "Il manque 48 − 34 = 14 points.",
+        "Il te faut donc 14 au 4e duel.",
+        "Vérification : (10 + 13 + 11 + 14) ÷ 4 = 48 ÷ 4 = 12."
+      ],
+      "explication": "Une moyenne de 12 sur 4 notes correspond à un total de 48 points. On compare au total déjà obtenu, on en déduit la note manquante, puis on vérifie.",
+      "regle": "Moyenne = somme des valeurs ÷ nombre de valeurs. Avec des effectifs ou des coefficients (moyenne pondérée), on multiplie chaque valeur par son effectif ou son coefficient, on additionne, puis on divise par l'effectif total ou la somme des coefficients.",
+      "application": "Total visé : 48 ; total actuel : 34 ; note nécessaire : 48 − 34 = 14."
+    },
+    {
+      "id": "statistiques-012",
+      "notion": "stat-moyenne",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Cinq archers ont une moyenne de 14 points au tir. Un sixième archer arrive et marque 20 points. Quelle est la nouvelle moyenne des six archers ?",
+      "choix": [
+        "17",
+        "15",
+        "18",
+        "14"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "17, c'est (14 + 20) ÷ 2 : tu as donné autant de poids à l'ancienne moyenne (5 archers) qu'au nouvel archer (1 seul).",
+        "Oui : total des 5 archers = 5 × 14 = 70 ; nouveau total = 70 + 20 = 90 ; 90 ÷ 6 = 15.",
+        "Tu as divisé 90 par 5. Il y a maintenant 6 archers : 90 ÷ 6 = 15.",
+        "La moyenne change forcément : le nouvel archer a marqué plus que la moyenne, elle augmente."
+      ],
+      "regle": "Moyenne = somme des valeurs ÷ nombre de valeurs. Avec des effectifs ou des coefficients (moyenne pondérée), on multiplie chaque valeur par son effectif ou son coefficient, on additionne, puis on divise par l'effectif total ou la somme des coefficients.",
+      "application": "Total : 5 × 14 + 20 = 90 points pour 6 archers. Moyenne : 90 ÷ 6 = 15."
+    },
+    {
+      "id": "statistiques-013",
+      "notion": "stat-mediane",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la médiane de la série 7 ; 3 ; 12 ; 5 ; 9 ?",
+      "choix": [
+        "12",
+        "7",
+        "7,2"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "12 est la valeur du milieu de la liste non rangée. Il faut d'abord ranger les valeurs.",
+        "Oui : série rangée 3 ; 5 ; 7 ; 9 ; 12. Il y a 5 valeurs, la médiane est la 3e : 7.",
+        "7,2 est la moyenne (36 ÷ 5), pas la médiane."
+      ],
+      "regle": "La médiane partage la série rangée dans l'ordre croissant en deux groupes de même effectif. Effectif impair : c'est la valeur du milieu. Effectif pair : c'est la moyenne des deux valeurs du milieu.",
+      "application": "Série rangée : 3 ; 5 ; 7 ; 9 ; 12. Deux valeurs avant 7, deux après : la médiane est 7."
+    },
+    {
+      "id": "statistiques-014",
+      "notion": "stat-mediane",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la médiane de la série 4 ; 10 ; 6 ; 15 ; 8 ; 2 ?",
+      "choix": [
+        "7",
+        "7,5",
+        "10,5",
+        "6"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : série rangée 2 ; 4 ; 6 ; 8 ; 10 ; 15. Il y a 6 valeurs : médiane = (6 + 8) ÷ 2 = 7.",
+        "7,5 est la moyenne : 45 ÷ 6. Ce n'est pas la médiane.",
+        "(6 + 15) ÷ 2 = 10,5 : tu as pris les deux valeurs du milieu sans ranger la série.",
+        "6 est la 3e valeur de la série rangée. Avec un effectif pair, on prend la moyenne de la 3e et de la 4e."
+      ],
+      "regle": "La médiane partage la série rangée dans l'ordre croissant en deux groupes de même effectif. Effectif impair : c'est la valeur du milieu. Effectif pair : c'est la moyenne des deux valeurs du milieu.",
+      "application": "Série rangée : 2 ; 4 ; 6 ; 8 ; 10 ; 15. Médiane = (6 + 8) ÷ 2 = 7."
+    },
+    {
+      "id": "statistiques-015",
+      "notion": "stat-mediane",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La médiane des tailles des 30 gardes du château est 1,78 m. Que peut-on affirmer à coup sûr ?",
+      "choix": [
+        "La taille moyenne des gardes est 1,78 m.",
+        "Au moins la moitié des gardes mesurent 1,78 m ou moins.",
+        "Au moins un garde mesure exactement 1,78 m.",
+        "L'écart entre le plus grand et le plus petit garde est 1,78 m."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "La médiane et la moyenne sont deux indicateurs différents : la moyenne peut être différente de 1,78 m.",
+        "Oui : la médiane partage les gardes en deux groupes de même effectif. Au moins 15 gardes mesurent 1,78 m ou moins.",
+        "Pas forcément : avec 30 gardes, la médiane est la moyenne de la 15e et de la 16e taille, qui peut ne correspondre à aucun garde.",
+        "L'écart entre la plus grande et la plus petite valeur, c'est l'étendue, pas la médiane."
+      ],
+      "regle": "La médiane partage la série rangée dans l'ordre croissant en deux groupes de même effectif. Effectif impair : c'est la valeur du milieu. Effectif pair : c'est la moyenne des deux valeurs du milieu.",
+      "application": "Médiane = 1,78 m : au moins la moitié des gardes mesurent 1,78 m ou moins, et au moins la moitié mesurent 1,78 m ou plus."
+    },
+    {
+      "id": "statistiques-016",
+      "notion": "stat-mediane",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Les points de vie de 7 gobelins sont : 13 ; 8 ; 17 ; 11 ; 9 ; 20 ; 14. Bram cherche la médiane. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "La série compte 7 valeurs, un nombre impair.",
+        "La médiane est donc la 4e valeur de la série rangée : il y en a 3 avant et 3 après.",
+        "Je prends la 4e valeur de la liste : 11.",
+        "La médiane est 11."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : il y a bien 7 valeurs.",
+        "Cette ligne est juste : avec 7 valeurs rangées, la 4e est au milieu.",
+        "C'est bien là ! Bram a pris la 4e valeur sans ranger la liste. Série rangée : 8 ; 9 ; 11 ; 13 ; 14 ; 17 ; 20. La 4e valeur est 13.",
+        "Cette ligne découle de l'erreur précédente. La médiane est 13."
+      ],
+      "regle": "La médiane partage la série rangée dans l'ordre croissant en deux groupes de même effectif. Effectif impair : c'est la valeur du milieu. Effectif pair : c'est la moyenne des deux valeurs du milieu.",
+      "application": "Série rangée : 8 ; 9 ; 11 ; 13 ; 14 ; 17 ; 20. La 4e valeur est 13 : c'est la médiane."
+    },
+    {
+      "id": "statistiques-017",
+      "notion": "stat-mediane",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Les dégâts de 8 coups d'épée sont : 15 ; 9 ; 21 ; 12 ; 6 ; 18 ; 12 ; 24. Remets dans l'ordre les étapes de la recherche de la médiane.",
+      "elements": [
+        "On range les 8 valeurs dans l'ordre croissant : 6 ; 9 ; 12 ; 12 ; 15 ; 18 ; 21 ; 24.",
+        "8 est un nombre pair, donc la médiane est entre la 4e et la 5e valeur.",
+        "La 4e valeur est 12 et la 5e est 15.",
+        "Médiane = (12 + 15) ÷ 2 = 13,5.",
+        "Conclusion : 4 valeurs sont inférieures à 13,5 et 4 lui sont supérieures."
+      ],
+      "explication": "On range d'abord la série, on repère la position du milieu, on lit les valeurs, on calcule, puis on interprète.",
+      "regle": "La médiane partage la série rangée dans l'ordre croissant en deux groupes de même effectif. Effectif impair : c'est la valeur du milieu. Effectif pair : c'est la moyenne des deux valeurs du milieu.",
+      "application": "Série rangée : 6 ; 9 ; 12 ; 12 ; 15 ; 18 ; 21 ; 24. Médiane = (12 + 15) ÷ 2 = 13,5."
+    },
+    {
+      "id": "statistiques-018",
+      "notion": "stat-mediane",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "On a relevé le nombre de potions de 20 aventuriers. Nombre de potions : 0 ; 1 ; 2 ; 3. Effectifs : 4 ; 7 ; 6 ; 3. Quelle est la médiane du nombre de potions ?",
+      "choix": [
+        "1,5",
+        "1,4",
+        "1"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "1,5, c'est le milieu des valeurs 0, 1, 2 et 3 sans tenir compte des effectifs.",
+        "1,4 est la moyenne (28 ÷ 20), pas la médiane.",
+        "Oui : avec 20 valeurs rangées, la médiane est la moyenne de la 10e et de la 11e. Les valeurs 0 occupent les rangs 1 à 4, les valeurs 1 les rangs 5 à 11 : la 10e et la 11e valent 1."
+      ],
+      "regle": "La médiane partage la série rangée dans l'ordre croissant en deux groupes de même effectif. Effectif impair : c'est la valeur du milieu. Effectif pair : c'est la moyenne des deux valeurs du milieu. Avec un tableau d'effectifs, on repère les rangs occupés par chaque valeur.",
+      "application": "20 valeurs : médiane = moyenne de la 10e et de la 11e. Rangs 1 à 4 : 0 ; rangs 5 à 11 : 1. Médiane = (1 + 1) ÷ 2 = 1."
+    },
+    {
+      "id": "statistiques-019",
+      "notion": "stat-etendue",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est l'étendue de la série 12 ; 7 ; 19 ; 4 ; 15 ?",
+      "choix": [
+        "19",
+        "15",
+        "11,4",
+        "23"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "19 est seulement la plus grande valeur. Il faut lui soustraire la plus petite.",
+        "Oui : 19 − 4 = 15.",
+        "11,4 est la moyenne (57 ÷ 5), pas l'étendue.",
+        "Tu as additionné 19 + 4. L'étendue est une différence : 19 − 4."
+      ],
+      "regle": "Étendue = plus grande valeur − plus petite valeur. C'est un indicateur de dispersion : plus elle est grande, plus les valeurs sont étalées.",
+      "application": "Plus grande valeur : 19 ; plus petite : 4. Étendue : 19 − 4 = 15."
+    },
+    {
+      "id": "statistiques-020",
+      "notion": "stat-etendue",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Deux archers tirent 5 flèches. Scores de l'archer A : 8 ; 9 ; 10 ; 9 ; 9. Scores de l'archer B : 4 ; 15 ; 6 ; 12 ; 8. Tous deux ont 9 points de moyenne. Lequel est le plus régulier ?",
+      "choix": [
+        "L'archer B, car son étendue est plus grande",
+        "L'archer A, car son étendue (2) est plus petite que celle de B (11)",
+        "On ne peut pas les départager, car ils ont la même moyenne",
+        "L'archer B, car il a obtenu le meilleur score"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une grande étendue signifie des scores très étalés : c'est le signe d'un tir irrégulier.",
+        "Oui : étendue de A = 10 − 8 = 2 ; étendue de B = 15 − 4 = 11. Les scores de A sont beaucoup plus resserrés.",
+        "La moyenne ne dit rien de la régularité. L'étendue, elle, permet de comparer la dispersion.",
+        "Le meilleur score ne mesure pas la régularité : B a aussi le plus mauvais score (4)."
+      ],
+      "regle": "Étendue = plus grande valeur − plus petite valeur. C'est un indicateur de dispersion : plus elle est grande, plus les valeurs sont étalées.",
+      "application": "A : 10 − 8 = 2. B : 15 − 4 = 11. Même moyenne, mais A est bien plus régulier."
+    },
+    {
+      "id": "statistiques-021",
+      "notion": "stat-etendue",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "L'étendue est la différence entre la plus grande et la plus petite valeur.",
+          "vrai": true,
+          "explication": "Vrai : c'est sa définition."
+        },
+        {
+          "texte": "L'étendue de 5 ; 9 ; 2 ; 14 est 12.",
+          "vrai": true,
+          "explication": "Vrai : 14 − 2 = 12."
+        },
+        {
+          "texte": "L'étendue de 3 ; 8 ; 20 est 17.",
+          "vrai": true,
+          "explication": "Vrai : 20 − 3 = 17."
+        },
+        {
+          "texte": "L'étendue de 10 ; 4 ; 7 est 3.",
+          "vrai": false,
+          "explication": "Faux : 10 − 4 = 6."
+        },
+        {
+          "texte": "Plus l'étendue est grande, plus les valeurs extrêmes sont éloignées.",
+          "vrai": true,
+          "explication": "Vrai : l'étendue mesure l'écart entre les deux valeurs extrêmes."
+        },
+        {
+          "texte": "L'étendue est un indicateur de position, comme la moyenne.",
+          "vrai": false,
+          "explication": "Faux : c'est un indicateur de dispersion."
+        },
+        {
+          "texte": "Une étendue peut être négative.",
+          "vrai": false,
+          "explication": "Faux : la plus grande valeur moins la plus petite donne un nombre positif ou nul."
+        },
+        {
+          "texte": "Si toutes les valeurs sont égales, l'étendue vaut 0.",
+          "vrai": true,
+          "explication": "Vrai : la plus grande et la plus petite valeur sont égales."
+        },
+        {
+          "texte": "L'étendue de −3 ; 2 ; 5 est 2.",
+          "vrai": false,
+          "explication": "Faux : 5 − (−3) = 8."
+        },
+        {
+          "texte": "Ajouter 10 à toutes les valeurs ne change pas l'étendue.",
+          "vrai": true,
+          "explication": "Vrai : la plus grande et la plus petite valeur augmentent toutes deux de 10."
+        }
+      ],
+      "regle": "Étendue = plus grande valeur − plus petite valeur. C'est un indicateur de dispersion : plus elle est grande, plus les valeurs sont étalées."
+    },
+    {
+      "id": "statistiques-022",
+      "notion": "stat-etendue",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une série a une étendue de 9. Sa plus petite valeur est 14. Quelle est sa plus grande valeur ?",
+      "choix": [
+        "5",
+        "23",
+        "126"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "14 − 9 = 5 serait plus petit que la plus petite valeur : impossible.",
+        "Oui : plus grande valeur − 14 = 9, donc plus grande valeur = 14 + 9 = 23.",
+        "Tu as multiplié 14 × 9. L'étendue est une différence, pas un produit."
+      ],
+      "regle": "Étendue = plus grande valeur − plus petite valeur. C'est un indicateur de dispersion : plus elle est grande, plus les valeurs sont étalées.",
+      "application": "Plus grande valeur − 14 = 9, donc plus grande valeur = 23."
+    },
+    {
+      "id": "statistiques-023",
+      "notion": "stat-graphiques",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un diagramme circulaire, quel angle représente 25 % de l'effectif ?",
+      "choix": [
+        "25°",
+        "45°",
+        "90°"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Un disque entier fait 360°, pas 100° : 25 % de 360° n'est pas 25°.",
+        "45°, c'est 25 % de 180° : un demi-disque. Le disque entier fait 360°.",
+        "Oui : 25 % de 360° = 0,25 × 360° = 90°, un quart de disque."
+      ],
+      "regle": "Dans un diagramme circulaire, l'angle d'un secteur est proportionnel à l'effectif : angle = fréquence × 360°.",
+      "application": "0,25 × 360° = 90°."
+    },
+    {
+      "id": "statistiques-024",
+      "notion": "stat-graphiques",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le diagramme en bâtons du trésor indique le nombre de coffres selon le nombre de gemmes qu'ils contiennent : 1 gemme, bâton de hauteur 5 ; 2 gemmes, hauteur 8 ; 3 gemmes, hauteur 4 ; 4 gemmes, hauteur 3. Combien de coffres contiennent au moins 3 gemmes ?",
+      "choix": [
+        "7",
+        "4",
+        "3",
+        "20"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « au moins 3 », c'est 3 ou 4 gemmes : 4 + 3 = 7 coffres.",
+        "4 coffres contiennent exactement 3 gemmes. Il faut ajouter ceux qui en contiennent 4.",
+        "3 coffres contiennent 4 gemmes. Il faut ajouter ceux qui en contiennent exactement 3.",
+        "20 est le nombre total de coffres (5 + 8 + 4 + 3)."
+      ],
+      "regle": "Dans un diagramme en bâtons, la hauteur de chaque bâton donne l'effectif de la valeur. « Au moins 3 » signifie « 3 ou plus ».",
+      "application": "Coffres à 3 gemmes : 4 ; à 4 gemmes : 3. Au moins 3 gemmes : 4 + 3 = 7 coffres."
+    },
+    {
+      "id": "statistiques-025",
+      "notion": "stat-graphiques",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un histogramme représente les tailles des 30 élèves d'une classe, par classes de même amplitude : de 150 cm à 160 cm (exclu), 4 élèves ; de 160 cm à 170 cm (exclu), 9 élèves ; de 170 cm à 180 cm (exclu), 12 élèves ; de 180 cm à 190 cm (exclu), 5 élèves. Combien d'élèves mesurent moins de 170 cm ?",
+      "choix": [
+        "9",
+        "13",
+        "21",
+        "4"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "9 élèves sont dans la classe de 160 à 170 cm. Il faut ajouter ceux de 150 à 160 cm.",
+        "Oui : moins de 170 cm, ce sont les deux premières classes : 4 + 9 = 13 élèves.",
+        "21 = 9 + 12, ce sont les deux classes du milieu. La classe de 170 à 180 cm ne compte pas : ces élèves mesurent au moins 170 cm.",
+        "4 élèves sont dans la classe de 150 à 160 cm. Il faut ajouter ceux de 160 à 170 cm."
+      ],
+      "regle": "Un histogramme représente des données regroupées en classes de même amplitude : chaque rectangle correspond à une classe, et sa hauteur donne l'effectif de cette classe.",
+      "application": "Moins de 170 cm : classes de 150 à 160 cm et de 160 à 170 cm, soit 4 + 9 = 13 élèves."
+    },
+    {
+      "id": "statistiques-026",
+      "notion": "stat-graphiques",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un histogramme représente les tailles des 30 élèves d'une classe, par classes de même amplitude : de 150 cm à 160 cm (exclu), 4 élèves ; de 160 cm à 170 cm (exclu), 9 élèves ; de 170 cm à 180 cm (exclu), 12 élèves ; de 180 cm à 190 cm (exclu), 5 élèves. Quel pourcentage des élèves mesure entre 170 cm (inclus) et 180 cm (exclu) ?",
+      "choix": [
+        "12 %",
+        "40 %",
+        "25 %"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "12 est l'effectif de la classe, pas un pourcentage. Il faut diviser par l'effectif total, 30.",
+        "Oui : 12 ÷ 30 = 0,4, soit 40 %.",
+        "25 %, c'est une classe sur quatre : les classes n'ont pas toutes le même effectif."
+      ],
+      "regle": "Un histogramme représente des données regroupées en classes de même amplitude : chaque rectangle correspond à une classe, et sa hauteur donne l'effectif de cette classe. Fréquence d'une valeur = effectif de cette valeur ÷ effectif total. C'est un nombre entre 0 et 1, qu'on peut écrire en pourcentage en le multipliant par 100.",
+      "application": "Effectif de la classe : 12. Fréquence : 12 ÷ 30 = 0,4 = 40 %."
+    },
+    {
+      "id": "statistiques-027",
+      "notion": "stat-graphiques",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Au conseil de la guilde, sur 45 votes, 15 vont à la bannière A, 18 à la bannière B et 12 à la bannière C. Bram construit le diagramme circulaire. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "Effectif total : 15 + 18 + 12 = 45 votes.",
+        "Fréquence de A : 15 ÷ 45 = 1/3.",
+        "Angle du secteur A : 1/3 × 100 ≈ 33°.",
+        "Avec ce calcul, les trois angles font 100° au total."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : il y a bien 45 votes.",
+        "Cette ligne est juste : 15/45 se simplifie en 1/3.",
+        "C'est bien là ! Un disque entier fait 360°, pas 100° : angle de A = 1/3 × 360° = 120°.",
+        "Cette ligne découle de l'erreur précédente. Les angles doivent totaliser 360° : 120° + 144° + 96° = 360°."
+      ],
+      "regle": "Dans un diagramme circulaire, l'angle d'un secteur est proportionnel à l'effectif : angle = fréquence × 360°.",
+      "application": "Angle de A : 15/45 × 360° = 1/3 × 360° = 120°."
+    },
+    {
+      "id": "statistiques-028",
+      "notion": "stat-graphiques",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Dans un diagramme en bâtons, la hauteur d'un bâton représente l'effectif.",
+          "vrai": true,
+          "explication": "Vrai : on lit l'effectif de chaque valeur sur l'axe vertical."
+        },
+        {
+          "texte": "Un diagramme circulaire complet représente 360°.",
+          "vrai": true,
+          "explication": "Vrai : c'est un tour complet."
+        },
+        {
+          "texte": "Dans un diagramme circulaire, 50 % correspond à un angle de 180°.",
+          "vrai": true,
+          "explication": "Vrai : la moitié de 360°."
+        },
+        {
+          "texte": "10 % de l'effectif correspond à un angle de 10°.",
+          "vrai": false,
+          "explication": "Faux : 0,1 × 360° = 36°."
+        },
+        {
+          "texte": "Un histogramme représente des données regroupées en classes.",
+          "vrai": true,
+          "explication": "Vrai : chaque rectangle correspond à une classe."
+        },
+        {
+          "texte": "Dans un histogramme, les rectangles sont séparés par des espaces.",
+          "vrai": false,
+          "explication": "Faux : ils sont accolés, car les classes se suivent."
+        },
+        {
+          "texte": "Un secteur de 90° représente le quart de l'effectif.",
+          "vrai": true,
+          "explication": "Vrai : 90° = 360° ÷ 4."
+        },
+        {
+          "texte": "Un secteur de 120° représente le quart de l'effectif.",
+          "vrai": false,
+          "explication": "Faux : 120° = 360° ÷ 3, c'est le tiers."
+        },
+        {
+          "texte": "La classe de 10 à 20 (20 exclu) contient la valeur 20.",
+          "vrai": false,
+          "explication": "Faux : 20 est exclu, il appartient à la classe suivante."
+        },
+        {
+          "texte": "Avec des classes de même amplitude, la hauteur d'un rectangle donne l'effectif de la classe.",
+          "vrai": true,
+          "explication": "Vrai : c'est le cas des histogrammes étudiés en 3e."
+        }
+      ],
+      "regle": "Un histogramme représente des données regroupées en classes de même amplitude : chaque rectangle correspond à une classe, et sa hauteur donne l'effectif de cette classe. Dans un diagramme circulaire, l'angle d'un secteur est proportionnel à l'effectif : angle = fréquence × 360°."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "zone": "maths-statistiques",
+  "titre": "Les statistiques",
+  "regles": [
+    {
+      "titre": "Effectif et fréquence",
+      "texte": "L'**effectif** d'une valeur est le nombre de fois où elle apparaît ; l'**effectif total** est la somme des effectifs. **Fréquence = effectif ÷ effectif total** : c'est un nombre entre 0 et 1, qu'on peut écrire en **pourcentage** (0,35 = 35 %). La somme des fréquences vaut 1."
+    },
+    {
+      "titre": "La moyenne",
+      "texte": "**Moyenne = somme des valeurs ÷ nombre de valeurs**. Avec un tableau d'effectifs ou des coefficients (moyenne **pondérée**), on multiplie chaque valeur par son effectif (ou son coefficient), on additionne, puis on divise par l'**effectif total** (ou la **somme des coefficients**)."
+    },
+    {
+      "titre": "La médiane",
+      "texte": "On **range** d'abord les valeurs dans l'ordre croissant. La **médiane** partage la série en deux groupes de même effectif : au moins la moitié des valeurs lui sont inférieures ou égales, et au moins la moitié lui sont supérieures ou égales. Effectif **impair** : c'est la valeur du milieu. Effectif **pair** : c'est la moyenne des deux valeurs du milieu."
+    },
+    {
+      "titre": "L'étendue",
+      "texte": "**Étendue = plus grande valeur − plus petite valeur**. C'est un indicateur de **dispersion** : plus elle est grande, plus les valeurs sont étalées. Deux séries peuvent avoir la même moyenne et des étendues très différentes."
+    },
+    {
+      "titre": "Les diagrammes",
+      "texte": "**Diagramme en bâtons** : la hauteur d'un bâton donne l'effectif d'une valeur. **Diagramme circulaire** : l'angle d'un secteur est proportionnel à l'effectif, **angle = fréquence × 360°**. **Histogramme** : pour des données regroupées en classes de même amplitude, des rectangles **accolés** dont la hauteur donne l'effectif de chaque classe."
+    }
+  ],
+  "methode": [
+    "Repère l'effectif total : compte les valeurs ou additionne les effectifs.",
+    "Moyenne : additionne les valeurs (multipliées par leurs effectifs s'il y a un tableau), puis divise par l'effectif total.",
+    "Médiane : range les valeurs dans l'ordre croissant, puis repère la position du milieu.",
+    "Étendue : soustrais la plus petite valeur à la plus grande.",
+    "Interprète chaque résultat par une phrase, dans le contexte de l'exercice."
+  ],
+  "exemple": {
+    "enonce": "Série : 11 ; 4 ; 9 ; 21 ; 6 ; 9. Calcule la moyenne, la médiane et l'étendue.",
+    "solution": [
+      "Il y a 6 valeurs. Somme : 11 + 4 + 9 + 21 + 6 + 9 = 60.",
+      "Moyenne : 60 ÷ 6 = 10.",
+      "Série rangée : 4 ; 6 ; 9 ; 9 ; 11 ; 21. L'effectif est pair : la médiane est la moyenne de la 3e et de la 4e valeur, (9 + 9) ÷ 2 = 9.",
+      "Étendue : 21 − 4 = 17.",
+      "La moyenne (10) est plus grande que la médiane (9) à cause de la valeur 21, bien plus grande que les autres."
+    ]
+  },
+  "piege": "Oublier de ranger les valeurs avant de chercher la médiane. Autre piège : avec un tableau d'effectifs, diviser par le nombre de valeurs différentes (le nombre de colonnes) au lieu de l'effectif total."
+}
