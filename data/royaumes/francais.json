@@ -72,7 +72,7 @@
       "chapitre": "Types et formes de phrases, voix passive",
       "niveau": "4e",
       "notions": [
-        { "id": "tf-types", "nom": "Les quatre types de phrases" },
+        { "id": "tf-types", "nom": "Types de phrases et forme exclamative" },
         { "id": "tf-negation", "nom": "La forme négative" },
         { "id": "tf-passive-reconnaitre", "nom": "Reconnaître la voix passive" },
         { "id": "tf-passive-transformer", "nom": "Passer de l'actif au passif" },
