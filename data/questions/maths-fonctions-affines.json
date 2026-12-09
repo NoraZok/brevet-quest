@@ -173,8 +173,8 @@
       "id": "fonctions-affines-007",
       "notion": "aff-proportionnalite",
       "format": "qcm",
-      "habillage": false,
-      "enonce": "f est une fonction linéaire et f(5) = 20. Que vaut f(15) ?",
+      "habillage": true,
+      "enonce": "Le parchemin d'Orla décrit une fonction linéaire f telle que f(5) = 20. Que vaut f(15) ?",
       "choix": [
         "30",
         "35",
@@ -625,8 +625,8 @@
       "id": "fonctions-affines-023",
       "notion": "aff-determiner",
       "format": "qcm",
-      "habillage": false,
-      "enonce": "f est une fonction affine telle que f(0) = 3 et f(2) = 11. Quelle est son expression ?",
+      "habillage": true,
+      "enonce": "Le grimoire scellé s'ouvre si tu retrouves la fonction affine f telle que f(0) = 3 et f(2) = 11. Quelle est son expression ?",
       "choix": [
         "f(x) = 8x + 3",
         "f(x) = 4x + 3",
@@ -710,8 +710,8 @@
       "id": "fonctions-affines-027",
       "notion": "aff-determiner",
       "format": "qcm",
-      "habillage": false,
-      "enonce": "f est une fonction linéaire telle que f(4) = −10. Quelle est son expression ?",
+      "habillage": true,
+      "enonce": "Un sort de givre suit une fonction linéaire f : f(4) = −10. Quelle est son expression ?",
       "choix": [
         "f(x) = −40x",
         "f(x) = −0,4x",
