@@ -11,3 +11,18 @@ export function esc(valeur) {
 }
 
 export const $ = (selecteur, racine = document) => racine.querySelector(selecteur);
+
+/** Texte de contenu : protégé, avec **gras** autorisé. */
+export function riche(texte) {
+  return esc(texte).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+}
+
+/** Mélange un tableau (copie), algorithme de Fisher-Yates. */
+export function melanger(tableau, hasard = Math.random) {
+  const t = [...tableau];
+  for (let i = t.length - 1; i > 0; i--) {
+    const j = Math.floor(hasard() * (i + 1));
+    [t[i], t[j]] = [t[j], t[i]];
+  }
+  return t;
+}

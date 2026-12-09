@@ -204,6 +204,17 @@ Données dans `data/` en JSON, séparées du code (pour ajouter du contenu sans 
 
 Écrire un petit script de validation (exécutable avec Node, hors de l'app) qui vérifie les JSON : identifiants uniques, bonne réponse présente, notion existante, etc.
 
+### 6.4 Programme vérifié (décembre 2026, année scolaire 2026-2027)
+
+Vérifié sur les textes officiels (programme du cycle 4 de 2020, repères annuels de progression Eduscol en maths et en français) et, pour le brevet, sur des extraits du Bulletin officiel recoupés par recherche (pages du BO non lisibles directement).
+
+- **L'élève de 3e en 2026-2027 suit le programme de 2020** (BO n° 31 du 30 juillet 2020) en maths et en français. Le nouveau programme du cycle 4 (BO n° 10 du 5 mars 2026) s'applique en 5e en 2026, en 4e en 2027 et en 3e seulement en 2028.
+- **Brevet 2027** : sujets sur les programmes de 3e s'ils existent, sinon sur le programme du cycle 4. Pour maths et français, c'est donc tout le cycle 4 ; priorité aux notions de 3e. Écrits les 24, 25 et 28 juin 2027. Note finale : 60 % épreuves, 40 % contrôle continu.
+- **Maths (2 h, /20)** : partie 1 « automatismes » 20 min sans calculatrice (6 points) ; partie 2 raisonnement et résolution de problèmes (14 points). Les formats Éclair et Rapide préparent la partie 1.
+- **Français (3 h, /100 ramené sur 20)** : texte littéraire (grammaire, compétences linguistiques, compréhension) 50 points ; dictée 10 ; rédaction 40. À partir de 2027, moins de QCM et de réponses courtes. L'app ne corrige pas de rédaction (pas d'IA) : elle entraîne la langue (grammaire, conjugaison, accords, orthographe, lexique) et donne des conseils de méthode.
+- Toujours s'appuyer sur les **repères annuels** pour situer une notion (5e, 4e ou 3e). Exemple : Thalès « triangles emboîtés » en 4e, « papillon » en 3e ; Pythagore et sa réciproque en 4e ; trigonométrie en 3e.
+- Les PDF officiels sont lisibles depuis l'environnement « brevet-quest » (sites eduscol et education.gouv.fr autorisés).
+
 ## 7. Périmètre de la V1
 
 - **Matières** : maths et français. Histoire-géo-EMC (V2) et sciences (V3) apparaissent comme royaumes « scellés ».
@@ -244,3 +255,18 @@ Repères pour les prochaines étapes :
 - **Fichiers hors ligne** : tout fichier servi par l'app doit figurer dans la liste `FICHIERS` de `sw.js`. Le script `node tools/verifier.mjs` signale les oublis.
 - **Typographie** : `js/lib/typo.js` pose automatiquement les espaces insécables avant ? ! ; : et dans « ». On peut donc écrire le texte avec des espaces normales.
 - **Polices** : Cinzel 700/900 et Nunito 400/700/800, sous-ensemble latin (issues de Fontsource), licences OFL dans `assets/fonts/`.
+
+Étape 2 (moteur de questions), validé par le parent :
+
+- **Éclair** : rafales de 6 affirmations, **10 secondes par affirmation** ; sans réponse, c'est compté faux et corrigé.
+- **Formats de données** (`data/`) : `royaumes/<matiere>.json` (zones, notions, niveau), `questions/<zone>.json`, `grimoire/<zone>.json`. Les chemins se déduisent de l'identifiant de zone, qui commence par l'id du royaume (ex. `maths-pythagore`). Champs par format :
+  - commun : `id`, `notion`, `format`, `habillage` (true/false), `enonce`, `regle`, `application` (facultatif pour l'Éclair) ;
+  - `qcm` : `choix`, `bonne_reponse` (indice), `explications` (une par choix) ;
+  - `erreur` : `lignes`, `bonne_reponse` (indice de la première ligne fausse), `explications` (une par ligne) ;
+  - `eclair` : `affirmations` [{ `texte`, `vrai`, `explication` }] (au moins 4, 6 tirées par rafale) ;
+  - `ordre` : `elements` dans le bon ordre (l'app les mélange), `explication` ;
+  - `**gras**` est autorisé dans les textes.
+- **Sessions** : chaque session contient au moins un exercice de chaque format disponible. Une affirmation d'Éclair compte comme une réponse pour le score et le combo.
+- **Sauvegarde v2** : `revanche` (questions ratées, retirées une fois réussies) et `historique` (sessions terminées, avec le résultat de chaque réponse par notion : base pour la maîtrise de l'étape 3).
+- **Écrans plein écran** : un écran peut exporter `PLEIN_ECRAN`, `ONGLET` (onglet du menu à mettre en valeur) et renvoyer une fonction de nettoyage (chronomètres).
+- `node tools/verifier.mjs` vérifie aussi tout le contenu (`tools/verifier-contenu.mjs`).

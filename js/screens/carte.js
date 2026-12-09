@@ -1,10 +1,15 @@
-// Carte des royaumes. Version « socle » : les zones arrivent aux étapes 3 et 4.
+// Carte des royaumes. Version « étape 2 » : zones d'essai jouables.
+// États des zones, « Vu en classe » et maîtrise arrivent à l'étape 3.
+
+import { esc } from '../lib/dom.js';
+import { typoArbre } from '../lib/typo.js';
+import { chargerRoyaume } from '../lib/donnees.js';
 
 export const TITRE = 'Carte';
 
 const ROYAUMES = [
-  { nom: 'Royaume des Nombres', matiere: 'Mathématiques', attribut: 'Arcane', etat: 'bientot', embleme: 'nombres' },
-  { nom: 'Forêt des Mots', matiere: 'Français', attribut: 'Éloquence', etat: 'bientot', embleme: 'mots' },
+  { id: 'maths', nom: 'Royaume des Nombres', matiere: 'Mathématiques', attribut: 'Arcane', etat: 'ouvert', embleme: 'nombres' },
+  { id: 'francais', nom: 'Forêt des Mots', matiere: 'Français', attribut: 'Éloquence', etat: 'ouvert', embleme: 'mots' },
   { nom: 'Terres des Chroniques', matiere: 'Histoire-géo-EMC', attribut: 'Sagesse', etat: 'scelle', embleme: 'chroniques' },
   { nom: 'Tour des Alchimistes', matiere: 'Sciences', attribut: 'Alchimie', etat: 'scelle', embleme: 'alchimistes' },
 ];
@@ -49,19 +54,40 @@ const EMBLEMES = {
     </svg>`,
 };
 
+function htmlZones(royaume) {
+  return royaume.zones.map((z) => `
+    <div class="zone">
+      <p class="zone__nom">${esc(z.nom)}</p>
+      <p class="texte-2 petit">${esc(z.chapitre)} · ${esc(z.niveau)}</p>
+      <div class="zone__actions">
+        <a class="bouton bouton--or" href="#/session/${esc(z.id)}">Session d'essai</a>
+        <a class="bouton" href="#/grimoire/${esc(z.id)}">Grimoire</a>
+      </div>
+    </div>`).join('');
+}
+
 export function afficher(ecran) {
   ecran.innerHTML = `
     <h1>Carte des royaumes</h1>
     <p class="texte-2">Chaque matière est un royaume, chaque chapitre une zone à conquérir.</p>
     ${ROYAUMES.map((r) => `
-      <article class="carte royaume ${r.etat === 'scelle' ? 'royaume--scelle' : ''}">
-        ${EMBLEMES[r.embleme]}
-        <div>
-          <h2 style="margin-bottom:2px">${r.nom}</h2>
-          <p class="texte-2 petit" style="margin-bottom:6px">${r.matiere} · attribut ${r.attribut}</p>
-          ${r.etat === 'scelle'
-            ? '<span class="etiquette etiquette--scelle">Scellé</span>'
-            : '<span class="etiquette etiquette--bientot">Ouverture prochaine</span>'}
+      <article class="carte ${r.etat === 'scelle' ? 'royaume--scelle' : ''}">
+        <div class="royaume">
+          ${EMBLEMES[r.embleme]}
+          <div>
+            <h2 style="margin-bottom:2px">${r.nom}</h2>
+            <p class="texte-2 petit" style="margin-bottom:6px">${r.matiere} · attribut ${r.attribut}</p>
+            ${r.etat === 'scelle'
+              ? '<span class="etiquette etiquette--scelle">Scellé</span>'
+              : '<span class="etiquette etiquette--bientot">Zone d\'essai ouverte</span>'}
+          </div>
         </div>
+        ${r.etat === 'ouvert' ? `<div class="royaume__zones" data-royaume="${r.id}"></div>` : ''}
       </article>`).join('')}`;
+
+  for (const el of ecran.querySelectorAll('[data-royaume]')) {
+    chargerRoyaume(el.dataset.royaume)
+      .then((royaume) => { el.innerHTML = htmlZones(royaume); typoArbre(el); })
+      .catch(() => { el.innerHTML = '<p class="texte-2 petit">Zones indisponibles.</p>'; });
+  }
 }

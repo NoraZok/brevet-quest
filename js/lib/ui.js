@@ -2,6 +2,8 @@
 
 import { esc } from './dom.js';
 import { typoArbre } from './typo.js';
+import { trouverZone, chargerGrimoire } from './donnees.js';
+import { htmlGrimoire } from './grimoire.js';
 
 let minuteurToast = null;
 
@@ -112,4 +114,58 @@ export function blason(classe = 'bienvenue__blason') {
     <path d="M70 40 C78 54 90 62 86 82 C84 94 76 100 70 100 C64 100 56 94 54 82 C52 70 60 64 62 54 C66 60 66 66 70 68 C70 58 66 50 70 40Z" fill="url(#${id}-flamme)"/>
     <path d="M70 66 C74 74 78 78 76 87 C75 92 72 95 70 95 C68 95 65 92 64 87 C63 81 67 78 70 66Z" fill="#FFF4D6" opacity=".85"/>
   </svg>`;
+}
+
+/** Portrait de Bram, l'apprenti étourdi (exercice « Trouve l'erreur »). */
+export function portraitBram(classe = 'bulle__portrait') {
+  const id = `bram${++compteurSvg}`;
+  return `
+  <svg class="${classe}" viewBox="0 0 64 64" aria-hidden="true">
+    <defs>
+      <radialGradient id="${id}-peau" cx=".45" cy=".4" r=".65">
+        <stop offset="0" stop-color="#F6D2B0"/><stop offset="1" stop-color="#C98F6A"/>
+      </radialGradient>
+      <linearGradient id="${id}-chapeau" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#6A4FC0"/><stop offset="1" stop-color="#2B2160"/>
+      </linearGradient>
+    </defs>
+    <circle cx="32" cy="32" r="31" fill="#14122B" stroke="#3A3470" stroke-width="2"/>
+    <path d="M14 60 Q16 46 32 45 Q48 46 50 60 Z" fill="#3A2C80"/>
+    <path d="M27 46 L32 52 L37 46" fill="none" stroke="#F2B84B" stroke-width="1.5"/>
+    <ellipse cx="32" cy="34" rx="12" ry="13" fill="url(#${id}-peau)"/>
+    <path d="M20 30 Q18 22 24 22 Q22 27 26 26 Q25 21 31 22 Q30 26 34 25" fill="#A8552A"/>
+    <circle cx="27" cy="34" r="1.8" fill="#1C1934"/><circle cx="37" cy="34" r="1.8" fill="#1C1934"/>
+    <circle cx="27.6" cy="33.4" r=".6" fill="#fff"/><circle cx="37.6" cy="33.4" r=".6" fill="#fff"/>
+    <path d="M24 30 q3 -2 5 0 M35 29.5 q3 -1.5 5 .5" stroke="#7A3D1E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <path d="M28 41 q4 2.5 8 -.5" stroke="#7A3D1E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <circle cx="23.5" cy="38.5" r="2" fill="#FF8A4C" opacity=".35"/><circle cx="40.5" cy="38.5" r="2" fill="#FF8A4C" opacity=".35"/>
+    <path d="M38 39 q2 1 1.5 3" stroke="#3A3470" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+    <!-- chapeau d'apprenti, de travers -->
+    <path d="M17 25 Q32 18 47 23 L44 27 Q32 22 20 28 Z" fill="#2B2160"/>
+    <path d="M21 24 Q30 6 48 3 Q40 12 44 23 Q32 19 21 24Z" fill="url(#${id}-chapeau)"/>
+    <circle cx="48" cy="3.5" r="2.2" fill="#F2B84B"/>
+    <path d="M30 16 l1 2 2 .3 -1.5 1.4 .4 2 -1.9 -1 -1.9 1 .4 -2 -1.5 -1.4 2 -.3z" fill="#F2B84B" opacity=".85"/>
+  </svg>`;
+}
+
+/** Ouvre la page de Grimoire d'une zone dans une fenêtre, sans quitter l'écran. */
+export async function ouvrirGrimoire(zoneId) {
+  const dlg = document.getElementById('dialogue-grimoire');
+  try {
+    const [trouve, page] = await Promise.all([trouverZone(zoneId), chargerGrimoire(zoneId)]);
+    dlg.innerHTML = `
+      <div class="dialogue__corps">
+        ${htmlGrimoire(page, trouve.zone)}
+        <form method="dialog" class="dialogue__actions">
+          <button type="submit" class="bouton bouton--or bouton--plein">Fermer le Grimoire</button>
+        </form>
+      </div>`;
+  } catch (e) {
+    console.error(e);
+    dlg.innerHTML = `<form method="dialog" class="dialogue__corps"><p>Le Grimoire n'a pas pu être ouvert.</p>
+      <div class="dialogue__actions"><button class="bouton">Fermer</button></div></form>`;
+  }
+  typoArbre(dlg);
+  dlg.showModal();
+  dlg.scrollTop = 0;
 }

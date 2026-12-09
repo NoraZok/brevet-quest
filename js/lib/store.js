@@ -6,14 +6,20 @@
 // on ajoute une migration ci-dessous : les anciennes sauvegardes sont alors
 // converties automatiquement, sans rien perdre.
 
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 2;
 
 /**
  * MIGRATIONS[n] transforme une sauvegarde du schéma n en schéma n + 1.
- * Exemple pour plus tard :
- *   1: (s) => { s.heros = { niveau: 1, xp: 0 }; return s; },
+ * Ne jamais modifier une migration déjà publiée : en ajouter une nouvelle.
  */
-const MIGRATIONS = {};
+const MIGRATIONS = {
+  // v0.2.0 : questions à revoir (quête « Revanche ») et historique des sessions.
+  1: (s) => {
+    s.revanche = [];
+    s.historique = [];
+    return s;
+  },
+};
 
 const NOM_BASE = 'brevet-quest';
 const MAGASIN = 'sauvegarde';
@@ -30,6 +36,10 @@ export function nouvelleSauvegarde() {
       dateBrevet: null,   // AAAA-MM-JJ, réglée par le joueur
       dateSprint: null,   // null = par défaut (1er avril)
     },
+    // Questions ratées : { q, zone, depuis } (q = identifiant de la question).
+    revanche: [],
+    // Sessions terminées : { date, zone, duree, resultats: [{ q, n, ok }], comboMax }.
+    historique: [],
   };
 }
 
@@ -55,6 +65,8 @@ export function migrer(sauvegarde) {
   const defaut = nouvelleSauvegarde();
   s.joueur = { ...defaut.joueur, ...(s.joueur || {}) };
   s.parametres = { ...defaut.parametres, ...(s.parametres || {}) };
+  if (!Array.isArray(s.revanche)) s.revanche = [];
+  if (!Array.isArray(s.historique)) s.historique = [];
   return s;
 }
 
