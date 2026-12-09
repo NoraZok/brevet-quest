@@ -1,0 +1,246 @@
+# Brevet Quest – cahier des charges pour Claude Code
+
+Ce fichier décrit l'application à construire dans ce dépôt. Lis-le en entier avant de commencer, et relis la section concernée avant chaque étape.
+
+## 1. Contexte
+
+- **Pour qui** : un élève de 3e en France qui prépare le brevet (DNB). Il adore les jeux vidéo.
+- **Commanditaire** : son parent, qui n'est pas développeur. Explique-lui ce que tu fais en français simple, sans jargon, et demande-lui avant tout choix structurant.
+- **But** : des révisions **gamifiées** (univers RPG dark fantasy) qui donnent l'impression de jouer, tout en faisant vraiment progresser sur le **programme officiel**.
+- **Nom provisoire** : Brevet Quest. Prénom du joueur : saisi au premier lancement (dans la maquette : « Hugo », c'est un exemple).
+
+## 2. Contraintes techniques (non négociables)
+
+- **PWA installable sur Android** (Chrome → « Installer l'application »). iOS n'est pas une cible.
+- **Hébergement : GitHub Pages**, dans le sous-chemin `/brevet-quest/`. Tous les chemins doivent être **relatifs** et le service worker doit avoir le bon scope.
+- **100 % hors ligne** après la première ouverture : service worker qui met en cache l'app, les données et les polices.
+- **Aucune IA, aucun serveur, aucune requête réseau** à l'exécution (hors mise à jour de l'app elle-même). Pas de pub, pas de traqueur, pas de compte.
+- **Pas d'étape de build obligatoire** : HTML, CSS et JavaScript (modules ES) servis tels quels. Pas de framework lourd. Une petite bibliothèque est acceptable seulement si elle est copiée dans le dépôt (aucun CDN).
+- **Polices** : Cinzel (titres) et Nunito (texte), toutes deux sous licence SIL OFL, **auto-hébergées** dans `assets/fonts/`, avec des polices de secours.
+- **Sauvegarde locale** : IndexedDB (ou localStorage pour un petit volume), avec un **schéma versionné** et des **migrations**, pour qu'une mise à jour ne fasse jamais perdre la progression.
+- **Sauvegarde / restauration** : bouton qui exporte un fichier (ou un code) et le réimporte. Indispensable en cas de changement de téléphone.
+- **Mises à jour** : quand une nouvelle version est détectée, afficher « Nouvelle mise à jour : nouvelles zones débloquées ! » avec un bouton pour l'appliquer tout de suite.
+- **Accessibilité** : zones tactiles d'au moins 44 px, contrastes lisibles, `prefers-reduced-motion` respecté (coupe les animations de rareté, les rayons, etc.).
+- **Typographie française** : apostrophe ’, guillemets « », espaces avant ? ! : selon l'usage.
+
+## 3. Direction artistique
+
+- **Ton** : ado, pas enfantin. Dark fantasy lumineuse : nuits violettes, aurores turquoise, braises orange, or pour le prestige.
+- **Palette** (à définir en variables CSS) :
+  - fond `#0E0C1C` / `#14122B`, surfaces `#1C1934` / `#221E45`, bordures `#2E2A55` / `#3A3470`
+  - texte `#F5EFE0`, texte secondaire `#B8B2D6`
+  - or `#F2B84B`, turquoise `#3FC1B0`, braise `#FF8A4C`, danger `#FF6B5B`, violet `#B58CFF`
+- **Couleurs de rareté** : Commun `#8C86B0`, Rare `#4AA3FF`, Épique `#B58CFF`, Légendaire `#F2B84B`.
+- **Effets de rareté** : Commun aucun ; Rare liseré lumineux ; Épique halo qui pulse ; Légendaire lueur dorée qui respire + éclat qui balaie la carte + particules.
+- **Illustrations** : SVG dessinés à la main, avec dégradés, volumes et lueurs (pas d'icônes plates). Les objets historiques doivent être **exacts** (ex. : le char Mark I n'a pas de tourelle, ses canons sont sur les côtés).
+- Une **maquette** de 17 écrans existe (canevas privé du parent). Elle est décrite en section 5 ; si le parent te fournit des captures, prends-les comme référence visuelle.
+
+## 4. Systèmes de jeu
+
+### 4.1 Univers
+
+- Chaque matière est un **royaume** et un **attribut** du héros :
+  - Maths → Royaume des Nombres → Arcane
+  - Français → Forêt des Mots → Éloquence
+  - Histoire-géo-EMC → Terres des Chroniques → Sagesse
+  - Sciences (physique-chimie, SVT, technologie) → Tour des Alchimistes → Alchimie
+- Chaque chapitre du programme est une **zone** du royaume.
+- PNJ : **Orla**, chouette archiviste (guide, conseils) ; **Grimbold**, marchand ; **Bram**, apprenti qui fait des erreurs (exercice « Trouve l'erreur »).
+
+### 4.2 Classes (choix au premier lancement)
+
+On peut changer de classe **une fois par mois**. Le bonus oriente la façon de gagner de l'XP, il ne rend **jamais** les questions plus faciles.
+
+| Classe | Style | Bonus d'XP | Butin typique | Familier (évolue avec la série) | Titre ultime |
+|---|---|---|---|---|---|
+| Assassin | Vitesse | réponses rapides, rafales Éclair | dagues, masques, capes d'ombre | chat d'ombre → panthère | Lame silencieuse |
+| Guerrier | Endurance | longues séries, sessions « Tout revoir », butin ×2 sur les boss | armures, boucliers, haches | louveteau → loup de guerre | Briseur de boss |
+| Mage | Maîtrise | combos, sessions sans faute | bâtons, capuches runiques, orbes | Braise, dragonnet → dragon d'obsidienne | Archimage des Nombres |
+| Vagabond | Exploration | zones explorées en avance, quêtes d'éclaireur | chapeaux, lanternes, cartes rares | renardeau → renard des brumes | Arpenteur des royaumes |
+
+### 4.3 Progression du héros
+
+- **Niveau 1 : en slip** (caleçon à cœurs), pieds nus, une brindille. Tout le monde commence ainsi : c'est voulu et drôle.
+- Paliers d'apparence de base : niveau 1 (en slip), 5 (apprenti), 12 (forme de classe), 30 (forme légendaire). L'équipement porté s'affiche par-dessus.
+- **XP** → niveaux. **Écus** → boutique cosmétique.
+- **Série de jours** (flamme) + **bouclier de série** : protège la série un jour manqué.
+- **Familier** qui évolue à 30 jours de série.
+
+### 4.4 Équipement (fiche de héros)
+
+- Emplacements : **Casque, Torse, Cape, Ceinture, Pantalon, Bague 1, Bague 2, Bottes, Armes**.
+- Armes : **soit 2 armes à une main** (main gauche + main droite), **soit 1 arme à deux mains**. Un sélecteur bascule entre les deux modes.
+- Toucher un emplacement ouvre l'inventaire de cet emplacement ; choisir un objet **met à jour le visuel du personnage immédiatement**.
+- Le personnage est un **assemblage de calques SVG** alignés sur un même repère (`viewBox` commun) : cape (derrière), arme à deux mains, corps, pantalon (ou slip si vide), torse, bottes, ceinture, fermoir de cape, mains, visage, casque, bagues, armes à une main.
+- Un même objet unique (ex. : Bague « Mark I ») ne peut pas être porté sur les deux bagues.
+- Les objets non obtenus sont visibles, grisés, « Pas encore obtenu ».
+- **Tout l'équipement est cosmétique** : aucun avantage sur les questions.
+
+### 4.5 Rareté et récompenses
+
+**Récompenses méritées** (garanties, la rareté suit l'effort réel) :
+
+| Rareté | Condition |
+|---|---|
+| Commun | quêtes du jour |
+| Rare | conquérir une zone |
+| Épique | battre un boss, ou réussir un « Tout revoir » sans faute |
+| Légendaire | boss héroïque, série de 30 jours, royaume entièrement conquis |
+
+**Butin surprise** (bonus aléatoire) :
+- Après une session réussie, chance d'obtenir un objet **lié au thème révisé**, avec un **nom rigolo** et une **anecdote vraie** (moyen mnémotechnique). Exemples : Bague « Mark I » (14-18), Taxi de la Marne miniature, Casque Adrian légèrement cabossé, Pigeon « Vaillant » (Verdun 1916), Chaussettes 3-4-5 (Pythagore), Lunettes de Thalès, Dé à 7 faces certifié louche (probabilités), Gomme anti-« ils ont mangés ».
+- La chance augmente avec la performance (sans faute, combo). Le butin surprise est surtout commun ou rare ; l'épique et le légendaire restent réservés à l'effort.
+- **Garantie** : au moins un butin toutes les 5 sessions réussies.
+- **Interdits** : acheter ou relancer un tirage avec des écus, toute mécanique de casino.
+- L'humour porte sur les objets, **jamais** sur les drames (guerres, victimes) ; l'anecdote reste respectueuse.
+- Les objets trouvés vont dans le **Cabinet de curiosités** (collection par royaume, cases « ? » qui indiquent comment les obtenir). Certains se portent (bagues, casques).
+
+**Boutique de Grimbold** : uniquement cosmétique (tenues, familiers alternatifs, thèmes de carte, bouclier de série). Certains titres ne s'achètent pas : ils se gagnent.
+
+### 4.6 Zones, maîtrise et répétition espacée
+
+- États d'une zone : **brouillard** (pas encore vue en classe, explorable en avance) → **vue en classe** → **en cours** → **boss prêt** → **conquise** (1 à 3 étoiles) → **menacée** (révision due).
+- **Aucune progression nationale n'est imposée** : l'élève (ou le parent) marque lui-même « Vu en classe » sur la carte. Orla le lui rappelle chaque semaine.
+- Les zones **acquises en 5e/4e** (le brevet porte sur tout le cycle 4) sont ouvertes dès le départ.
+- Chaque zone est découpée en **4 à 6 notions**. Chaque notion a une maîtrise de 0 à 3 (pastilles).
+- **Conquête** : chaque notion réussie plusieurs fois **sur des jours différents**, puis le boss battu. Ça prend naturellement 3 ou 4 sessions étalées.
+- **Répétition espacée** : une zone conquise devient « menacée » après un intervalle croissant (par exemple 3 jours, 1 semaine, 3 semaines, 2 mois). La défendre allonge l'intervalle ; une erreur le raccourcit. Une patrouille apparaît dans le journal de quêtes.
+- **Boss héroïque** : après la conquête, plus dur et chronométré, il donne la 3e étoile et une récompense rare.
+- Rejouer une zone maîtrisée rapporte moins d'XP (anti-farming).
+
+### 4.7 Les deux jauges
+
+- **À jour** : maîtrise des notions des chapitres déjà vus en classe. C'est la jauge principale pendant l'année.
+- **Prêt pour le brevet** : maîtrise sur tout le programme, en ne comptant que ce qui est **encore su** (une zone menacée compte moins).
+
+### 4.8 Sessions
+
+Écran « Préparer la session » d'une zone : état de la zone, notions avec pastilles, conseil d'Orla, choix du mode :
+
+| Mode | Questions |
+|---|---|
+| Rapide | 5 (≈ 3 min) |
+| Points faibles | 6 à 12, uniquement les notions fragiles |
+| Standard | 10 (≈ 6 min) |
+| Tout revoir | toutes les notions, environ 15 à 25 |
+
+Le mode ne fait que fixer la durée ; il ne valide rien.
+
+### 4.9 Formats d'exercices (tous corrigés sans IA)
+
+- **QCM** (avec explication propre à chaque mauvaise réponse)
+- **Trouve l'erreur** : Bram propose une solution fausse, l'élève touche la ligne fautive
+- **Éclair** : vrai/faux en rafale, chronométré
+- **Remise en ordre** : chronologies, étapes d'une démonstration (l'élève touche les éléments dans l'ordre)
+- Plus tard : paires, estimation, chaîne de calcul
+
+**Habillage** : beaucoup de questions mises en scène dans l'univers (échelle contre une tour, coffre de gemmes, forgeron…). Progressivement, les boss et surtout le **Sprint brevet** passent au **format officiel**, sans habillage (« épreuves du Conseil »).
+
+**Après chaque réponse** :
+1. Pourquoi c'est juste ou faux (explication spécifique à la réponse choisie)
+2. **La règle** à appliquer, et son application au cas présent
+3. Un lien vers le **Grimoire** (page de cours de la zone)
+4. Une question ratée part dans la quête « Revanche »
+
+### 4.10 Grimoire
+
+Une page de cours par zone : règles, méthode en étapes, exemple, piège classique, bouton « S'entraîner sur cette zone ».
+
+### 4.11 Quêtes et calendrier
+
+- Journal de quêtes quotidien : **Quête du jour** (souvent la revanche sur les erreurs), **Patrouille** (défendre une zone menacée), **Éclaireur** (facultatif : explorer en avance, récompensé par un coffre).
+- **Sprint brevet** : à partir d'une date réglable (par défaut avril), toute la carte se mélange et les épreuves passent au format officiel.
+- Compte à rebours jusqu'au brevet : date **réglable** dans les paramètres (ne pas la coder en dur).
+
+### 4.12 Registre (statistiques)
+
+Période Semaine / Mois / Année : temps de jeu, questions, taux de réussite, sessions ; graphique d'activité ; courbes des deux jauges ; toutes les zones par royaume avec leur état ; forces et points à renforcer (liens vers une session) ; records (série, combo, boss).
+
+Optionnel : bouton « Rapport pour les parents » qui génère un court résumé texte à partager.
+
+## 5. Écrans (d'après la maquette)
+
+1. **Choisis ta voie** (premier lancement) : 4 classes avec portraits, bonus, butin, familier, titre
+2. **QG** (accueil) : avatar, niveau, XP, série, écus, bouclier ; bulle d'Orla ; jauges À jour et Prêt brevet ; journal de quêtes ; attributs ; menu QG / Carte / Héros / Marchand
+3. **Carte du royaume** : onglets des royaumes, zones avec état, bouton « Vu en classe », bannière Sprint brevet
+4. **Préparer la session** : état de la zone (dont « menacée »), notions, conseil, 4 modes, boss héroïque
+5. **Quiz** (QCM) : progression, combo, chrono, question, réponses, correction avec règle et lien Grimoire
+6. **Trouve l'erreur**, 7. **Éclair**, 8. **Remise en ordre**
+9. **Boss** : cœurs du joueur, barre de vie du boss, correction avec règle
+10. **Récompenses** de fin de session : étoiles, XP, écus, combo, badge, question à revoir, évolution de la jauge
+11. **Butin surprise** : objet qui apparaît avec rayons et lueur de rareté, nom rigolo, anecdote, raison du butin
+12. **Cabinet de curiosités**
+13. **Grimoire**
+14. **Fiche de héros** : personnage équipable (section 4.4), familier, attributs, trophées, lien vers le Registre
+15. **Échoppe de Grimbold**
+16. **De zéro à légende** : paliers d'apparence et légende des raretés
+17. **Registre** (statistiques)
++ **Paramètres** : prénom, date du brevet, date du Sprint, sauvegarde/restauration, réinitialisation (avec confirmation).
+
+## 6. Contenu pédagogique
+
+### 6.1 Règles impératives
+
+- **Avant d'écrire la moindre question, vérifier le programme officiel en vigueur pour l'année scolaire en cours** (sources : eduscol.education.fr, education.gouv.fr, Bulletin officiel). Les programmes du collège sont en cours de renouvellement et les règles du brevet ont été réformées : ne pas se fier à sa mémoire. Faire un résumé de ce qui a été vérifié au parent avant de rédiger.
+- Le brevet porte sur **tout le cycle 4** (5e, 4e, 3e).
+- Questions **originales** : ne pas recopier d'annales ni de manuels.
+- **Chaque fait, date, calcul et anecdote doit être exact.** En cas de doute, ne pas l'inclure.
+- Niveau et vocabulaire adaptés à un élève de 3e.
+
+### 6.2 Volume
+
+- V1 : **25 à 30 questions par zone** pour commencer, réparties sur les notions, avec plusieurs formats ; une page de Grimoire par zone.
+- Viser ensuite 30 à 50 questions par zone, en priorité là où l'élève revient souvent.
+
+### 6.3 Format des données
+
+Données dans `data/` en JSON, séparées du code (pour ajouter du contenu sans toucher à l'app). Proposer au parent un schéma comme :
+
+- `data/royaumes/maths.json` : zones, notions, niveau d'origine (5e/4e/3e), boss
+- `data/questions/maths-pythagore.json` : questions avec `id`, `notion`, `format` (qcm, erreur, eclair, ordre), `enonce`, `habillage` (oui/non), `choix`, `bonne_reponse`, `explications` par choix, `regle`, `application`
+- `data/grimoire/maths-pythagore.json`
+- `data/butin/*.json` : objets avec `id`, `nom`, `rarete`, `emplacement` (ou `collection`), `zone_liee`, `phrase_rigolote`, `anecdote`, `source_obtention`
+- `data/equipement/*.json` : objets portables et identifiant de leur calque SVG
+
+Écrire un petit script de validation (exécutable avec Node, hors de l'app) qui vérifie les JSON : identifiants uniques, bonne réponse présente, notion existante, etc.
+
+## 7. Périmètre de la V1
+
+- **Matières** : maths et français. Histoire-géo-EMC (V2) et sciences (V3) apparaissent comme royaumes « scellés ».
+- **Tous les systèmes** des sections 4.2 à 4.12.
+- **Visuels** : la classe **Mage** complète (tous emplacements, raretés commun à épique, apparences niveaux 1/5/12/30). Les 3 autres classes sont jouables avec un jeu réduit d'objets, complété dans les versions suivantes. Confirmer ce choix avec le parent.
+- **Butin surprise** : au moins 3 à 5 objets thématiques par zone de maths et de français.
+
+## 8. Ordre de construction
+
+Faire un commit (et une pull request) à chaque étape, et la faire tester au parent sur le téléphone Android avant d'enchaîner.
+
+1. **Socle** : structure du dépôt, PWA (manifest, icônes, service worker, hors ligne), styles de base, polices, navigation entre écrans, sauvegarde versionnée + export/import, écran Paramètres, message de mise à jour. Déploiement GitHub Pages et test d'installation sur Android.
+2. **Moteur de questions** : formats QCM, Trouve l'erreur, Éclair, Remise en ordre ; correction (explication + règle + Grimoire) ; écran de récompenses.
+3. **Progression** : zones, notions, maîtrise, conquête, répétition espacée, zones menacées, « Vu en classe », deux jauges, modes de session, quêtes du jour.
+4. **Contenu V1** : vérification du programme (résumé au parent), puis zones, questions et Grimoire de maths et de français, et script de validation.
+5. **RPG** : classes, XP, niveaux, écus, série, bouclier, boss et boss héroïques, familier.
+6. **Héros et butin** : personnage en calques, équipement, rareté et effets, boutique, butin surprise, Cabinet de curiosités.
+7. **Registre** et finitions : statistiques, Sprint brevet, accessibilité, `prefers-reduced-motion`, performance.
+
+## 9. Comment travailler avec le parent
+
+- Il n'est pas développeur : explique chaque étape simplement, dis-lui comment tester, et quoi faire sur GitHub (fusionner la pull request, vérifier GitHub Pages).
+- Avant toute décision structurante, propose 2 options au maximum avec ta recommandation.
+- S'il te demande quelque chose qui contredit ce document, signale-le et demande s'il faut mettre ce fichier à jour.
+- **Tiens ce fichier à jour** quand une décision change.
+
+## 10. Décisions prises et repères techniques
+
+Validé par le parent :
+
+- **Sauvegarde** : IndexedDB (base `brevet-quest`, magasin `sauvegarde`). Le schéma porte un numéro (`schemaVersion`) ; les migrations sont dans `js/lib/store.js`. Avant chaque migration, une copie de l'ancienne sauvegarde est gardée.
+- **Publication** : GitHub Pages publie directement la branche `main`, à la racine, sans GitHub Action.
+
+Repères pour les prochaines étapes :
+
+- **Navigation** : routage par ancre (`#/qg`, `#/carte`…), ce qui évite toute page 404 sur GitHub Pages.
+- **Version de l'app** : un seul endroit, `js/version.js`. **À augmenter à chaque publication**, sinon les téléphones ne verront pas la mise à jour.
+- **Fichiers hors ligne** : tout fichier servi par l'app doit figurer dans la liste `FICHIERS` de `sw.js`. Le script `node tools/verifier.mjs` signale les oublis.
+- **Typographie** : `js/lib/typo.js` pose automatiquement les espaces insécables avant ? ! ; : et dans « ». On peut donc écrire le texte avec des espaces normales.
+- **Polices** : Cinzel 700/900 et Nunito 400/700/800, sous-ensemble latin (issues de Fontsource), licences OFL dans `assets/fonts/`.

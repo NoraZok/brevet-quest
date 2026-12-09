@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Brevet Quest",
+  "short_name": "Brevet Quest",
+  "description": "Révise le brevet comme dans un jeu de rôle.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./#/qg",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E0C1C",
+  "theme_color": "#0E0C1C",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

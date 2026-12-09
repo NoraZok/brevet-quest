@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="fond" cx=".5" cy=".42" r=".7">
+      <stop offset="0" stop-color="#2B2160"/><stop offset=".6" stop-color="#16132F"/><stop offset="1" stop-color="#0E0C1C"/>
+    </radialGradient>
+    <radialGradient id="aurore" cx=".5" cy=".1" r=".6">
+      <stop offset="0" stop-color="#3FC1B0" stop-opacity=".45"/><stop offset="1" stop-color="#3FC1B0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE2A3"/><stop offset=".5" stop-color="#F2B84B"/><stop offset="1" stop-color="#A8681A"/>
+    </linearGradient>
+    <linearGradient id="ecu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A2C80"/><stop offset="1" stop-color="#16132F"/>
+    </linearGradient>
+    <linearGradient id="flamme" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FF5A1F"/><stop offset=".55" stop-color="#FF8A4C"/><stop offset="1" stop-color="#FFE2A3"/>
+    </linearGradient>
+    <filter id="flou" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#fond)"/>
+  <rect width="512" height="512" fill="url(#aurore)"/>
+  <ellipse cx="256" cy="268" rx="120" ry="135" fill="#3FC1B0" opacity=".28" filter="url(#flou)"/>
+  <path d="M256 128 L360 162 Q364 290 256 388 Q148 290 152 162 Z" fill="url(#ecu)" stroke="url(#or)" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M256 152 L340 179 Q342 280 256 360 Q170 280 172 179 Z" fill="none" stroke="#F2B84B" stroke-opacity=".35" stroke-width="3"/>
+  <ellipse cx="256" cy="282" rx="40" ry="56" fill="#FF8A4C" opacity=".6" filter="url(#flou)"/>
+  <path d="M256 186 C274 218 302 236 292 282 C287 308 270 322 256 322 C242 322 225 308 220 282 C215 254 234 240 238 216 C247 230 248 244 256 248 C256 226 248 208 256 186Z" fill="url(#flamme)"/>
+  <path d="M256 244 C266 262 274 272 270 292 C268 304 262 310 256 310 C250 310 244 304 242 292 C240 278 250 270 256 244Z" fill="#FFF4D6" opacity=".9"/>
+</svg>
