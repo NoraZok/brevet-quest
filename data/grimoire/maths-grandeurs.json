@@ -1,0 +1,43 @@
+{
+  "zone": "maths-grandeurs",
+  "titre": "Grandeurs composées, durées et conversions",
+  "regles": [
+    {
+      "titre": "Durées et horaires",
+      "texte": "**1 h = 60 min** et 1 min = 60 s : une heure ne compte pas 100 minutes. Pour passer d'heures décimales aux minutes, on **multiplie la partie décimale par 60** (2,25 h = 2 h 15 min). Pour une durée entre deux horaires, on avance par étapes jusqu'aux heures « rondes »."
+    },
+    {
+      "titre": "Vitesse moyenne",
+      "texte": "**v = d ÷ t**, donc **d = v × t** et **t = d ÷ v**. Les unités doivent être cohérentes : pour des km/h, la durée s'exprime en **heures décimales** (30 min = 0,5 h ; 45 min = 0,75 h). Pour passer des m/s aux km/h, on multiplie par **3,6**."
+    },
+    {
+      "titre": "Grandeurs quotients",
+      "texte": "Une grandeur quotient est le quotient de deux grandeurs : **débit** = volume ÷ durée (L/min), **masse volumique** = masse ÷ volume (kg/dm³, g/cm³), **densité de population** = habitants ÷ superficie (hab/km²). L'unité se lit dans le calcul."
+    },
+    {
+      "titre": "Grandeurs produits",
+      "texte": "Une grandeur produit est le produit de deux grandeurs : **énergie = puissance × durée**. Une puissance en kW pendant des heures donne des **kWh** (1 kW = 1 000 W)."
+    },
+    {
+      "titre": "Conversions d'aires et de volumes",
+      "texte": "1 m = 10 dm = 100 cm, donc **1 m² = 100 dm² = 10 000 cm²** et **1 m³ = 1 000 dm³ = 1 000 000 cm³**. Correspondance avec les contenances : **1 dm³ = 1 L** et **1 cm³ = 1 mL**, donc 1 m³ = 1 000 L."
+    }
+  ],
+  "methode": [
+    "Relève les données avec leurs unités.",
+    "Choisis la bonne formule (v = d ÷ t, débit = volume ÷ durée, ρ = m ÷ V…) et isole la grandeur cherchée.",
+    "Convertis pour avoir des unités cohérentes (durée en heures décimales, volumes dans la même unité).",
+    "Calcule, puis convertis le résultat si on te demande une autre unité.",
+    "Vérifie la vraisemblance et conclus avec l'unité."
+  ],
+  "exemple": {
+    "enonce": "Une voiture parcourt 210 km en 2 h 30 min. Calcule sa vitesse moyenne.",
+    "solution": [
+      "Données : d = 210 km et t = 2 h 30 min.",
+      "Conversion : 30 min = 30 ÷ 60 h = 0,5 h, donc t = 2,5 h.",
+      "v = d ÷ t = 210 ÷ 2,5 = 84.",
+      "La vitesse moyenne est de 84 km/h."
+    ]
+  },
+  "piege": "Écrire 2 h 30 min = 2,3 h : une heure compte 60 minutes, donc 2 h 30 min = 2,5 h. Autre piège : convertir les aires et les volumes comme des longueurs (1 m² = 10 000 cm², pas 100 cm² ; 1 m³ = 1 000 L, pas 100 L)."
+}
