@@ -5,6 +5,223 @@
   "attribut": "Arcane",
   "zones": [
     {
+      "id": "maths-relatifs",
+      "nom": "Le Pont des Relatifs",
+      "chapitre": "Nombres relatifs",
+      "niveau": "4e",
+      "notions": [
+        { "id": "rel-comparer", "nom": "Repérer et comparer des nombres relatifs" },
+        { "id": "rel-addition", "nom": "Additionner et soustraire des relatifs" },
+        { "id": "rel-multiplication", "nom": "Multiplier et diviser : la règle des signes" },
+        { "id": "rel-priorites", "nom": "Enchaîner les opérations (priorités)" }
+      ]
+    },
+    {
+      "id": "maths-fractions",
+      "nom": "La Taverne des Fractions",
+      "chapitre": "Fractions",
+      "niveau": "4e",
+      "notions": [
+        { "id": "frac-egales", "nom": "Fractions égales et simplification" },
+        { "id": "frac-comparer", "nom": "Comparer des fractions" },
+        { "id": "frac-addition", "nom": "Additionner et soustraire des fractions" },
+        { "id": "frac-multiplication", "nom": "Multiplier des fractions, fraction d'une quantité" },
+        { "id": "frac-division", "nom": "Inverse et division de fractions" }
+      ]
+    },
+    {
+      "id": "maths-puissances",
+      "nom": "La Spirale des Puissances",
+      "chapitre": "Puissances, notation scientifique et racine carrée",
+      "niveau": "4e",
+      "notions": [
+        { "id": "puis-definition", "nom": "Puissances d'un nombre : définition et calcul" },
+        { "id": "puis-dix", "nom": "Puissances de 10, exposants positifs et négatifs" },
+        { "id": "puis-scientifique", "nom": "Notation scientifique" },
+        { "id": "puis-prefixes", "nom": "Préfixes de nano à giga, ordres de grandeur" },
+        { "id": "puis-racine", "nom": "Carrés parfaits et racine carrée" }
+      ]
+    },
+    {
+      "id": "maths-arithmetique",
+      "nom": "La Mine des Premiers",
+      "chapitre": "Divisibilité et nombres premiers",
+      "niveau": "3e",
+      "notions": [
+        { "id": "arith-multiples", "nom": "Multiples, diviseurs et critères de divisibilité" },
+        { "id": "arith-premiers", "nom": "Reconnaître un nombre premier" },
+        { "id": "arith-decomposition", "nom": "Décomposer en produit de facteurs premiers" },
+        { "id": "arith-irreductible", "nom": "Rendre une fraction irréductible" },
+        { "id": "arith-problemes", "nom": "Problèmes de partage et de diviseurs communs" }
+      ]
+    },
+    {
+      "id": "maths-calcul-litteral",
+      "nom": "L'Atelier des Runes",
+      "chapitre": "Calcul littéral",
+      "niveau": "4e",
+      "notions": [
+        { "id": "lit-expression", "nom": "Écrire et calculer une expression littérale" },
+        { "id": "lit-reduire", "nom": "Réduire une expression" },
+        { "id": "lit-developper", "nom": "Développer avec la distributivité simple" },
+        { "id": "lit-factoriser", "nom": "Factoriser par un facteur commun" },
+        { "id": "lit-programme", "nom": "Programmes de calcul" }
+      ]
+    },
+    {
+      "id": "maths-developper-factoriser",
+      "nom": "La Forge Double",
+      "chapitre": "Double distributivité, factorisation et équations produit",
+      "niveau": "3e",
+      "notions": [
+        { "id": "df-double", "nom": "Développer avec la double distributivité" },
+        { "id": "df-difference-carres", "nom": "Factoriser a² − b²" },
+        { "id": "df-preuve", "nom": "Prouver une propriété avec le calcul littéral" },
+        { "id": "df-equation-produit", "nom": "Résoudre une équation produit nul" },
+        { "id": "df-carre", "nom": "Résoudre x² = a" }
+      ]
+    },
+    {
+      "id": "maths-equations",
+      "nom": "Le Sanctuaire des Équations",
+      "chapitre": "Équations du premier degré",
+      "niveau": "4e",
+      "notions": [
+        { "id": "eq-tester", "nom": "Tester si un nombre est solution" },
+        { "id": "eq-simple", "nom": "Résoudre ax + b = c" },
+        { "id": "eq-deux-membres", "nom": "Résoudre avec l'inconnue des deux côtés" },
+        { "id": "eq-mise-en-equation", "nom": "Mettre un problème en équation" }
+      ]
+    },
+    {
+      "id": "maths-proportionnalite",
+      "nom": "Le Comptoir des Proportions",
+      "chapitre": "Proportionnalité, pourcentages et ratios",
+      "niveau": "4e",
+      "notions": [
+        { "id": "prop-reconnaitre", "nom": "Reconnaître une situation de proportionnalité" },
+        { "id": "prop-quatrieme", "nom": "Calculer une quatrième proportionnelle" },
+        { "id": "prop-pourcentage", "nom": "Appliquer et calculer un pourcentage" },
+        { "id": "prop-echelle", "nom": "Utiliser une échelle" },
+        { "id": "prop-ratio", "nom": "Partager selon un ratio" }
+      ]
+    },
+    {
+      "id": "maths-evolutions",
+      "nom": "Le Marché des Évolutions",
+      "chapitre": "Taux d'évolution et coefficient multiplicateur",
+      "niveau": "3e",
+      "notions": [
+        { "id": "evo-coefficient", "nom": "Trouver le coefficient multiplicateur" },
+        { "id": "evo-appliquer", "nom": "Augmenter ou diminuer de t %" },
+        { "id": "evo-taux", "nom": "Calculer un taux d'évolution" },
+        { "id": "evo-successives", "nom": "Enchaîner des évolutions successives" },
+        { "id": "evo-initiale", "nom": "Retrouver la valeur de départ" }
+      ]
+    },
+    {
+      "id": "maths-fonctions",
+      "nom": "L'Observatoire des Fonctions",
+      "chapitre": "Notion de fonction",
+      "niveau": "3e",
+      "notions": [
+        { "id": "fonc-vocabulaire", "nom": "Image, antécédent et notations" },
+        { "id": "fonc-tableau", "nom": "Lire un tableau de valeurs" },
+        { "id": "fonc-graphique", "nom": "Lire une représentation graphique" },
+        { "id": "fonc-formule", "nom": "Calculer une image avec une formule" },
+        { "id": "fonc-antecedent", "nom": "Chercher un antécédent" }
+      ]
+    },
+    {
+      "id": "maths-fonctions-affines",
+      "nom": "Les Lignes de Ley",
+      "chapitre": "Fonctions linéaires et affines",
+      "niveau": "3e",
+      "notions": [
+        { "id": "aff-reconnaitre", "nom": "Reconnaître une fonction linéaire ou affine" },
+        { "id": "aff-proportionnalite", "nom": "Fonction linéaire et proportionnalité" },
+        { "id": "aff-coefficients", "nom": "Coefficient directeur et ordonnée à l'origine" },
+        { "id": "aff-graphique", "nom": "Représentation graphique : une droite" },
+        { "id": "aff-determiner", "nom": "Retrouver une fonction affine" }
+      ]
+    },
+    {
+      "id": "maths-statistiques",
+      "nom": "Le Registre des Chiffres",
+      "chapitre": "Statistiques",
+      "niveau": "3e",
+      "notions": [
+        { "id": "stat-effectifs", "nom": "Effectifs et fréquences" },
+        { "id": "stat-moyenne", "nom": "Moyenne et moyenne pondérée" },
+        { "id": "stat-mediane", "nom": "Médiane" },
+        { "id": "stat-etendue", "nom": "Étendue" },
+        { "id": "stat-graphiques", "nom": "Lire diagrammes et histogrammes" }
+      ]
+    },
+    {
+      "id": "maths-probabilites",
+      "nom": "Le Cercle des Augures",
+      "chapitre": "Probabilités",
+      "niveau": "3e",
+      "notions": [
+        { "id": "proba-vocabulaire", "nom": "Expérience, issues et événements" },
+        { "id": "proba-calcul", "nom": "Calculer une probabilité (situations équiprobables)" },
+        { "id": "proba-contraire", "nom": "Événement contraire" },
+        { "id": "proba-deux-epreuves", "nom": "Deux épreuves : tableau à double entrée" },
+        { "id": "proba-frequences", "nom": "Fréquences et stabilisation" }
+      ]
+    },
+    {
+      "id": "maths-grandeurs",
+      "nom": "Les Écluses du Temps",
+      "chapitre": "Grandeurs composées, durées et conversions",
+      "niveau": "4e",
+      "notions": [
+        { "id": "gr-durees", "nom": "Durées et horaires" },
+        { "id": "gr-vitesse", "nom": "Vitesse moyenne" },
+        { "id": "gr-quotients", "nom": "Débit, masse volumique et autres grandeurs" },
+        { "id": "gr-conversions", "nom": "Convertir des aires, des volumes et des contenances" }
+      ]
+    },
+    {
+      "id": "maths-aires-volumes",
+      "nom": "La Crypte des Volumes",
+      "chapitre": "Aires et volumes",
+      "niveau": "3e",
+      "notions": [
+        { "id": "vol-aires", "nom": "Aires des figures usuelles" },
+        { "id": "vol-prisme-cylindre", "nom": "Volume du prisme droit et du cylindre" },
+        { "id": "vol-pyramide-cone", "nom": "Volume de la pyramide et du cône" },
+        { "id": "vol-boule", "nom": "Aire de la sphère et volume de la boule" },
+        { "id": "vol-agrandissement", "nom": "Effet d'un agrandissement sur les aires et volumes" }
+      ]
+    },
+    {
+      "id": "maths-angles",
+      "nom": "Le Carrefour des Angles",
+      "chapitre": "Angles, triangles et parallélisme",
+      "niveau": "5e",
+      "notions": [
+        { "id": "ang-somme", "nom": "Somme des angles d'un triangle" },
+        { "id": "ang-paralleles", "nom": "Angles alternes-internes et correspondants" },
+        { "id": "ang-inegalite", "nom": "Inégalité triangulaire" },
+        { "id": "ang-triangles", "nom": "Triangles particuliers" },
+        { "id": "ang-droites", "nom": "Hauteurs et médiatrices" }
+      ]
+    },
+    {
+      "id": "maths-quadrilateres",
+      "nom": "Le Bastion des Quadrilatères",
+      "chapitre": "Parallélogrammes et quadrilatères particuliers",
+      "niveau": "5e",
+      "notions": [
+        { "id": "quad-proprietes", "nom": "Propriétés du parallélogramme" },
+        { "id": "quad-demontrer", "nom": "Démontrer qu'un quadrilatère est un parallélogramme" },
+        { "id": "quad-particuliers", "nom": "Rectangle, losange et carré" },
+        { "id": "quad-symetrie", "nom": "Symétrie centrale et parallélogramme" }
+      ]
+    },
+    {
       "id": "maths-pythagore",
       "nom": "Les Remparts de Pythagore",
       "chapitre": "Théorème de Pythagore et sa réciproque",
@@ -15,6 +232,83 @@
         { "id": "pythagore-calcul-cote", "nom": "Calculer un côté de l'angle droit" },
         { "id": "pythagore-reciproque", "nom": "Démontrer qu'un triangle est rectangle" },
         { "id": "pythagore-non-rectangle", "nom": "Démontrer qu'un triangle n'est pas rectangle" }
+      ]
+    },
+    {
+      "id": "maths-thales",
+      "nom": "Le Pont de Thalès",
+      "chapitre": "Théorème de Thalès (triangles emboîtés)",
+      "niveau": "4e",
+      "notions": [
+        { "id": "thales-configuration", "nom": "Reconnaître la configuration" },
+        { "id": "thales-egalite", "nom": "Écrire l'égalité des rapports" },
+        { "id": "thales-calcul", "nom": "Calculer une longueur" },
+        { "id": "thales-reciproque", "nom": "Démontrer que deux droites sont parallèles" },
+        { "id": "thales-non-paralleles", "nom": "Démontrer que deux droites ne sont pas parallèles" }
+      ]
+    },
+    {
+      "id": "maths-semblables",
+      "nom": "Le Miroir des Semblables",
+      "chapitre": "Triangles semblables, Thalès papillon et homothéties",
+      "niveau": "3e",
+      "notions": [
+        { "id": "sem-definition", "nom": "Triangles semblables : les longueurs proportionnelles" },
+        { "id": "sem-angles", "nom": "Reconnaître des triangles semblables par les angles" },
+        { "id": "sem-papillon", "nom": "Thalès en configuration papillon" },
+        { "id": "sem-homothetie", "nom": "Homothéties" },
+        { "id": "sem-rapport", "nom": "Rapport d'agrandissement ou de réduction" }
+      ]
+    },
+    {
+      "id": "maths-trigonometrie",
+      "nom": "La Tour des Trois Rapports",
+      "chapitre": "Trigonométrie",
+      "niveau": "3e",
+      "notions": [
+        { "id": "trigo-vocabulaire", "nom": "Côté adjacent, côté opposé, hypoténuse" },
+        { "id": "trigo-formules", "nom": "Cosinus, sinus et tangente" },
+        { "id": "trigo-longueur", "nom": "Calculer une longueur" },
+        { "id": "trigo-angle", "nom": "Calculer un angle" }
+      ]
+    },
+    {
+      "id": "maths-transformations",
+      "nom": "Le Kaléidoscope",
+      "chapitre": "Transformations du plan",
+      "niveau": "3e",
+      "notions": [
+        { "id": "trans-symetries", "nom": "Symétries axiale et centrale" },
+        { "id": "trans-translation", "nom": "Translation" },
+        { "id": "trans-rotation", "nom": "Rotation" },
+        { "id": "trans-proprietes", "nom": "Ce qu'une transformation conserve" },
+        { "id": "trans-reconnaitre", "nom": "Reconnaître une transformation dans une frise ou un pavage" }
+      ]
+    },
+    {
+      "id": "maths-espace",
+      "nom": "Le Dôme des Solides",
+      "chapitre": "Géométrie dans l'espace",
+      "niveau": "3e",
+      "notions": [
+        { "id": "esp-solides", "nom": "Reconnaître et décrire les solides" },
+        { "id": "esp-patrons", "nom": "Patrons et perspective cavalière" },
+        { "id": "esp-reperage", "nom": "Se repérer dans un pavé droit" },
+        { "id": "esp-sphere", "nom": "Latitude et longitude sur la sphère" },
+        { "id": "esp-sections", "nom": "Sections planes de solides" }
+      ]
+    },
+    {
+      "id": "maths-scratch",
+      "nom": "Le Golem de Scratch",
+      "chapitre": "Algorithmique et programmation",
+      "niveau": "3e",
+      "notions": [
+        { "id": "algo-sequence", "nom": "Lire et exécuter une suite d'instructions" },
+        { "id": "algo-boucle", "nom": "Boucles « répéter »" },
+        { "id": "algo-condition", "nom": "Conditions « si… alors… sinon »" },
+        { "id": "algo-variable", "nom": "Variables" },
+        { "id": "algo-dessin", "nom": "Tracer des figures avec le lutin" }
       ]
     }
   ]

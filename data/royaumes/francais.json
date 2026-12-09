@@ -5,6 +5,105 @@
   "attribut": "Éloquence",
   "zones": [
     {
+      "id": "francais-classes-mots",
+      "nom": "Le Bosquet des Natures",
+      "chapitre": "Classes de mots",
+      "niveau": "4e",
+      "notions": [
+        { "id": "cm-variables", "nom": "Nom, verbe et adjectif" },
+        { "id": "cm-determinants", "nom": "Les déterminants" },
+        { "id": "cm-pronoms", "nom": "Les pronoms" },
+        { "id": "cm-invariables", "nom": "Adverbes, prépositions et conjonctions" }
+      ]
+    },
+    {
+      "id": "francais-fonctions",
+      "nom": "Le Cercle des Fonctions",
+      "chapitre": "Fonctions dans la phrase",
+      "niveau": "4e",
+      "notions": [
+        { "id": "fn-sujet", "nom": "Trouver le sujet" },
+        { "id": "fn-cod-coi", "nom": "COD et COI" },
+        { "id": "fn-attribut", "nom": "Attribut du sujet et attribut du COD" },
+        { "id": "fn-expansions", "nom": "Épithète, complément du nom et apposition" }
+      ]
+    },
+    {
+      "id": "francais-circonstanciels",
+      "nom": "Le Sentier des Circonstances",
+      "chapitre": "Compléments circonstanciels",
+      "niveau": "4e",
+      "notions": [
+        { "id": "cc-reconnaitre", "nom": "Reconnaître un complément circonstanciel" },
+        { "id": "cc-temps-lieu", "nom": "Temps et lieu" },
+        { "id": "cc-cause-consequence", "nom": "Cause et conséquence" },
+        { "id": "cc-but-moyen-maniere", "nom": "But, moyen et manière" }
+      ]
+    },
+    {
+      "id": "francais-phrase-complexe",
+      "nom": "Le Nœud des Propositions",
+      "chapitre": "Phrase simple et phrase complexe",
+      "niveau": "4e",
+      "notions": [
+        { "id": "pc-propositions", "nom": "Compter les propositions" },
+        { "id": "pc-juxtaposition-coordination", "nom": "Juxtaposition et coordination" },
+        { "id": "pc-subordination", "nom": "Proposition principale et subordonnée" },
+        { "id": "pc-relative-conjonctive", "nom": "Relative ou conjonctive ?" },
+        { "id": "pc-interrogative-indirecte", "nom": "Subordonnée interrogative indirecte" }
+      ]
+    },
+    {
+      "id": "francais-subordonnees",
+      "nom": "La Racine des Subordonnées",
+      "chapitre": "Les propositions subordonnées",
+      "niveau": "3e",
+      "notions": [
+        { "id": "sub-relative", "nom": "Subordonnée relative et fonction du pronom relatif" },
+        { "id": "sub-circonstancielles", "nom": "Circonstancielles de temps, cause, conséquence et but" },
+        { "id": "sub-concession-condition", "nom": "Circonstancielles d'opposition, de concession et de condition" },
+        { "id": "sub-infinitive-participiale", "nom": "Subordonnées infinitives et participiales" },
+        { "id": "sub-fonction", "nom": "Fonction des subordonnées" }
+      ]
+    },
+    {
+      "id": "francais-types-formes",
+      "nom": "Les Quatre Vents",
+      "chapitre": "Types et formes de phrases, voix passive",
+      "niveau": "4e",
+      "notions": [
+        { "id": "tf-types", "nom": "Les quatre types de phrases" },
+        { "id": "tf-negation", "nom": "La forme négative" },
+        { "id": "tf-passive-reconnaitre", "nom": "Reconnaître la voix passive" },
+        { "id": "tf-passive-transformer", "nom": "Passer de l'actif au passif" },
+        { "id": "tf-impersonnelle", "nom": "La forme impersonnelle" }
+      ]
+    },
+    {
+      "id": "francais-accords-gn",
+      "nom": "Le Clan des Accords",
+      "chapitre": "Accords dans le groupe nominal",
+      "niveau": "4e",
+      "notions": [
+        { "id": "gn-adjectif", "nom": "Accorder l'adjectif" },
+        { "id": "gn-couleurs", "nom": "Les adjectifs de couleur" },
+        { "id": "gn-nombres", "nom": "Vingt, cent et mille" },
+        { "id": "gn-tout", "nom": "Tout, tous, toute, toutes" }
+      ]
+    },
+    {
+      "id": "francais-sujet-verbe",
+      "nom": "La Chaîne du Sujet",
+      "chapitre": "Accord du verbe avec son sujet",
+      "niveau": "4e",
+      "notions": [
+        { "id": "sv-eloigne", "nom": "Sujet éloigné du verbe" },
+        { "id": "sv-inverse", "nom": "Sujet placé après le verbe" },
+        { "id": "sv-qui", "nom": "Le sujet « qui »" },
+        { "id": "sv-plusieurs", "nom": "Plusieurs sujets, « on » et noms collectifs" }
+      ]
+    },
+    {
       "id": "francais-participe-passe",
       "nom": "Le Gué des Accords",
       "chapitre": "Accord du participe passé",
@@ -15,6 +114,135 @@
         { "id": "pp-avoir-cod-pronom", "nom": "Avec avoir : COD pronom placé avant (le, la, l', les)" },
         { "id": "pp-avoir-que", "nom": "Avec avoir : COD « que » placé avant" },
         { "id": "pp-terminaison", "nom": "Trouver la bonne terminaison (-é ou -er, -i, -is, -it…)" }
+      ]
+    },
+    {
+      "id": "francais-temps-simples",
+      "nom": "La Clairière des Temps simples",
+      "chapitre": "Temps simples de l'indicatif",
+      "niveau": "5e",
+      "notions": [
+        { "id": "ts-present", "nom": "Présent" },
+        { "id": "ts-imparfait", "nom": "Imparfait" },
+        { "id": "ts-passe-simple", "nom": "Passé simple" },
+        { "id": "ts-futur", "nom": "Futur simple" },
+        { "id": "ts-futur-conditionnel", "nom": "Futur ou conditionnel : -rai ou -rais ?" }
+      ]
+    },
+    {
+      "id": "francais-temps-composes",
+      "nom": "La Clairière des Temps composés",
+      "chapitre": "Temps composés de l'indicatif",
+      "niveau": "5e",
+      "notions": [
+        { "id": "tc-auxiliaire", "nom": "Choisir l'auxiliaire être ou avoir" },
+        { "id": "tc-passe-compose", "nom": "Passé composé" },
+        { "id": "tc-plus-que-parfait", "nom": "Plus-que-parfait" },
+        { "id": "tc-anterieurs", "nom": "Futur antérieur et passé antérieur" },
+        { "id": "tc-correspondance", "nom": "Associer temps simple et temps composé" }
+      ]
+    },
+    {
+      "id": "francais-modes",
+      "nom": "Le Puits des Modes",
+      "chapitre": "Impératif, conditionnel et subjonctif",
+      "niveau": "4e",
+      "notions": [
+        { "id": "mode-imperatif", "nom": "L'impératif" },
+        { "id": "mode-conditionnel", "nom": "Le conditionnel" },
+        { "id": "mode-subjonctif-forme", "nom": "Conjuguer au subjonctif présent" },
+        { "id": "mode-subjonctif-emploi", "nom": "Quand employer le subjonctif" },
+        { "id": "mode-reconnaitre", "nom": "Reconnaître le mode d'un verbe" }
+      ]
+    },
+    {
+      "id": "francais-valeurs-temps",
+      "nom": "Le Sablier des Récits",
+      "chapitre": "Valeurs des temps et des modes",
+      "niveau": "3e",
+      "notions": [
+        { "id": "val-present", "nom": "Les valeurs du présent" },
+        { "id": "val-recit", "nom": "Imparfait et passé simple dans le récit" },
+        { "id": "val-accompli", "nom": "Accompli et non accompli" },
+        { "id": "val-conditionnel", "nom": "Les valeurs du conditionnel" },
+        { "id": "val-subjonctif", "nom": "Subjonctif après certaines conjonctions" }
+      ]
+    },
+    {
+      "id": "francais-homophones",
+      "nom": "L'Écho des Homophones",
+      "chapitre": "Homophones grammaticaux",
+      "niveau": "5e",
+      "notions": [
+        { "id": "hom-a-et-son-on", "nom": "a/à, et/est, son/sont, on/ont" },
+        { "id": "hom-ces-ses-ce-se", "nom": "ces/ses/c'est/s'est, ce/se" },
+        { "id": "hom-leur-ou-la", "nom": "leur/leurs, ou/où, la/l'a/là" },
+        { "id": "hom-quand-peu-sans", "nom": "quand/quant/qu'en, peu/peut/peux, sans/s'en" },
+        { "id": "hom-verbaux", "nom": "-é, -er, -ez, -ait : la fin des verbes" }
+      ]
+    },
+    {
+      "id": "francais-lexique",
+      "nom": "La Bibliothèque des Racines",
+      "chapitre": "Formation et sens des mots",
+      "niveau": "4e",
+      "notions": [
+        { "id": "lex-prefixes", "nom": "Les préfixes" },
+        { "id": "lex-suffixes", "nom": "Les suffixes" },
+        { "id": "lex-etymologie", "nom": "Familles de mots et étymologie" },
+        { "id": "lex-sens", "nom": "Sens propre, sens figuré, polysémie" },
+        { "id": "lex-relations", "nom": "Synonymes, antonymes et niveaux de langue" }
+      ]
+    },
+    {
+      "id": "francais-figures",
+      "nom": "Le Théâtre des Figures",
+      "chapitre": "Figures de style",
+      "niveau": "4e",
+      "notions": [
+        { "id": "fig-analogie", "nom": "Comparaison, métaphore et personnification" },
+        { "id": "fig-exageration", "nom": "Hyperbole, litote et euphémisme" },
+        { "id": "fig-opposition", "nom": "Antithèse et oxymore" },
+        { "id": "fig-repetition", "nom": "Anaphore, énumération et gradation" }
+      ]
+    },
+    {
+      "id": "francais-discours",
+      "nom": "La Fontaine des Paroles",
+      "chapitre": "Discours rapporté",
+      "niveau": "4e",
+      "notions": [
+        { "id": "dr-direct", "nom": "Le discours direct" },
+        { "id": "dr-indirect", "nom": "Passer au discours indirect" },
+        { "id": "dr-temps", "nom": "La concordance des temps" },
+        { "id": "dr-reperes", "nom": "Changer les pronoms et les indicateurs de temps" },
+        { "id": "dr-indirect-libre", "nom": "Le discours indirect libre" }
+      ]
+    },
+    {
+      "id": "francais-lire-recit",
+      "nom": "La Tour du Narrateur",
+      "chapitre": "Lire et analyser un récit",
+      "niveau": "3e",
+      "notions": [
+        { "id": "rec-narrateur", "nom": "Auteur, narrateur et personnage" },
+        { "id": "rec-focalisation", "nom": "Les points de vue (focalisations)" },
+        { "id": "rec-enonciation", "nom": "Situation d'énonciation" },
+        { "id": "rec-implicite", "nom": "Comprendre l'implicite" },
+        { "id": "rec-genres", "nom": "Genres et registres" }
+      ]
+    },
+    {
+      "id": "francais-argumenter",
+      "nom": "L'Arène des Arguments",
+      "chapitre": "Argumentation",
+      "niveau": "3e",
+      "notions": [
+        { "id": "arg-these", "nom": "Thèse, argument et exemple" },
+        { "id": "arg-connecteurs", "nom": "Les connecteurs logiques" },
+        { "id": "arg-convaincre", "nom": "Convaincre ou persuader" },
+        { "id": "arg-modalisation", "nom": "La modalisation" },
+        { "id": "arg-redaction", "nom": "Organiser une rédaction argumentative" }
       ]
     }
   ]

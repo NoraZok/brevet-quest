@@ -354,11 +354,6 @@ a { color: var(--turquoise); }
    Étape 2 : zones, sessions, correction, Grimoire
    ========================================================== */
 
-.royaume__zones:not(:empty) { margin-top: 14px; border-top: 1px solid var(--bordure); padding-top: 12px; }
-.zone + .zone { margin-top: 14px; }
-.zone__nom { font-family: var(--police-titre); font-weight: 700; color: var(--or); margin-bottom: 2px; }
-.zone__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
-.zone__actions .bouton { flex: 1 1 140px; }
 
 .lien-retour {
   display: inline-flex; align-items: center;
@@ -513,3 +508,126 @@ a { color: var(--turquoise); }
 
 .dialogue--grand { width: min(96vw, 560px); max-height: 88dvh; }
 .dialogue--grand .dialogue__actions { position: sticky; bottom: -20px; padding: 12px 0 4px; background: var(--surface); }
+
+/* ==========================================================
+   Étape 3 : progression (carte, zones, notions, quêtes)
+   ========================================================== */
+
+.texte-braise { color: var(--braise); }
+.texte-turquoise { color: var(--turquoise); }
+.bouton--petit { min-height: var(--tactile); padding: 6px 12px; font-size: .9rem; }
+
+/* --- Onglets des royaumes --- */
+.onglets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: var(--espace); }
+.onglet {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  min-height: var(--tactile); padding: 8px 2px;
+  border-radius: var(--rayon-petit); border: 1px solid var(--bordure);
+  background: var(--fond-2); color: var(--texte-2);
+  font-size: .72rem; font-weight: 800; text-align: center; text-decoration: none; line-height: 1.15;
+}
+.onglet .royaume__embleme { width: 34px; height: 34px; }
+.onglet[aria-current="page"] { border-color: var(--or); color: var(--texte); background: var(--surface-2); box-shadow: 0 0 12px rgba(242, 184, 75, .25); }
+.onglet--scelle { opacity: .6; }
+
+.carte-niveau { font-size: 1rem; color: var(--texte-2); margin: 18px 0 8px; }
+
+/* --- Zones sur la carte --- */
+.zones { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.zone {
+  display: flex; align-items: center; gap: 8px;
+  border: 1px solid var(--bordure); border-left: 4px solid var(--bordure-2);
+  border-radius: var(--rayon-petit); background: var(--surface);
+  padding-right: 8px;
+}
+.zone__lien { flex: 1; display: grid; gap: 4px; padding: 10px 12px; color: var(--texte); text-decoration: none; min-height: var(--tactile); }
+.zone__ligne { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.zone__nom { font-family: var(--police-titre); font-weight: 700; color: var(--or); }
+.zone__chapitre { color: var(--texte-2); font-size: .85rem; }
+.zone__maitrise { flex: 0 0 72px; height: 6px; border-radius: 999px; background: var(--fond-2); overflow: hidden; border: 1px solid var(--bordure); }
+.zone__maitrise span { display: block; height: 100%; background: var(--turquoise); }
+.zone--brouillard { border-left-color: var(--bordure); background: repeating-linear-gradient(135deg, var(--surface), var(--surface) 10px, var(--fond-2) 10px, var(--fond-2) 20px); }
+.zone--brouillard .zone__nom { color: var(--texte-2); }
+.zone--vue { border-left-color: var(--violet); }
+.zone--en-cours { border-left-color: var(--turquoise); }
+.zone--gardien { border-left-color: var(--braise); }
+.zone--conquise { border-left-color: var(--or); }
+.zone--menacee { border-left-color: var(--danger); }
+
+/* --- États --- */
+.etat {
+  display: inline-block; padding: 1px 8px; border-radius: 999px;
+  font-size: .75rem; font-weight: 800; border: 1px solid currentColor; white-space: nowrap;
+}
+.etat--brouillard { color: var(--texte-2); }
+.etat--vue { color: var(--violet); }
+.etat--en-cours { color: var(--turquoise); }
+.etat--gardien { color: var(--braise); }
+.etat--conquise { color: var(--or); }
+.etat--menacee { color: var(--danger); }
+
+/* --- Pastilles et étoiles --- */
+.pastilles { display: inline-flex; gap: 4px; flex: none; }
+.pastille { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--bordure-2); background: var(--fond-2); }
+.pastille--pleine { border-color: #8FEFE2; background: radial-gradient(circle at 35% 35%, #DFFFF9, var(--turquoise) 60%, #1E7A6E); box-shadow: 0 0 6px rgba(63, 193, 176, .6); }
+.etoiles { display: inline-flex; gap: 2px; flex: none; }
+.etoile { width: 16px; height: 16px; fill: var(--fond-2); stroke: var(--bordure-2); stroke-width: 1.5; }
+.etoile--pleine { fill: var(--or); stroke: #FFE2A3; filter: drop-shadow(0 0 3px rgba(242, 184, 75, .6)); }
+
+/* --- Préparer la session --- */
+.zone-tete h1 { margin-bottom: 2px; }
+.zone-tete__etat { display: flex; align-items: center; gap: 10px; }
+.notions { list-style: none; padding: 0; margin: 0 0 10px; }
+.notion { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--bordure); }
+.notion:last-child { border-bottom: 0; }
+.notion__nom { font-weight: 700; }
+.notion--perte .notion__nom { color: var(--danger); }
+.modes { display: grid; gap: 10px; }
+.mode {
+  display: grid; gap: 2px; padding: 12px 14px; min-height: var(--tactile);
+  border-radius: var(--rayon-petit); border: 1px solid var(--bordure-2);
+  background: var(--fond-2); color: var(--texte); text-decoration: none;
+}
+.mode__nom { font-family: var(--police-titre); font-weight: 700; color: var(--turquoise); }
+.mode__detail { color: var(--texte-2); font-size: .88rem; }
+.mode:active { transform: scale(.98); }
+.mode--or { border-color: var(--or); background: linear-gradient(180deg, rgba(242, 184, 75, .16), var(--fond-2)); }
+.mode--or .mode__nom { color: var(--or); }
+.mode--desactive { opacity: .55; }
+.carte--gardien { border-color: var(--braise); box-shadow: var(--ombre), 0 0 18px rgba(255, 138, 76, .2); }
+.session__mode { color: var(--texte-2); font-size: .82rem; font-weight: 700; margin: 6px 0 0; }
+
+/* --- Quêtes --- */
+.quetes { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.quete__lien {
+  display: flex; gap: 12px; align-items: center; padding: 10px 12px; min-height: var(--tactile);
+  border-radius: var(--rayon-petit); border: 1px solid var(--bordure-2); background: var(--fond-2);
+  color: var(--texte); text-decoration: none;
+}
+.quete__case {
+  flex: none; width: 26px; height: 26px; border-radius: 6px; border: 2px solid var(--or);
+  display: grid; place-items: center; color: #2A1A05; font-weight: 900;
+}
+.quete--faite .quete__case { background: var(--or); }
+.quete--faite .quete__titre { color: var(--texte-2); }
+.quete__texte { display: grid; gap: 2px; }
+.quete__titre { font-family: var(--police-titre); font-weight: 700; color: var(--or); font-size: .95rem; }
+.quete__detail { font-size: .9rem; }
+.quete--patrouille .quete__case { border-color: var(--danger); }
+.quete--patrouille .quete__titre { color: var(--danger); }
+.quete--eclaireur .quete__case { border-color: var(--violet); }
+.quete--eclaireur .quete__titre { color: var(--violet); }
+
+/* --- Bilan --- */
+.evenement h2 { margin-bottom: 4px; }
+.evenement--or { border-color: var(--or); box-shadow: var(--ombre), 0 0 24px rgba(242, 184, 75, .3); }
+.evenement--or h2 { color: var(--or); }
+.evenement--turquoise { border-color: var(--turquoise); }
+.evenement--turquoise h2 { color: var(--turquoise); }
+.evenement--braise { border-color: var(--braise); }
+.evenement--braise h2 { color: var(--braise); }
+
+/* --- Outils de test --- */
+.outils-test summary { cursor: pointer; min-height: var(--tactile); display: flex; align-items: center; }
+.outils-test summary h2 { display: inline; margin: 0; font-size: 1rem; color: var(--texte-2); }
+.outils-test[open] summary { margin-bottom: 8px; }

@@ -6,7 +6,10 @@
 // on ajoute une migration ci-dessous : les anciennes sauvegardes sont alors
 // converties automatiquement, sans rien perdre.
 
-export const SCHEMA_VERSION = 2;
+import { versIso } from './dates.js';
+import { appliquerResultats } from './progression.js';
+
+export const SCHEMA_VERSION = 3;
 
 /**
  * MIGRATIONS[n] transforme une sauvegarde du schéma n en schéma n + 1.
@@ -17,6 +20,22 @@ const MIGRATIONS = {
   1: (s) => {
     s.revanche = [];
     s.historique = [];
+    return s;
+  },
+  // v0.3.0 : progression (maîtrise des notions, zones, quêtes). La maîtrise est
+  // reconstruite à partir des sessions déjà jouées.
+  2: (s) => {
+    s.notions = {};
+    s.zones = {};
+    s.quetes = { jour: null, liste: [] };
+    s.rappelVuLe = null;
+    s.parametres.decalageJours = 0;
+    for (const h of s.historique) {
+      h.jour = versIso(new Date(h.date));
+      h.mode = 'standard';
+      appliquerResultats(s.notions, h.resultats, h.jour);
+      (s.zones[h.zone] || (s.zones[h.zone] = {})).jouee = true;
+    }
     return s;
   },
 };
@@ -35,11 +54,20 @@ export function nouvelleSauvegarde() {
     parametres: {
       dateBrevet: null,   // AAAA-MM-JJ, réglée par le joueur
       dateSprint: null,   // null = par défaut (1er avril)
+      decalageJours: 0,   // outils de test : jours ajoutés à la date du téléphone
     },
     // Questions ratées : { q, zone, depuis } (q = identifiant de la question).
     revanche: [],
-    // Sessions terminées : { date, zone, duree, resultats: [{ q, n, ok }], comboMax }.
+    // Sessions terminées : { date, jour, zone, mode, duree, resultats: [{ q, n, ok }], comboMax }.
     historique: [],
+    // Maîtrise par notion : { m: 0 à 3, jour, ok, ko, gain, perte }.
+    notions: {},
+    // Par zone : { vu, jouee, conquiseLe, palier, revision, heroique }.
+    zones: {},
+    // Quêtes du jour : { jour, liste: [{ id, type, zone, mode, faite }] }.
+    quetes: { jour: null, liste: [] },
+    // Dernier rappel d'Orla pour marquer les chapitres « Vu en classe ».
+    rappelVuLe: null,
   };
 }
 
@@ -67,6 +95,11 @@ export function migrer(sauvegarde) {
   s.parametres = { ...defaut.parametres, ...(s.parametres || {}) };
   if (!Array.isArray(s.revanche)) s.revanche = [];
   if (!Array.isArray(s.historique)) s.historique = [];
+  for (const cle of ['notions', 'zones']) {
+    if (!s[cle] || typeof s[cle] !== 'object' || Array.isArray(s[cle])) s[cle] = {};
+  }
+  if (!s.quetes || !Array.isArray(s.quetes.liste)) s.quetes = { jour: null, liste: [] };
+  if (!Number.isInteger(s.parametres.decalageJours)) s.parametres.decalageJours = 0;
   return s;
 }
 

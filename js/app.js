@@ -5,6 +5,7 @@ import { initMisesAJour } from './lib/mises-a-jour.js';
 import { typoArbre } from './lib/typo.js';
 import { toast } from './lib/ui.js';
 import { esc } from './lib/dom.js';
+import { reglerDecalage } from './lib/dates.js';
 
 import * as bienvenue from './screens/bienvenue.js';
 import * as qg from './screens/qg.js';
@@ -14,8 +15,9 @@ import * as marchand from './screens/marchand.js';
 import * as parametres from './screens/parametres.js';
 import * as session from './screens/session.js';
 import * as grimoire from './screens/grimoire.js';
+import * as zone from './screens/zone.js';
 
-const ROUTES = { qg, carte, heros, marchand, parametres, session, grimoire };
+const ROUTES = { qg, carte, heros, marchand, parametres, session, grimoire, zone };
 const ROUTE_PAR_DEFAUT = 'qg';
 
 const etat = { sauvegarde: null, dejaAffiche: false, nettoyage: null };
@@ -54,6 +56,7 @@ function afficher() {
   const { nom, params } = premierLancement ? { nom: 'bienvenue', params: [] } : routeCourante();
   const module = premierLancement ? bienvenue : ROUTES[nom];
   const pleinEcran = premierLancement || !!module.PLEIN_ECRAN;
+  reglerDecalage(etat.sauvegarde.parametres.decalageJours);
 
   // L'écran précédent arrête ses chronomètres éventuels.
   if (etat.nettoyage) etat.nettoyage();

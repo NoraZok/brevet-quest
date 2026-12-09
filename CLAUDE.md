@@ -224,7 +224,7 @@ Vérifié sur les textes officiels (programme du cycle 4 de 2020, repères annue
 
 ## 8. Ordre de construction
 
-Faire un commit (et une pull request) à chaque étape, et la faire tester au parent sur le téléphone Android avant d'enchaîner.
+Faire un commit à chaque étape. Décision du parent (décembre 2026) : les tests sur téléphone sont regroupés en 3 séries, avec une pull request par série : **étapes 3 + 4**, puis **5 + 6**, puis **7**.
 
 1. **Socle** : structure du dépôt, PWA (manifest, icônes, service worker, hors ligne), styles de base, polices, navigation entre écrans, sauvegarde versionnée + export/import, écran Paramètres, message de mise à jour. Déploiement GitHub Pages et test d'installation sur Android.
 2. **Moteur de questions** : formats QCM, Trouve l'erreur, Éclair, Remise en ordre ; correction (explication + règle + Grimoire) ; écran de récompenses.
@@ -270,3 +270,16 @@ Repères pour les prochaines étapes :
 - **Sauvegarde v2** : `revanche` (questions ratées, retirées une fois réussies) et `historique` (sessions terminées, avec le résultat de chaque réponse par notion : base pour la maîtrise de l'étape 3).
 - **Écrans plein écran** : un écran peut exporter `PLEIN_ECRAN`, `ONGLET` (onglet du menu à mettre en valeur) et renvoyer une fonction de nettoyage (chronomètres).
 - `node tools/verifier.mjs` vérifie aussi tout le contenu (`tools/verifier-contenu.mjs`).
+
+Étapes 3 et 4 (progression et contenu), validé par le parent :
+
+- **Maîtrise** (0 à 3 pastilles par notion) : une pastille par jour au plus, si ce jour-là la notion a au moins 2 bonnes réponses et au plus 1 erreur ; une pastille perdue (au plus une par jour) si au moins 2 erreurs et plus d'erreurs que de bonnes réponses. Logique dans `js/lib/progression.js`.
+- **États d'une zone** : brouillard (zone de 3e non marquée) → vue en classe (5e/4e par défaut) → en cours → gardien prêt (toutes les notions ≥ 2) → conquise → menacée.
+- **Épreuve du gardien** (boss provisoire, habillage de combat à l'étape 5) : 10 questions sans Éclair, 80 % pour conquérir. Étoiles : 1 à la conquête, 2 quand toutes les notions sont à 3, 3 avec le boss héroïque (étape 5).
+- **Révision espacée** : menacée au bout de 3, 7, 21 puis 60 jours. Défense réussie (80 %) → palier suivant ; ratée → palier précédent, la zone reste menacée.
+- **Jauges** : À jour = maîtrise des zones vues en classe ; Prêt pour le brevet = tout le programme ouvert, zone menacée comptée pour moitié.
+- **Quêtes du jour** (`js/lib/quetes.js`) : Revanche, sinon gardien, sinon zone la plus fragile ; Patrouille (zone menacée) ; Éclaireur (zone en brouillard, facultatif).
+- **Modes** : Rapide 5, Standard 10, Points faibles 6 à 12, Tout revoir 15 à 25, Revanche (12 max), Gardien. Une rafale Éclair au plus par tranche de 5 questions.
+- **Outils de test** (Paramètres, repliés) : « +1 jour », « +7 jours » ; `parametres.decalageJours` décale la date de l'app.
+- **Sauvegarde v3** : `notions`, `zones`, `quetes`, `rappelVuLe`, et `jour`/`mode` dans l'historique (maîtrise reconstruite depuis l'historique à la migration).
+- **Contenu** : la liste des zones est dans `data/royaumes/` (24 en maths, 19 en français) ; consignes de rédaction des questions détaillées en section 6.

@@ -3,7 +3,7 @@
 import { esc } from '../lib/dom.js';
 import { confirmer } from '../lib/ui.js';
 import { typoArbre } from '../lib/typo.js';
-import { dateLongue, sprintParDefaut, depuisIso } from '../lib/dates.js';
+import { dateLongue, sprintParDefaut, depuisIso, aujourdhui, reglerDecalage } from '../lib/dates.js';
 import { nouvelleSauvegarde, stockageEstPersistant, demanderStockagePersistant } from '../lib/store.js';
 import { telecharger, partager, partageDisponible, lireFichier } from '../lib/fichier-sauvegarde.js';
 
@@ -79,6 +79,17 @@ export function afficher(ecran, ctx) {
       <button type="button" class="bouton bouton--danger bouton--plein" id="bouton-reinitialiser">Réinitialiser la partie</button>
     </section>
 
+    <details class="carte outils-test">
+      <summary><h2>Outils de test (parents)</h2></summary>
+      <p class="texte-2 petit">Pour vérifier la révision espacée sans attendre : l'app fait comme si on était plus tard. Pense à revenir à aujourd'hui après le test.</p>
+      <p class="petit">Date de l'app : <strong id="date-test">${esc(dateLongue(aujourdhui()))}</strong>${parametres.decalageJours ? ` (+${parametres.decalageJours} jour${parametres.decalageJours > 1 ? 's' : ''})` : ''}</p>
+      <div class="rangee">
+        <button type="button" class="bouton" data-jours="1">+1 jour</button>
+        <button type="button" class="bouton" data-jours="7">+7 jours</button>
+        <button type="button" class="bouton bouton--discret" data-jours="0" ${parametres.decalageJours ? '' : 'disabled'}>Revenir à aujourd'hui</button>
+      </div>
+    </details>
+
     <section class="carte">
       <h2>À propos</h2>
       <p class="petit">Brevet Quest, version ${esc(self.APP_VERSION)}</p>
@@ -144,6 +155,19 @@ export function afficher(ecran, ctx) {
     ctx.toast('La partie a été réinitialisée.');
     ctx.naviguer('qg');
   });
+
+  // --- Outils de test ---
+  ecran.querySelectorAll('[data-jours]').forEach((b) => b.addEventListener('click', async () => {
+    const n = Number(b.dataset.jours);
+    await ctx.modifier((sv) => {
+      sv.parametres.decalageJours = n ? sv.parametres.decalageJours + n : 0;
+    });
+    reglerDecalage(ctx.sauvegarde.parametres.decalageJours);
+    ctx.toast(n ? `L'app avance de ${n} jour${n > 1 ? 's' : ''}.` : 'L\'app est revenue à la date du jour.');
+    ctx.rafraichir();
+    const details = document.querySelector('.outils-test');
+    if (details) details.open = true;
+  }));
 
   // --- Infos de stockage ---
   stockageEstPersistant().then((persistant) => {

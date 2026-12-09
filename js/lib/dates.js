@@ -13,16 +13,40 @@ export function depuisIso(iso) {
   return d.getMonth() === m - 1 ? d : null;
 }
 
+// Décalage en jours, réglable dans les outils de test des Paramètres
+// (pour vérifier la révision espacée sans attendre).
+let decalageJours = 0;
+
+export function reglerDecalage(jours) {
+  decalageJours = Number.isInteger(jours) ? jours : 0;
+}
+
+export function decalage() {
+  return decalageJours;
+}
+
 export function aujourdhui() {
-  return versIso(new Date());
+  const d = new Date();
+  d.setDate(d.getDate() + decalageJours);
+  return versIso(d);
+}
+
+/** `iso` + `jours` jours (AAAA-MM-JJ). */
+export function ajouterJours(iso, jours) {
+  const d = depuisIso(iso);
+  d.setDate(d.getDate() + jours);
+  return versIso(d);
+}
+
+/** Nombre de jours de `a` à `b` (positif si `b` est après `a`). */
+export function ecartJours(a, b) {
+  return Math.round((depuisIso(b) - depuisIso(a)) / 86400000);
 }
 
 /** Nombre de jours entre aujourd'hui et `iso` (négatif si la date est passée). */
 export function joursJusqua(iso) {
-  const cible = depuisIso(iso);
-  if (!cible) return null;
-  const auj = depuisIso(aujourdhui());
-  return Math.round((cible - auj) / 86400000);
+  if (!depuisIso(iso)) return null;
+  return ecartJours(aujourdhui(), iso);
 }
 
 const formatLong = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
