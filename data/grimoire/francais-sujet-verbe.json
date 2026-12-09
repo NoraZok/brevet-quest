@@ -1,0 +1,46 @@
+{
+  "zone": "francais-sujet-verbe",
+  "titre": "L'accord du verbe avec son sujet",
+  "regles": [
+    {
+      "titre": "Trouver le sujet",
+      "texte": "Le verbe s'accorde en **personne** et en **nombre** avec son sujet. Pour trouver le sujet, pose la question **« Qui est-ce qui… ? »** (ou « Qu'est-ce qui… ? ») devant le verbe."
+    },
+    {
+      "titre": "Sujet éloigné du verbe",
+      "texte": "Le verbe s'accorde avec le **noyau** du sujet, pas avec le mot placé juste avant lui : « Le chef **des archers** rassemble ses hommes. » Attention aux **pronoms compléments** (me, te, nous, vous, le, la, les, leur) placés devant le verbe : ce ne sont pas des sujets. « Les loups **nous** observent. »"
+    },
+    {
+      "titre": "Sujet placé après le verbe",
+      "texte": "Le sujet est souvent **inversé** : dans une question (« Où habitent tes grands-parents ? »), dans une incise (« dirent les guides »), après un complément de lieu (« Dans la grotte dorment trois dragons ») ou après « où » et « que ». Remets la phrase dans l'ordre habituel pour trouver le sujet."
+    },
+    {
+      "titre": "Le pronom relatif « qui »",
+      "texte": "« Qui » sujet prend la **personne et le nombre de son antécédent**, le mot qu'il remplace : « C'est **moi** qui **ai** la clé », « C'est **toi** qui **as** gagné », « **Nous** qui **avons** voyagé »."
+    },
+    {
+      "titre": "Plusieurs sujets",
+      "texte": "Plusieurs sujets coordonnés entraînent le **pluriel** : « Grimbold et son apprenti ouvrent ». Si « moi » (ou « nous ») en fait partie, on accorde avec **nous** : « Toi et moi partirons ». Si « toi » (ou « vous ») en fait partie sans « moi », on accorde avec **vous** : « Ton ami et toi viendrez »."
+    },
+    {
+      "titre": "« On » et les noms collectifs",
+      "texte": "« On » est toujours suivi d'un verbe à la **3e personne du singulier**, même s'il veut dire « nous » : « On avance ». « Chacun » aussi : « Chacun choisit ». Un nom collectif au singulier employé seul (la foule, l'armée, le peuple) commande un verbe au singulier : « La foule acclame ». Après « la plupart des… », le verbe se met au pluriel."
+    }
+  ],
+  "methode": [
+    "Repère le verbe conjugué.",
+    "Pose la question « Qui est-ce qui… ? » pour trouver le sujet, même s'il est éloigné ou placé après le verbe.",
+    "Si le sujet est « qui », cherche son antécédent.",
+    "Remplace le sujet par le pronom personnel qui convient (je, tu, il, nous, vous, ils).",
+    "Accorde le verbe avec ce pronom."
+  ],
+  "exemple": {
+    "enonce": "« Dans la tour (vivre, présent) les apprentis qui (étudier, présent) les runes. »",
+    "solution": [
+      "Qui est-ce qui vit ? « les apprentis », placé après le verbe : ils, donc « vivent ».",
+      "Le sujet de « étudier » est « qui », dont l'antécédent est « les apprentis » : ils, donc « étudient ».",
+      "On écrit : « Dans la tour vivent les apprentis qui étudient les runes. »"
+    ]
+  },
+  "piege": "Accorder le verbe avec le mot le plus proche au lieu du vrai sujet : « Le bruit des sabots réveille », pas « réveillent ». Et « C'est moi qui ai », jamais « C'est moi qui a »."
+}

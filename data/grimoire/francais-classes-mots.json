@@ -1,0 +1,46 @@
+{
+  "zone": "francais-classes-mots",
+  "titre": "Les classes de mots",
+  "regles": [
+    {
+      "titre": "Classe ou fonction ?",
+      "texte": "La **classe** (ou nature) d'un mot dit ce qu'il **est** : nom, verbe, adjectif… La **fonction** dit le **rôle** d'un groupe dans la phrase : sujet, COD… Un même mot peut appartenir à plusieurs classes : « le » est article dans « le livre » et pronom dans « je le lis ». Regarde donc toujours le mot **dans sa phrase**."
+    },
+    {
+      "titre": "Nom, verbe, adjectif",
+      "texte": "Le **nom** désigne un être, une chose ou une idée ; il est souvent précédé d'un déterminant (la forêt, le courage). Le **verbe** est le seul mot qui **se conjugue** (il change selon la personne et le temps). L'**adjectif** qualifie un nom et **s'accorde** avec lui (une cape légère)."
+    },
+    {
+      "titre": "Les déterminants",
+      "texte": "Ils se placent **devant le nom**. Articles : **défini** (le, la, l', les), **indéfini** (un, une, des), **partitif** (du, de la, de l' : quantité qu'on ne compte pas), **défini contracté** (au = à + le, aux = à + les, du = de + le, des = de + les). Déterminants **possessifs** (mon, ta, leur…), **démonstratifs** (ce, cet, cette, ces), **interrogatifs** et **exclamatifs** (quel, quelle…), **indéfinis** (chaque, plusieurs, quelques…), **numéraux** (deux, douze…)."
+    },
+    {
+      "titre": "Les pronoms",
+      "texte": "Ils **remplacent** un nom ou désignent une personne, sans l'accompagner. Pronoms **personnels** (je, tu, il, le, la, lui, leur…), **possessifs** (le mien, la tienne…), **démonstratifs** (celui, celle-ci, cela…), **relatifs** (qui, que, dont, où, lequel : ils reprennent un antécédent), **interrogatifs** (qui ? que ? lequel ?), **indéfinis** (personne, rien, chacun, quelqu'un…)."
+    },
+    {
+      "titre": "Les mots invariables",
+      "texte": "L'**adverbe** modifie un verbe, un adjectif, un adverbe ou la phrase (très, vite, hier, souvent, bientôt). La **préposition** introduit un complément (à, de, pour, sans, avec, dans, sous, chez, vers…). La **conjonction de coordination** relie deux éléments de même niveau : **mais, ou, et, or, ni, car**. La **conjonction de subordination** introduit une proposition subordonnée : que, quand, si, comme, lorsque, puisque, parce que, avant que…"
+    }
+  ],
+  "methode": [
+    "Lis le mot dans sa phrase, jamais isolé.",
+    "Change le temps de la phrase : si le mot change, c'est un verbe.",
+    "Est-il devant un nom ? C'est un déterminant. Remplace-t-il un nom ? C'est un pronom.",
+    "Qualifie-t-il un nom en s'accordant avec lui ? C'est un adjectif.",
+    "S'il est invariable : modifie-t-il un mot (adverbe), introduit-il un complément (préposition) ou relie-t-il deux éléments (conjonction) ?"
+  ],
+  "exemple": {
+    "enonce": "Donne la classe de chaque mot : « Ce vieux marchand nous vend souvent ses lanternes. »",
+    "solution": [
+      "Ce : déterminant démonstratif (devant le nom « marchand »).",
+      "vieux : adjectif (qualifie « marchand »).",
+      "marchand : nom commun.",
+      "nous : pronom personnel.",
+      "vend : verbe vendre au présent.",
+      "souvent : adverbe (invariable, modifie le verbe).",
+      "ses : déterminant possessif ; lanternes : nom commun."
+    ]
+  },
+  "piege": "Confondre déterminant et pronom avec « le, la, les, leur ». Devant un nom, c'est un déterminant (« leur carte », « les clés ») ; devant un verbe, c'est un pronom (« je leur parle », « je les vois »). Autre piège : « du » et « des » peuvent être des articles partitifs ou indéfinis (« du pain », « des gardes »), ou des articles contractés (« la porte du château » = de + le)."
+}

@@ -1,0 +1,44 @@
+{
+  "zone": "francais-fonctions",
+  "titre": "Les fonctions dans la phrase",
+  "regles": [
+    {
+      "titre": "Le sujet",
+      "texte": "Le sujet **commande l'accord du verbe**. On le trouve avec « **Qui est-ce qui… ?** » ou « **C'est… qui** ». Il peut être un groupe nominal, un pronom ou un infinitif (« Lire l'apaise »). Il peut être **éloigné** du verbe ou **inversé**, placé après lui (« Au loin gronde l'orage »)."
+    },
+    {
+      "titre": "COD et COI",
+      "texte": "Ils complètent le verbe. Le **COD** s'y rattache **sans préposition** (le verbe + qui ? quoi ?). Le **COI** est introduit par une **préposition**, souvent à ou de (obéir à, parler de, se souvenir de). Pronoms : **le, la, les** sont COD ; **lui, leur** sont COI ; me, te, nous, vous dépendent de la construction du verbe."
+    },
+    {
+      "titre": "L'attribut du sujet",
+      "texte": "Après un **verbe d'état** (être, paraître, sembler, devenir, demeurer, rester, avoir l'air…), l'attribut donne une caractéristique du **sujet** : « Ce chemin semble **dangereux** ». L'adjectif attribut s'accorde avec le sujet. Un verbe d'état n'a **jamais de COD**."
+    },
+    {
+      "titre": "L'attribut du COD",
+      "texte": "Il donne une caractéristique du **COD**, avec des verbes comme élire, nommer, rendre, trouver, juger, déclarer : « On a élu Orla **gardienne** ». Test : remplace le COD par un pronom ; l'attribut **reste en dehors** (« On l'a élue gardienne »)."
+    },
+    {
+      "titre": "Les expansions du nom",
+      "texte": "L'**épithète** est un adjectif accolé au nom (un grimoire **poussiéreux**). Le **complément du nom** complète un nom, souvent avec une préposition (une armure **d'argent**, une tasse **à thé**). L'**apposition** est détachée par des virgules et désigne la même réalité que le nom (Orla, **la chouette archiviste**, veille)."
+    }
+  ],
+  "methode": [
+    "Repère le verbe conjugué et trouve son sujet avec « Qui est-ce qui… ? ».",
+    "Si le verbe est un verbe d'état, ce qui caractérise le sujet est attribut du sujet.",
+    "Sinon, cherche ce qui complète le verbe : sans préposition, c'est un COD ; avec préposition, c'est un COI.",
+    "Si un groupe dit ce qu'est le COD (élire, nommer, trouver…), remplace le COD par un pronom pour vérifier l'attribut du COD.",
+    "Pour les groupes qui complètent un nom, choisis entre épithète, complément du nom et apposition."
+  ],
+  "exemple": {
+    "enonce": "Analyse « Le jeune forgeron trouve cette épée de bronze trop lourde. »",
+    "solution": [
+      "Verbe : « trouve ». Qui est-ce qui trouve ? « Le jeune forgeron » : sujet.",
+      "« jeune » : épithète du nom « forgeron ».",
+      "Il trouve quoi ? « cette épée de bronze » : COD (sans préposition).",
+      "« de bronze » : complément du nom « épée ».",
+      "« Il la trouve trop lourde » : « trop lourde » reste hors du pronom, c'est un attribut du COD."
+    ]
+  },
+  "piege": "Confondre attribut et COD : dans « Il devient chevalier », « chevalier » est attribut du sujet, car il désigne la même personne que le sujet et « devenir » est un verbe d'état. Autre piège : « me, te, nous, vous » peuvent être COD ou COI : « il me voit » (voir quelqu'un : COD), « il me parle » (parler à quelqu'un : COI)."
+}

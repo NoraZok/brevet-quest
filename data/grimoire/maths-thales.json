@@ -1,0 +1,43 @@
+{
+  "zone": "maths-thales",
+  "titre": "Le théorème de Thalès (triangles emboîtés)",
+  "regles": [
+    {
+      "titre": "La configuration",
+      "texte": "ABC est un triangle, M est sur [AB] et N est sur [AC]. Si **(MN) // (BC)**, le petit triangle AMN est une **réduction** du grand triangle ABC : ils ont le sommet A en commun."
+    },
+    {
+      "titre": "Le théorème de Thalès",
+      "texte": "Si M est sur [AB], N est sur [AC] et (MN) // (BC), alors **AM/AB = AN/AC = MN/BC**. En haut, les longueurs du petit triangle ; en bas, celles du grand."
+    },
+    {
+      "titre": "Calculer une longueur",
+      "texte": "On garde deux rapports : celui qu'on connaît entièrement et celui qui contient la longueur cherchée. Puis **produit en croix** : si a/b = c/x, alors **x = b × c ÷ a**."
+    },
+    {
+      "titre": "La réciproque : prouver un parallélisme",
+      "texte": "Si A, M, B et A, N, C sont **alignés dans le même ordre** et si **AM/AB = AN/AC**, alors **(MN) // (BC)**."
+    },
+    {
+      "titre": "Prouver que deux droites ne sont pas parallèles",
+      "texte": "Si **AM/AB ≠ AN/AC**, alors (MN) et (BC) **ne sont pas parallèles** : si elles l'étaient, le théorème donnerait l'égalité. Pour comparer deux quotients, utilise les **produits en croix**, jamais des arrondis."
+    }
+  ],
+  "methode": [
+    "Repère le sommet commun et les deux droites parallèles (ou à tester).",
+    "Écris les rapports : petit triangle en haut, grand triangle en bas.",
+    "Remplace par les longueurs connues.",
+    "Pour calculer : fais le produit en croix. Pour tester un parallélisme : calcule séparément les deux rapports.",
+    "Conclus, avec l'unité, et vérifie que le résultat est cohérent (une longueur du petit triangle est plus courte)."
+  ],
+  "exemple": {
+    "enonce": "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). AM = 3 cm, AB = 5 cm et AC = 7,5 cm. Calcule AN.",
+    "solution": [
+      "M est sur [AB], N est sur [AC] et (MN) // (BC).",
+      "D'après le théorème de Thalès : AM/AB = AN/AC = MN/BC.",
+      "On remplace : 3/5 = AN/7,5.",
+      "Produit en croix : AN = 3 × 7,5 ÷ 5 = 4,5 cm."
+    ]
+  },
+  "piege": "Écrire AM/MB au lieu de AM/AB : [MB] n'est pas un côté du petit triangle. Autre piège : mélanger le sens des rapports (petit en haut dans l'un, grand en haut dans l'autre). Et pour la réciproque, deux rapports qui ont le même arrondi ne sont pas forcément égaux."
+}

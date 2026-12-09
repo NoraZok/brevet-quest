@@ -1,0 +1,47 @@
+{
+  "zone": "francais-lire-recit",
+  "titre": "Lire et analyser un récit",
+  "regles": [
+    {
+      "titre": "Auteur, narrateur, personnage",
+      "texte": "L'**auteur** est la personne réelle qui écrit. Le **narrateur** est la voix qui raconte, dans le texte. Il peut être **personnage** de l'histoire (il dit « je ») ou **extérieur** (il raconte avec « il » ou « elle »). Auteur, narrateur et personnage principal ne se confondent que dans l'**autobiographie**."
+    },
+    {
+      "titre": "Les points de vue (focalisations)",
+      "texte": "**Focalisation interne** : on voit à travers un personnage, on connaît ses pensées et seulement les siennes. **Focalisation externe** : le narrateur décrit de l'extérieur, comme une caméra, sans dire les pensées ; cela crée du mystère. **Focalisation omnisciente** : le narrateur sait tout, les pensées de plusieurs personnages, ce qui se passe ailleurs, l'avenir."
+    },
+    {
+      "titre": "La situation d'énonciation",
+      "texte": "Un énoncé **ancré** se comprend grâce à la situation de celui qui parle : **je/tu, ici, maintenant, hier, demain**, présent, passé composé, futur (lettre, dialogue, journal). Un énoncé **coupé** se comprend seul : **il/elle, ce jour-là, la veille, le lendemain**, passé simple et imparfait (récit, conte, roman)."
+    },
+    {
+      "titre": "Comprendre l'implicite",
+      "texte": "Un texte ne dit pas tout : les **gestes**, les **regards**, les **paroles** et les **détails** sont des indices à interpréter. L'**ironie** consiste à dire le contraire de ce qu'on pense. Les **retours en arrière** (souvent au plus-que-parfait) et les **ellipses** obligent à reconstituer l'ordre réel des événements."
+    },
+    {
+      "titre": "Genres et registres",
+      "texte": "Le **genre** est la forme du texte : roman (long), nouvelle (bref, souvent avec une chute), conte, fable (avec une morale), théâtre, poésie, autobiographie. Le **registre** est l'effet recherché : **comique** (faire rire), **pathétique** (émouvoir), **lyrique** (exprimer ses sentiments), **épique** (célébrer des exploits), **fantastique** (hésiter entre rationnel et surnaturel), **merveilleux** (surnaturel accepté)."
+    },
+    {
+      "titre": "Le schéma narratif",
+      "texte": "Beaucoup de récits suivent cinq étapes : **situation initiale**, **élément perturbateur**, **péripéties**, **élément de résolution**, **situation finale**."
+    }
+  ],
+  "methode": [
+    "Lis le texte en entier, puis relis la question pour savoir exactement ce qu'elle demande.",
+    "Repère qui raconte (je ou il) et à travers quel regard on voit la scène.",
+    "Relève les indices précis : mots, gestes, temps des verbes, repères de temps et de lieu.",
+    "Réponds par une phrase complète qui affirme ton idée.",
+    "Cite le texte entre guillemets pour la prouver.",
+    "Explique en quoi la citation justifie ta réponse."
+  ],
+  "exemple": {
+    "enonce": "« Elle referma doucement la porte. Personne ne l'avait vue partir ; elle sourit, ravie : ils allaient tous être surpris. » Quel est le point de vue adopté, et que ressent le personnage ?",
+    "solution": [
+      "Le récit est à la 3e personne, avec un narrateur extérieur à l'histoire.",
+      "On connaît le sentiment et la pensée du personnage (« ravie », « ils allaient tous être surpris »), mais rien des autres : c'est une focalisation interne.",
+      "Le personnage est satisfait : elle « sourit », « ravie », parce que son départ est passé inaperçu et qu'elle prépare une surprise."
+    ]
+  },
+  "piege": "Confondre l'auteur et le narrateur : un « je » dans un roman n'est pas forcément l'auteur. Autre piège : croire qu'un récit à la 3e personne ne peut pas être en focalisation interne. Ce qui compte, c'est de savoir si l'on entre dans les pensées d'un seul personnage."
+}
