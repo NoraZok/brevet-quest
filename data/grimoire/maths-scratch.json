@@ -16,7 +16,7 @@
     },
     {
       "titre": "Les variables",
-      "texte": "Une variable a un **nom** et une **valeur**. « **mettre … à** » **remplace** la valeur ; « **ajouter … à** » l'**augmente** (ou la diminue avec un nombre négatif). Dans Scratch, **\\*** signifie × et **/** signifie ÷."
+      "texte": "Une variable a un **nom** et une **valeur**. « **mettre … à** » **remplace** la valeur ; « **ajouter … à** » l'**augmente** (ou la diminue avec un nombre négatif). Dans Scratch, le signe * signifie × et le signe / signifie ÷."
     },
     {
       "titre": "Tracer un polygone régulier",
