@@ -1,0 +1,518 @@
+{
+  "zone": "francais-accords-gn",
+  "questions": [
+    {
+      "id": "accords-gn-001",
+      "notion": "gn-adjectif",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur l'étal de Grimbold : « Des bottes ___ et une cape assortie, pour seulement trois écus ! » (neuf)",
+      "choix": ["neufs", "neuves", "neuve", "neuf"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Neufs » est au masculin pluriel. Or « bottes » est un nom féminin : on dit « une botte ».",
+        "Oui : l'adjectif qualifie « bottes », nom féminin pluriel. Au féminin, « neuf » devient « neuve », et au pluriel « neuves ».",
+        "« Neuve » est bien au féminin, mais il manque la marque du pluriel : il y a plusieurs bottes.",
+        "« Neuf » est au masculin singulier : l'adjectif doit prendre le genre (féminin) et le nombre (pluriel) de « bottes »."
+      ],
+      "regle": "L'adjectif s'accorde en genre et en nombre avec le nom qu'il qualifie.",
+      "application": "« Neuf » qualifie « bottes », féminin pluriel : on écrit « des bottes neuves »."
+    },
+    {
+      "id": "accords-gn-002",
+      "notion": "gn-adjectif",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Une épée et un bouclier ___ étaient accrochés au mur. » (ancien)",
+      "choix": ["ancienne", "anciennes", "ancien", "anciens"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Ancienne » s'accorde seulement avec « une épée ». Mais l'adjectif qualifie les deux noms à la fois.",
+        "Le féminin ne convient pas : dès qu'un des noms est masculin (« un bouclier »), l'adjectif se met au masculin.",
+        "L'adjectif qualifie deux noms : il doit être au pluriel.",
+        "Oui : l'adjectif qualifie deux noms, donc il est au pluriel. Un nom féminin et un nom masculin : c'est le masculin qui l'emporte."
+      ],
+      "regle": "Quand un adjectif qualifie plusieurs noms, il se met au pluriel. Si ces noms sont de genres différents, il se met au masculin pluriel.",
+      "application": "« Une épée » (féminin) + « un bouclier » (masculin) : l'adjectif se met au masculin pluriel, « anciens »."
+    },
+    {
+      "id": "accords-gn-003",
+      "notion": "gn-adjectif",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla revient du verger avec « une corbeille de pommes ___ ». (mûr)",
+      "choix": ["mûres", "mûre", "mûrs", "mûr"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : ce sont les pommes qui sont mûres, pas la corbeille. « Pommes » est féminin pluriel.",
+        "« Mûre » s'accorderait avec « corbeille ». Mais une corbeille ne peut pas être mûre : ce sont les pommes.",
+        "« Pommes » est un nom féminin (une pomme) : il faut « mûres », pas « mûrs ».",
+        "L'adjectif ne peut pas rester au masculin singulier : il qualifie « pommes », féminin pluriel."
+      ],
+      "regle": "Dans un groupe nominal avec un complément (« une corbeille de pommes »), l'adjectif s'accorde avec le nom qu'il qualifie par le sens. Demande-toi : qu'est-ce qui est… ?",
+      "application": "Qu'est-ce qui est mûr ? Les pommes, féminin pluriel : « une corbeille de pommes mûres »."
+    },
+    {
+      "id": "accords-gn-004",
+      "notion": "gn-adjectif",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « La traversée a duré deux heures et ___. »",
+      "choix": ["demi", "demis", "demie", "demies"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Placé après le nom, « demi » s'accorde en genre avec lui. « Heure » est féminin : il faut un -e.",
+        "« Demis » est au masculin pluriel. Or « heure » est féminin, et « demi » ne prend pas la marque du pluriel ici.",
+        "Oui : placé après le nom, « demi » s'accorde en genre avec « heure » (féminin). Il reste au singulier : on parle d'une seule demi-heure en plus.",
+        "Après le nom, « demi » s'accorde seulement en genre, pas en nombre : « deux heures et demie » signifie deux heures plus une demi-heure."
+      ],
+      "regle": "Placé avant le nom, « demi » est invariable et suivi d'un trait d'union (une demi-heure). Placé après le nom, il s'accorde seulement en genre (une heure et demie, deux heures et demie).",
+      "application": "« Demi » est placé après « heures », nom féminin : on écrit « deux heures et demie »."
+    },
+    {
+      "id": "accords-gn-005",
+      "notion": "gn-adjectif",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a rédigé l'avis affiché à la porte du village. Touche la première ligne qui contient une faute d'accord.",
+      "lignes": [
+        "Avis aux voyageurs : la route du nord est fermée.",
+        "Des loups affamés rôdent près des collines.",
+        "Prenez des lanternes et des cordes solide.",
+        "Les gardes vous attendent à la porte principale."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « fermée » s'accorde avec « la route », féminin singulier.",
+        "Cette ligne est juste : « affamés » s'accorde avec « loups », masculin pluriel.",
+        "C'est bien là ! « Solide » qualifie « cordes », nom pluriel : il faut écrire « des cordes solides ».",
+        "Cette ligne est juste : « principale » s'accorde avec « porte », féminin singulier."
+      ],
+      "regle": "L'adjectif s'accorde en genre et en nombre avec le nom qu'il qualifie.",
+      "application": "« Solide » qualifie « cordes », féminin pluriel : « des cordes solides »."
+    },
+    {
+      "id": "accords-gn-006",
+      "notion": "gn-adjectif",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? L'expression est correctement écrite.",
+      "affirmations": [
+        { "texte": "des chevaliers loyaux", "vrai": true, "explication": "Vrai : les adjectifs en -al font leur pluriel en -aux, comme « loyal », « loyaux »." },
+        { "texte": "une potion secrète", "vrai": true, "explication": "Vrai : au féminin, « secret » devient « secrète »." },
+        { "texte": "des tempêtes violent", "vrai": false, "explication": "Faux : « tempêtes » est féminin pluriel. On écrit « des tempêtes violentes »." },
+        { "texte": "une demi-heure", "vrai": true, "explication": "Vrai : avant le nom, « demi » est invariable et suivi d'un trait d'union." },
+        { "texte": "une demie-heure", "vrai": false, "explication": "Faux : avant le nom, « demi » ne s'accorde pas. On écrit « une demi-heure »." },
+        { "texte": "des armures lourde", "vrai": false, "explication": "Faux : il y a plusieurs armures. On écrit « des armures lourdes »." },
+        { "texte": "Ils marchaient nu-pieds.", "vrai": true, "explication": "Vrai : avant le nom, « nu » est invariable et suivi d'un trait d'union. Après le nom, on écrirait « pieds nus »." },
+        { "texte": "un frère et une sœur jumeaux", "vrai": true, "explication": "Vrai : deux noms de genres différents, donc l'adjectif se met au masculin pluriel." },
+        { "texte": "des sentiers étroit", "vrai": false, "explication": "Faux : « sentiers » est au pluriel. On écrit « des sentiers étroits »." },
+        { "texte": "une voix douce", "vrai": true, "explication": "Vrai : au féminin, « doux » devient « douce »." }
+      ],
+      "regle": "L'adjectif s'accorde en genre et en nombre avec le nom qu'il qualifie. S'il qualifie plusieurs noms de genres différents, il se met au masculin pluriel."
+    },
+    {
+      "id": "accords-gn-007",
+      "notion": "gn-adjectif",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Les gardes déchiffrent des cartes très (ancien). » Remets dans l'ordre la méthode pour accorder l'adjectif.",
+      "elements": [
+        "Je repère l'adjectif : « ancien ».",
+        "Je cherche le nom qu'il qualifie : qu'est-ce qui est ancien ? Les cartes.",
+        "Je trouve le genre et le nombre de ce nom : « cartes » est féminin pluriel.",
+        "J'accorde l'adjectif : « des cartes très anciennes »."
+      ],
+      "explication": "On part de l'adjectif, on remonte au nom qu'il qualifie, on identifie son genre et son nombre, et seulement alors on écrit l'accord.",
+      "regle": "L'adjectif s'accorde en genre et en nombre avec le nom qu'il qualifie, même s'il en est séparé par un adverbe comme « très ».",
+      "application": "« Ancien » qualifie « cartes », féminin pluriel : « anciennes »."
+    },
+    {
+      "id": "accords-gn-008",
+      "notion": "gn-couleurs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Pour sa ronde de nuit, le mage enfile des gants ___. (noir)",
+      "choix": ["noir", "noires", "noirs", "noire"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Noir » est un vrai adjectif de couleur : il s'accorde. Il y a plusieurs gants, il faut un -s.",
+        "« Gants » est un nom masculin (un gant) : pas de -e.",
+        "Oui : « noir » est un adjectif de couleur simple. Il s'accorde avec « gants », masculin pluriel.",
+        "« Noire » est au féminin singulier, alors que « gants » est masculin pluriel."
+      ],
+      "regle": "Un adjectif de couleur simple (noir, blanc, vert, bleu, gris, violet…) s'accorde en genre et en nombre avec le nom, comme tout adjectif.",
+      "application": "« Noir » qualifie « gants », masculin pluriel : « des gants noirs »."
+    },
+    {
+      "id": "accords-gn-009",
+      "notion": "gn-couleurs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Elle a les yeux ___. » (marron)",
+      "choix": ["marrons", "marron", "marronnes", "marronne"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Marron » est à l'origine un nom (le fruit du marronnier). Employé comme couleur, il reste invariable : pas de -s.",
+        "Oui : « marron » est un nom employé comme adjectif de couleur. Il reste invariable : des yeux couleur de marron.",
+        "« Marron » ne s'accorde ni en genre ni en nombre quand il désigne une couleur. Et « yeux » est d'ailleurs masculin.",
+        "« Marron » reste invariable. Et « yeux » est masculin pluriel : un féminin singulier ne peut pas convenir."
+      ],
+      "regle": "Un nom employé comme adjectif de couleur (marron, orange, cerise, kaki, turquoise, émeraude…) reste invariable. On sous-entend « couleur de ».",
+      "application": "« Marron » est un nom (le fruit) : « des yeux marron », sans -s."
+    },
+    {
+      "id": "accords-gn-010",
+      "notion": "gn-couleurs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold étiquette ses marchandises. Quelle étiquette est correctement écrite ?",
+      "choix": ["des tuniques marrons", "des rubans orange", "des manteaux noisettes", "des capes émeraudes"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Marron » est un nom employé comme couleur : il reste invariable. On écrit « des tuniques marron ».",
+        "Oui : « orange » est un nom (le fruit) employé comme couleur. Il reste invariable : « des rubans orange ».",
+        "« Noisette » est un nom (le fruit du noisetier) employé comme couleur : il reste invariable. On écrit « des manteaux noisette ».",
+        "« Émeraude » est un nom (la pierre précieuse) employé comme couleur : il reste invariable. On écrit « des capes émeraude »."
+      ],
+      "regle": "Un nom employé comme adjectif de couleur (orange, marron, noisette, émeraude, cerise…) reste invariable.",
+      "application": "« Orange » est le nom d'un fruit : employé comme couleur, il ne prend pas de -s, « des rubans orange »."
+    },
+    {
+      "id": "accords-gn-011",
+      "notion": "gn-couleurs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle expression est correctement écrite ?",
+      "choix": ["des écharpes mauve", "des gants violet", "des vestes kakis", "des joues roses"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Mauve » fait partie des exceptions qui s'accordent, comme « rose ». On écrit « des écharpes mauves ».",
+        "« Violet » est un vrai adjectif de couleur : il s'accorde. On écrit « des gants violets ».",
+        "« Kaki » est employé comme nom de couleur invariable. On écrit « des vestes kaki ».",
+        "Oui : « rose » est à l'origine un nom (la fleur), mais il fait partie des exceptions qui s'accordent, avec « mauve », « fauve », « pourpre » et « écarlate »."
+      ],
+      "regle": "Les noms employés comme couleur restent invariables, sauf quelques exceptions qui s'accordent : rose, mauve, fauve, pourpre, écarlate.",
+      "application": "« Rose » fait partie des exceptions : « des joues roses »."
+    },
+    {
+      "id": "accords-gn-012",
+      "notion": "gn-couleurs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans le bestiaire d'Orla : « Le dragon des marais a des écailles ___. » (vert foncé)",
+      "choix": ["vertes foncées", "verts foncés", "vertes foncé", "vert foncé"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Quand la couleur est formée de deux mots, l'ensemble reste invariable : ni « vert » ni « foncé » ne s'accordent.",
+        "Un adjectif de couleur composé reste invariable. En plus, « écailles » est féminin : « verts foncés » serait faux de toute façon.",
+        "« Vertes » ne doit pas s'accorder non plus : toute la couleur composée reste invariable.",
+        "Oui : « vert foncé » est une couleur composée de deux mots. Elle reste invariable."
+      ],
+      "regle": "Un adjectif de couleur composé de plusieurs mots (vert foncé, bleu clair, bleu ciel, bleu-vert…) reste invariable.",
+      "application": "« Vert foncé » est une couleur composée : « des écailles vert foncé », sans accord."
+    },
+    {
+      "id": "accords-gn-013",
+      "notion": "gn-couleurs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « des robes cerise », pourquoi « cerise » ne prend-il pas de -s ?",
+      "choix": [
+        "Parce que c'est un nom employé comme adjectif de couleur",
+        "Parce que les adjectifs de couleur ne s'accordent jamais",
+        "Parce que « robes » est un nom féminin",
+        "Parce que « cerise » est déjà au féminin"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « cerise » est le nom d'un fruit. Employé comme couleur, il reste invariable : des robes couleur de cerise.",
+        "Faux : les vrais adjectifs de couleur s'accordent (« des robes rouges »). Seuls les noms employés comme couleur et les couleurs composées restent invariables.",
+        "Le genre de « robes » n'explique rien : on écrit bien « des robes vertes », avec un -s.",
+        "Être au féminin n'empêche pas de prendre la marque du pluriel : « des robes blanches ». La raison est que « cerise » est un nom."
+      ],
+      "regle": "Un nom employé comme adjectif de couleur reste invariable : on sous-entend « couleur de ».",
+      "application": "« Cerise » est un nom de fruit : « des robes cerise » = des robes couleur de cerise."
+    },
+    {
+      "id": "accords-gn-014",
+      "notion": "gn-couleurs",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a dressé l'inventaire de la boutique de Grimbold. Touche la première ligne qui contient une faute d'accord.",
+      "lignes": [
+        "Trois capes noires",
+        "Deux paires de bottes marron",
+        "Quatre écharpes bleu ciel",
+        "Cinq tuniques oranges",
+        "Six rubans roses"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « noir » est un adjectif de couleur simple, il s'accorde avec « capes ».",
+        "Cette ligne est juste : « marron » est un nom employé comme couleur, il reste invariable.",
+        "Cette ligne est juste : « bleu ciel » est une couleur composée, elle reste invariable.",
+        "C'est bien là ! « Orange » est un nom (le fruit) employé comme couleur : il reste invariable. Il faut écrire « cinq tuniques orange ».",
+        "Cette ligne est juste : « rose » fait partie des exceptions qui s'accordent."
+      ],
+      "regle": "Les noms employés comme couleur (orange, marron…) restent invariables, sauf rose, mauve, fauve, pourpre et écarlate. Les couleurs composées restent invariables.",
+      "application": "« Orange » est un nom de fruit, pas une exception : « des tuniques orange »."
+    },
+    {
+      "id": "accords-gn-015",
+      "notion": "gn-couleurs",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? L'expression est correctement écrite.",
+      "affirmations": [
+        { "texte": "des yeux verts", "vrai": true, "explication": "Vrai : « vert » est un adjectif de couleur simple, il s'accorde." },
+        { "texte": "des sacs marrons", "vrai": false, "explication": "Faux : « marron » est un nom employé comme couleur, il reste invariable : « des sacs marron »." },
+        { "texte": "des fleurs mauves", "vrai": true, "explication": "Vrai : « mauve » fait partie des exceptions qui s'accordent." },
+        { "texte": "des chemises bleu foncé", "vrai": true, "explication": "Vrai : une couleur composée reste invariable." },
+        { "texte": "des vestes kakis", "vrai": false, "explication": "Faux : « kaki » reste invariable : « des vestes kaki »." },
+        { "texte": "des écharpes roses", "vrai": true, "explication": "Vrai : « rose » fait partie des exceptions qui s'accordent." },
+        { "texte": "des robes bleues claires", "vrai": false, "explication": "Faux : « bleu clair » est une couleur composée, elle reste invariable : « des robes bleu clair »." },
+        { "texte": "des capes turquoises", "vrai": false, "explication": "Faux : « turquoise » est un nom (la pierre) employé comme couleur, il reste invariable." },
+        { "texte": "des lèvres écarlates", "vrai": true, "explication": "Vrai : « écarlate » s'accorde." },
+        { "texte": "des gants orange", "vrai": true, "explication": "Vrai : « orange » est un nom employé comme couleur, il reste invariable." }
+      ],
+      "regle": "Adjectif de couleur simple : il s'accorde. Nom employé comme couleur : invariable (sauf rose, mauve, fauve, pourpre, écarlate). Couleur composée : invariable."
+    },
+    {
+      "id": "accords-gn-016",
+      "notion": "gn-nombres",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Comment écrit-on 80 en lettres ?",
+      "choix": ["quatre-vingt", "quatres-vingts", "quatre-vingts"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Vingt » est multiplié par quatre et rien ne le suit : il prend un -s.",
+        "« Quatre » est invariable, comme tous les adjectifs numéraux sauf « vingt » et « cent ».",
+        "Oui : « vingt » est multiplié (quatre fois vingt) et il termine le nombre, donc il prend un -s."
+      ],
+      "regle": "« Vingt » et « cent » prennent un -s quand ils sont multipliés et qu'ils terminent le nombre. Les autres adjectifs numéraux sont invariables.",
+      "application": "80 = quatre × vingt, et rien ne suit « vingt » : « quatre-vingts »."
+    },
+    {
+      "id": "accords-gn-017",
+      "notion": "gn-nombres",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le coffre du donjon contient 300 pièces d'or, et la bourse du gardien 320. Comment écrire ces deux nombres en lettres ?",
+      "choix": [
+        "trois cent / trois cent vingt",
+        "trois cents / trois cents vingt",
+        "trois cents / trois cent vingt",
+        "trois cent / trois cents vingt"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Pour 300, « cent » est multiplié par trois et termine le nombre : il faut un -s, « trois cents ».",
+        "Pour 320, « cent » est suivi de « vingt » : il ne termine pas le nombre, donc pas de -s.",
+        "Oui : dans 300, « cent » est multiplié et termine le nombre (« trois cents »). Dans 320, il est suivi de « vingt » (« trois cent vingt »).",
+        "C'est l'inverse : -s pour 300, où « cent » termine le nombre ; pas de -s pour 320, où il est suivi de « vingt »."
+      ],
+      "regle": "« Cent » prend un -s quand il est multiplié et qu'il n'est suivi d'aucun autre nombre.",
+      "application": "300 : « trois cents » ; 320 : « trois cent vingt », car « vingt » suit « cent »."
+    },
+    {
+      "id": "accords-gn-018",
+      "notion": "gn-nombres",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Comment écrit-on 280 en lettres ?",
+      "choix": ["deux cents quatre-vingts", "deux cent quatre-vingts", "deux cent quatre-vingt", "deux cents quatre-vingt"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Cent » est suivi de « quatre-vingts » : il ne termine pas le nombre, donc pas de -s.",
+        "Oui : « cent » est suivi d'un autre nombre, pas de -s. « Vingt » est multiplié par quatre et termine le nombre : il prend un -s.",
+        "« Vingt » termine le nombre et il est multiplié par quatre : il lui faut un -s.",
+        "Les deux accords sont inversés : « cent » ne termine pas le nombre (pas de -s), « vingt » le termine (-s)."
+      ],
+      "regle": "« Vingt » et « cent » prennent un -s seulement s'ils sont multipliés et terminent le nombre.",
+      "application": "Dans 280, « cent » est suivi de « quatre-vingts » (pas de -s) et « vingt » termine le nombre (-s) : « deux cent quatre-vingts »."
+    },
+    {
+      "id": "accords-gn-019",
+      "notion": "gn-nombres",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le chroniqueur du royaume note la population de la capitale : 2 000 000 d'habitants. Comment écrit-il ce nombre en lettres ?",
+      "choix": ["deux million", "deux mille millions", "deux millions", "deux milles"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Million » n'est pas un adjectif numéral mais un nom, comme « un millier » : au pluriel, il prend un -s.",
+        "« Deux mille millions » vaut 2 000 fois un million, soit deux milliards. Ce n'est pas le bon nombre.",
+        "Oui : « million » est un nom. Comme tout nom, il prend un -s au pluriel : « deux millions ».",
+        "« Deux mille » vaut 2 000, pas 2 000 000. Et « mille » est toujours invariable : « milles » n'existe pas pour ce nombre."
+      ],
+      "regle": "« Mille » est invariable. « Million » et « milliard » sont des noms : ils prennent un -s au pluriel.",
+      "application": "2 000 000 = deux fois un million : « deux millions »."
+    },
+    {
+      "id": "accords-gn-020",
+      "notion": "gn-nombres",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a recopié le registre des réserves du château, en toutes lettres. Touche la première ligne qui contient une faute.",
+      "lignes": [
+        "Grain : quatre-vingts sacs",
+        "Pommes : deux cents paniers",
+        "Pièces d'or : trois mille deux cents",
+        "Flèches : quatre cents cinquante",
+        "Œufs : quatre-vingt-dix"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « vingt » est multiplié par quatre et termine le nombre, il prend un -s.",
+        "Cette ligne est juste : « cent » est multiplié par deux et termine le nombre, il prend un -s.",
+        "Cette ligne est juste : « mille » est invariable, et « cent », multiplié et à la fin, prend un -s.",
+        "C'est bien là ! « Cent » est suivi de « cinquante » : il ne termine pas le nombre. Il faut écrire « quatre cent cinquante ».",
+        "Cette ligne est juste : « vingt » est suivi de « dix », il ne prend pas de -s."
+      ],
+      "regle": "« Vingt » et « cent » prennent un -s seulement s'ils sont multipliés et terminent le nombre. « Mille » est toujours invariable.",
+      "application": "450 : « cent » est suivi de « cinquante », donc « quatre cent cinquante »."
+    },
+    {
+      "id": "accords-gn-021",
+      "notion": "gn-nombres",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le nombre est bien écrit en lettres.",
+      "affirmations": [
+        { "texte": "80 : quatre-vingts", "vrai": true, "explication": "Vrai : « vingt » est multiplié et termine le nombre." },
+        { "texte": "82 : quatre-vingts-deux", "vrai": false, "explication": "Faux : « vingt » est suivi de « deux », pas de -s : « quatre-vingt-deux »." },
+        { "texte": "600 : six cents", "vrai": true, "explication": "Vrai : « cent » est multiplié et termine le nombre." },
+        { "texte": "603 : six cents trois", "vrai": false, "explication": "Faux : « cent » est suivi de « trois » : « six cent trois »." },
+        { "texte": "2 000 : deux mille", "vrai": true, "explication": "Vrai : « mille » est invariable." },
+        { "texte": "5 000 : cinq milles", "vrai": false, "explication": "Faux : « mille » ne prend jamais de -s : « cinq mille »." },
+        { "texte": "3 000 000 : trois millions", "vrai": true, "explication": "Vrai : « million » est un nom, il prend un -s au pluriel." },
+        { "texte": "500 000 : cinq cent mille", "vrai": true, "explication": "Vrai : « cent » est suivi de « mille », il ne termine pas le nombre." },
+        { "texte": "90 : quatre-vingt-dix", "vrai": true, "explication": "Vrai : « vingt » est suivi de « dix », pas de -s." },
+        { "texte": "200 : deux cent", "vrai": false, "explication": "Faux : « cent » est multiplié et termine le nombre : « deux cents »." }
+      ],
+      "regle": "« Vingt » et « cent » prennent un -s quand ils sont multipliés et terminent le nombre. « Mille » est invariable. « Million » et « milliard » sont des noms qui s'accordent."
+    },
+    {
+      "id": "accords-gn-022",
+      "notion": "gn-nombres",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le pont-levis a été construit il y a 1 280 ans. Remets les mots dans l'ordre pour écrire ce nombre en lettres.",
+      "elements": ["mille", "deux", "cent", "quatre-vingts"],
+      "explication": "On lit le nombre de gauche à droite : mille (1 000), deux cent (200), quatre-vingts (80). « Cent » est suivi d'un autre nombre, donc sans -s ; « vingt » termine le nombre, donc avec un -s.",
+      "regle": "« Vingt » et « cent » prennent un -s seulement s'ils sont multipliés et terminent le nombre. « Mille » est invariable.",
+      "application": "1 280 s'écrit « mille deux cent quatre-vingts »."
+    },
+    {
+      "id": "accords-gn-023",
+      "notion": "gn-tout",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le capitaine de la garde annonce : « ___ les portes du château sont fermées. »",
+      "choix": ["Tous", "Tout", "Toute", "Toutes"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Tous » est au masculin pluriel. Or « portes » est un nom féminin.",
+        "Placé devant un nom (avec son déterminant), « tout » s'accorde. « Portes » est au pluriel : « tout » ne convient pas.",
+        "« Toute » est au féminin, mais singulier. Il y a plusieurs portes.",
+        "Oui : « tout » est ici déterminant, placé devant « les portes ». Il s'accorde avec « portes », féminin pluriel."
+      ],
+      "regle": "Devant un nom (souvent suivi de « le, la, les, ce, mes… »), « tout » est un déterminant : il s'accorde en genre et en nombre avec ce nom.",
+      "application": "« Tout » accompagne « les portes », féminin pluriel : « Toutes les portes »."
+    },
+    {
+      "id": "accords-gn-024",
+      "notion": "gn-tout",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Mes cousins ? Ils sont ___ venus à la fête. »",
+      "choix": ["tout", "tous", "toute", "toutes"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ici, « tout » ne signifie pas « entièrement » : il désigne l'ensemble des cousins. C'est un pronom, qui s'accorde.",
+        "Oui : « tous » est un pronom qui reprend « ils » (mes cousins). Il est au masculin pluriel, et on prononce le -s.",
+        "« Toute » est au féminin singulier, alors que « ils » désigne plusieurs garçons.",
+        "« Toutes » est au féminin. « Ils » (mes cousins) est masculin."
+      ],
+      "regle": "Quand « tout » est un pronom (il remplace un nom), il s'accorde avec ce qu'il désigne : tous, toutes. On prononce le -s de « tous ».",
+      "application": "« Tous » reprend « ils » (mes cousins), masculin pluriel : « Ils sont tous venus »."
+    },
+    {
+      "id": "accords-gn-025",
+      "notion": "gn-tout",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au fond d'un tiroir, Orla découvre une fiole ___ petite, pleine d'un liquide qui brille.",
+      "choix": ["tout", "toute", "toutes"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ici, « tout » est un adverbe (= tout à fait). En principe il est invariable, mais il s'accorde devant un adjectif féminin qui commence par une consonne, comme « petite ».",
+        "Oui : « tout » signifie « tout à fait ». C'est un adverbe, mais il s'accorde devant un adjectif féminin commençant par une consonne : « toute petite ».",
+        "Il n'y a qu'une seule fiole : le pluriel ne convient pas."
+      ],
+      "regle": "Devant un adjectif, « tout » signifie « entièrement, tout à fait » : c'est un adverbe, invariable. Exception : devant un adjectif féminin qui commence par une consonne ou un h aspiré, il s'accorde.",
+      "application": "« Petite » est féminin et commence par une consonne : « une fiole toute petite »."
+    },
+    {
+      "id": "accords-gn-026",
+      "notion": "gn-tout",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram raconte son entraînement dans son journal. Touche la première ligne qui contient une faute.",
+      "lignes": [
+        "Tous les soirs, je m'entraîne à l'épée.",
+        "Toute la garde vient me regarder.",
+        "Hier, ma cape était tout déchirée.",
+        "J'ai reculé tout doucement vers le mur."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « tous » est déterminant devant « les soirs », masculin pluriel.",
+        "Cette ligne est juste : « toute » est déterminant devant « la garde », féminin singulier.",
+        "C'est bien là ! « Tout » est adverbe (= entièrement), mais « déchirée » est féminin et commence par une consonne : il faut écrire « toute déchirée ».",
+        "Cette ligne est juste : devant l'adverbe « doucement », « tout » est adverbe et reste invariable."
+      ],
+      "regle": "« Tout » adverbe (= entièrement) est invariable, sauf devant un adjectif féminin commençant par une consonne ou un h aspiré.",
+      "application": "« Déchirée » est féminin et commence par une consonne : « ma cape était toute déchirée »."
+    },
+    {
+      "id": "accords-gn-027",
+      "notion": "gn-tout",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? L'expression est correctement écrite.",
+      "affirmations": [
+        { "texte": "tous les jours", "vrai": true, "explication": "Vrai : déterminant devant « les jours », masculin pluriel." },
+        { "texte": "tout la journée", "vrai": false, "explication": "Faux : devant « la journée », féminin singulier, on écrit « toute la journée »." },
+        { "texte": "toutes les nuits", "vrai": true, "explication": "Vrai : déterminant devant « les nuits », féminin pluriel." },
+        { "texte": "Elle est tout émue.", "vrai": true, "explication": "Vrai : adverbe devant un adjectif qui commence par une voyelle : il reste invariable." },
+        { "texte": "Elle est tout fière.", "vrai": false, "explication": "Faux : « fière » est féminin et commence par une consonne : « toute fière »." },
+        { "texte": "Il parle tout bas.", "vrai": true, "explication": "Vrai : adverbe devant un autre adverbe : invariable." },
+        { "texte": "tous le monde", "vrai": false, "explication": "Faux : « le monde » est masculin singulier : « tout le monde »." },
+        { "texte": "Tous sont partis.", "vrai": true, "explication": "Vrai : pronom masculin pluriel, on prononce le -s." },
+        { "texte": "tout les élèves", "vrai": false, "explication": "Faux : devant « les élèves », pluriel : « tous les élèves »." },
+        { "texte": "une toute petite clé", "vrai": true, "explication": "Vrai : adverbe qui s'accorde devant un adjectif féminin commençant par une consonne." }
+      ],
+      "regle": "« Tout » déterminant ou pronom s'accorde. « Tout » adverbe (= entièrement) est invariable, sauf devant un adjectif féminin commençant par une consonne ou un h aspiré."
+    },
+    {
+      "id": "accords-gn-028",
+      "notion": "gn-tout",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Elle est (tout) surprise. » Remets dans l'ordre le raisonnement pour écrire correctement « tout ».",
+      "elements": [
+        "Je repère le mot qui suit « tout » : « surprise », un adjectif.",
+        "Devant un adjectif, « tout » signifie « entièrement » : c'est un adverbe.",
+        "Un adverbe est en principe invariable.",
+        "Mais « surprise » est féminin et commence par une consonne : « tout » s'accorde quand même.",
+        "J'écris : « Elle est toute surprise. »"
+      ],
+      "explication": "On identifie d'abord ce qui suit « tout », on en déduit sa nature (adverbe), on applique la règle générale (invariable), puis l'exception (adjectif féminin commençant par une consonne).",
+      "regle": "« Tout » adverbe est invariable, sauf devant un adjectif féminin commençant par une consonne ou un h aspiré.",
+      "application": "« Surprise » est féminin et commence par une consonne : « toute surprise »."
+    }
+  ]
+}

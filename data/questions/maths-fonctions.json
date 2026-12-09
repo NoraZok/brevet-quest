@@ -1,0 +1,706 @@
+{
+  "zone": "maths-fonctions",
+  "questions": [
+    {
+      "id": "fonctions-001",
+      "notion": "fonc-vocabulaire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans le grimoire d'Orla, on lit : f(3) = 7. Que représente le nombre 7 ?",
+      "choix": [
+        "L'image de 3 par f",
+        "Un antécédent de 3 par f",
+        "La fonction f",
+        "Le résultat de f × 3"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : f(3) = 7 se lit « l'image de 3 par f est 7 ». Le nombre de départ est 3, le résultat est 7.",
+        "C'est l'inverse : 3 est un antécédent de 7. Le nombre entre parenthèses est le nombre de départ.",
+        "f est le nom de la fonction, le « sortilège » qui transforme 3 en 7. 7 est un résultat, pas la fonction.",
+        "f(3) ne veut pas dire f multiplié par 3 : c'est le nombre obtenu quand on applique f à 3."
+      ],
+      "regle": "Si f(a) = b, alors b est l'image de a par f, et a est un antécédent de b par f.",
+      "application": "f(3) = 7 : 7 est l'image de 3 par f, et 3 est un antécédent de 7 par f."
+    },
+    {
+      "id": "fonctions-002",
+      "notion": "fonc-vocabulaire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "L'égalité g(5) = −4 signifie :",
+      "choix": [
+        "5 est l'image de −4 par g",
+        "−4 est un antécédent de 5 par g",
+        "−4 est l'image de 5 par g",
+        "g × 5 = −4"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "C'est l'inverse : le nombre entre parenthèses, 5, est le nombre de départ. Son image est −4.",
+        "C'est l'inverse : c'est 5 qui est un antécédent de −4.",
+        "Oui : g(5) = −4 se lit « g de 5 égale −4 », donc l'image de 5 par g est −4.",
+        "g n'est pas un nombre : g(5) désigne l'image de 5 par g, pas un produit."
+      ],
+      "regle": "Si f(a) = b, alors b est l'image de a par f, et a est un antécédent de b par f.",
+      "application": "g(5) = −4 : −4 est l'image de 5, et 5 est un antécédent de −4 par g."
+    },
+    {
+      "id": "fonctions-003",
+      "notion": "fonc-vocabulaire",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? (f est une fonction)",
+      "affirmations": [
+        {
+          "texte": "Si f(2) = 9, alors 9 est l'image de 2.",
+          "vrai": true,
+          "explication": "Vrai : le résultat 9 est l'image du nombre de départ 2."
+        },
+        {
+          "texte": "Si f(2) = 9, alors 9 est un antécédent de 2.",
+          "vrai": false,
+          "explication": "Faux : c'est 2 qui est un antécédent de 9."
+        },
+        {
+          "texte": "Si f(2) = 9, alors 2 est un antécédent de 9.",
+          "vrai": true,
+          "explication": "Vrai : 2 est un nombre dont l'image est 9."
+        },
+        {
+          "texte": "Par une fonction, un nombre ne peut pas avoir deux images différentes.",
+          "vrai": true,
+          "explication": "Vrai : une fonction associe à un nombre une seule image."
+        },
+        {
+          "texte": "Par une fonction, un nombre ne peut jamais avoir deux antécédents.",
+          "vrai": false,
+          "explication": "Faux : avec f(x) = x², le nombre 9 a deux antécédents, 3 et −3."
+        },
+        {
+          "texte": "f(x) se lit « f de x ».",
+          "vrai": true,
+          "explication": "Vrai : c'est la lecture de cette notation."
+        },
+        {
+          "texte": "f(4) veut dire f multiplié par 4.",
+          "vrai": false,
+          "explication": "Faux : f(4) est l'image de 4 par la fonction f."
+        },
+        {
+          "texte": "Un nombre peut n'avoir aucun antécédent.",
+          "vrai": true,
+          "explication": "Vrai : avec f(x) = x², le nombre −1 n'a aucun antécédent, car un carré n'est jamais négatif."
+        },
+        {
+          "texte": "Pour toute fonction, l'image de 0 est 0.",
+          "vrai": false,
+          "explication": "Faux : par exemple avec f(x) = x + 3, l'image de 0 est 3."
+        },
+        {
+          "texte": "f : x ↦ 2x se lit « f est la fonction qui à x associe 2x ».",
+          "vrai": true,
+          "explication": "Vrai : la flèche ↦ se lit « associe »."
+        }
+      ],
+      "regle": "Une fonction associe à chaque nombre une seule image. Un nombre peut avoir plusieurs antécédents, un seul ou aucun. f(a) = b : b est l'image de a, a est un antécédent de b."
+    },
+    {
+      "id": "fonctions-004",
+      "notion": "fonc-vocabulaire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla observe un sortilège f et note : « Par f, les nombres 2 et −2 ont tous les deux pour image 4. » Que peux-tu en conclure ?",
+      "choix": [
+        "4 a au moins deux antécédents : 2 et −2",
+        "2 a deux images",
+        "4 a deux images : 2 et −2",
+        "C'est impossible pour une fonction"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : f(2) = 4 et f(−2) = 4. Deux nombres différents ont la même image, donc 4 a au moins deux antécédents.",
+        "Non : d'après Orla, 2 a une seule image, 4. Une fonction ne donne jamais deux images à un même nombre.",
+        "Tu as inversé les rôles : 2 et −2 sont les nombres de départ, ce sont des antécédents de 4, pas ses images.",
+        "C'est tout à fait possible : un nombre peut avoir plusieurs antécédents. Par exemple, avec f(x) = x², on a f(2) = f(−2) = 4."
+      ],
+      "regle": "Un nombre a une seule image, mais il peut avoir plusieurs antécédents (ou aucun).",
+      "application": "f(2) = 4 et f(−2) = 4 : 2 et −2 sont deux antécédents de 4. Chacun n'a qu'une image : 4."
+    },
+    {
+      "id": "fonctions-005",
+      "notion": "fonc-vocabulaire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle notation décrit la fonction f qui, à un nombre, associe son triple diminué de 4 ?",
+      "choix": [
+        "f : x ↦ 3(x − 4)",
+        "f : x ↦ 3x − 4",
+        "f : x ↦ x³ − 4",
+        "f : x ↦ 4 − 3x"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "3(x − 4), c'est le triple de « x diminué de 4 » : on enlève 4 d'abord, puis on multiplie. Ici, on triple d'abord.",
+        "Oui : le triple de x est 3x, et on le diminue de 4 : 3x − 4.",
+        "x³ est le cube de x (x × x × x), pas son triple (3 × x).",
+        "4 − 3x, c'est 4 diminué du triple de x. L'ordre de la soustraction est inversé."
+      ],
+      "regle": "La notation f : x ↦ … se lit « f est la fonction qui à x associe … ». Le triple de x s'écrit 3x ; « diminué de 4 » signifie qu'on soustrait 4 au résultat.",
+      "application": "Triple de x : 3x. Diminué de 4 : 3x − 4. Donc f : x ↦ 3x − 4."
+    },
+    {
+      "id": "fonctions-006",
+      "notion": "fonc-tableau",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla a recopié dans son registre le tableau de valeurs de f. Ligne x : −2 ; −1 ; 0 ; 1 ; 2 ; 3. Ligne f(x) : 5 ; 0 ; −3 ; −4 ; −3 ; 0. Quelle est l'image de 2 par f ?",
+      "choix": [
+        "−3",
+        "5",
+        "0",
+        "−4"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : dans la colonne x = 2, on lit f(x) = −3. Donc f(2) = −3.",
+        "5 est l'image de −2, pas de 2 : attention au signe.",
+        "0 est l'image de 3 : tu as lu la colonne voisine.",
+        "−4 est l'image de 1 : tu as lu la colonne voisine."
+      ],
+      "regle": "Dans un tableau de valeurs, l'image d'un nombre se lit sous ce nombre, dans la ligne f(x). Pour les antécédents d'un nombre, on le cherche dans la ligne f(x) et on lit toutes les valeurs de x au-dessus.",
+      "application": "On repère 2 dans la ligne x ; juste en dessous, on lit −3. Donc f(2) = −3."
+    },
+    {
+      "id": "fonctions-007",
+      "notion": "fonc-tableau",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Tableau de valeurs de f. Ligne x : −2 ; −1 ; 0 ; 1 ; 2 ; 3. Ligne f(x) : 5 ; 0 ; −3 ; −4 ; −3 ; 0. D'après ce tableau, quels sont les antécédents de 0 par f ?",
+      "choix": [
+        "−3",
+        "−1 et 3",
+        "−1 seulement",
+        "3 seulement"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "−3 est l'image de 0 (f(0) = −3). Ici, on cherche les x dont l'image est 0.",
+        "Oui : 0 apparaît deux fois dans la ligne f(x), sous x = −1 et sous x = 3. Donc f(−1) = 0 et f(3) = 0.",
+        "Il manque un antécédent : 0 apparaît aussi sous x = 3.",
+        "Il manque un antécédent : 0 apparaît aussi sous x = −1."
+      ],
+      "regle": "Dans un tableau de valeurs, l'image d'un nombre se lit sous ce nombre, dans la ligne f(x). Pour les antécédents d'un nombre, on le cherche dans la ligne f(x) et on lit toutes les valeurs de x au-dessus.",
+      "application": "On cherche 0 dans la ligne f(x) : il est sous −1 et sous 3. Les antécédents de 0 sont −1 et 3."
+    },
+    {
+      "id": "fonctions-008",
+      "notion": "fonc-tableau",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Tableau de valeurs de g. Ligne x : 0 ; 1 ; 2 ; 3 ; 4. Ligne g(x) : 4 ; 1 ; 0 ; 1 ; 4. Bram a lu ce tableau. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "g(0) = 4.",
+        "L'image de 2 est 0.",
+        "0 et 4 sont des antécédents de 4.",
+        "Le seul antécédent de 1 dans ce tableau est 1.",
+        "Donc, dans ce tableau, 1 a moins d'antécédents que 4."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : sous x = 0, on lit 4.",
+        "Cette ligne est juste : sous x = 2, on lit 0.",
+        "Cette ligne est juste : 4 apparaît sous x = 0 et sous x = 4.",
+        "C'est bien là ! 1 apparaît deux fois dans la ligne g(x) : sous x = 1 et sous x = 3. Les antécédents de 1 sont 1 et 3.",
+        "Cette ligne découle de l'erreur précédente. En réalité, 1 et 4 ont chacun deux antécédents dans ce tableau."
+      ],
+      "regle": "Dans un tableau de valeurs, l'image d'un nombre se lit sous ce nombre, dans la ligne f(x). Pour les antécédents d'un nombre, on le cherche dans la ligne f(x) et on lit toutes les valeurs de x au-dessus.",
+      "application": "Pour les antécédents de 1, on lit toutes les cases de la ligne g(x) qui contiennent 1 : sous 1 et sous 3. Donc 1 a deux antécédents : 1 et 3."
+    },
+    {
+      "id": "fonctions-009",
+      "notion": "fonc-tableau",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold affiche le prix de ses élixirs. Nombre de flacons n : 1 ; 2 ; 3 ; 4. Prix p(n) en écus : 12 ; 22 ; 30 ; 36. Combien de flacons peux-tu acheter pour exactement 30 écus ?",
+      "choix": [
+        "2,5",
+        "3",
+        "4"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "2,5, c'est 30 ÷ 12 : tu as supposé que chaque flacon coûte toujours 12 écus. Mais les prix ne sont pas proportionnels (2 flacons coûtent 22 écus, pas 24).",
+        "Oui : on cherche 30 dans la ligne des prix, il est sous n = 3. 3 est l'antécédent de 30 par p.",
+        "4 flacons coûtent 36 écus, pas 30."
+      ],
+      "regle": "Dans un tableau de valeurs, l'image d'un nombre se lit sous ce nombre, dans la ligne f(x). Pour les antécédents d'un nombre, on le cherche dans la ligne f(x) et on lit toutes les valeurs de x au-dessus.",
+      "application": "On cherche 30 dans la ligne p(n) : il est sous 3. Donc p(3) = 30 : 3 flacons coûtent exactement 30 écus."
+    },
+    {
+      "id": "fonctions-010",
+      "notion": "fonc-tableau",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Tableau de h. Ligne x : −1 ; 0 ; 2 ; 5. Ligne h(x) : 3 ; 6 ; 3 ; −2.",
+      "affirmations": [
+        {
+          "texte": "h(0) = 6",
+          "vrai": true,
+          "explication": "Vrai : sous x = 0, on lit 6."
+        },
+        {
+          "texte": "h(0) = −1",
+          "vrai": false,
+          "explication": "Faux : −1 est dans la ligne des x. L'image de 0 est 6."
+        },
+        {
+          "texte": "2 est un antécédent de 3.",
+          "vrai": true,
+          "explication": "Vrai : sous x = 2, on lit 3, donc h(2) = 3."
+        },
+        {
+          "texte": "Dans ce tableau, 3 a un seul antécédent.",
+          "vrai": false,
+          "explication": "Faux : 3 apparaît sous −1 et sous 2. Il a deux antécédents."
+        },
+        {
+          "texte": "L'image de 5 est −2.",
+          "vrai": true,
+          "explication": "Vrai : sous x = 5, on lit −2."
+        },
+        {
+          "texte": "L'image de 5 est 2.",
+          "vrai": false,
+          "explication": "Faux : attention au signe, h(5) = −2."
+        },
+        {
+          "texte": "h(2) = h(−1)",
+          "vrai": true,
+          "explication": "Vrai : les deux valent 3."
+        },
+        {
+          "texte": "5 est un antécédent de −2.",
+          "vrai": true,
+          "explication": "Vrai : h(5) = −2."
+        },
+        {
+          "texte": "L'image de −1 est 0.",
+          "vrai": false,
+          "explication": "Faux : sous x = −1, on lit 3. Donc h(−1) = 3."
+        }
+      ],
+      "regle": "Dans un tableau de valeurs, l'image d'un nombre se lit sous ce nombre, dans la ligne f(x). Pour les antécédents d'un nombre, on le cherche dans la ligne f(x) et on lit toutes les valeurs de x au-dessus."
+    },
+    {
+      "id": "fonctions-011",
+      "notion": "fonc-graphique",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la carte d'Orla, la courbe d'une fonction f passe par les points A(−3 ; 2), B(0 ; −1), C(2 ; 4) et D(4 ; 2). Quelle est l'image de 2 par f ?",
+      "choix": [
+        "4",
+        "−3 et 4",
+        "−1"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le point C(2 ; 4) est sur la courbe, donc f(2) = 4.",
+        "−3 et 4 sont les abscisses des points d'ordonnée 2 (A et D) : ce sont des antécédents de 2, pas son image. Et un nombre n'a qu'une image.",
+        "−1 est l'ordonnée du point B(0 ; −1) : c'est l'image de 0, pas de 2."
+      ],
+      "regle": "Sur la courbe de f, chaque point a pour coordonnées (x ; f(x)). L'image se lit sur l'axe des ordonnées en partant de l'axe des abscisses ; les antécédents se lisent sur l'axe des abscisses en partant de l'axe des ordonnées.",
+      "application": "On cherche le point de la courbe d'abscisse 2 : c'est C(2 ; 4). Son ordonnée est 4, donc f(2) = 4."
+    },
+    {
+      "id": "fonctions-012",
+      "notion": "fonc-graphique",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Sur un graphique, tu pars de 3 sur l'axe des abscisses, tu montes verticalement jusqu'à la courbe de f, puis tu te déplaces horizontalement jusqu'à l'axe des ordonnées, où tu lis 5. Qu'as-tu trouvé ?",
+      "choix": [
+        "f(5) = 3",
+        "f(3) = 5",
+        "3 est l'image de 5",
+        "5 est un antécédent de 3"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'inverse : tu es parti de 3, donc 3 est le nombre de départ. On écrit f(3) = 5.",
+        "Oui : on part de 3 sur l'axe des abscisses et on lit son image sur l'axe des ordonnées : f(3) = 5.",
+        "C'est l'inverse : 5 est l'image de 3.",
+        "C'est l'inverse : 3 est un antécédent de 5."
+      ],
+      "regle": "Sur la courbe de f, chaque point a pour coordonnées (x ; f(x)). L'image se lit sur l'axe des ordonnées en partant de l'axe des abscisses ; les antécédents se lisent sur l'axe des abscisses en partant de l'axe des ordonnées.",
+      "application": "Le point de la courbe d'abscisse 3 a pour ordonnée 5 : le point (3 ; 5) est sur la courbe, donc f(3) = 5."
+    },
+    {
+      "id": "fonctions-013",
+      "notion": "fonc-graphique",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur un vieux parchemin, Orla a tracé la courbe d'une fonction g. Elle passe par les points (−2 ; 0), (0 ; 2), (1 ; 3), (3 ; 0) et (4 ; −5). Elle ne coupe l'axe des abscisses qu'en deux points. Quels sont les antécédents de 0 par g ?",
+      "choix": [
+        "−2 et 3",
+        "2",
+        "3 seulement"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : les points de la courbe d'ordonnée 0 sont (−2 ; 0) et (3 ; 0). Donc g(−2) = 0 et g(3) = 0.",
+        "2 est l'ordonnée du point (0 ; 2) : c'est l'image de 0, pas un antécédent de 0.",
+        "Il en manque un : le point (−2 ; 0) est aussi sur la courbe, donc −2 est aussi un antécédent de 0."
+      ],
+      "regle": "Sur la courbe de f, chaque point a pour coordonnées (x ; f(x)). L'image se lit sur l'axe des ordonnées en partant de l'axe des abscisses ; les antécédents se lisent sur l'axe des abscisses en partant de l'axe des ordonnées.",
+      "application": "Les antécédents de 0 sont les abscisses des points de la courbe situés sur l'axe des abscisses : −2 et 3."
+    },
+    {
+      "id": "fonctions-014",
+      "notion": "fonc-graphique",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un dragon décolle. La courbe qui donne son altitude (en m) en fonction du temps (en min) monte régulièrement du point (0 ; 0) au point (5 ; 100) en passant par (2 ; 40), puis redescend régulièrement jusqu'au point (10 ; 0) en passant par (8 ; 40). À quel(s) instant(s) le dragon est-il à 40 m d'altitude ?",
+      "choix": [
+        "À 2 min et à 8 min",
+        "À 2 min seulement",
+        "À 40 min",
+        "À 5 min"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la courbe passe à la hauteur 40 deux fois, en montant (2 min) et en descendant (8 min).",
+        "Il en manque un : en redescendant, le dragon repasse à 40 m, à 8 min.",
+        "Tu as confondu les axes : 40 est une altitude (axe des ordonnées), pas un temps. Et le vol ne dure que 10 min.",
+        "À 5 min, le dragon est au plus haut, à 100 m."
+      ],
+      "regle": "Sur la courbe de f, chaque point a pour coordonnées (x ; f(x)). L'image se lit sur l'axe des ordonnées en partant de l'axe des abscisses ; les antécédents se lisent sur l'axe des abscisses en partant de l'axe des ordonnées.",
+      "application": "On cherche les antécédents de 40 : les points de la courbe d'ordonnée 40 sont (2 ; 40) et (8 ; 40). Le dragon est à 40 m à 2 min et à 8 min."
+    },
+    {
+      "id": "fonctions-015",
+      "notion": "fonc-graphique",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "La courbe de f passe par les points (−1 ; 3), (0 ; 1), (2 ; −1) et (3 ; 1). Elle n'est à la hauteur 1 qu'en (0 ; 1) et (3 ; 1). Bram a lu le graphique. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "f(0) = 1",
+        "L'image de 2 est −1.",
+        "f(−1) = 3",
+        "L'image de 1 est 0 et 3.",
+        "Donc 1 a deux images."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : le point (0 ; 1) est sur la courbe.",
+        "Cette ligne est juste : le point (2 ; −1) est sur la courbe.",
+        "Cette ligne est juste : le point (−1 ; 3) est sur la courbe.",
+        "C'est bien là ! 0 et 3 sont les abscisses des points d'ordonnée 1 : ce sont les antécédents de 1, pas ses images. Bram a confondu image et antécédent.",
+        "Cette ligne découle de l'erreur précédente. Elle est d'ailleurs impossible : par une fonction, un nombre a une seule image."
+      ],
+      "regle": "Sur la courbe de f, chaque point a pour coordonnées (x ; f(x)). L'image se lit sur l'axe des ordonnées en partant de l'axe des abscisses ; les antécédents se lisent sur l'axe des abscisses en partant de l'axe des ordonnées.",
+      "application": "Les points (0 ; 1) et (3 ; 1) sont sur la courbe : f(0) = 1 et f(3) = 1. Donc 0 et 3 sont les antécédents de 1."
+    },
+    {
+      "id": "fonctions-016",
+      "notion": "fonc-graphique",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes pour lire graphiquement les antécédents de 4 par une fonction f.",
+      "elements": [
+        "On repère le nombre 4 sur l'axe des ordonnées.",
+        "On trace la droite horizontale qui passe par ce point.",
+        "On repère les points où cette droite coupe la courbe de f.",
+        "Depuis chacun de ces points, on rejoint verticalement l'axe des abscisses.",
+        "On lit les abscisses obtenues : ce sont les antécédents de 4."
+      ],
+      "explication": "Pour un antécédent, on part de l'axe des ordonnées (le 4 est une image), on rejoint la courbe horizontalement, puis on lit sur l'axe des abscisses. Il peut y avoir plusieurs points d'intersection, donc plusieurs antécédents.",
+      "regle": "Sur la courbe de f, chaque point a pour coordonnées (x ; f(x)). L'image se lit sur l'axe des ordonnées en partant de l'axe des abscisses ; les antécédents se lisent sur l'axe des abscisses en partant de l'axe des ordonnées.",
+      "application": "On part de 4 sur l'axe vertical, on rejoint la courbe horizontalement, puis on descend (ou on monte) jusqu'à l'axe horizontal pour lire chaque antécédent."
+    },
+    {
+      "id": "fonctions-017",
+      "notion": "fonc-formule",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f(x) = 3x − 5. Quelle est l'image de −2 par f ?",
+      "choix": [
+        "−11",
+        "−1",
+        "1",
+        "−7"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : f(−2) = 3 × (−2) − 5 = −6 − 5 = −11.",
+        "Tu as fait −6 + 5 = −1. Mais la formule dit « − 5 » : −6 − 5 = −11.",
+        "Tu as calculé 3 × 2 − 5 = 1, en oubliant le signe moins de −2.",
+        "Tu as fait −2 − 5 = −7 en oubliant de multiplier par 3 : 3x veut dire 3 × x."
+      ],
+      "regle": "Pour calculer une image avec une formule, on remplace x par le nombre (entre parenthèses s'il est négatif), puis on respecte les priorités : puissances, multiplications, additions et soustractions.",
+      "application": "f(−2) = 3 × (−2) − 5 = −6 − 5 = −11."
+    },
+    {
+      "id": "fonctions-018",
+      "notion": "fonc-formule",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f(x) = x² + 1. Que vaut f(−3) ?",
+      "choix": [
+        "10",
+        "−8",
+        "−5"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : f(−3) = (−3)² + 1 = 9 + 1 = 10.",
+        "Tu as calculé −3² = −9. Mais on remplace x par (−3) entre parenthèses : (−3)² = (−3) × (−3) = 9.",
+        "Tu as calculé 2 × (−3) + 1 : x² est le carré de x (x × x), pas son double."
+      ],
+      "regle": "Pour calculer une image avec une formule, on remplace x par le nombre (entre parenthèses s'il est négatif), puis on respecte les priorités : puissances, multiplications, additions et soustractions.",
+      "application": "On remplace x par (−3) : f(−3) = (−3)² + 1 = 9 + 1 = 10."
+    },
+    {
+      "id": "fonctions-019",
+      "notion": "fonc-formule",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram veut calculer l'image de −4 par la fonction g(x) = 2x² − 3x. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "g(−4) = 2 × (−4)² − 3 × (−4)",
+        "g(−4) = 2 × 16 − 3 × (−4)",
+        "g(−4) = 32 − 12",
+        "g(−4) = 20"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : Bram a bien remplacé x par (−4), avec des parenthèses.",
+        "Cette ligne est juste : (−4)² = (−4) × (−4) = 16.",
+        "C'est bien là ! − 3 × (−4) = +12 : moins par moins donne plus. Il fallait écrire 32 + 12.",
+        "Cette ligne découle de l'erreur précédente. Le bon résultat est 32 + 12 = 44."
+      ],
+      "regle": "Pour calculer une image avec une formule, on remplace x par le nombre (entre parenthèses s'il est négatif), puis on respecte les priorités : puissances, multiplications, additions et soustractions.",
+      "application": "g(−4) = 2 × 16 − 3 × (−4) = 32 + 12 = 44."
+    },
+    {
+      "id": "fonctions-020",
+      "notion": "fonc-formule",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "La formule de la potion de soin indique f(x) = 4 − 2x². Remets dans l'ordre les étapes du calcul de f(−1).",
+      "elements": [
+        "On remplace x par −1 : f(−1) = 4 − 2 × (−1)².",
+        "On calcule d'abord la puissance : (−1)² = 1.",
+        "Puis la multiplication : 2 × 1 = 2.",
+        "Enfin la soustraction : 4 − 2 = 2.",
+        "L'image de −1 par f est donc 2."
+      ],
+      "explication": "On remplace x, puis on respecte les priorités : la puissance d'abord, ensuite la multiplication, enfin la soustraction.",
+      "regle": "Pour calculer une image avec une formule, on remplace x par le nombre (entre parenthèses s'il est négatif), puis on respecte les priorités : puissances, multiplications, additions et soustractions.",
+      "application": "f(−1) = 4 − 2 × (−1)² = 4 − 2 × 1 = 4 − 2 = 2."
+    },
+    {
+      "id": "fonctions-021",
+      "notion": "fonc-formule",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? f(x) = 5 − 2x.",
+      "affirmations": [
+        {
+          "texte": "f(0) = 5",
+          "vrai": true,
+          "explication": "Vrai : 5 − 2 × 0 = 5."
+        },
+        {
+          "texte": "f(−1) = 3",
+          "vrai": false,
+          "explication": "Faux : 5 − 2 × (−1) = 5 + 2 = 7."
+        },
+        {
+          "texte": "f(2,5) = 0",
+          "vrai": true,
+          "explication": "Vrai : 5 − 2 × 2,5 = 5 − 5 = 0."
+        },
+        {
+          "texte": "f(10) = −15",
+          "vrai": true,
+          "explication": "Vrai : 5 − 20 = −15."
+        },
+        {
+          "texte": "L'image de 3 est 1.",
+          "vrai": false,
+          "explication": "Faux : 5 − 6 = −1."
+        },
+        {
+          "texte": "f(−2) = 1",
+          "vrai": false,
+          "explication": "Faux : 5 − 2 × (−2) = 5 + 4 = 9."
+        },
+        {
+          "texte": "f(4) = −3",
+          "vrai": true,
+          "explication": "Vrai : 5 − 8 = −3."
+        },
+        {
+          "texte": "L'image de 0,5 est 4.",
+          "vrai": true,
+          "explication": "Vrai : 5 − 2 × 0,5 = 5 − 1 = 4."
+        },
+        {
+          "texte": "f(−5) = −5",
+          "vrai": false,
+          "explication": "Faux : 5 − 2 × (−5) = 5 + 10 = 15."
+        }
+      ],
+      "regle": "Pour calculer une image avec une formule, on remplace x par le nombre (entre parenthèses s'il est négatif), puis on respecte les priorités : puissances, multiplications, additions et soustractions."
+    },
+    {
+      "id": "fonctions-022",
+      "notion": "fonc-formule",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold calcule le prix, en écus, d'une commande de x flèches enchantées avec la formule p(x) = 1,5x + 4. Combien coûtent 20 flèches ?",
+      "choix": [
+        "34 écus",
+        "36 écus",
+        "30 écus",
+        "110 écus"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : p(20) = 1,5 × 20 + 4 = 30 + 4 = 34.",
+        "Tu as calculé 1,5 × (20 + 4) = 36. Mais la multiplication est prioritaire : on calcule 1,5 × 20 d'abord, puis on ajoute 4.",
+        "30, c'est seulement 1,5 × 20 : tu as oublié d'ajouter 4.",
+        "Tu as calculé (1,5 + 4) × 20 = 110. Mais 1,5x veut dire 1,5 × x : on multiplie d'abord, on ajoute 4 ensuite."
+      ],
+      "regle": "Pour calculer une image avec une formule, on remplace x par le nombre (entre parenthèses s'il est négatif), puis on respecte les priorités : puissances, multiplications, additions et soustractions.",
+      "application": "p(20) = 1,5 × 20 + 4 = 30 + 4 = 34. Les 20 flèches coûtent 34 écus."
+    },
+    {
+      "id": "fonctions-023",
+      "notion": "fonc-antecedent",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f(x) = 2x + 7. Quel est l'antécédent de 1 par f ?",
+      "choix": [
+        "9",
+        "−3",
+        "4",
+        "3"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "9 est l'image de 1 : f(1) = 2 + 7 = 9. On cherche au contraire le nombre x tel que f(x) = 1.",
+        "Oui : 2x + 7 = 1, donc 2x = −6 et x = −3. Vérification : 2 × (−3) + 7 = 1.",
+        "Tu as fait (1 + 7) ÷ 2 = 4. Pour enlever « + 7 », il faut soustraire 7 : 2x = 1 − 7 = −6.",
+        "Tu as fait (7 − 1) ÷ 2 = 3 : c'est le bon calcul avec le mauvais signe. 2x = 1 − 7 = −6, donc x = −3."
+      ],
+      "regle": "Pour trouver un antécédent de b avec une formule, on résout l'équation f(x) = b, puis on vérifie en calculant l'image de la solution.",
+      "application": "On résout 2x + 7 = 1 : 2x = −6, x = −3. Vérification : f(−3) = −6 + 7 = 1."
+    },
+    {
+      "id": "fonctions-024",
+      "notion": "fonc-antecedent",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f(x) = x². Quels sont les antécédents de 9 par f ?",
+      "choix": [
+        "3 seulement",
+        "81",
+        "−3 et 3",
+        "4,5"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Il en manque un : (−3)² = 9 aussi.",
+        "81 est l'image de 9 : 9² = 81. On cherche les nombres dont le carré vaut 9.",
+        "Oui : 3² = 9 et (−3)² = 9. Le nombre 9 a deux antécédents.",
+        "4,5 vient de 9 ÷ 2 : le carré n'est pas le double. 4,5² = 20,25."
+      ],
+      "regle": "Pour trouver un antécédent de b avec une formule, on résout l'équation f(x) = b, puis on vérifie en calculant l'image de la solution.",
+      "application": "On cherche x tel que x² = 9 : x = 3 ou x = −3, car 3 × 3 = 9 et (−3) × (−3) = 9."
+    },
+    {
+      "id": "fonctions-025",
+      "notion": "fonc-antecedent",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "h(x) = 3x − 4. Bram cherche l'antécédent de 11 par h. Touche la ligne de sa première erreur.",
+      "lignes": [
+        "Je cherche x tel que h(x) = 11, donc 3x − 4 = 11.",
+        "3x = 11 − 4",
+        "3x = 7",
+        "x = 7 ÷ 3, donc l'antécédent de 11 est 7/3."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : chercher un antécédent de 11, c'est résoudre h(x) = 11.",
+        "C'est bien là ! Pour faire disparaître « − 4 », on ajoute 4 aux deux membres : 3x = 11 + 4 = 15.",
+        "Cette ligne découle de l'erreur précédente : le bon calcul donne 3x = 15.",
+        "Cette ligne découle de l'erreur précédente. Le bon antécédent est 15 ÷ 3 = 5 ; vérification : h(5) = 15 − 4 = 11."
+      ],
+      "regle": "Pour trouver un antécédent de b avec une formule, on résout l'équation f(x) = b, puis on vérifie en calculant l'image de la solution.",
+      "application": "3x − 4 = 11, donc 3x = 15 et x = 5. Vérification : h(5) = 3 × 5 − 4 = 11."
+    },
+    {
+      "id": "fonctions-026",
+      "notion": "fonc-antecedent",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le coffre runique ne s'ouvre qu'avec l'antécédent de 13 par la fonction f(x) = 5x − 2. Remets dans l'ordre les étapes pour trouver ce nombre.",
+      "elements": [
+        "On écrit l'équation : 5x − 2 = 13.",
+        "On ajoute 2 aux deux membres : 5x = 15.",
+        "On divise les deux membres par 5 : x = 3.",
+        "On vérifie : f(3) = 5 × 3 − 2 = 13.",
+        "Conclusion : l'antécédent de 13 par f est 3."
+      ],
+      "explication": "On traduit la question par une équation, on la résout pas à pas, on vérifie, puis on conclut.",
+      "regle": "Pour trouver un antécédent de b avec une formule, on résout l'équation f(x) = b, puis on vérifie en calculant l'image de la solution.",
+      "application": "5x − 2 = 13 donne 5x = 15, puis x = 3. Et f(3) = 13."
+    },
+    {
+      "id": "fonctions-027",
+      "notion": "fonc-antecedent",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "À l'arène, le prix en écus pour x combats est p(x) = 4x + 10. Tu as payé 50 écus. Combien de combats as-tu réservés ?",
+      "choix": [
+        "210",
+        "15",
+        "10",
+        "12,5"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "210 est l'image de 50 : p(50) = 4 × 50 + 10. Ici, 50 est le prix, donc une image : on cherche son antécédent.",
+        "Tu as fait (50 + 10) ÷ 4 = 15. Les 10 écus s'ajoutent au prix : il faut les retirer, 50 − 10 = 40.",
+        "Oui : 4x + 10 = 50, donc 4x = 40 et x = 10. Vérification : 4 × 10 + 10 = 50.",
+        "Tu as fait 50 ÷ 4 = 12,5 en oubliant les 10 écus fixes. Et on ne réserve pas un demi-combat !"
+      ],
+      "regle": "Pour trouver un antécédent de b avec une formule, on résout l'équation f(x) = b, puis on vérifie en calculant l'image de la solution.",
+      "application": "On résout 4x + 10 = 50 : 4x = 40, x = 10. Tu as réservé 10 combats."
+    },
+    {
+      "id": "fonctions-028",
+      "notion": "fonc-antecedent",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "f(x) = x² + 4. Le nombre 0 a-t-il un antécédent par f ?",
+      "choix": [
+        "Oui : 4",
+        "Oui : −2 et 2",
+        "Non, car x² + 4 est toujours supérieur ou égal à 4",
+        "Oui : −4"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "4 est l'image de 0 : f(0) = 0² + 4 = 4. Ici, on cherche un x tel que f(x) = 0.",
+        "f(2) = 4 + 4 = 8 et f(−2) = 8 aussi : ni l'un ni l'autre n'a pour image 0.",
+        "Oui : un carré est toujours positif ou nul, donc x² + 4 vaut au moins 4. Il ne peut jamais valoir 0 : 0 n'a pas d'antécédent.",
+        "f(−4) = 16 + 4 = 20, pas 0. Attention : (−4)² est positif."
+      ],
+      "regle": "Un nombre peut n'avoir aucun antécédent. Un carré est toujours positif ou nul : x² ≥ 0 pour tout nombre x.",
+      "application": "x² ≥ 0, donc x² + 4 ≥ 4 pour tout x. L'équation x² + 4 = 0 n'a pas de solution : 0 n'a aucun antécédent par f."
+    }
+  ]
+}

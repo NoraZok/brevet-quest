@@ -1,0 +1,581 @@
+{
+  "zone": "francais-argumenter",
+  "questions": [
+    {
+      "id": "argumenter-001",
+      "notion": "arg-these",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Les jeux vidéo peuvent être bénéfiques. En effet, certains développent les réflexes et l'esprit d'équipe. Par exemple, dans un jeu en ligne à plusieurs, il faut communiquer vite pour réussir une mission. » Quelle est la thèse de ce texte ?",
+      "choix": [
+        "Certains jeux développent les réflexes et l'esprit d'équipe.",
+        "Dans un jeu en ligne à plusieurs, il faut communiquer vite.",
+        "Les jeux vidéo sont dangereux.",
+        "Les jeux vidéo peuvent être bénéfiques."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "C'est une **raison** donnée pour soutenir l'opinion, introduite par « en effet » : c'est un argument, pas la thèse.",
+        "C'est un cas concret, introduit par « par exemple » : c'est l'exemple qui illustre l'argument.",
+        "C'est l'opinion inverse de celle du texte : elle n'y apparaît pas.",
+        "Oui : c'est l'opinion que l'auteur défend. L'argument (« en effet… ») et l'exemple (« par exemple… ») viennent la soutenir."
+      ],
+      "regle": "La thèse est l'opinion défendue. L'argument est une raison qui la soutient. L'exemple est un cas concret qui illustre l'argument.",
+      "application": "Thèse : les jeux vidéo peuvent être bénéfiques. Argument : ils développent réflexes et esprit d'équipe. Exemple : communiquer vite dans un jeu à plusieurs."
+    },
+    {
+      "id": "argumenter-002",
+      "notion": "arg-these",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un texte argumentatif, quel est le rôle d'un exemple ?",
+      "choix": [
+        "Illustrer un argument par un cas précis et concret.",
+        "Annoncer l'opinion défendue par l'auteur.",
+        "Remplacer l'argument, qui devient inutile.",
+        "Conclure le texte en résumant les idées."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : l'exemple rend l'argument concret et plus crédible. Il s'appuie sur un fait, une expérience, une œuvre ou un événement précis.",
+        "Énoncer l'opinion défendue, c'est le rôle de la thèse, pas de l'exemple.",
+        "Un exemple seul ne suffit pas : il illustre une idée générale, l'argument, qui doit être formulé.",
+        "Résumer les idées, c'est le rôle de la conclusion."
+      ],
+      "regle": "L'exemple illustre un argument : il le rend concret et convaincant. Il est souvent introduit par « par exemple », « ainsi », « comme le montre… ».",
+      "application": "Argument : « Le sport apprend la persévérance. » Exemple : « Un nageur répète les mêmes longueurs pendant des mois avant de progresser. »"
+    },
+    {
+      "id": "argumenter-003",
+      "notion": "arg-these",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Devant le conseil de la cité, Grimbold déclare : « Il faut ouvrir un marché sur la grand-place. » Lequel de ces éléments est un argument en faveur de sa thèse ?",
+      "choix": [
+        "Il faut ouvrir un marché sur la grand-place.",
+        "Un marché attirerait des voyageurs et ferait vivre les artisans de la cité.",
+        "Les marchés sont souvent bruyants et sales.",
+        "Grimbold vend des épées depuis vingt ans."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est la thèse elle-même : répéter son opinion n'est pas un argument.",
+        "Oui : c'est une raison qui justifie l'ouverture du marché, par ses avantages pour la cité.",
+        "C'est un argument **contre** l'ouverture du marché : il soutient la thèse adverse.",
+        "C'est une information sur Grimbold, qui ne prouve pas que le marché serait utile à la cité."
+      ],
+      "regle": "Un argument est une raison qui justifie la thèse. Il doit être lié à la thèse et aller dans son sens.",
+      "application": "« Attirer des voyageurs, faire vivre les artisans » explique pourquoi le marché serait utile : c'est un argument pour la thèse de Grimbold."
+    },
+    {
+      "id": "argumenter-004",
+      "notion": "arg-these",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla écrit dans son journal : « Certes, les écrans fatiguent les yeux, mais ils donnent accès à une immense bibliothèque. » Quelle thèse défend-elle ?",
+      "choix": [
+        "Les écrans fatiguent les yeux, il faut donc les interdire.",
+        "Orla ne prend aucune position.",
+        "Les écrans ont un réel intérêt, malgré leurs défauts.",
+        "Les bibliothèques sont devenues inutiles."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Orla **concède** ce point avec « certes », mais elle le dépasse avec « mais » : ce n'est pas sa thèse.",
+        "Elle prend position : le « mais » introduit l'idée qu'elle défend.",
+        "Oui : avec « certes… mais… », Orla reconnaît un défaut, puis met en avant l'idée qu'elle juge la plus importante, l'intérêt des écrans.",
+        "Elle ne dit rien de tel : elle compare même les écrans à une bibliothèque, ce qui la valorise."
+      ],
+      "regle": "Dans une concession « Certes A, mais B », l'auteur admet A, une idée adverse, mais défend B, l'idée qui suit « mais ».",
+      "application": "« Certes, ils fatiguent les yeux » : concession. « Mais ils donnent accès à une immense bibliothèque » : idée défendue."
+    },
+    {
+      "id": "argumenter-005",
+      "notion": "arg-these",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Thèse, argument, exemple : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "La thèse est l'opinion défendue par l'auteur.", "vrai": true, "explication": "Vrai : c'est la position qu'il veut faire partager." },
+        { "texte": "Un argument est une raison qui soutient la thèse.", "vrai": true, "explication": "Vrai : il répond à la question « pourquoi ? »." },
+        { "texte": "Un exemple est un cas concret qui illustre un argument.", "vrai": true, "explication": "Vrai : il rend l'argument concret." },
+        { "texte": "La thèse adverse est celle que l'auteur défend.", "vrai": false, "explication": "Faux : c'est celle qu'il combat." },
+        { "texte": "Un exemple suffit toujours à prouver une thèse.", "vrai": false, "explication": "Faux : un seul cas ne prouve pas une idée générale, il faut un argument." },
+        { "texte": "Un argument et un exemple, c'est la même chose.", "vrai": false, "explication": "Faux : l'argument est une idée générale, l'exemple un cas précis." },
+        { "texte": "La thèse est toujours écrite dans la dernière phrase.", "vrai": false, "explication": "Faux : elle peut être au début, à la fin, ou même rester implicite." },
+        { "texte": "Dans « Certes A, mais B », l'auteur défend surtout B.", "vrai": true, "explication": "Vrai : A est concédé, B est défendu." },
+        { "texte": "Un texte argumentatif cherche à faire partager une opinion.", "vrai": true, "explication": "Vrai : c'est sa visée." },
+        { "texte": "Un argument n'a pas besoin d'être lié à la thèse.", "vrai": false, "explication": "Faux : un argument sans lien avec la thèse ne sert à rien." }
+      ],
+      "regle": "Thèse : l'opinion défendue. Argument : une raison qui la soutient. Exemple : un cas concret qui illustre l'argument."
+    },
+    {
+      "id": "argumenter-006",
+      "notion": "arg-these",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai analysé ce texte : « Il faut lire chaque jour. La lecture enrichit le vocabulaire. Par exemple, un roman d'aventure fait découvrir des mots comme « bastingage » ou « boussole ». » Où est mon erreur ?",
+      "lignes": [
+        "La thèse est : « Il faut lire chaque jour. »",
+        "« La lecture enrichit le vocabulaire » est un exemple.",
+        "« Un roman d'aventure fait découvrir des mots… » est un deuxième argument.",
+        "Le connecteur « par exemple » annonce une illustration."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : c'est l'opinion défendue.",
+        "C'est là ! « La lecture enrichit le vocabulaire » est une idée générale qui explique **pourquoi** il faut lire : c'est un **argument**, pas un exemple.",
+        "Cette ligne découle de l'erreur : ce passage, introduit par « par exemple », est l'exemple qui illustre l'argument.",
+        "Cette ligne est juste : « par exemple » introduit un cas concret."
+      ],
+      "regle": "L'argument est une idée générale qui justifie la thèse ; l'exemple est un cas précis qui l'illustre, souvent introduit par « par exemple ».",
+      "application": "Thèse : il faut lire chaque jour. Argument : la lecture enrichit le vocabulaire. Exemple : les mots découverts dans un roman d'aventure."
+    },
+    {
+      "id": "argumenter-007",
+      "notion": "arg-connecteurs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Il faut protéger les forêts, ___ elles abritent de nombreuses espèces. » Quel connecteur convient ?",
+      "choix": ["donc", "pourtant", "car", "ensuite"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Donc » introduit une conséquence. Or abriter des espèces n'est pas une conséquence de la protection des forêts, c'est sa raison.",
+        "« Pourtant » introduit une opposition. Or les deux idées vont dans le même sens.",
+        "Oui : « car » introduit la cause, la raison pour laquelle il faut protéger les forêts.",
+        "« Ensuite » indique une succession dans le temps ou dans une énumération : il n'y a pas d'énumération ici."
+      ],
+      "regle": "Pour introduire une cause ou une justification : car, parce que, en effet, puisque.",
+      "application": "Pourquoi protéger les forêts ? Parce qu'elles abritent de nombreuses espèces : « car » exprime cette cause."
+    },
+    {
+      "id": "argumenter-008",
+      "notion": "arg-connecteurs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla encourage Bram : « Tu as révisé chaque jour ; ___, tu es prêt à affronter le gardien. » Quel connecteur convient ?",
+      "choix": ["cependant", "par conséquent", "car", "par exemple"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Cependant » marque une opposition. Or être prêt découle logiquement d'avoir révisé.",
+        "Oui : être prêt est la conséquence des révisions. « Par conséquent » introduit cette conséquence.",
+        "« Car » introduirait une cause : cela voudrait dire qu'il a révisé parce qu'il est prêt, ce qui inverse la logique.",
+        "« Par exemple » introduit une illustration. Être prêt n'est pas un exemple de révision."
+      ],
+      "regle": "Pour introduire une conséquence : donc, par conséquent, c'est pourquoi, si bien que.",
+      "application": "Cause : avoir révisé chaque jour. Conséquence : être prêt. Le connecteur de conséquence « par conséquent » relie les deux."
+    },
+    {
+      "id": "argumenter-009",
+      "notion": "arg-connecteurs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces connecteurs exprime une opposition ?",
+      "choix": ["en effet", "de plus", "donc", "néanmoins"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« En effet » introduit une explication ou une justification, pas une opposition.",
+        "« De plus » ajoute une idée qui va dans le même sens : c'est un connecteur d'addition.",
+        "« Donc » introduit une conséquence.",
+        "Oui : « néanmoins » signifie « malgré cela » : il introduit une opposition, comme « cependant », « pourtant » ou « toutefois »."
+      ],
+      "regle": "Opposition et concession : mais, cependant, pourtant, toutefois, néanmoins, certes… mais.",
+      "application": "« Le chemin est long ; néanmoins, nous arriverons avant la nuit » : la seconde idée s'oppose à ce que laissait attendre la première."
+    },
+    {
+      "id": "argumenter-010",
+      "notion": "arg-connecteurs",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Les connecteurs sont les ponts de l'Arène : quelle est leur valeur ? Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Car » exprime la cause.", "vrai": true, "explication": "Vrai : il introduit une raison." },
+        { "texte": "« Donc » exprime la conséquence.", "vrai": true, "explication": "Vrai : il introduit un résultat." },
+        { "texte": "« Cependant » exprime l'addition.", "vrai": false, "explication": "Faux : il exprime l'opposition." },
+        { "texte": "« De plus » exprime l'addition.", "vrai": true, "explication": "Vrai : il ajoute un argument." },
+        { "texte": "« En effet » introduit une explication.", "vrai": true, "explication": "Vrai : il justifie ce qui précède." },
+        { "texte": "« Pourtant » exprime la conséquence.", "vrai": false, "explication": "Faux : il exprime l'opposition." },
+        { "texte": "« Par exemple » introduit une illustration.", "vrai": true, "explication": "Vrai : il annonce un cas concret." },
+        { "texte": "« C'est pourquoi » exprime la cause.", "vrai": false, "explication": "Faux : il exprime la conséquence." },
+        { "texte": "« En outre » exprime l'opposition.", "vrai": false, "explication": "Faux : il exprime l'addition, comme « de plus »." },
+        { "texte": "« Toutefois » exprime la cause.", "vrai": false, "explication": "Faux : il exprime l'opposition." }
+      ],
+      "regle": "Cause : car, en effet. Conséquence : donc, c'est pourquoi. Addition : de plus, en outre. Opposition : mais, cependant, pourtant, toutefois. Illustration : par exemple."
+    },
+    {
+      "id": "argumenter-011",
+      "notion": "arg-connecteurs",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai écrit un discours pour que la bibliothèque de la tour reste ouverte la nuit. Un de mes connecteurs ne va pas : lequel ?",
+      "lignes": [
+        "Il faut garder la bibliothèque ouverte la nuit, car beaucoup d'apprentis révisent tard.",
+        "De plus, la salle est chauffée et silencieuse.",
+        "Pourtant, c'est l'endroit idéal pour travailler.",
+        "Certes, cela coûtera des bougies, mais le savoir n'a pas de prix."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « car » introduit la raison de garder la bibliothèque ouverte.",
+        "Cette ligne est juste : « de plus » ajoute un deuxième argument dans le même sens.",
+        "C'est là ! Être l'endroit idéal est la **conséquence** de la salle chauffée et silencieuse, pas une opposition. Il faut « C'est pourquoi » ou « Donc ».",
+        "Cette ligne est juste : « certes… mais » admet un inconvénient puis le dépasse."
+      ],
+      "regle": "Le connecteur doit correspondre au lien logique réel entre les idées : cause, conséquence, addition, opposition…",
+      "application": "Salle chauffée et silencieuse → endroit idéal : c'est une conséquence. « C'est pourquoi, c'est l'endroit idéal pour travailler. »"
+    },
+    {
+      "id": "argumenter-012",
+      "notion": "arg-connecteurs",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets ce paragraphe argumentatif dans l'ordre, en t'aidant des connecteurs.",
+      "elements": [
+        "Le sport est essentiel pour les adolescents.",
+        "Tout d'abord, il améliore la santé.",
+        "Ensuite, il apprend à respecter des règles.",
+        "Enfin, il permet de se faire des amis.",
+        "En conclusion, le sport mérite une place dans chaque semaine."
+      ],
+      "explication": "La thèse vient en premier. Les connecteurs d'énumération « tout d'abord », « ensuite », « enfin » ordonnent les arguments, et « en conclusion » ferme le paragraphe.",
+      "regle": "Les connecteurs d'énumération (tout d'abord, ensuite, enfin) organisent les arguments ; « en conclusion » ou « ainsi » annonce le bilan.",
+      "application": "Thèse, puis trois arguments introduits par « tout d'abord », « ensuite », « enfin », puis la conclusion."
+    },
+    {
+      "id": "argumenter-013",
+      "notion": "arg-convaincre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la différence entre convaincre et persuader ?",
+      "choix": [
+        "Convaincre, c'est toucher les sentiments ; persuader, c'est s'adresser à la raison.",
+        "Convaincre, c'est s'adresser à la raison ; persuader, c'est toucher les sentiments.",
+        "Convaincre, c'est forcément mentir ; persuader, c'est dire la vérité.",
+        "Il n'y a aucune différence entre les deux."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'inverse : convaincre fait appel à la raison, persuader aux émotions.",
+        "Oui : on convainc avec des arguments logiques, des faits et des exemples ; on persuade en jouant sur les émotions, les valeurs ou la flatterie.",
+        "Ni l'un ni l'autre n'implique de mentir : ce sont deux façons de faire partager une opinion.",
+        "Dans l'usage courant, on les emploie parfois l'un pour l'autre, mais en analyse de texte, on les distingue nettement."
+      ],
+      "regle": "Convaincre : faire appel à la **raison** (arguments, faits, exemples, raisonnement). Persuader : faire appel aux **sentiments** (émotion, peur, flatterie, indignation).",
+      "application": "Un chiffre précis cherche à convaincre ; une apostrophe émue cherche à persuader."
+    },
+    {
+      "id": "argumenter-014",
+      "notion": "arg-convaincre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold interpelle un client : « Ô noble aventurier, toi si courageux, vas-tu vraiment partir sans protection ? Pense à ceux qui t'attendent ! Achète ce bouclier ! » Quelle stratégie emploie-t-il ?",
+      "choix": [
+        "Il convainc par un raisonnement logique.",
+        "Il informe de façon neutre et objective.",
+        "Il raconte une histoire pour divertir.",
+        "Il persuade en jouant sur les émotions."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Grimbold ne donne aucune raison logique ni aucun fait sur la solidité du bouclier.",
+        "Un discours neutre n'utiliserait ni flatterie, ni exclamations, ni impératif.",
+        "Grimbold ne raconte rien : il cherche à vendre.",
+        "Oui : flatterie (« noble », « si courageux »), question qui inquiète, appel aux proches et exclamations. Il joue sur les sentiments : il persuade."
+      ],
+      "regle": "Procédés de persuasion : apostrophe, flatterie, questions rhétoriques, exclamations, appel à la peur ou à la pitié, impératif.",
+      "application": "« Ô noble aventurier » (apostrophe flatteuse), « Pense à ceux qui t'attendent ! » (appel à l'émotion) : Grimbold persuade."
+    },
+    {
+      "id": "argumenter-015",
+      "notion": "arg-convaincre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces procédés sert surtout à convaincre ?",
+      "choix": [
+        "Flatter le destinataire.",
+        "Multiplier les exclamations indignées.",
+        "Donner un fait précis et expliquer ce qu'il prouve.",
+        "Faire peur au lecteur avec des images frappantes."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "La flatterie touche l'amour-propre du destinataire : c'est un procédé de persuasion.",
+        "Les exclamations expriment et provoquent l'émotion : elles servent à persuader.",
+        "Oui : un fait vérifiable, expliqué, s'adresse à la raison du lecteur. C'est un procédé pour convaincre.",
+        "Faire peur, c'est jouer sur les émotions : c'est de la persuasion."
+      ],
+      "regle": "Pour convaincre, on s'appuie sur des arguments organisés, des faits, des exemples précis et des connecteurs logiques.",
+      "application": "Un fait précis et son explication font appel au raisonnement du lecteur : c'est le moyen de convaincre."
+    },
+    {
+      "id": "argumenter-016",
+      "notion": "arg-convaincre",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Raison ou émotion ? Défends ta place dans l'Arène : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Convaincre fait appel à la raison.", "vrai": true, "explication": "Vrai : par des arguments et des faits." },
+        { "texte": "Persuader fait appel uniquement aux chiffres.", "vrai": false, "explication": "Faux : persuader fait appel aux sentiments." },
+        { "texte": "Un raisonnement logique sert surtout à persuader.", "vrai": false, "explication": "Faux : il sert à convaincre." },
+        { "texte": "La flatterie est un procédé de persuasion.", "vrai": true, "explication": "Vrai : elle touche l'amour-propre." },
+        { "texte": "Un fait précis et vérifiable sert surtout à convaincre.", "vrai": true, "explication": "Vrai : il s'adresse à la raison." },
+        { "texte": "Les phrases exclamatives sont typiques d'un raisonnement neutre.", "vrai": false, "explication": "Faux : elles traduisent l'émotion." },
+        { "texte": "Un même texte peut à la fois convaincre et persuader.", "vrai": true, "explication": "Vrai : beaucoup de discours mêlent les deux." },
+        { "texte": "Persuader, c'est forcément mentir.", "vrai": false, "explication": "Faux : on peut toucher les émotions en disant la vérité." },
+        { "texte": "Interpeller le lecteur (« Toi qui lis ces lignes… ») cherche à l'impliquer.", "vrai": true, "explication": "Vrai : c'est une apostrophe, procédé de persuasion." },
+        { "texte": "Un exemple précis n'aide pas à convaincre.", "vrai": false, "explication": "Faux : il rend l'argument concret et crédible." }
+      ],
+      "regle": "Convaincre : la raison (arguments, faits, exemples). Persuader : les sentiments (apostrophe, flatterie, exclamations, peur, pitié)."
+    },
+    {
+      "id": "argumenter-017",
+      "notion": "arg-convaincre",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai analysé cet appel : « Chers habitants, regardez ces arbres centenaires ! Voulez-vous vraiment que vos enfants grandissent sans eux ? Selon le garde forestier du village, la moitié de la forêt a été coupée en vingt ans. » Où est mon erreur ?",
+      "lignes": [
+        "« Chers habitants » : l'auteur interpelle directement les lecteurs.",
+        "La question « Voulez-vous vraiment… » joue sur les émotions : c'est de la persuasion.",
+        "Le chiffre du garde forestier sert lui aussi à persuader, car il touche les sentiments.",
+        "Ce texte ne cherche donc qu'à persuader."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est une apostrophe adressée aux habitants.",
+        "Cette ligne est juste : la question fait imaginer une perte pour leurs enfants, elle touche les sentiments.",
+        "C'est là ! Un chiffre précis, attribué à une source, s'adresse à la **raison** : il sert à **convaincre**.",
+        "Cette ligne découle de l'erreur : le texte mêle persuasion (apostrophe, question) et conviction (chiffre et source)."
+      ],
+      "regle": "Les faits, chiffres et sources servent à convaincre ; les apostrophes, questions émouvantes et exclamations servent à persuader. Un texte peut combiner les deux.",
+      "application": "« La moitié de la forêt a été coupée en vingt ans », avec sa source, est une donnée factuelle : elle sert à convaincre."
+    },
+    {
+      "id": "argumenter-018",
+      "notion": "arg-modalisation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Ce projet est **peut-être** utile. » Que montre le mot « peut-être » ?",
+      "choix": [
+        "Que l'auteur est absolument certain de ce qu'il affirme",
+        "Que l'auteur n'est pas certain : il exprime un doute",
+        "Que la phrase énonce un fait objectif",
+        "Que la phrase exprime une conséquence"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'inverse : la certitude s'exprimerait avec « assurément » ou « sans aucun doute ».",
+        "Oui : « peut-être » est une marque de modalisation qui nuance l'affirmation et exprime le doute.",
+        "Un fait objectif serait affirmé sans nuance. « Peut-être » révèle au contraire le point de vue de l'auteur.",
+        "Aucun lien de conséquence n'est exprimé : « peut-être » n'est pas un connecteur."
+      ],
+      "regle": "La modalisation regroupe les marques qui montrent le degré de certitude ou le jugement de celui qui parle : adverbes (peut-être, assurément), verbes (sembler, croire), conditionnel, mots mélioratifs ou péjoratifs.",
+      "application": "« Peut-être » atténue l'affirmation : l'auteur reste prudent sur l'utilité du projet."
+    },
+    {
+      "id": "argumenter-019",
+      "notion": "arg-modalisation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla lit la gazette du royaume : « Un dragon **aurait** été aperçu près du col. » Pourquoi le journaliste emploie-t-il le conditionnel ?",
+      "choix": [
+        "Pour présenter une information non confirmée, avec prudence",
+        "Pour exprimer un souhait",
+        "Pour affirmer un fait certain",
+        "Pour donner un ordre"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le conditionnel permet de rapporter une information sans la garantir. Le journaliste ne l'a pas vérifiée lui-même.",
+        "Le conditionnel peut exprimer un souhait (« J'aimerais… »), mais personne ne souhaite voir un dragon près du col : ici, il marque la prudence.",
+        "Pour un fait certain, il aurait écrit « Un dragon a été aperçu », à l'indicatif.",
+        "Un ordre s'exprime à l'impératif, pas au conditionnel."
+      ],
+      "regle": "Le conditionnel peut présenter une information comme incertaine ou non vérifiée : c'est une marque de modalisation fréquente dans la presse.",
+      "application": "« Aurait été aperçu » signifie « on dit qu'il a été aperçu, mais ce n'est pas confirmé »."
+    },
+    {
+      "id": "argumenter-020",
+      "notion": "arg-modalisation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces phrases exprime une certitude ?",
+      "choix": [
+        "Il semble que cette décision soit injuste.",
+        "Cette décision serait injuste.",
+        "Il est certain que cette décision est injuste.",
+        "Cette décision est peut-être injuste."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Il semble que » marque la prudence : l'auteur n'affirme pas fermement.",
+        "Le conditionnel « serait » présente le jugement comme incertain.",
+        "Oui : « il est certain que » affirme sans aucune nuance. C'est une marque de certitude.",
+        "« Peut-être » exprime le doute."
+      ],
+      "regle": "Certains mots marquent la certitude (il est certain que, assurément, sans aucun doute), d'autres le doute ou la prudence (peut-être, il semble que, le conditionnel).",
+      "application": "« Il est certain que » montre que l'auteur est sûr de son jugement."
+    },
+    {
+      "id": "argumenter-021",
+      "notion": "arg-modalisation",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Certitude, doute, jugement : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Peut-être » exprime le doute.", "vrai": true, "explication": "Vrai : il nuance l'affirmation." },
+        { "texte": "« Assurément » exprime la certitude.", "vrai": true, "explication": "Vrai : il renforce l'affirmation." },
+        { "texte": "« Il semble que » exprime une certitude absolue.", "vrai": false, "explication": "Faux : il marque la prudence." },
+        { "texte": "Le conditionnel peut présenter une information non vérifiée.", "vrai": true, "explication": "Vrai : « il aurait quitté la ville »." },
+        { "texte": "« Un chef-d'œuvre » est un terme péjoratif.", "vrai": false, "explication": "Faux : c'est un terme mélioratif, qui valorise." },
+        { "texte": "« Une horreur » est un terme mélioratif.", "vrai": false, "explication": "Faux : c'est un terme péjoratif, qui dévalorise." },
+        { "texte": "La modalisation montre le point de vue de celui qui parle.", "vrai": true, "explication": "Vrai : c'est sa définition." },
+        { "texte": "« Je suis convaincu que » exprime le doute.", "vrai": false, "explication": "Faux : il exprime la certitude." },
+        { "texte": "Un texte très modalisé est forcément neutre.", "vrai": false, "explication": "Faux : la modalisation révèle au contraire un jugement personnel." },
+        { "texte": "« Hélas » exprime un regret.", "vrai": true, "explication": "Vrai : c'est une interjection qui montre le sentiment de celui qui parle." }
+      ],
+      "regle": "Modalisation : adverbes (peut-être, assurément), verbes (sembler, croire), conditionnel, mots mélioratifs ou péjoratifs, interjections."
+    },
+    {
+      "id": "argumenter-022",
+      "notion": "arg-modalisation",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai étudié la critique d'un barde sur la fête du royaume : « Ce spectacle est sans conteste le plus réussi de l'année. Les décors, hélas, paraissent un peu pauvres. » Où est mon erreur ?",
+      "lignes": [
+        "« Sans conteste » montre que le critique est sûr de lui.",
+        "« Le plus réussi » est une expression méliorative.",
+        "« Hélas » exprime le regret du critique.",
+        "« Paraissent » montre que le critique est absolument certain que les décors sont pauvres."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « sans conteste » signifie « sans discussion possible », c'est une marque de certitude.",
+        "Cette ligne est juste : l'expression valorise le spectacle.",
+        "Cette ligne est juste : « hélas » marque la déception.",
+        "C'est là ! « Paraître » marque la **prudence**, et « un peu » atténue encore la critique. Le barde nuance son jugement sur les décors."
+      ],
+      "regle": "Les verbes « sembler » et « paraître » et les mots comme « un peu » atténuent une affirmation : ils expriment la prudence, pas la certitude.",
+      "application": "Le critique est catégorique sur le spectacle (« sans conteste »), mais prudent sur les décors (« paraissent un peu pauvres »)."
+    },
+    {
+      "id": "argumenter-023",
+      "notion": "arg-redaction",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Que doit contenir l'introduction d'une rédaction argumentative ?",
+      "choix": [
+        "Tous les arguments, développés en détail.",
+        "Une phrase d'amorce, la présentation du sujet et de la question posée, puis l'annonce du plan.",
+        "Uniquement ton opinion, sans présenter le sujet.",
+        "Une ouverture sur une autre question."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Les arguments se développent dans le développement, pas dans l'introduction.",
+        "Oui : l'amorce attire l'attention, la présentation pose le problème, et l'annonce du plan guide le lecteur.",
+        "Le lecteur doit d'abord comprendre de quoi tu parles : présente le sujet avant tout.",
+        "L'ouverture sur une autre question se place à la fin de la conclusion."
+      ],
+      "regle": "Introduction : amorce, présentation du sujet et de la problématique, annonce du plan.",
+      "application": "« Aujourd'hui, beaucoup d'adolescents… Faut-il… ? Nous verrons d'abord… puis… »"
+    },
+    {
+      "id": "argumenter-024",
+      "notion": "arg-redaction",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla relit ta rédaction et te conseille : « Chaque paragraphe de ton développement doit être construit. » Que doit-il contenir ?",
+      "choix": [
+        "Plusieurs thèses différentes, pour montrer que tu connais le sujet",
+        "Seulement des exemples, sans idée générale",
+        "Un argument, son explication et un exemple précis",
+        "La conclusion de toute la rédaction"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Une rédaction défend une thèse, éventuellement nuancée : multiplier les thèses rend le propos confus.",
+        "Des exemples sans argument ne prouvent rien : il faut dire quelle idée ils illustrent.",
+        "Oui : un paragraphe développe un argument, l'explique, puis l'illustre par un exemple précis.",
+        "La conclusion vient à la fin, dans un paragraphe à part."
+      ],
+      "regle": "Un paragraphe = une idée : l'argument, son explication, un exemple précis, et éventuellement une phrase de bilan. Chaque paragraphe commence par un alinéa.",
+      "application": "« Tout d'abord, lire développe l'imagination (argument). En effet… (explication). Par exemple… (exemple). »"
+    },
+    {
+      "id": "argumenter-025",
+      "notion": "arg-redaction",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel est le rôle de la conclusion d'une rédaction argumentative ?",
+      "choix": [
+        "Faire le bilan de la réflexion et répondre à la question posée, avec éventuellement une ouverture.",
+        "Apporter un nouvel argument très important.",
+        "Recopier mot pour mot l'introduction.",
+        "Commencer par « Tout d'abord » pour annoncer la suite."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la conclusion résume le raisonnement, donne une réponse claire à la question et peut ouvrir sur une réflexion plus large.",
+        "Un nouvel argument aurait dû figurer dans le développement : en conclusion, il arriverait trop tard.",
+        "La conclusion reprend les idées, mais avec d'autres mots, et elle répond à la question.",
+        "« Tout d'abord » introduit le premier argument : il n'a rien à faire dans une conclusion."
+      ],
+      "regle": "Conclusion : bilan des arguments, réponse nette à la question posée, ouverture éventuelle.",
+      "application": "« Ainsi, malgré ses inconvénients, le sport est un atout précieux. On peut d'ailleurs se demander… »"
+    },
+    {
+      "id": "argumenter-026",
+      "notion": "arg-redaction",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Sujet : « Faut-il interdire les téléphones portables au collège ? » Remets les phrases de l'introduction dans l'ordre.",
+      "elements": [
+        "Aujourd'hui, la plupart des adolescents possèdent un téléphone portable.",
+        "Son utilisation au collège fait pourtant débat.",
+        "Faut-il l'interdire dans l'établissement ?",
+        "Nous verrons d'abord les problèmes qu'il pose en classe, puis les services qu'il peut rendre."
+      ],
+      "explication": "On commence par une amorce générale, on présente le sujet (le débat), on pose la question, puis on annonce le plan. Les pronoms « son » et « l' » renvoient au téléphone nommé dans la première phrase.",
+      "regle": "Introduction : amorce, présentation du sujet, question posée (problématique), annonce du plan.",
+      "application": "Amorce : le téléphone chez les adolescents. Sujet : le débat. Question : faut-il l'interdire ? Plan : problèmes, puis services."
+    },
+    {
+      "id": "argumenter-027",
+      "notion": "arg-redaction",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre ce paragraphe de développement.",
+      "elements": [
+        "Tout d'abord, lire développe l'imagination.",
+        "En effet, le lecteur doit se représenter les lieux et les personnages à partir des seuls mots.",
+        "Par exemple, en lisant Vingt mille lieues sous les mers de Jules Verne, on imagine le Nautilus explorant les fonds marins.",
+        "La lecture est donc un véritable entraînement pour l'esprit."
+      ],
+      "explication": "Un paragraphe argumentatif suit l'ordre : argument (« tout d'abord »), explication (« en effet »), exemple (« par exemple »), puis bilan (« donc »).",
+      "regle": "Paragraphe argumentatif : argument, explication, exemple, bilan.",
+      "application": "L'argument (l'imagination) est expliqué, illustré par le roman de Jules Verne, puis conclu par « donc »."
+    },
+    {
+      "id": "argumenter-028",
+      "notion": "arg-redaction",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Voici comment je prépare ma rédaction pour l'épreuve du Conseil. Une de mes étapes est une mauvaise idée : laquelle ?",
+      "lignes": [
+        "Je lis le sujet et je repère la question posée.",
+        "Je cherche des arguments au brouillon, avec un exemple pour chacun.",
+        "J'écris directement toute la rédaction au propre, sans faire de plan.",
+        "Je garde du temps pour relire et corriger l'orthographe et les accords."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette étape est juste : bien comprendre le sujet évite le hors-sujet.",
+        "Cette étape est juste : on cherche ses idées et ses exemples au brouillon.",
+        "C'est là ! Sans plan, les idées arrivent dans le désordre. Il faut d'abord **classer** les arguments au brouillon, du moins fort au plus fort, puis rédiger.",
+        "Cette étape est juste : la langue compte dans la note, la relecture est indispensable."
+      ],
+      "regle": "Pour réussir une rédaction : comprendre le sujet, chercher des idées, faire un plan au brouillon, rédiger, relire.",
+      "application": "Entre la recherche d'idées et la rédaction, Bram doit organiser ses arguments en plan, puis seulement écrire au propre."
+    }
+  ]
+}

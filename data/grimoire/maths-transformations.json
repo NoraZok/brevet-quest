@@ -1,0 +1,43 @@
+{
+  "zone": "maths-transformations",
+  "titre": "Les transformations du plan",
+  "regles": [
+    {
+      "titre": "Symétrie axiale",
+      "texte": "Le symétrique de A par rapport à la droite d est le point A' tel que d est la **médiatrice de [AA']**. C'est un retournement, comme dans un miroir. Dans un repère, par rapport à l'axe des ordonnées, (x ; y) devient (−x ; y)."
+    },
+    {
+      "titre": "Symétrie centrale",
+      "texte": "Le symétrique de A par rapport au point O est le point A' tel que **O est le milieu de [AA']**. C'est un **demi-tour** autour de O (rotation de 180°). Par rapport à l'origine, (x ; y) devient (−x ; −y)."
+    },
+    {
+      "titre": "Translation",
+      "texte": "Une translation fait **glisser** la figure en ligne droite, sans la tourner : tous les points subissent le **même déplacement** (même direction, même sens, même longueur). Si la translation qui transforme A en B transforme C en D, alors **ABDC est un parallélogramme**."
+    },
+    {
+      "titre": "Rotation",
+      "texte": "Une rotation est définie par un **centre**, un **angle** et un **sens**. Chaque point tourne autour du centre en restant à la même distance : OA' = OA. Une figure régulière à n sommets de centre O reste en place par la rotation d'angle **360° ÷ n**."
+    },
+    {
+      "titre": "Ce qui est conservé",
+      "texte": "Symétries, translations et rotations conservent les **longueurs, les angles, les aires, l'alignement et le parallélisme** : l'image est superposable à la figure de départ."
+    }
+  ],
+  "methode": [
+    "Observe le motif de départ et son image.",
+    "Le motif a-t-il glissé sans tourner ? C'est une translation.",
+    "Est-il retourné comme dans un miroir ? C'est une symétrie axiale : cherche l'axe.",
+    "A-t-il tourné autour d'un point ? C'est une rotation : cherche le centre, l'angle et le sens (180° : symétrie centrale).",
+    "Contrôle avec les propriétés : longueurs et angles doivent être identiques."
+  ],
+  "exemple": {
+    "enonce": "Dans un repère, la translation qui transforme A(1 ; 1) en B(4 ; 3) transforme C(2 ; 5) en D. Calcule les coordonnées de D.",
+    "solution": [
+      "De A à B, l'abscisse passe de 1 à 4 : on ajoute 3.",
+      "L'ordonnée passe de 1 à 3 : on ajoute 2.",
+      "On applique le même déplacement à C : D(2 + 3 ; 5 + 2).",
+      "D(5 ; 7)"
+    ]
+  },
+  "piege": "Oublier le sens d'une rotation : un quart de tour dans le sens des aiguilles d'une montre et un quart de tour dans le sens inverse ne donnent pas la même image. Autre piège : confondre symétrie centrale (demi-tour, la figure est « tête en bas ») et symétrie axiale (effet miroir)."
+}

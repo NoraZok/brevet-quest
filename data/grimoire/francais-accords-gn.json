@@ -1,0 +1,47 @@
+{
+  "zone": "francais-accords-gn",
+  "titre": "Les accords dans le groupe nominal",
+  "regles": [
+    {
+      "titre": "L'adjectif s'accorde avec le nom",
+      "texte": "L'adjectif prend le **genre** et le **nombre** du nom qu'il qualifie : « des bottes neuves ». S'il qualifie **plusieurs noms**, il se met au pluriel ; si ces noms sont de genres différents, il se met au **masculin pluriel** : « une épée et un bouclier anciens ». Dans « une corbeille de pommes mûres », demande-toi qu'est-ce qui est mûr : le sens dit avec quel nom accorder."
+    },
+    {
+      "titre": "Demi et nu",
+      "texte": "Placés **avant** le nom, ils sont **invariables** et suivis d'un trait d'union : « une demi-heure », « nu-pieds ». Placé **après** le nom, « demi » s'accorde **en genre seulement** (« deux heures et demie ») et « nu » s'accorde normalement (« pieds nus »)."
+    },
+    {
+      "titre": "Les adjectifs de couleur",
+      "texte": "Un adjectif de couleur simple **s'accorde** : « des gants noirs ». Un **nom employé comme couleur** reste **invariable** (on sous-entend « couleur de ») : « des yeux marron », « des rubans orange », « des robes cerise ». Exceptions qui s'accordent : **rose, mauve, fauve, pourpre, écarlate**. Une **couleur composée** reste invariable : « des écailles vert foncé », « des écharpes bleu ciel ». L'app suit cette règle traditionnelle."
+    },
+    {
+      "titre": "Vingt, cent et mille",
+      "texte": "« Vingt » et « cent » prennent un **-s** quand ils sont **multipliés** et qu'ils **terminent le nombre** : « quatre-vingts », « trois cents », mais « quatre-vingt-deux », « trois cent vingt ». **« Mille » est toujours invariable** : « deux mille ». « Million » et « milliard » sont des **noms** : « deux millions »."
+    },
+    {
+      "titre": "Les traits d'union dans les nombres",
+      "texte": "En orthographe traditionnelle, on met un trait d'union entre les éléments inférieurs à cent, sauf autour de « et » : « quatre-vingt-dix », « vingt et un », « trois cent vingt ». Les **rectifications de 1990** autorisent les **traits d'union partout** : « trois-cent-vingt », « vingt-et-un ». Les deux graphies sont acceptées. Les règles du -s de « vingt » et « cent » et l'invariabilité de « mille » ne changent pas."
+    },
+    {
+      "titre": "Tout, tous, toute, toutes",
+      "texte": "Devant un nom, « tout » est **déterminant** et s'accorde : « toutes les portes ». Quand il remplace un nom, c'est un **pronom** qui s'accorde : « Ils sont tous venus » (on prononce le -s). Devant un adjectif ou un adverbe, il signifie « entièrement » : c'est un **adverbe invariable** (« tout doucement », « elle est tout émue »), **sauf devant un adjectif féminin commençant par une consonne ou un h aspiré** : « toute petite »."
+    }
+  ],
+  "methode": [
+    "Repère le mot à accorder (adjectif, couleur, nombre ou « tout »).",
+    "Cherche le nom qu'il accompagne ou qualifie, en te demandant « qu'est-ce qui est… ? ».",
+    "Trouve le genre et le nombre de ce nom.",
+    "Vérifie si une règle particulière s'applique : nom de couleur, couleur composée, vingt ou cent qui terminent le nombre, « tout » adverbe.",
+    "Écris l'accord et relis le groupe nominal en entier."
+  ],
+  "exemple": {
+    "enonce": "Accorde : « (tout) les capes (orange) coûtent (deux cent) écus. »",
+    "solution": [
+      "« Tout » est devant « les capes », féminin pluriel : déterminant, « toutes ».",
+      "« Orange » est un nom de fruit employé comme couleur : invariable, « orange ».",
+      "« Cent » est multiplié par deux et termine le nombre : « deux cents ».",
+      "On écrit : « Toutes les capes orange coûtent deux cents écus. »"
+    ]
+  },
+  "piege": "Accorder un nom de couleur (« des yeux marrons ») ou ajouter un -s à « cent » suivi d'un autre nombre (« deux cents dix »). On écrit « des yeux marron » et « deux cent dix »."
+}

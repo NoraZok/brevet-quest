@@ -1,0 +1,43 @@
+{
+  "zone": "francais-subordonnees",
+  "titre": "Les propositions subordonnées",
+  "regles": [
+    {
+      "titre": "La relative et le pronom relatif",
+      "texte": "La relative est introduite par un **pronom relatif** qui reprend son **antécédent**. Elle est **complément de l'antécédent**. Le pronom a lui-même une fonction dans la relative : **qui** est sujet, **que** est COD, **dont** remplace un complément construit avec « de » (COI ou complément du nom), **où** est complément circonstanciel de lieu ou de temps. Test : remplace le pronom par l'antécédent (« le livre **que** je lis » → je lis **le livre** : COD)."
+    },
+    {
+      "titre": "Les conjonctives compléments circonstanciels",
+      "texte": "Leur sens dépend de la conjonction. **Temps** : quand, lorsque, dès que, avant que (+ subjonctif), après que (+ indicatif). **Cause** : parce que, puisque, comme. **Conséquence** : si bien que, si… que, tellement… que. **But** : pour que, afin que (+ subjonctif). Le but est un objectif ; la conséquence, un résultat réel."
+    },
+    {
+      "titre": "Concession, opposition, condition",
+      "texte": "**Concession** (un obstacle qui n'empêche pas l'action) : **bien que**, **quoique** + subjonctif ; **même si** + indicatif. **Opposition** (deux faits en contraste) : alors que, tandis que. **Condition** : **si** (jamais suivi du conditionnel : « si j'**avais** su »), **à condition que** + subjonctif, **au cas où** + conditionnel."
+    },
+    {
+      "titre": "Infinitive et participiale",
+      "texte": "Pas de mot subordonnant, pas de verbe conjugué, mais un **sujet propre**, différent de celui du verbe principal. **Infinitive** : « J'entends **les loups hurler** » (après voir, entendre, sentir…), elle est **COD**. **Participiale** : « **La nuit tombée**, nous rentrâmes », elle est **complément circonstanciel**. Si le participe se rapporte au sujet de la principale (« **Épuisés**, les marins dorment »), ce n'est pas une participiale."
+    },
+    {
+      "titre": "La fonction des subordonnées",
+      "texte": "Une subordonnée remplit une fonction comme un groupe de mots. La conjonctive en « que » et l'interrogative indirecte sont souvent **COD** (on peut les remplacer par « cela »). Les circonstancielles et la participiale sont **compléments circonstanciels** (on peut les déplacer ou les supprimer). La relative est **complément de l'antécédent**."
+    }
+  ],
+  "methode": [
+    "Délimite la subordonnée : du mot subordonnant jusqu'à la fin de son groupe verbal.",
+    "Identifie le mot subordonnant : pronom relatif (il reprend un nom) ou conjonction (il ne reprend rien) ; s'il n'y en a pas, cherche un infinitif ou un participe avec son propre sujet.",
+    "Nomme la subordonnée : relative, conjonctive, interrogative indirecte, infinitive ou participiale.",
+    "Trouve sa fonction : pose la question « quoi ? » après le verbe principal (COD), ou teste le déplacement et la suppression (complément circonstanciel).",
+    "Pour une circonstancielle, précise le sens grâce à la conjonction (temps, cause, conséquence, but, concession, condition)."
+  ],
+  "exemple": {
+    "enonce": "Analyse les subordonnées : « Bien que la route fût longue, le messager que le roi avait choisi arriva avant la nuit. »",
+    "solution": [
+      "Verbes conjugués : « fût », « avait choisi », « arriva ». Trois propositions ; la principale est « le messager arriva avant la nuit ».",
+      "« Bien que la route fût longue » : subordonnée conjonctive, complément circonstanciel de concession (« fût » est au subjonctif imparfait).",
+      "« que le roi avait choisi » : subordonnée relative, complément de l'antécédent « messager ».",
+      "Dans la relative, « que » est COD de « avait choisi » : le roi avait choisi le messager."
+    ]
+  },
+  "piege": "Confondre la fonction de la subordonnée et la fonction du pronom relatif. Dans « le guide **qui** nous accompagne », la relative est complément de l'antécédent « guide », mais le pronom « qui » est **sujet** de « accompagne ». Autre piège : écrire le conditionnel après « si » de condition (« si j'aurais » est toujours faux)."
+}

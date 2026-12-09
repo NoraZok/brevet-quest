@@ -1,0 +1,44 @@
+{
+  "zone": "francais-phrase-complexe",
+  "titre": "Phrase simple et phrase complexe",
+  "regles": [
+    {
+      "titre": "Proposition, phrase simple, phrase complexe",
+      "texte": "Une **proposition** s'organise autour d'un **verbe conjugué**. Une phrase **simple** contient un seul verbe conjugué ; une phrase **complexe** en contient plusieurs. En général, il y a **autant de propositions que de verbes conjugués**. Attention : un infinitif n'est pas conjugué, et un temps composé (« a fini ») ou un verbe au passif (« a été vu ») compte pour **un seul** verbe."
+    },
+    {
+      "titre": "Juxtaposition et coordination",
+      "texte": "Deux propositions de même niveau peuvent être **juxtaposées** : reliées seulement par une ponctuation (virgule, point-virgule, deux-points). Elles peuvent être **coordonnées** : reliées par une conjonction de coordination : **mais, ou, et, or, ni, car**. « Donc » est aujourd'hui classé parmi les adverbes (il peut se déplacer : « il est donc parti »). Une virgule avant « mais » ne change rien : c'est une coordination."
+    },
+    {
+      "titre": "Principale et subordonnée",
+      "texte": "Une **subordonnée** dépend d'une **principale** et ne peut pas former une phrase seule. Elle commence par un **mot subordonnant** (qui, que, dont, où, quand, si, parce que, puisque…). Elle peut se placer **avant, après ou au milieu** de la principale. Pour trouver la principale, retire la subordonnée : ce qui reste est la principale."
+    },
+    {
+      "titre": "Relative ou conjonctive ?",
+      "texte": "La **relative** commence par un **pronom relatif** (qui, que, dont, où, lequel…) qui reprend un nom placé avant : son **antécédent** (« le livre **que** tu lis »). La **conjonctive** commence par une **conjonction de subordination** (que, quand, si, parce que…) qui ne reprend rien (« je sais **que** tu lis »). Test : si « que » peut être remplacé par le nom qui précède, il est relatif."
+    },
+    {
+      "titre": "L'interrogative indirecte",
+      "texte": "Elle rapporte une question après un verbe comme **demander, se demander, savoir, ignorer**. Elle commence par **si** (réponse oui ou non) ou par un **mot interrogatif** (qui, quand, où, pourquoi, comment…). Pas d'inversion du sujet, pas de « est-ce que », et **pas de point d'interrogation** : « Je me demande **si** tu viendras. »"
+    }
+  ],
+  "methode": [
+    "Repère tous les verbes conjugués : leur nombre donne le nombre de propositions.",
+    "Délimite chaque proposition autour de son verbe, avec son sujet et ses compléments.",
+    "Cherche les mots subordonnants (qui, que, quand, si, parce que…) : chacun ouvre une subordonnée.",
+    "Retire les subordonnées : ce qui reste forme la ou les propositions principales.",
+    "Regarde comment sont reliées les autres propositions : ponctuation seule (juxtaposition) ou conjonction de coordination (coordination)."
+  ],
+  "exemple": {
+    "enonce": "Analyse la phrase : « Le capitaine se demande si la tempête passera, mais l'équipage qui l'entoure reste confiant. »",
+    "solution": [
+      "Verbes conjugués : « se demande », « passera », « entoure », « reste ». Il y a quatre propositions.",
+      "« si la tempête passera » est une subordonnée interrogative indirecte : elle rapporte une question après « se demande ».",
+      "« qui l'entoure » est une subordonnée relative : « qui » reprend l'antécédent « équipage ».",
+      "Les principales sont « Le capitaine se demande » et « l'équipage reste confiant ».",
+      "Ces deux principales sont coordonnées par « mais »."
+    ]
+  },
+  "piege": "Croire que tout « que » introduit une relative. Si « que » ne reprend aucun nom (« Je pense **que** tu as raison »), c'est une conjonction : la subordonnée est conjonctive. Autre piège : compter l'auxiliaire et le participe passé comme deux verbes. « Il a mangé » ne contient qu'un seul verbe conjugué."
+}

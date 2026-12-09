@@ -1,0 +1,756 @@
+{
+  "zone": "francais-temps-composes",
+  "questions": [
+    {
+      "id": "temps-composes-001",
+      "notion": "tc-auxiliaire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel auxiliaire le verbe « partir » utilise-t-il aux temps composés ?",
+      "choix": [
+        "avoir",
+        "être",
+        "les deux, selon la phrase"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "On ne dit pas « il a parti ». « Partir » fait partie des verbes de mouvement qui se conjuguent avec être.",
+        "Oui : « il est parti », « elles étaient parties ». « Partir » se conjugue avec être.",
+        "Certains verbes changent d'auxiliaire quand ils ont un COD (descendre, monter, sortir…), mais pas « partir » : c'est toujours être."
+      ],
+      "regle": "Se conjuguent avec être : les verbes pronominaux (se lever) et une petite liste de verbes de mouvement ou de changement d'état (aller, venir, partir, arriver, entrer, sortir, monter, descendre, tomber, rester, naître, mourir, devenir…). Tous les autres verbes prennent avoir.",
+      "application": "« Partir » est dans la liste : il est parti."
+    },
+    {
+      "id": "temps-composes-002",
+      "notion": "tc-auxiliaire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "À la taverne, les gardes ___ descendu les tonneaux à la cave. Quel auxiliaire convient ?",
+      "choix": [
+        "sont",
+        "ont",
+        "a"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Descendre » prend être quand il n'a pas de COD (« ils sont descendus à la cave »). Ici, il a un COD : « les tonneaux ».",
+        "Oui : les gardes ont descendu quoi ? « les tonneaux », c'est un COD. Avec un COD, « descendre » se conjugue avec avoir.",
+        "« A » va avec un sujet singulier. « Les gardes » est au pluriel : ont."
+      ],
+      "regle": "Descendre, monter, sortir, rentrer, retourner prennent être quand ils n'ont pas de COD, mais avoir quand ils ont un COD.",
+      "application": "« Descendre les tonneaux » : il y a un COD, donc avoir. « Les gardes ont descendu les tonneaux. »"
+    },
+    {
+      "id": "temps-composes-003",
+      "notion": "tc-auxiliaire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces verbes se conjugue avec l'auxiliaire être aux temps composés ?",
+      "choix": [
+        "courir",
+        "marcher",
+        "arriver",
+        "voler"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Même si c'est un mouvement, « courir » se conjugue avec avoir : j'ai couru.",
+        "« Marcher » se conjugue avec avoir : j'ai marché.",
+        "Oui : « arriver » fait partie des verbes qui se conjuguent avec être : je suis arrivé.",
+        "« Voler » se conjugue avec avoir : l'oiseau a volé."
+      ],
+      "regle": "Seule une petite liste de verbes de mouvement ou de changement d'état prend être (aller, venir, arriver, partir, entrer, sortir, tomber…). Courir, marcher, voler, sauter prennent avoir.",
+      "application": "On dit « je suis arrivé », mais « j'ai couru », « j'ai marché », « j'ai volé »."
+    },
+    {
+      "id": "temps-composes-004",
+      "notion": "tc-auxiliaire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans le dortoir de la tour, nous nous ___ levés avant le soleil. Complète.",
+      "choix": [
+        "avons",
+        "sommes",
+        "avions"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Se lever » est un verbe pronominal (avec « se ») : il se conjugue avec être, jamais avec avoir.",
+        "Oui : les verbes pronominaux se conjuguent avec être : nous nous sommes levés.",
+        "« Avions » est l'auxiliaire avoir. Or « se lever » est pronominal : il prend être."
+      ],
+      "regle": "Tous les verbes pronominaux (se lever, se battre, s'envoler…) se conjuguent avec l'auxiliaire être.",
+      "application": "« Se lever » est pronominal : nous nous sommes levés."
+    },
+    {
+      "id": "temps-composes-005",
+      "notion": "tc-auxiliaire",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Aux temps composés…",
+      "affirmations": [
+        {
+          "texte": "« Venir » se conjugue avec être.",
+          "vrai": true,
+          "explication": "Vrai : je suis venu."
+        },
+        {
+          "texte": "« Manger » se conjugue avec être.",
+          "vrai": false,
+          "explication": "Faux : j'ai mangé."
+        },
+        {
+          "texte": "« Tomber » se conjugue avec être.",
+          "vrai": true,
+          "explication": "Vrai : il est tombé."
+        },
+        {
+          "texte": "Les verbes pronominaux prennent avoir.",
+          "vrai": false,
+          "explication": "Faux : ils prennent être. Elle s'est levée."
+        },
+        {
+          "texte": "« Avoir » se conjugue avec avoir : j'ai eu.",
+          "vrai": true,
+          "explication": "Vrai : j'ai eu, j'avais eu."
+        },
+        {
+          "texte": "« Être » se conjugue avec être : je suis été.",
+          "vrai": false,
+          "explication": "Faux : « être » prend avoir. J'ai été."
+        },
+        {
+          "texte": "« Naître » se conjugue avec être.",
+          "vrai": true,
+          "explication": "Vrai : elle est née."
+        },
+        {
+          "texte": "« Rester » se conjugue avec avoir.",
+          "vrai": false,
+          "explication": "Faux : on dit « il est resté »."
+        },
+        {
+          "texte": "« Entrer » se conjugue avec être.",
+          "vrai": true,
+          "explication": "Vrai : il est entré."
+        },
+        {
+          "texte": "« Rire » se conjugue avec être.",
+          "vrai": false,
+          "explication": "Faux : j'ai ri."
+        }
+      ],
+      "regle": "La plupart des verbes se conjuguent avec avoir. Prennent être : les verbes pronominaux et quelques verbes de mouvement ou de changement d'état (aller, venir, partir, arriver, entrer, sortir, tomber, rester, naître, mourir, devenir…)."
+    },
+    {
+      "id": "temps-composes-006",
+      "notion": "tc-passe-compose",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold ___ sa dernière potion d'invisibilité. Complète avec « vendre » au passé composé.",
+      "choix": [
+        "a vendu",
+        "a vendi",
+        "a vendé",
+        "est vendu"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le participe passé de « vendre » est « vendu ». Passé composé : avoir au présent + participe passé.",
+        "Le participe passé de « vendre » se termine en « u » : vendu (comme rendu, perdu).",
+        "« -é » est la terminaison du participe passé des verbes en -er. « Vendre » donne « vendu ».",
+        "Avec être, la phrase voudrait dire que c'est Grimbold lui-même qui est vendu ! « Vendre » se conjugue avec avoir : il a vendu."
+      ],
+      "regle": "Le passé composé = auxiliaire avoir ou être au présent + participe passé. Les verbes en -dre comme « vendre » ont un participe en « u » : vendu, rendu, perdu.",
+      "application": "Grimbold a vendu sa potion."
+    },
+    {
+      "id": "temps-composes-007",
+      "notion": "tc-passe-compose",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « prendre » au passé composé : « Nous ___ le chemin du nord. »",
+      "choix": [
+        "avons prit",
+        "avons pris",
+        "avons prendu",
+        "sommes pris"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Prit » (avec un t) est le passé simple : il prit. Le participe passé se termine par un « s » : pris.",
+        "Oui : le participe passé de « prendre » est « pris ». Astuce : au féminin, on dit « prise », on entend le « s ».",
+        "Le participe passé de « prendre » n'est pas « prendu » : c'est « pris ».",
+        "« Prendre » se conjugue avec avoir : nous avons pris."
+      ],
+      "regle": "Pour trouver la lettre finale d'un participe passé, mets-le au féminin : prise → pris, dite → dit, faite → fait.",
+      "application": "« Prise » au féminin, donc « pris » : nous avons pris le chemin."
+    },
+    {
+      "id": "temps-composes-008",
+      "notion": "tc-passe-compose",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « dire » au passé composé : « Tu ___ la vérité au roi. »",
+      "choix": [
+        "as dis",
+        "a dit",
+        "as dit",
+        "as disé"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le participe passé de « dire » se termine par un « t » : au féminin, on dit « dite ». Donc : tu as dit.",
+        "« A » va avec « il » ou « elle ». Avec « tu », l'auxiliaire est « as » : tu as dit.",
+        "Oui : auxiliaire « as » (avec tu) + participe « dit » (féminin « dite »).",
+        "Le participe passé de « dire » n'est pas « disé » : c'est « dit »."
+      ],
+      "regle": "Passé composé : auxiliaire au présent + participe passé. Pour le participe de « dire », le féminin « dite » montre qu'il finit par « t ».",
+      "application": "Tu as dit la vérité."
+    },
+    {
+      "id": "temps-composes-009",
+      "notion": "tc-passe-compose",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Les guerrières ___ en renfort au rempart. Complète avec « venir » au passé composé.",
+      "choix": [
+        "ont venu",
+        "sont venus",
+        "sont venues",
+        "sont venu"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Venir » se conjugue avec être : on ne dit pas « elles ont venu ».",
+        "L'auxiliaire est bon, mais avec être, le participe s'accorde avec le sujet : « les guerrières » est féminin pluriel.",
+        "Oui : avec être, le participe s'accorde avec le sujet « les guerrières » (féminin pluriel) : venues.",
+        "Avec être, le participe s'accorde avec le sujet : il faut le féminin pluriel, « venues »."
+      ],
+      "regle": "« Venir » se conjugue avec être. Avec être, le participe passé s'accorde en genre et en nombre avec le sujet.",
+      "application": "Les guerrières (féminin pluriel) sont venues."
+    },
+    {
+      "id": "temps-composes-010",
+      "notion": "tc-passe-compose",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai tenu mon journal au passé composé. Il y a une faute de conjugaison : où ?",
+      "lignes": [
+        "Ce matin, j'ai ouvert le vieux coffre.",
+        "J'ai pris trois pièces d'or.",
+        "Puis je suis allé chez Grimbold.",
+        "Il m'a vendut une lanterne.",
+        "J'ai payé sans discuter."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : le participe passé de « ouvrir » est « ouvert ».",
+        "Cette ligne est juste : « prendre » donne « pris » (féminin : prise).",
+        "Cette ligne est juste : « aller » se conjugue avec être. Bram est un garçon : allé.",
+        "C'est bien là ! Le participe passé de « vendre » est « vendu », sans « t » (féminin : vendue).",
+        "Cette ligne est juste : « payer » est en -er, son participe est « payé »."
+      ],
+      "regle": "Pour trouver la fin d'un participe passé, mets-le au féminin : vendue → vendu, prise → pris, ouverte → ouvert.",
+      "application": "« Vendue » au féminin : pas de « t ». Il m'a vendu une lanterne."
+    },
+    {
+      "id": "temps-composes-011",
+      "notion": "tc-passe-compose",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Ces formes sont-elles bien écrites au passé composé ?",
+      "affirmations": [
+        {
+          "texte": "J'ai voulu",
+          "vrai": true,
+          "explication": "Vrai : participe de « vouloir » : voulu."
+        },
+        {
+          "texte": "Il a pu",
+          "vrai": true,
+          "explication": "Vrai : participe de « pouvoir » : pu."
+        },
+        {
+          "texte": "J'ai prit",
+          "vrai": false,
+          "explication": "Faux : j'ai pris (féminin : prise)."
+        },
+        {
+          "texte": "Nous avons su",
+          "vrai": true,
+          "explication": "Vrai : participe de « savoir » : su."
+        },
+        {
+          "texte": "J'ai venu",
+          "vrai": false,
+          "explication": "Faux : « venir » prend être : je suis venu."
+        },
+        {
+          "texte": "Elle a fait",
+          "vrai": true,
+          "explication": "Vrai : participe de « faire » : fait (féminin : faite)."
+        },
+        {
+          "texte": "Il a mettu",
+          "vrai": false,
+          "explication": "Faux : le participe de « mettre » est « mis »."
+        },
+        {
+          "texte": "Ils sont allé",
+          "vrai": false,
+          "explication": "Faux : avec être, accord avec « ils » : ils sont allés."
+        },
+        {
+          "texte": "Tu as vu",
+          "vrai": true,
+          "explication": "Vrai : participe de « voir » : vu."
+        },
+        {
+          "texte": "Ils ont dit",
+          "vrai": true,
+          "explication": "Vrai : participe de « dire » : dit."
+        }
+      ],
+      "regle": "Passé composé : auxiliaire avoir ou être au présent + participe passé. Retiens : été, eu, fait, allé, dit, venu, pu, vu, voulu, pris, su."
+    },
+    {
+      "id": "temps-composes-012",
+      "notion": "tc-plus-que-parfait",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Quand le soleil se leva, les soldats ___ depuis longtemps. Complète avec « partir » au plus-que-parfait.",
+      "choix": [
+        "avaient parti",
+        "étaient partis",
+        "sont partis",
+        "étaient parti"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Partir » se conjugue avec être : on ne dit pas « ils avaient parti ».",
+        "Oui : auxiliaire être à l'imparfait + participe accordé avec « les soldats » (masculin pluriel).",
+        "« Sont partis » est le passé composé (auxiliaire au présent). Le plus-que-parfait met l'auxiliaire à l'imparfait.",
+        "Avec être, le participe s'accorde avec le sujet pluriel : « partis », avec un « s »."
+      ],
+      "regle": "Plus-que-parfait = auxiliaire être ou avoir à l'imparfait + participe passé. Il exprime une action antérieure à une autre action passée.",
+      "application": "Les soldats étaient partis avant que le soleil se lève : plus-que-parfait."
+    },
+    {
+      "id": "temps-composes-013",
+      "notion": "tc-plus-que-parfait",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Comment forme-t-on le plus-que-parfait ?",
+      "choix": [
+        "Auxiliaire au présent + participe passé",
+        "Auxiliaire à l'imparfait + participe passé",
+        "Auxiliaire au passé simple + participe passé",
+        "Auxiliaire au futur + participe passé"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ça, c'est le passé composé : j'ai chanté.",
+        "Oui : j'avais chanté, j'étais parti.",
+        "Ça, c'est le passé antérieur : j'eus chanté.",
+        "Ça, c'est le futur antérieur : j'aurai chanté."
+      ],
+      "regle": "Chaque temps composé met l'auxiliaire à un temps simple : présent → passé composé, imparfait → plus-que-parfait, passé simple → passé antérieur, futur → futur antérieur.",
+      "application": "Plus-que-parfait : avoir ou être à l'imparfait + participe passé : j'avais vu, j'étais venu."
+    },
+    {
+      "id": "temps-composes-014",
+      "notion": "tc-plus-que-parfait",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla ___ la tempête arriver bien avant les autres. Complète avec « voir » au plus-que-parfait.",
+      "choix": [
+        "a vu",
+        "avait vu",
+        "avait vue",
+        "était vue"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« A vu » est le passé composé (auxiliaire au présent).",
+        "Oui : « avoir » à l'imparfait + participe « vu ».",
+        "Avec avoir, le participe ne s'accorde jamais avec le sujet (« Orla »). Ici, pas de COD placé avant : « vu » reste invariable.",
+        "« Voir » se conjugue avec avoir. « Orla était vue » voudrait dire que quelqu'un voyait Orla."
+      ],
+      "regle": "Plus-que-parfait : auxiliaire à l'imparfait + participe passé. Avec avoir, pas d'accord avec le sujet.",
+      "application": "Orla avait vu la tempête arriver."
+    },
+    {
+      "id": "temps-composes-015",
+      "notion": "tc-plus-que-parfait",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Il avait fini son repas quand on frappa à la porte. » À quel temps est « avait fini » ?",
+      "choix": [
+        "imparfait",
+        "passé composé",
+        "plus-que-parfait",
+        "passé antérieur"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "L'imparfait est un temps simple, en un seul mot : il finissait. Ici, il y a deux mots (auxiliaire + participe).",
+        "Au passé composé, l'auxiliaire est au présent : il a fini.",
+        "Oui : auxiliaire « avoir » à l'imparfait (avait) + participe passé (fini). L'action est terminée avant « frappa ».",
+        "Au passé antérieur, l'auxiliaire est au passé simple : il eut fini."
+      ],
+      "regle": "Pour identifier un temps composé, regarde le temps de l'auxiliaire : imparfait → plus-que-parfait.",
+      "application": "« Avait » est l'imparfait de « avoir » : « avait fini » est au plus-que-parfait."
+    },
+    {
+      "id": "temps-composes-016",
+      "notion": "tc-plus-que-parfait",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai mis mon récit au plus-que-parfait. Une forme est fausse : laquelle ?",
+      "lignes": [
+        "Le messager était arrivé à minuit.",
+        "Il avait couru toute la nuit.",
+        "Le roi s'avait levé pour l'accueillir.",
+        "Il avait lu la lettre en silence."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « arriver » se conjugue avec être : il était arrivé.",
+        "Cette ligne est juste : « courir » prend avoir : il avait couru.",
+        "C'est bien là ! « Se lever » est pronominal, il se conjugue avec être : le roi s'était levé.",
+        "Cette ligne est juste : « lire » prend avoir, son participe est « lu »."
+      ],
+      "regle": "Les verbes pronominaux se conjuguent avec l'auxiliaire être, à tous les temps composés.",
+      "application": "Au plus-que-parfait, « se lever » donne : il s'était levé."
+    },
+    {
+      "id": "temps-composes-017",
+      "notion": "tc-plus-que-parfait",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Le roi convoqua toute la cour : il avait découvert le vol à son réveil. La veille au soir, le magicien avait volé le grimoire, puis il l'avait caché sous son lit. » Remets les actions dans l'ordre où elles se sont réellement produites.",
+      "elements": [
+        "Le magicien vole le grimoire.",
+        "Le magicien cache le grimoire.",
+        "Le roi découvre le vol.",
+        "Le roi convoque la cour."
+      ],
+      "explication": "Les verbes au plus-que-parfait (avait volé, avait caché, avait découvert) racontent des actions antérieures à celle au passé simple (convoqua). « La veille » et « puis » précisent l'ordre.",
+      "regle": "Le plus-que-parfait exprime une action passée qui a eu lieu avant une autre action passée.",
+      "application": "« Convoqua » (passé simple) est le moment du récit ; tout ce qui est au plus-que-parfait s'est passé avant."
+    },
+    {
+      "id": "temps-composes-018",
+      "notion": "tc-anterieurs",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le maître des potions te dit : « Quand tu ___ ta potion, tu pourras partir. » Complète avec « finir » au futur antérieur.",
+      "choix": [
+        "aurais fini",
+        "auras fini",
+        "eus fini",
+        "as fini"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Aurais fini » est le conditionnel passé : l'auxiliaire est au conditionnel, pas au futur.",
+        "Oui : auxiliaire « avoir » au futur (auras) + participe passé (fini).",
+        "« Eus fini » est le passé antérieur (auxiliaire au passé simple). On parle ici de l'avenir.",
+        "« As fini » est le passé composé (auxiliaire au présent)."
+      ],
+      "regle": "Futur antérieur = auxiliaire au futur + participe passé. Il exprime une action future terminée avant une autre action future.",
+      "application": "Tu finiras d'abord la potion, puis tu partiras : tu auras fini."
+    },
+    {
+      "id": "temps-composes-019",
+      "notion": "tc-anterieurs",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « sortir » au passé antérieur : « Dès qu'il ___, la porte se referma. »",
+      "choix": [
+        "eut sorti",
+        "fut sorti",
+        "était sorti",
+        "sera sorti"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Sans COD, « sortir » se conjugue avec être, pas avec avoir.",
+        "Oui : auxiliaire « être » au passé simple (fut) + participe passé (sorti).",
+        "« Était sorti » est le plus-que-parfait (auxiliaire à l'imparfait).",
+        "« Sera sorti » est le futur antérieur (auxiliaire au futur)."
+      ],
+      "regle": "Passé antérieur = auxiliaire au passé simple + participe passé. On le trouve surtout après « quand », « dès que », « après que », dans un récit au passé simple.",
+      "application": "« Sortir » prend être ; au passé simple, « être » donne « il fut » : dès qu'il fut sorti."
+    },
+    {
+      "id": "temps-composes-020",
+      "notion": "tc-anterieurs",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Grimbold te donne ses instructions : « Quand tu auras rempli les fioles, tu les scelleras. Dès que tu les auras scellées, tu me les apporteras. Je les compterai dès que tu me les auras apportées, et je te paierai quand je les aurai comptées. » Remets les actions dans l'ordre où elles se produiront.",
+      "elements": [
+        "Tu remplis les fioles.",
+        "Tu scelles les fioles.",
+        "Tu apportes les fioles à Grimbold.",
+        "Grimbold compte les fioles.",
+        "Grimbold te paie."
+      ],
+      "explication": "Chaque verbe au futur antérieur (auras rempli, auras scellées, auras apportées, aurai comptées) marque une action terminée avant l'action au futur simple de la même phrase (scelleras, apporteras, compterai, paierai).",
+      "regle": "Le futur antérieur exprime une action future achevée avant une autre action future.",
+      "application": "« Quand tu auras rempli les fioles » se passe avant « tu les scelleras » ; « quand je les aurai comptées » se passe avant « je te paierai »."
+    },
+    {
+      "id": "temps-composes-021",
+      "notion": "tc-anterieurs",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« J'aurai fini » est au futur antérieur.",
+          "vrai": true,
+          "explication": "Vrai : « aurai » est au futur."
+        },
+        {
+          "texte": "« Il eut mangé » est au passé antérieur.",
+          "vrai": true,
+          "explication": "Vrai : « eut » est au passé simple."
+        },
+        {
+          "texte": "« Elle eut fini » est au plus-que-parfait.",
+          "vrai": false,
+          "explication": "Faux : auxiliaire au passé simple, c'est le passé antérieur."
+        },
+        {
+          "texte": "« Nous serons partis » est au futur antérieur.",
+          "vrai": true,
+          "explication": "Vrai : « serons » est au futur."
+        },
+        {
+          "texte": "Le passé antérieur met l'auxiliaire au passé simple.",
+          "vrai": true,
+          "explication": "Vrai : j'eus chanté, je fus parti."
+        },
+        {
+          "texte": "Le futur antérieur met l'auxiliaire au présent.",
+          "vrai": false,
+          "explication": "Faux : l'auxiliaire est au futur : j'aurai chanté."
+        },
+        {
+          "texte": "« Tu auras vu » est au passé antérieur.",
+          "vrai": false,
+          "explication": "Faux : « auras » est au futur, c'est le futur antérieur."
+        },
+        {
+          "texte": "« Ils furent arrivés » est au futur antérieur.",
+          "vrai": false,
+          "explication": "Faux : « furent » est au passé simple, c'est le passé antérieur."
+        },
+        {
+          "texte": "« Vous aurez dit » est au futur antérieur.",
+          "vrai": true,
+          "explication": "Vrai : « aurez » est au futur."
+        },
+        {
+          "texte": "On trouve souvent le passé antérieur après « dès que ».",
+          "vrai": true,
+          "explication": "Vrai : « Dès qu'il fut sorti, la porte se referma. »"
+        }
+      ],
+      "regle": "Futur antérieur : auxiliaire au futur + participe (j'aurai fini). Passé antérieur : auxiliaire au passé simple + participe (j'eus fini)."
+    },
+    {
+      "id": "temps-composes-022",
+      "notion": "tc-anterieurs",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai conjugué « venir » au futur antérieur. Une ligne est fausse : laquelle ?",
+      "lignes": [
+        "je serai venu",
+        "tu seras venu",
+        "il sera venu",
+        "nous aurons venus",
+        "vous serez venus",
+        "ils seront venus"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « venir » prend être, au futur : je serai.",
+        "Cette ligne est juste : tu seras venu.",
+        "Cette ligne est juste : il sera venu.",
+        "C'est bien là ! « Venir » se conjugue avec être à tous les temps composés : nous serons venus.",
+        "Cette ligne est juste : vous serez venus.",
+        "Cette ligne est juste : ils seront venus."
+      ],
+      "regle": "Un verbe garde le même auxiliaire à tous les temps composés : si « venir » prend être au passé composé, il le prend aussi au futur antérieur.",
+      "application": "Avec « nous » : nous serons venus."
+    },
+    {
+      "id": "temps-composes-023",
+      "notion": "tc-correspondance",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel temps composé correspond à l'imparfait ?",
+      "choix": [
+        "le passé composé",
+        "le plus-que-parfait",
+        "le passé antérieur",
+        "le futur antérieur"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le passé composé correspond au présent : l'auxiliaire est au présent (j'ai chanté).",
+        "Oui : l'auxiliaire est à l'imparfait (j'avais chanté, je chantais).",
+        "Le passé antérieur correspond au passé simple (j'eus chanté, je chantai).",
+        "Le futur antérieur correspond au futur simple (j'aurai chanté, je chanterai)."
+      ],
+      "regle": "À chaque temps simple correspond un temps composé, formé avec l'auxiliaire à ce temps simple : présent → passé composé ; imparfait → plus-que-parfait ; passé simple → passé antérieur ; futur → futur antérieur.",
+      "application": "Je chantais (imparfait) → j'avais chanté (plus-que-parfait)."
+    },
+    {
+      "id": "temps-composes-024",
+      "notion": "tc-correspondance",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Le forgeron frappe le métal. » Mets le verbe au temps composé qui correspond au présent.",
+      "choix": [
+        "avait frappé",
+        "a frappé",
+        "eut frappé",
+        "frappait"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Avait frappé » est le plus-que-parfait, qui correspond à l'imparfait.",
+        "Oui : au présent correspond le passé composé, avec l'auxiliaire au présent : il a frappé.",
+        "« Eut frappé » est le passé antérieur, qui correspond au passé simple.",
+        "« Frappait » est l'imparfait : c'est un temps simple, pas un temps composé."
+      ],
+      "regle": "Le temps composé qui correspond au présent est le passé composé : auxiliaire au présent + participe passé.",
+      "application": "Il frappe → il a frappé."
+    },
+    {
+      "id": "temps-composes-025",
+      "notion": "tc-correspondance",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Nous savions » est à l'imparfait. Quel est le temps composé correspondant ?",
+      "choix": [
+        "nous avons su",
+        "nous eûmes su",
+        "nous avions su",
+        "nous aurions su"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Nous avons su » est le passé composé : il correspond au présent (nous savons).",
+        "« Nous eûmes su » est le passé antérieur : il correspond au passé simple (nous sûmes).",
+        "Oui : auxiliaire à l'imparfait (avions) + participe (su) : c'est le plus-que-parfait.",
+        "« Nous aurions su » est au conditionnel passé : il correspond au conditionnel présent (nous saurions)."
+      ],
+      "regle": "Le temps composé correspondant se forme en mettant l'auxiliaire au temps du verbe simple, puis en ajoutant le participe passé.",
+      "application": "Savions (imparfait) → avions (imparfait de avoir) + su = nous avions su."
+    },
+    {
+      "id": "temps-composes-026",
+      "notion": "tc-correspondance",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre la méthode pour mettre « je chanterai » au temps composé correspondant.",
+      "elements": [
+        "Je reconnais le temps : « chanterai » est au futur simple.",
+        "J'en déduis le temps composé correspondant : le futur antérieur.",
+        "Je conjugue l'auxiliaire du verbe (avoir) au futur : « j'aurai ».",
+        "J'ajoute le participe passé : « j'aurai chanté »."
+      ],
+      "explication": "On identifie d'abord le temps simple, ce qui donne le temps composé visé. Ensuite on conjugue l'auxiliaire, et le participe vient en dernier.",
+      "regle": "Le temps composé correspondant met l'auxiliaire au même temps que le verbe simple, puis ajoute le participe passé.",
+      "application": "Futur simple (je chanterai) → futur antérieur : j'aurai chanté."
+    },
+    {
+      "id": "temps-composes-027",
+      "notion": "tc-correspondance",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Au présent correspond le passé composé.",
+          "vrai": true,
+          "explication": "Vrai : je chante → j'ai chanté."
+        },
+        {
+          "texte": "À l'imparfait correspond le plus-que-parfait.",
+          "vrai": true,
+          "explication": "Vrai : je chantais → j'avais chanté."
+        },
+        {
+          "texte": "Au passé simple correspond le passé composé.",
+          "vrai": false,
+          "explication": "Faux : au passé simple correspond le passé antérieur (j'eus chanté)."
+        },
+        {
+          "texte": "Au futur correspond le futur antérieur.",
+          "vrai": true,
+          "explication": "Vrai : je chanterai → j'aurai chanté."
+        },
+        {
+          "texte": "« Il avait chanté » correspond à « il chantait ».",
+          "vrai": true,
+          "explication": "Vrai : imparfait → plus-que-parfait."
+        },
+        {
+          "texte": "« Nous eûmes vu » correspond à « nous voyions ».",
+          "vrai": false,
+          "explication": "Faux : il correspond au passé simple « nous vîmes »."
+        },
+        {
+          "texte": "« Tu auras pris » correspond à « tu prendras ».",
+          "vrai": true,
+          "explication": "Vrai : futur → futur antérieur."
+        },
+        {
+          "texte": "« Elle est venue » correspond à « elle venait ».",
+          "vrai": false,
+          "explication": "Faux : il correspond au présent « elle vient »."
+        },
+        {
+          "texte": "Dans un temps composé, l'auxiliaire porte le temps.",
+          "vrai": true,
+          "explication": "Vrai : c'est le temps de l'auxiliaire qui donne le nom du temps composé."
+        },
+        {
+          "texte": "« J'eus su » correspond à « je saurai ».",
+          "vrai": false,
+          "explication": "Faux : il correspond au passé simple « je sus »."
+        }
+      ],
+      "regle": "Présent → passé composé ; imparfait → plus-que-parfait ; passé simple → passé antérieur ; futur → futur antérieur."
+    },
+    {
+      "id": "temps-composes-028",
+      "notion": "tc-correspondance",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai transformé chaque forme de « prendre » en son temps composé correspondant. Où me suis-je trompé ?",
+      "lignes": [
+        "il prend → il a pris",
+        "il prenait → il avait pris",
+        "il prit → il a pris",
+        "il prendra → il aura pris"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : présent → passé composé (auxiliaire au présent).",
+        "Cette ligne est juste : imparfait → plus-que-parfait (auxiliaire à l'imparfait).",
+        "C'est bien là ! « Il prit » est au passé simple. Le temps composé correspondant est le passé antérieur : il eut pris.",
+        "Cette ligne est juste : futur → futur antérieur (auxiliaire au futur)."
+      ],
+      "regle": "Au passé simple correspond le passé antérieur : auxiliaire au passé simple + participe passé.",
+      "application": "« Avoir » au passé simple : il eut. Donc : il prit → il eut pris."
+    }
+  ]
+}

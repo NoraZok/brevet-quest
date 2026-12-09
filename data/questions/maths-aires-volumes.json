@@ -1,0 +1,756 @@
+{
+  "zone": "maths-aires-volumes",
+  "questions": [
+    {
+      "id": "aires-volumes-001",
+      "notion": "vol-aires",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un triangle a une base de 8 cm et une hauteur associée de 5 cm. Quelle est son aire ?",
+      "choix": [
+        "40 cm²",
+        "20 cm²",
+        "13 cm²",
+        "6,5 cm²"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "40 cm² = 8 × 5 : c'est l'aire du rectangle. Pour un triangle, il faut encore diviser par 2.",
+        "Oui : aire = base × hauteur ÷ 2 = 8 × 5 ÷ 2 = 20 cm².",
+        "13 = 8 + 5 : on ne doit pas additionner, mais multiplier la base par la hauteur, puis diviser par 2.",
+        "6,5 = (8 + 5) ÷ 2 : il fallait multiplier 8 par 5, pas les additionner."
+      ],
+      "regle": "Aire d'un triangle = **base × hauteur ÷ 2**, la hauteur étant celle qui tombe perpendiculairement sur la base choisie.",
+      "application": "Aire = 8 × 5 ÷ 2 = 40 ÷ 2 = 20 cm²."
+    },
+    {
+      "id": "aires-volumes-002",
+      "notion": "vol-aires",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le sol de la crypte est un disque de 5 m de rayon. Quelle est son aire, arrondie au m² ?",
+      "choix": [
+        "31 m²",
+        "16 m²",
+        "79 m²",
+        "314 m²"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "31 m² ≈ 2 × π × 5 : c'est le **périmètre** du cercle (en m), pas l'aire du disque.",
+        "16 ≈ π × 5 : tu as oublié de mettre le rayon au carré.",
+        "Oui : aire = π × r² = π × 5² = 25π ≈ 78,5, soit 79 m².",
+        "314 ≈ π × 10² : tu as utilisé le diamètre (10 m) à la place du rayon."
+      ],
+      "regle": "Aire d'un disque = **π × rayon²**. Attention : le rayon, pas le diamètre.",
+      "application": "Aire = π × 5² = 25π ≈ 78,54 m², soit 79 m² arrondi à l'unité."
+    },
+    {
+      "id": "aires-volumes-003",
+      "notion": "vol-aires",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un parallélogramme a un côté de 7 cm. La hauteur relative à ce côté mesure 4 cm, et l'autre côté mesure 5 cm. Quelle est son aire ?",
+      "choix": [
+        "35 cm²",
+        "14 cm²",
+        "24 cm²",
+        "28 cm²"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "35 = 7 × 5 : tu as multiplié les deux côtés. Il faut la base et la **hauteur** (perpendiculaire à la base), pas le côté penché.",
+        "14 = 7 × 4 ÷ 2 : on divise par 2 pour un triangle, pas pour un parallélogramme.",
+        "24 = 2 × (7 + 5), c'est le périmètre en cm. On demande l'aire.",
+        "Oui : aire = base × hauteur = 7 × 4 = 28 cm²."
+      ],
+      "regle": "Aire d'un parallélogramme = **base × hauteur** (la hauteur est perpendiculaire à la base).",
+      "application": "Base 7 cm, hauteur associée 4 cm : aire = 7 × 4 = 28 cm². Le côté de 5 cm ne sert pas."
+    },
+    {
+      "id": "aires-volumes-004",
+      "notion": "vol-aires",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Aire d'un rectangle = longueur × largeur.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Aire d'un disque = 2 × π × rayon.",
+          "vrai": false,
+          "explication": "Faux : 2 × π × rayon est le périmètre du cercle. L'aire est π × rayon²."
+        },
+        {
+          "texte": "Aire d'un triangle = base × hauteur ÷ 2.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "1 m² = 100 cm²",
+          "vrai": false,
+          "explication": "Faux : 1 m² = 100 cm × 100 cm = 10 000 cm²."
+        },
+        {
+          "texte": "Un carré de 3 cm de côté a une aire de 9 cm².",
+          "vrai": true,
+          "explication": "Vrai : 3 × 3 = 9."
+        },
+        {
+          "texte": "Un carré de 3 cm de côté a une aire de 6 cm².",
+          "vrai": false,
+          "explication": "Faux : 6 = 3 × 2. L'aire est 3 × 3 = 9 cm²."
+        },
+        {
+          "texte": "Aire d'un parallélogramme = base × hauteur.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Un disque de 10 cm de diamètre a une aire de π × 10² cm².",
+          "vrai": false,
+          "explication": "Faux : le rayon est 5 cm, l'aire est π × 5² = 25π cm²."
+        },
+        {
+          "texte": "Une aire peut s'exprimer en cm³.",
+          "vrai": false,
+          "explication": "Faux : une aire s'exprime en unités carrées (cm², m²…). Les cm³ sont pour les volumes."
+        },
+        {
+          "texte": "1 m² = 10 000 cm²",
+          "vrai": true,
+          "explication": "Vrai : 100 × 100 = 10 000."
+        }
+      ],
+      "regle": "Rectangle : L × l. Triangle : base × hauteur ÷ 2. Parallélogramme : base × hauteur. Disque : π × r². Une aire s'exprime en unités carrées."
+    },
+    {
+      "id": "aires-volumes-005",
+      "notion": "vol-aires",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram : « Le cercle de runes gravé au sol a un diamètre de 6 m. J'ai calculé son aire. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Le cercle de runes a un diamètre de 6 m.",
+        "Aire du disque = π × rayon²",
+        "Aire = π × 6² = 36π",
+        "Aire ≈ 113,1 m²"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est la donnée de l'énoncé.",
+        "Cette ligne est juste : c'est la formule de l'aire du disque.",
+        "C'est bien là ! Bram a pris le diamètre au lieu du rayon. Le rayon vaut 6 ÷ 2 = 3 m, donc aire = π × 3² = 9π.",
+        "Cette ligne découle de l'erreur précédente. Le bon résultat est 9π ≈ 28,3 m²."
+      ],
+      "regle": "Aire d'un disque = π × rayon². Le rayon est la moitié du diamètre.",
+      "application": "Rayon = 3 m, aire = π × 3² = 9π ≈ 28,3 m²."
+    },
+    {
+      "id": "aires-volumes-006",
+      "notion": "vol-aires",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une fenêtre de la tour est formée d'un rectangle de 2 m de large et 1,5 m de haut, surmonté d'un demi-disque dont le diamètre est le côté supérieur du rectangle (2 m). Quelle est l'aire de la fenêtre, arrondie au centième ?",
+      "choix": [
+        "6,14 m²",
+        "4,57 m²",
+        "9,28 m²"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "6,14 ≈ 3 + π : tu as ajouté un disque **entier** de rayon 1 m. Il n'y en a que la moitié.",
+        "Oui : rectangle 2 × 1,5 = 3 m² ; demi-disque de rayon 1 m : π × 1² ÷ 2 ≈ 1,57 m². Total ≈ 4,57 m².",
+        "9,28 ≈ 3 + 2π : tu as pris 2 m comme rayon. Le diamètre est 2 m, donc le rayon est 1 m."
+      ],
+      "regle": "Pour une figure composée, on la découpe en figures usuelles, on calcule chaque aire, puis on additionne. Un demi-disque a pour aire π × r² ÷ 2.",
+      "application": "Aire = 2 × 1,5 + π × 1² ÷ 2 = 3 + π/2 ≈ 4,57 m²."
+    },
+    {
+      "id": "aires-volumes-007",
+      "notion": "vol-prisme-cylindre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel est le volume d'un pavé droit de 5 cm de long, 4 cm de large et 3 cm de haut ?",
+      "choix": [
+        "60 cm³",
+        "12 cm³",
+        "94 cm³",
+        "20 cm³"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : V = 5 × 4 × 3 = 60 cm³.",
+        "12 = 5 + 4 + 3 : on multiplie les trois dimensions, on ne les additionne pas.",
+        "94 = 2 × (5 × 4 + 5 × 3 + 4 × 3) : c'est l'aire totale des 6 faces (en cm²), pas le volume.",
+        "20 = 5 × 4 : c'est l'aire de la base. Il faut encore multiplier par la hauteur."
+      ],
+      "regle": "Volume d'un pavé droit = **longueur × largeur × hauteur** (c'est aussi aire de la base × hauteur).",
+      "application": "V = 5 × 4 × 3 = 60 cm³."
+    },
+    {
+      "id": "aires-volumes-008",
+      "notion": "vol-prisme-cylindre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un coffre a la forme d'un prisme droit. Sa base est un triangle rectangle dont les côtés de l'angle droit mesurent 30 cm et 40 cm. La hauteur du prisme (la longueur du coffre) est 80 cm. Quel est son volume ?",
+      "choix": [
+        "96 000 cm³",
+        "1 200 cm³",
+        "48 000 cm³",
+        "16 000 cm³"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "96 000 = 30 × 40 × 80 : tu as oublié que la base est un triangle. Son aire est 30 × 40 ÷ 2.",
+        "1 200 = 30 × 40 : il manque la division par 2 pour l'aire du triangle, et la multiplication par la hauteur du prisme.",
+        "Oui : aire de la base = 30 × 40 ÷ 2 = 600 cm², puis V = 600 × 80 = 48 000 cm³ (soit 48 L).",
+        "16 000 = 48 000 ÷ 3 : on divise par 3 pour une pyramide, pas pour un prisme."
+      ],
+      "regle": "Volume d'un prisme droit = **aire de la base × hauteur**.",
+      "application": "Base : 30 × 40 ÷ 2 = 600 cm². V = 600 × 80 = 48 000 cm³."
+    },
+    {
+      "id": "aires-volumes-009",
+      "notion": "vol-prisme-cylindre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un cylindre a un rayon de 3 cm et une hauteur de 10 cm. Quel est son volume, arrondi au cm³ ?",
+      "choix": [
+        "94 cm³",
+        "283 cm³",
+        "188 cm³",
+        "1 131 cm³"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "94 ≈ π × 3 × 10 : tu as oublié de mettre le rayon au carré.",
+        "Oui : V = π × 3² × 10 = 90π ≈ 282,7, soit 283 cm³.",
+        "188 ≈ 2 × π × 3 × 10 : c'est l'aire de la surface latérale (en cm²), pas le volume.",
+        "1 131 ≈ π × 6² × 10 : tu as utilisé le diamètre (6 cm) au lieu du rayon."
+      ],
+      "regle": "Volume d'un cylindre = **π × rayon² × hauteur** (aire du disque de base × hauteur).",
+      "application": "V = π × 3² × 10 = 90π ≈ 283 cm³."
+    },
+    {
+      "id": "aires-volumes-010",
+      "notion": "vol-prisme-cylindre",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram : « Le chaudron à potions est un cylindre de 20 cm de rayon et 50 cm de haut. J'ai calculé combien de litres il peut contenir. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "V = π × r² × h",
+        "V = π × 20² × 50 = 20 000π cm³",
+        "V ≈ 62 832 cm³",
+        "Comme 1 L = 100 cm³, le chaudron contient environ 628 L."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : c'est la formule du volume d'un cylindre.",
+        "Cette ligne est juste : 20² × 50 = 400 × 50 = 20 000.",
+        "Cette ligne est juste : 20 000π ≈ 62 831,9, arrondi à 62 832.",
+        "C'est bien là ! 1 L = 1 dm³ = **1 000 cm³**. Le chaudron contient environ 62 832 ÷ 1 000 ≈ 62,8 L."
+      ],
+      "regle": "Volume d'un cylindre = π × r² × h. Conversion : **1 L = 1 dm³ = 1 000 cm³**.",
+      "application": "V ≈ 62 832 cm³ ≈ 62,8 dm³, soit environ 62,8 L."
+    },
+    {
+      "id": "aires-volumes-011",
+      "notion": "vol-prisme-cylindre",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Un aquarium a la forme d'un pavé droit de 60 cm de long, 30 cm de large et 40 cm de haut. Remets dans l'ordre les étapes pour trouver sa contenance en litres.",
+      "elements": [
+        "Repérer les trois dimensions : 60 cm, 30 cm et 40 cm.",
+        "Calculer l'aire de la base : 60 × 30 = 1 800 cm².",
+        "Multiplier par la hauteur : 1 800 × 40 = 72 000 cm³.",
+        "Convertir : 72 000 cm³ = 72 dm³.",
+        "Conclure : 72 dm³ = 72 L."
+      ],
+      "explication": "On calcule l'aire de la base, puis le volume en cm³, puis on convertit en dm³ (÷ 1 000) et on utilise 1 dm³ = 1 L.",
+      "regle": "Volume d'un pavé droit = aire de la base × hauteur. 1 dm³ = 1 L et 1 dm³ = 1 000 cm³.",
+      "application": "V = 60 × 30 × 40 = 72 000 cm³ = 72 dm³ = 72 L."
+    },
+    {
+      "id": "aires-volumes-012",
+      "notion": "vol-prisme-cylindre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La citerne de la crypte contient 2,5 m³ d'eau. Combien de litres cela représente-t-il ?",
+      "choix": [
+        "25 L",
+        "250 L",
+        "2 500 L",
+        "25 000 L"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "25 L : tu as multiplié par 10. Or 1 m³ = 1 000 dm³ = 1 000 L.",
+        "250 L : tu as multiplié par 100. Or 1 m³ = 1 000 L.",
+        "Oui : 1 m³ = 1 000 dm³ = 1 000 L, donc 2,5 m³ = 2 500 L.",
+        "25 000 L : tu as multiplié par 10 000. Or 1 m³ = 1 000 L."
+      ],
+      "regle": "**1 m³ = 1 000 dm³ = 1 000 L** et 1 dm³ = 1 L. Chaque unité de volume vaut 1 000 fois la suivante.",
+      "application": "2,5 m³ = 2,5 × 1 000 dm³ = 2 500 dm³ = 2 500 L."
+    },
+    {
+      "id": "aires-volumes-013",
+      "notion": "vol-pyramide-cone",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La pyramide de cristal du Cercle a pour base un carré de 6 cm de côté et une hauteur de 10 cm. Quel est son volume ?",
+      "choix": [
+        "360 cm³",
+        "120 cm³",
+        "180 cm³",
+        "20 cm³"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "360 = 6² × 10 : c'est le volume du prisme (pavé) de même base et même hauteur. Pour une pyramide, il faut diviser par 3.",
+        "Oui : aire de la base = 6 × 6 = 36 cm², puis V = 36 × 10 ÷ 3 = 120 cm³.",
+        "180 = 36 × 10 ÷ 2 : on divise par 3 pour une pyramide, pas par 2.",
+        "20 = 6 × 10 ÷ 3 : tu as pris le côté (6 cm) au lieu de l'aire du carré (36 cm²)."
+      ],
+      "regle": "Volume d'une pyramide = **aire de la base × hauteur ÷ 3**.",
+      "application": "Base : 6 × 6 = 36 cm². V = 36 × 10 ÷ 3 = 120 cm³."
+    },
+    {
+      "id": "aires-volumes-014",
+      "notion": "vol-pyramide-cone",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le chapeau du mage est un cône de révolution : rayon de la base 9 cm, hauteur 30 cm. Quel est son volume, arrondi au cm³ ?",
+      "choix": [
+        "2 545 cm³",
+        "7 634 cm³",
+        "283 cm³",
+        "3 817 cm³"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : V = π × 9² × 30 ÷ 3 = 810π ≈ 2 544,7, soit 2 545 cm³.",
+        "7 634 ≈ π × 9² × 30 : c'est le volume du cylindre. Pour un cône, on divise par 3.",
+        "283 ≈ π × 9 × 30 ÷ 3 : tu as oublié de mettre le rayon au carré.",
+        "3 817 ≈ π × 9² × 30 ÷ 2 : pour un cône, on divise par 3, pas par 2."
+      ],
+      "regle": "Volume d'un cône = **π × rayon² × hauteur ÷ 3**.",
+      "application": "V = π × 81 × 30 ÷ 3 = 810π ≈ 2 545 cm³."
+    },
+    {
+      "id": "aires-volumes-015",
+      "notion": "vol-pyramide-cone",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Volume d'une pyramide = aire de la base × hauteur ÷ 3.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Volume d'un cône = π × r² × h ÷ 3.",
+          "vrai": true,
+          "explication": "Vrai : l'aire de la base est π × r²."
+        },
+        {
+          "texte": "Volume d'un cylindre = π × r² × h.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Un cône a le même volume que le cylindre de même base et de même hauteur.",
+          "vrai": false,
+          "explication": "Faux : il a un volume 3 fois plus petit."
+        },
+        {
+          "texte": "Volume d'un prisme droit = aire de la base × hauteur.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Volume d'une pyramide = aire de la base × hauteur ÷ 2.",
+          "vrai": false,
+          "explication": "Faux : on divise par 3."
+        },
+        {
+          "texte": "Une pyramide à base carrée de 3 cm de côté et de 4 cm de haut a un volume de 12 cm³.",
+          "vrai": true,
+          "explication": "Vrai : 3 × 3 × 4 ÷ 3 = 12."
+        },
+        {
+          "texte": "1 dm³ = 1 L",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "1 cm³ = 1 L",
+          "vrai": false,
+          "explication": "Faux : 1 cm³ = 1 mL. Il faut 1 000 cm³ pour faire 1 L."
+        },
+        {
+          "texte": "1 m³ = 100 L",
+          "vrai": false,
+          "explication": "Faux : 1 m³ = 1 000 L."
+        }
+      ],
+      "regle": "Prisme et cylindre : aire de la base × hauteur. Pyramide et cône : aire de la base × hauteur ÷ 3. 1 dm³ = 1 L, 1 m³ = 1 000 L."
+    },
+    {
+      "id": "aires-volumes-016",
+      "notion": "vol-pyramide-cone",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram : « J'ai calculé le volume d'une pyramide dont la base est un rectangle de 8 cm sur 5 cm, et la hauteur 12 cm. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "La base est un rectangle de 8 cm sur 5 cm.",
+        "Aire de la base : 8 × 5 ÷ 2 = 20 cm²",
+        "V = aire de la base × hauteur ÷ 3",
+        "V = 20 × 12 ÷ 3 = 80 cm³"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : c'est la donnée de l'énoncé.",
+        "C'est bien là ! La base est un **rectangle** : son aire est 8 × 5 = 40 cm². Bram a divisé par 2 comme pour un triangle.",
+        "Cette ligne est juste : c'est la bonne formule du volume d'une pyramide.",
+        "Cette ligne découle de l'erreur sur l'aire de la base. Le bon calcul est 40 × 12 ÷ 3 = 160 cm³."
+      ],
+      "regle": "Volume d'une pyramide = aire de la base × hauteur ÷ 3. L'aire de la base dépend de sa forme : rectangle = L × l, triangle = base × hauteur ÷ 2.",
+      "application": "Aire de la base = 8 × 5 = 40 cm², donc V = 40 × 12 ÷ 3 = 160 cm³."
+    },
+    {
+      "id": "aires-volumes-017",
+      "notion": "vol-pyramide-cone",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le sablier d'Orla contient un cône de sable de 8 cm de diamètre à la base et de 6 cm de haut. Remets dans l'ordre les étapes du calcul de son volume.",
+      "elements": [
+        "Calculer le rayon : 8 ÷ 2 = 4 cm.",
+        "Calculer l'aire de la base : π × 4² = 16π cm².",
+        "Multiplier par la hauteur : 16π × 6 = 96π.",
+        "Diviser par 3 : 96π ÷ 3 = 32π cm³.",
+        "Arrondir : environ 100,5 cm³."
+      ],
+      "explication": "On passe du diamètre au rayon, on calcule l'aire du disque de base, on multiplie par la hauteur, on divise par 3, et on arrondit à la fin seulement.",
+      "regle": "Volume d'un cône = π × r² × h ÷ 3, avec r = diamètre ÷ 2.",
+      "application": "V = π × 4² × 6 ÷ 3 = 32π ≈ 100,5 cm³."
+    },
+    {
+      "id": "aires-volumes-018",
+      "notion": "vol-pyramide-cone",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une pyramide et un prisme droit ont la même base et la même hauteur. Le prisme a un volume de 54 cm³. Quel est le volume de la pyramide ?",
+      "choix": [
+        "54 cm³",
+        "27 cm³",
+        "162 cm³",
+        "18 cm³"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Même base et même hauteur ne veut pas dire même volume : la pyramide est pointue, elle est 3 fois plus petite.",
+        "27 = 54 ÷ 2 : le rapport n'est pas 2 mais 3.",
+        "162 = 54 × 3 : la pyramide est plus petite que le prisme, pas plus grande. Il faut diviser par 3.",
+        "Oui : V(pyramide) = aire de la base × hauteur ÷ 3 = V(prisme) ÷ 3 = 54 ÷ 3 = 18 cm³."
+      ],
+      "regle": "Le volume d'une pyramide (ou d'un cône) est **le tiers** du volume du prisme (ou du cylindre) de même base et de même hauteur.",
+      "application": "V = 54 ÷ 3 = 18 cm³."
+    },
+    {
+      "id": "aires-volumes-019",
+      "notion": "vol-boule",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel est le volume d'une boule de 3 cm de rayon, arrondi au cm³ ?",
+      "choix": [
+        "339 cm³",
+        "38 cm³",
+        "905 cm³",
+        "113 cm³"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "339 ≈ 4 × π × 3³ : tu as oublié le « ÷ 3 » de la formule 4/3 × π × r³.",
+        "38 ≈ 4/3 × π × 3² : il faut le rayon **au cube**, pas au carré.",
+        "905 ≈ 4/3 × π × 6³ : tu as utilisé le diamètre (6 cm) au lieu du rayon.",
+        "Oui : V = 4/3 × π × 3³ = 4/3 × π × 27 = 36π ≈ 113,1, soit 113 cm³."
+      ],
+      "regle": "Volume d'une boule = **4/3 × π × rayon³**.",
+      "application": "V = 4/3 × π × 27 = 36π ≈ 113 cm³."
+    },
+    {
+      "id": "aires-volumes-020",
+      "notion": "vol-boule",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "L'orbe du mage est une boule de 10 cm de diamètre. Quelle est l'aire de sa surface (la sphère), arrondie au cm² ?",
+      "choix": [
+        "1 257 cm²",
+        "314 cm²",
+        "79 cm²",
+        "524 cm²"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "1 257 ≈ 4 × π × 10² : tu as pris le diamètre comme rayon.",
+        "Oui : rayon = 5 cm, aire = 4 × π × 5² = 100π ≈ 314,2, soit 314 cm².",
+        "79 ≈ π × 5² : c'est l'aire d'un disque de rayon 5 cm. La sphère a une aire 4 fois plus grande.",
+        "524 ≈ 4/3 × π × 5³ : c'est le **volume** de la boule (en cm³), pas l'aire de la sphère."
+      ],
+      "regle": "Aire d'une sphère = **4 × π × rayon²**.",
+      "application": "r = 10 ÷ 2 = 5 cm. Aire = 4 × π × 25 = 100π ≈ 314 cm²."
+    },
+    {
+      "id": "aires-volumes-021",
+      "notion": "vol-boule",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram : « J'ai calculé le volume d'une boule de cristal de 6 cm de rayon. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "V = 4/3 × π × r³",
+        "r³ = 6³ = 18",
+        "V = 4/3 × π × 18 = 24π",
+        "V ≈ 75,4 cm³"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : c'est la formule du volume d'une boule.",
+        "C'est bien là ! 6³ = 6 × 6 × 6 = 216. Bram a calculé 6 × 3.",
+        "Cette ligne découle de l'erreur : avec 216, on obtient 4/3 × π × 216 = 288π.",
+        "Cette ligne découle de l'erreur. Le bon résultat est 288π ≈ 904,8 cm³."
+      ],
+      "regle": "Volume d'une boule = 4/3 × π × r³. Le cube d'un nombre, c'est ce nombre multiplié 3 fois par lui-même : r³ = r × r × r.",
+      "application": "V = 4/3 × π × 216 = 288π ≈ 904,8 cm³."
+    },
+    {
+      "id": "aires-volumes-022",
+      "notion": "vol-boule",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Volume d'une boule = 4/3 × π × r³.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Aire d'une sphère = 4 × π × r².",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Le volume d'une boule peut s'exprimer en cm².",
+          "vrai": false,
+          "explication": "Faux : un volume s'exprime en unités cubes (cm³, m³…)."
+        },
+        {
+          "texte": "Si le diamètre est 8 cm, le rayon est 4 cm.",
+          "vrai": true,
+          "explication": "Vrai : rayon = diamètre ÷ 2."
+        },
+        {
+          "texte": "Aire d'une sphère = π × r².",
+          "vrai": false,
+          "explication": "Faux : π × r² est l'aire d'un disque. La sphère a une aire de 4 × π × r²."
+        },
+        {
+          "texte": "Une boule de 3 cm de rayon a un volume de 36π cm³.",
+          "vrai": true,
+          "explication": "Vrai : 4/3 × 27 = 36."
+        },
+        {
+          "texte": "Une sphère de 1 m de rayon a une aire de 4π m².",
+          "vrai": true,
+          "explication": "Vrai : 4 × π × 1² = 4π."
+        },
+        {
+          "texte": "Une boule de 2 cm de rayon a un volume de 8π cm³.",
+          "vrai": false,
+          "explication": "Faux : 4/3 × π × 2³ = 32π/3 ≈ 33,5 cm³."
+        },
+        {
+          "texte": "La sphère est la surface ; la boule est le solide plein.",
+          "vrai": true,
+          "explication": "Vrai : on calcule l'aire d'une sphère et le volume d'une boule."
+        },
+        {
+          "texte": "3³ = 9",
+          "vrai": false,
+          "explication": "Faux : 3³ = 3 × 3 × 3 = 27. C'est 3² qui vaut 9."
+        }
+      ],
+      "regle": "Sphère : aire = 4 × π × r². Boule : volume = 4/3 × π × r³."
+    },
+    {
+      "id": "aires-volumes-023",
+      "notion": "vol-boule",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une boîte cylindrique de 3 cm de rayon et 6 cm de hauteur contient exactement une balle de 3 cm de rayon. Quel est le volume d'air restant dans la boîte, arrondi au cm³ ?",
+      "choix": [
+        "57 cm³",
+        "170 cm³",
+        "283 cm³",
+        "113 cm³"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : cylindre : π × 3² × 6 = 54π ; boule : 4/3 × π × 3³ = 36π. Air : 54π − 36π = 18π ≈ 56,5, soit 57 cm³.",
+        "170 ≈ 54π : c'est le volume de la boîte entière. Il faut retirer celui de la balle.",
+        "283 ≈ 54π + 36π : tu as additionné les volumes. L'air, c'est ce qui reste quand on retire la balle : on soustrait.",
+        "113 ≈ 36π : c'est le volume de la balle, pas celui de l'air autour."
+      ],
+      "regle": "Pour un volume « restant », on calcule le volume du contenant puis on **soustrait** celui de l'objet.",
+      "application": "V(air) = V(cylindre) − V(boule) = 54π − 36π = 18π ≈ 57 cm³."
+    },
+    {
+      "id": "aires-volumes-024",
+      "notion": "vol-agrandissement",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "On agrandit une figure : toutes ses longueurs sont multipliées par 3. Par combien son aire est-elle multipliée ?",
+      "choix": [
+        "3",
+        "6",
+        "9",
+        "27"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Ce sont les longueurs qui sont multipliées par 3. Une aire est un produit de deux longueurs : elle est multipliée par 3 × 3.",
+        "6 = 3 × 2 : le coefficient est mis au carré (3²), pas multiplié par 2.",
+        "Oui : dans un agrandissement de rapport k, les aires sont multipliées par k² = 3² = 9.",
+        "27 = 3³ : c'est le coefficient pour les **volumes**, pas pour les aires."
+      ],
+      "regle": "Dans un agrandissement ou une réduction de rapport k : longueurs × k, **aires × k²**, **volumes × k³**.",
+      "application": "k = 3, donc les aires sont multipliées par 3² = 9."
+    },
+    {
+      "id": "aires-volumes-025",
+      "notion": "vol-agrandissement",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le forgeron fabrique une réplique réduite d'un coffre : toutes les longueurs sont divisées par 2. Le coffre d'origine a un volume de 80 dm³. Quel est le volume de la réplique ?",
+      "choix": [
+        "40 dm³",
+        "20 dm³",
+        "160 dm³",
+        "10 dm³"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "40 = 80 ÷ 2 : les longueurs sont divisées par 2, mais le volume est divisé par 2³ = 8.",
+        "20 = 80 ÷ 4 : diviser par 2² = 4 concerne les aires. Pour un volume, on utilise le cube.",
+        "160 = 80 × 2 : c'est une réduction, le volume diminue.",
+        "Oui : rapport k = 1/2, volume × (1/2)³ = 1/8. 80 ÷ 8 = 10 dm³."
+      ],
+      "regle": "Dans une réduction de rapport k (0 < k < 1), les volumes sont multipliés par **k³**.",
+      "application": "k = 1/2, k³ = 1/8 : V = 80 × 1/8 = 10 dm³."
+    },
+    {
+      "id": "aires-volumes-026",
+      "notion": "vol-agrandissement",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram : « Une pyramide a un volume de 54 cm³. On la réduit : toutes ses longueurs sont divisées par 3. J'ai calculé le nouveau volume. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Le rapport de réduction est k = 1/3.",
+        "Dans une réduction de rapport k, les volumes sont multipliés par k³.",
+        "k³ = (1/3)³ = 1/9",
+        "Nouveau volume : 54 × 1/9 = 6 cm³"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : diviser les longueurs par 3, c'est les multiplier par 1/3.",
+        "Cette ligne est juste : c'est la règle pour les volumes.",
+        "C'est bien là ! (1/3)³ = 1/(3 × 3 × 3) = 1/27. Bram a calculé (1/3)², qui sert pour les aires.",
+        "Cette ligne découle de l'erreur. Le bon calcul est 54 × 1/27 = 2 cm³."
+      ],
+      "regle": "Dans une réduction de rapport k, les volumes sont multipliés par k³ : (1/3)³ = 1/27.",
+      "application": "Nouveau volume = 54 × 1/27 = 2 cm³."
+    },
+    {
+      "id": "aires-volumes-027",
+      "notion": "vol-agrandissement",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Une statuette de golem en forme de cône a un volume de 40 cm³ et une hauteur de 5 cm. Grimbold commande une version géante de même forme, haute de 15 cm. Remets dans l'ordre les étapes pour trouver son volume.",
+      "elements": [
+        "Lire les hauteurs : 5 cm pour la petite, 15 cm pour la géante.",
+        "Calculer le rapport d'agrandissement : k = 15 ÷ 5 = 3.",
+        "Élever ce rapport au cube : 3³ = 27.",
+        "Multiplier le volume : 40 × 27 = 1 080 cm³.",
+        "Convertir : 1 080 cm³ = 1,08 L."
+      ],
+      "explication": "On trouve le rapport k avec deux longueurs correspondantes, on le met au cube pour les volumes, on multiplie, puis on convertit si besoin.",
+      "regle": "Dans un agrandissement de rapport k, les volumes sont multipliés par k³.",
+      "application": "k = 3, k³ = 27 : V = 40 × 27 = 1 080 cm³ = 1,08 L."
+    },
+    {
+      "id": "aires-volumes-028",
+      "notion": "vol-agrandissement",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Si les longueurs sont multipliées par 2, les aires sont multipliées par 4.",
+          "vrai": true,
+          "explication": "Vrai : 2² = 4."
+        },
+        {
+          "texte": "Si les longueurs sont multipliées par 2, les volumes sont multipliés par 6.",
+          "vrai": false,
+          "explication": "Faux : 2³ = 8."
+        },
+        {
+          "texte": "Un agrandissement conserve les angles.",
+          "vrai": true,
+          "explication": "Vrai : seules les longueurs, aires et volumes changent."
+        },
+        {
+          "texte": "Une réduction a un rapport compris entre 0 et 1.",
+          "vrai": true,
+          "explication": "Vrai : par exemple k = 1/2 ou k = 0,4."
+        },
+        {
+          "texte": "Si les longueurs sont multipliées par 10, les aires sont multipliées par 100.",
+          "vrai": true,
+          "explication": "Vrai : 10² = 100."
+        },
+        {
+          "texte": "Si les longueurs sont divisées par 2, les volumes sont divisés par 4.",
+          "vrai": false,
+          "explication": "Faux : ils sont divisés par 2³ = 8."
+        },
+        {
+          "texte": "Un agrandissement de rapport 3 multiplie le périmètre par 9.",
+          "vrai": false,
+          "explication": "Faux : un périmètre est une longueur, il est multiplié par 3."
+        },
+        {
+          "texte": "Un agrandissement de rapport 1,5 multiplie les aires par 2,25.",
+          "vrai": true,
+          "explication": "Vrai : 1,5² = 2,25."
+        },
+        {
+          "texte": "Un cube de 1 cm³ agrandi avec un rapport 5 a un volume de 125 cm³.",
+          "vrai": true,
+          "explication": "Vrai : 5³ = 125."
+        },
+        {
+          "texte": "Une réduction de rapport 0,5 multiplie les aires par 0,5.",
+          "vrai": false,
+          "explication": "Faux : 0,5² = 0,25."
+        }
+      ],
+      "regle": "Rapport k : longueurs × k, aires × k², volumes × k³. Les angles ne changent pas."
+    }
+  ]
+}

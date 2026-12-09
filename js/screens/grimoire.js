@@ -18,9 +18,9 @@ export function afficher(ecran, ctx, params) {
     })
     .then(([trouve, page]) => {
       ecran.innerHTML = `
-        <a class="lien-retour" href="#/carte">← Carte</a>
+        <a class="lien-retour" href="#/zone/${esc(zoneId)}">← ${esc(trouve.zone.nom)}</a>
         ${htmlGrimoire(page, trouve.zone)}
-        <a class="bouton bouton--or bouton--plein" href="#/session/${esc(zoneId)}">S'entraîner sur cette zone</a>`;
+        <a class="bouton bouton--or bouton--plein" href="#/zone/${esc(zoneId)}">S'entraîner sur cette zone</a>`;
       typoArbre(ecran);
     })
     .catch((e) => {

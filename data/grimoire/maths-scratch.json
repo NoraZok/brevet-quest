@@ -1,0 +1,46 @@
+{
+  "zone": "maths-scratch",
+  "titre": "Algorithmique et programmation avec Scratch",
+  "regles": [
+    {
+      "titre": "Se repérer sur la scène",
+      "texte": "Le centre de la scène est le point (0 ; 0). **x augmente vers la droite**, **y augmente vers le haut**. Orientations : **90 = droite**, **0 = haut**, **180 = bas**, **−90 = gauche**. « tourner ↻ » suit le sens des aiguilles d'une montre, « tourner ↺ » le sens inverse."
+    },
+    {
+      "titre": "Les boucles",
+      "texte": "« **répéter n fois** » exécute n fois les blocs qu'elle contient. « **répéter jusqu'à ce que** » recommence tant que la condition est fausse et s'arrête dès qu'elle est vraie. Deux boucles imbriquées : les nombres de tours se **multiplient**."
+    },
+    {
+      "titre": "Les conditions",
+      "texte": "« **si … alors … sinon** » : si la condition est vraie, on exécute le « alors », sinon le « sinon » ; jamais les deux. Avec « **et** », les deux conditions doivent être vraies ; avec « **ou** », une seule suffit. Attention : 10 > 10 est faux."
+    },
+    {
+      "titre": "Les variables",
+      "texte": "Une variable a un **nom** et une **valeur**. « **mettre … à** » **remplace** la valeur ; « **ajouter … à** » l'**augmente** (ou la diminue avec un nombre négatif). Dans Scratch, le signe * signifie × et le signe / signifie ÷."
+    },
+    {
+      "titre": "Tracer un polygone régulier",
+      "texte": "Pour n côtés : « répéter n fois » { avancer de la longueur du côté ; tourner de **360° ÷ n** }. Le lutin tourne de l'angle **extérieur** : 90° pour un carré, 120° pour un triangle équilatéral, 60° pour un hexagone. Le stylo doit être en position d'écriture."
+    }
+  ],
+  "methode": [
+    "Lis le script de haut en bas, sans sauter de bloc.",
+    "Fais un tableau avec une colonne par variable (ou pour x, y et l'orientation).",
+    "Écris une nouvelle ligne du tableau après chaque bloc qui modifie une valeur.",
+    "Pour une boucle, écris une ligne par tour et compte les tours.",
+    "Pour un « si », teste la condition avec les valeurs actuelles, puis suis une seule branche.",
+    "Vérifie ta réponse : position finale, valeur dite, figure tracée."
+  ],
+  "exemple": {
+    "enonce": "Que dit le lutin ? mettre total à 1 ; répéter 4 fois { mettre total à (total * 2) } ; dire total.",
+    "solution": [
+      "Au départ : total = 1.",
+      "Tour 1 : total = 1 × 2 = 2.",
+      "Tour 2 : total = 2 × 2 = 4.",
+      "Tour 3 : total = 4 × 2 = 8.",
+      "Tour 4 : total = 8 × 2 = 16.",
+      "La boucle est finie : le lutin dit 16."
+    ]
+  },
+  "piege": "Confondre « mettre … à » (qui remplace) et « ajouter … à » (qui augmente). Autre piège : pour tracer un polygone régulier, tourner de l'angle intérieur (60° pour un triangle équilatéral) au lieu de l'angle extérieur (120°)."
+}

@@ -1,0 +1,746 @@
+{
+  "zone": "francais-homophones",
+  "questions": [
+    {
+      "id": "homophones-001",
+      "notion": "hom-a-et-son-on",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Complète : « Grimbold ___ vendu sa dernière épée ___ un chevalier du nord. »",
+      "choix": [
+        "a / à",
+        "à / a",
+        "a / a",
+        "à / à"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le premier se remplace par « avait » (Grimbold avait vendu) : c'est le verbe avoir, « a ». Le second ne peut pas : c'est la préposition « à ».",
+        "C'est l'inverse : « Grimbold avait vendu » a du sens, donc le premier est « a ». « Vendu sa dernière épée avait un chevalier » n'a pas de sens, donc le second est « à ».",
+        "Le second ne se remplace pas par « avait » : « vendu sa dernière épée avait un chevalier » n'a pas de sens. C'est la préposition « à ».",
+        "Le premier se remplace par « avait » (Grimbold avait vendu) : c'est l'auxiliaire avoir, sans accent."
+      ],
+      "regle": "« a » est le verbe (ou l'auxiliaire) avoir : on peut le remplacer par « avait ». « à » est une préposition : on ne peut pas le remplacer par « avait ».",
+      "application": "« Grimbold avait vendu » : « a ». « … avait un chevalier » : impossible, donc « à »."
+    },
+    {
+      "id": "homophones-002",
+      "notion": "hom-a-et-son-on",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Le ciel ___ sombre ___ le vent se lève. »",
+      "choix": [
+        "et / est",
+        "est / est",
+        "est / et",
+        "et / et"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "C'est l'inverse : « le ciel était sombre » a du sens, donc le premier est « est » (verbe être). Le second relie deux propositions : « et puis le vent se lève ».",
+        "Le second ne se remplace pas par « était » : « sombre était le vent se lève » n'a pas de sens. C'est la conjonction « et ».",
+        "Oui : « le ciel était sombre » → verbe être, « est ». Puis « et puis le vent se lève » → conjonction de coordination « et ».",
+        "Le premier se remplace par « était » (le ciel était sombre) : c'est le verbe être, « est »."
+      ],
+      "regle": "« est » est le verbe être : on peut le remplacer par « était ». « et » est une conjonction de coordination : on peut le remplacer par « et puis ».",
+      "application": "« Le ciel était sombre » : « est ». « Et puis le vent se lève » : « et »."
+    },
+    {
+      "id": "homophones-003",
+      "notion": "hom-a-et-son-on",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Complète : « Les portes du donjon ___ fermées, mais Orla connaît ___ passage secret. »",
+      "choix": [
+        "son / sont",
+        "sont / son",
+        "sont / sont",
+        "son / son"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'inverse : « les portes étaient fermées » a du sens, donc le premier est « sont ». Le second se remplace par « mon » (Orla connaît mon passage) : déterminant « son ».",
+        "Oui : « les portes étaient fermées » → verbe être, « sont ». « Orla connaît mon passage secret » → déterminant possessif, « son ».",
+        "Le second ne se remplace pas par « étaient » : « Orla connaît étaient passage » n'a pas de sens. C'est le déterminant « son ».",
+        "Le premier se remplace par « étaient » (les portes étaient fermées) : c'est le verbe être, « sont »."
+      ],
+      "regle": "« sont » est le verbe être (on peut le remplacer par « étaient »). « son » est un déterminant possessif placé devant un nom (on peut le remplacer par « mon » ou « ton »).",
+      "application": "« Les portes étaient fermées » : « sont ». « Mon passage secret » : « son »."
+    },
+    {
+      "id": "homophones-004",
+      "notion": "hom-a-et-son-on",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Les voyageurs ___ perdu leur chemin, mais ___ les retrouvera. »",
+      "choix": [
+        "on / ont",
+        "on / on",
+        "ont / ont",
+        "ont / on"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "C'est l'inverse : « les voyageurs avaient perdu » a du sens, donc le premier est « ont ». Le second se remplace par « il » (il les retrouvera) : pronom « on ».",
+        "Le premier ne se remplace pas par « il » : « les voyageurs il perdu » n'a pas de sens. C'est l'auxiliaire avoir, « ont ».",
+        "Le second ne se remplace pas par « avaient » : « avaient les retrouvera » n'a pas de sens. C'est le pronom sujet « on ».",
+        "Oui : « les voyageurs avaient perdu » → auxiliaire avoir, « ont ». « Il les retrouvera » → pronom sujet, « on »."
+      ],
+      "regle": "« ont » est le verbe (ou l'auxiliaire) avoir : on peut le remplacer par « avaient ». « on » est un pronom sujet : on peut le remplacer par « il ».",
+      "application": "« Les voyageurs avaient perdu » : « ont ». « Il les retrouvera » : « on »."
+    },
+    {
+      "id": "homophones-005",
+      "notion": "hom-a-et-son-on",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? La phrase est correctement écrite.",
+      "affirmations": [
+        {
+          "texte": "Il a faim.",
+          "vrai": true,
+          "explication": "Vrai : « il avait faim », c'est le verbe avoir."
+        },
+        {
+          "texte": "Elle va à la forge.",
+          "vrai": true,
+          "explication": "Vrai : « elle va avait la forge » est impossible : préposition « à »."
+        },
+        {
+          "texte": "Il à peur.",
+          "vrai": false,
+          "explication": "Faux : « il avait peur » : verbe avoir, « il a peur »."
+        },
+        {
+          "texte": "Le loup est rusé et rapide.",
+          "vrai": true,
+          "explication": "Vrai : « était rusé » puis « et puis rapide »."
+        },
+        {
+          "texte": "La nuit et tombée.",
+          "vrai": false,
+          "explication": "Faux : « la nuit était tombée » : « la nuit est tombée »."
+        },
+        {
+          "texte": "Ils son partis.",
+          "vrai": false,
+          "explication": "Faux : « ils étaient partis » : « ils sont partis »."
+        },
+        {
+          "texte": "Son épée est neuve.",
+          "vrai": true,
+          "explication": "Vrai : « mon épée » : déterminant possessif « son »."
+        },
+        {
+          "texte": "Ont dit que la forêt est hantée.",
+          "vrai": false,
+          "explication": "Faux : « il dit que… » : pronom sujet « on »."
+        },
+        {
+          "texte": "Ils ont gagné.",
+          "vrai": true,
+          "explication": "Vrai : « ils avaient gagné » : auxiliaire avoir, « ont »."
+        },
+        {
+          "texte": "On a trouvé la clé.",
+          "vrai": true,
+          "explication": "Vrai : « il avait trouvé » : « on » puis « a »."
+        }
+      ],
+      "regle": "a → avait ; à → impossible. est → était ; et → et puis. sont → étaient ; son → mon. ont → avaient ; on → il."
+    },
+    {
+      "id": "homophones-006",
+      "notion": "hom-a-et-son-on",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram envoie une lettre à son maître. Touche la première ligne qui contient une faute d'homophone.",
+      "lignes": [
+        "Mon cher maître, je suis arrivé à la tour.",
+        "Les gardes ont été accueillants.",
+        "On m'a donné une chambre et un repas chaud.",
+        "Mais mes bottes son trempées et mon sac est perdu."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « arrivé avait la tour » est impossible, c'est la préposition « à ».",
+        "Cette ligne est juste : « les gardes avaient été » : auxiliaire avoir, « ont ».",
+        "Cette ligne est juste : « il m'avait donné » : « on » puis « a » ; « et puis un repas » : « et ».",
+        "C'est bien là ! « Mes bottes étaient trempées » : c'est le verbe être, il faut écrire « sont trempées »."
+      ],
+      "regle": "« sont » est le verbe être (→ étaient) ; « son » est un déterminant possessif devant un nom (→ mon).",
+      "application": "« Mes bottes étaient trempées » : il faut « sont »."
+    },
+    {
+      "id": "homophones-007",
+      "notion": "hom-ces-ses-ce-se",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur le chemin de ronde, Orla te montre le ciel : « Regarde ___ corbeaux perchés là-haut, sur le rempart ! »",
+      "choix": [
+        "ses",
+        "c'est",
+        "ces",
+        "s'est"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Ses » indique que les corbeaux appartiennent à quelqu'un (les siens). Ici, personne n'est leur propriétaire : Orla les montre du doigt.",
+        "« C'est » (= cela est) ne peut pas se placer devant un nom comme « corbeaux » : « regarde cela est corbeaux » n'a pas de sens.",
+        "Oui : Orla montre des corbeaux précis. C'est le déterminant démonstratif « ces » : on peut dire « ces corbeaux-là ».",
+        "« S'est » se place devant un participe passé, dans un verbe pronominal (il s'est levé). Ici, il y a un nom : « corbeaux »."
+      ],
+      "regle": "« ces » est un déterminant démonstratif : il montre (on peut ajouter « -là » : ces corbeaux-là). « ses » est un déterminant possessif : il indique à qui appartient la chose (les siens).",
+      "application": "Orla désigne les corbeaux, qui n'appartiennent à personne : « ces corbeaux »."
+    },
+    {
+      "id": "homophones-008",
+      "notion": "hom-ces-ses-ce-se",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Le marchand ___ trompé de chemin. »",
+      "choix": [
+        "c'est",
+        "s'est",
+        "ces",
+        "ses"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Le marchand cela est trompé » n'a pas de sens : ce n'est pas « c'est ».",
+        "Oui : c'est le verbe pronominal « se tromper » au passé composé. On peut dire « le marchand s'était trompé », et à la 1re personne « je me suis trompé ».",
+        "« Ces » est un déterminant : il doit être suivi d'un nom. Ici, il est suivi du participe passé « trompé ».",
+        "« Ses » est un déterminant possessif : il doit être suivi d'un nom. Ici, il est suivi du participe passé « trompé »."
+      ],
+      "regle": "« s'est » appartient à un verbe pronominal (se tromper, se lever…) conjugué au passé composé. On peut le remplacer par « s'était ».",
+      "application": "« Se tromper » au passé composé : « le marchand s'est trompé » (→ s'était trompé)."
+    },
+    {
+      "id": "homophones-009",
+      "notion": "hom-ces-ses-ce-se",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla pose la patte sur un énorme livre : « ___ le plus vieux grimoire de la bibliothèque. »",
+      "choix": [
+        "Ces",
+        "Ses",
+        "S'est",
+        "C'est"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Ces » est un déterminant pluriel : il doit être suivi d'un nom au pluriel. Ici, on peut dire « Cela est le plus vieux grimoire ».",
+        "« Ses » est un déterminant possessif pluriel : il doit être suivi d'un nom au pluriel.",
+        "« S'est » appartient à un verbe pronominal suivi d'un participe passé (il s'est levé). Ici, il n'y a pas de participe passé.",
+        "Oui : on peut dire « Cela est le plus vieux grimoire » ou « C'était le plus vieux grimoire ». C'est « c'est » (pronom « c' » + verbe être)."
+      ],
+      "regle": "« c'est » = « cela est » : on peut le remplacer par « cela est » ou par « c'était ».",
+      "application": "« Cela est le plus vieux grimoire » a du sens : « C'est »."
+    },
+    {
+      "id": "homophones-010",
+      "notion": "hom-ces-ses-ce-se",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Le guerrier ___ prépare en silence : ___ combat sera rude. »",
+      "choix": [
+        "ce / se",
+        "se / ce",
+        "se / se",
+        "ce / ce"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'inverse : devant le verbe « prépare », on peut dire « je me prépare » : c'est « se ». Devant le nom « combat », on peut dire « ce combat-là » : c'est « ce ».",
+        "Oui : « se prépare » (→ je me prépare) : pronom « se » devant un verbe. « Ce combat » (→ ce combat-là) : déterminant « ce » devant un nom.",
+        "Le second est devant le nom « combat » : c'est le déterminant démonstratif « ce ».",
+        "Le premier est devant le verbe « prépare » et change avec la personne (je me prépare, tu te prépares) : c'est le pronom « se »."
+      ],
+      "regle": "« se » est un pronom placé devant un verbe : il change avec la personne (me, te, se). « ce » est un déterminant devant un nom (ce combat-là) ou un pronom (ce que, c'est).",
+      "application": "« Il se prépare » → je me prépare : « se ». « Ce combat-là » : « ce »."
+    },
+    {
+      "id": "homophones-011",
+      "notion": "hom-ces-ses-ce-se",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Après l'orage, Orla lisse ___ plumes trempées avec son bec.",
+      "choix": [
+        "s'est",
+        "c'est",
+        "ses"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« S'est » doit être suivi d'un participe passé (elle s'est séchée). Ici, il est suivi du nom « plumes ».",
+        "« C'est » (= cela est) ne peut pas se placer devant un nom au pluriel comme « plumes » : « Orla lisse cela est plumes » n'a pas de sens.",
+        "Oui : les plumes appartiennent à Orla (ce sont les siennes). C'est le déterminant possessif « ses »."
+      ],
+      "regle": "« ses » est un déterminant possessif pluriel : il est suivi d'un nom et indique à qui appartient la chose (les siens, les siennes).",
+      "application": "Les plumes sont celles d'Orla (les siennes) : « ses plumes »."
+    },
+    {
+      "id": "homophones-012",
+      "notion": "hom-ces-ses-ce-se",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? La phrase est correctement écrite.",
+      "affirmations": [
+        {
+          "texte": "Il s'est blessé.",
+          "vrai": true,
+          "explication": "Vrai : verbe pronominal « se blesser » (→ il s'était blessé)."
+        },
+        {
+          "texte": "C'est la nuit.",
+          "vrai": true,
+          "explication": "Vrai : « cela est la nuit » (→ c'était la nuit)."
+        },
+        {
+          "texte": "Elle c'est levée tôt.",
+          "vrai": false,
+          "explication": "Faux : verbe pronominal « se lever » : « elle s'est levée »."
+        },
+        {
+          "texte": "Il se lave les mains.",
+          "vrai": true,
+          "explication": "Vrai : « je me lave » : pronom « se »."
+        },
+        {
+          "texte": "Ce chemin mène au port.",
+          "vrai": true,
+          "explication": "Vrai : « ce chemin-là » : déterminant « ce »."
+        },
+        {
+          "texte": "Il ce cache derrière l'arbre.",
+          "vrai": false,
+          "explication": "Faux : « je me cache » : « il se cache »."
+        },
+        {
+          "texte": "S'est mon ami.",
+          "vrai": false,
+          "explication": "Faux : « cela est mon ami » : « C'est mon ami »."
+        },
+        {
+          "texte": "Le roi range ses trésors.",
+          "vrai": true,
+          "explication": "Vrai : les trésors du roi, les siens : « ses »."
+        },
+        {
+          "texte": "Elle se demande pourquoi.",
+          "vrai": true,
+          "explication": "Vrai : « je me demande » : pronom « se »."
+        },
+        {
+          "texte": "Ses ici que tout commence.",
+          "vrai": false,
+          "explication": "Faux : « cela est ici que… » : « C'est ici que tout commence »."
+        }
+      ],
+      "regle": "ces (ces…-là) / ses (les siens) ; c'est (cela est) / s'est (verbe pronominal, → s'était) ; ce (devant un nom) / se (devant un verbe, → me, te)."
+    },
+    {
+      "id": "homophones-013",
+      "notion": "hom-leur-ou-la",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Avant le banquet, les gardes ont posé ___ boucliers contre le mur de la salle.",
+      "choix": [
+        "leur",
+        "leurs",
+        "l'heure"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ici, « leur » est devant le nom « boucliers », au pluriel : c'est un déterminant possessif, et il s'accorde avec ce nom.",
+        "Oui : devant le nom « boucliers » (pluriel), « leur » est un déterminant possessif. Il s'accorde : « leurs boucliers ».",
+        "« L'heure » est un nom (l'heure qu'il est). Il ne peut pas se placer devant un autre nom comme « boucliers »."
+      ],
+      "regle": "Devant un nom, « leur » est un déterminant possessif : il s'accorde avec ce nom (leur bouclier, leurs boucliers). Devant un verbe, « leur » est un pronom (= à eux) : il est toujours invariable.",
+      "application": "« Leur » est devant le nom pluriel « boucliers » : « leurs boucliers »."
+    },
+    {
+      "id": "homophones-014",
+      "notion": "hom-leur-ou-la",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Tu préfères l'épée ___ l'arc ? Et ___ veux-tu t'entraîner ? »",
+      "choix": [
+        "où / ou",
+        "ou / ou",
+        "où / où",
+        "ou / où"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "C'est l'inverse : le premier se remplace par « ou bien » (l'épée ou bien l'arc), donc sans accent. Le second pose une question de lieu : « où ».",
+        "Le second interroge sur un lieu (à quel endroit veux-tu t'entraîner ?) : il faut « où », avec un accent.",
+        "Le premier exprime un choix : « l'épée ou bien l'arc ». Il s'écrit « ou », sans accent.",
+        "Oui : « l'épée ou bien l'arc » → choix, « ou ». « À quel endroit veux-tu t'entraîner ? » → lieu, « où »."
+      ],
+      "regle": "« ou » exprime un choix : on peut le remplacer par « ou bien ». « où » indique le lieu (ou le temps) : on ne peut pas le remplacer par « ou bien ».",
+      "application": "« L'épée ou bien l'arc » : « ou ». Question sur le lieu : « où »."
+    },
+    {
+      "id": "homophones-015",
+      "notion": "hom-leur-ou-la",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Complète : « Cette carte au trésor ? Bram ___ perdue ___-bas, près du vieux puits. »",
+      "choix": [
+        "la / là",
+        "l'a / là",
+        "là / la",
+        "l'a / la"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le premier se remplace par « l'avait » (Bram l'avait perdue) : c'est « l' » + l'auxiliaire avoir, « l'a ».",
+        "Oui : « Bram l'avait perdue » → « l'a » (pronom « l' » + auxiliaire avoir). « Là-bas » indique un lieu → « là », avec un accent.",
+        "Le premier ne désigne pas un lieu : on peut dire « Bram l'avait perdue ». Il faut « l'a ».",
+        "Le second indique un lieu (là-bas = à cet endroit) : il prend un accent, « là »."
+      ],
+      "regle": "« l'a » = « l' » + avoir : on peut le remplacer par « l'avait ». « là » indique un lieu (ici, là-bas). « la » est un article ou un pronom (la carte, je la vois).",
+      "application": "« Bram l'avait perdue » : « l'a ». « À cet endroit-là » : « là-bas »."
+    },
+    {
+      "id": "homophones-016",
+      "notion": "hom-leur-ou-la",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? La phrase est correctement écrite.",
+      "affirmations": [
+        {
+          "texte": "Je leur parle.",
+          "vrai": true,
+          "explication": "Vrai : pronom devant un verbe (= je parle à eux) : invariable."
+        },
+        {
+          "texte": "Ils ont perdu leurs clés.",
+          "vrai": true,
+          "explication": "Vrai : déterminant devant un nom pluriel : « leurs »."
+        },
+        {
+          "texte": "Je leurs donne du pain.",
+          "vrai": false,
+          "explication": "Faux : devant un verbe, « leur » est un pronom invariable : « je leur donne »."
+        },
+        {
+          "texte": "Où vas-tu ?",
+          "vrai": true,
+          "explication": "Vrai : question sur le lieu : « où »."
+        },
+        {
+          "texte": "Tu viens ou pas ?",
+          "vrai": true,
+          "explication": "Vrai : « ou bien pas » : choix, « ou »."
+        },
+        {
+          "texte": "la ville ou je suis né",
+          "vrai": false,
+          "explication": "Faux : il s'agit d'un lieu : « la ville où je suis né »."
+        },
+        {
+          "texte": "Pose-le là.",
+          "vrai": true,
+          "explication": "Vrai : « à cet endroit » : « là »."
+        },
+        {
+          "texte": "Il la vue hier.",
+          "vrai": false,
+          "explication": "Faux : « il l'avait vue » : « il l'a vue »."
+        },
+        {
+          "texte": "Là porte est fermée.",
+          "vrai": false,
+          "explication": "Faux : article devant un nom : « la porte »."
+        },
+        {
+          "texte": "Ce trésor, elle l'a caché.",
+          "vrai": true,
+          "explication": "Vrai : « elle l'avait caché » : « l'a »."
+        }
+      ],
+      "regle": "leur (devant un verbe) invariable / leur, leurs (devant un nom) ; ou (= ou bien) / où (lieu, temps) ; la (article, pronom) / l'a (→ l'avait) / là (lieu)."
+    },
+    {
+      "id": "homophones-017",
+      "notion": "hom-leur-ou-la",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a laissé un message à son maître. Touche la première ligne qui contient une faute d'homophone.",
+      "lignes": [
+        "Mon maître, je t'attends là où nous nous sommes quittés.",
+        "Les gardes ont pris mon sac, et je leurs ai demandé de me le rendre.",
+        "Ils ont refusé : ils le gardent dans leur tour.",
+        "Dis-moi où je dois aller."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : « là » indique un lieu, et « où » aussi (l'endroit où nous nous sommes quittés).",
+        "C'est bien là ! Devant le verbe « ai demandé », « leur » est un pronom (= à eux) : il est invariable. Il faut écrire « je leur ai demandé ».",
+        "Cette ligne est juste : « leur » est devant le nom singulier « tour » (une seule tour) : déterminant au singulier.",
+        "Cette ligne est juste : « où » indique un lieu (à quel endroit je dois aller)."
+      ],
+      "regle": "Devant un verbe, « leur » est un pronom personnel (= à eux, à elles) : il ne prend jamais de -s.",
+      "application": "« J'ai demandé à eux » : pronom, « je leur ai demandé »."
+    },
+    {
+      "id": "homophones-018",
+      "notion": "hom-leur-ou-la",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Les apprentis ont oublié (leur) grimoires ; Orla (leur) prête les siens. » Remets dans l'ordre le raisonnement pour écrire les deux « leur ».",
+      "elements": [
+        "Je repère le premier « leur » : il est placé devant un nom, « grimoires ».",
+        "Devant un nom, c'est un déterminant possessif : il s'accorde avec ce nom.",
+        "« Grimoires » est au pluriel : j'écris « leurs grimoires ».",
+        "Je repère le second « leur » : il est placé devant un verbe, « prête ».",
+        "Devant un verbe, c'est un pronom (= à eux) : il est invariable, « Orla leur prête les siens »."
+      ],
+      "explication": "On traite les deux « leur » l'un après l'autre : pour chacun, on regarde le mot qui suit (nom ou verbe), on en déduit sa nature, puis son orthographe.",
+      "regle": "« leur » devant un nom est un déterminant qui s'accorde (leur, leurs). « leur » devant un verbe est un pronom invariable.",
+      "application": "On écrit : « Les apprentis ont oublié leurs grimoires ; Orla leur prête les siens. »"
+    },
+    {
+      "id": "homophones-019",
+      "notion": "hom-quand-peu-sans",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Complète : « ___ la lune se lève, les loups de la forêt se mettent à hurler. »",
+      "choix": [
+        "Quant",
+        "Quand",
+        "Qu'en"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Quant » s'emploie seulement dans « quant à » (= en ce qui concerne). Ici, il n'y a pas de « à ».",
+        "Oui : on peut dire « Lorsque la lune se lève » : c'est la conjonction de temps « quand ».",
+        "« Qu'en » = « que » + « en » (Qu'en penses-tu ?). Ici, on exprime un moment : « lorsque »."
+      ],
+      "regle": "« quand » exprime le temps : on peut le remplacer par « lorsque ». « quant à » signifie « en ce qui concerne ». « qu'en » = « que » + « en ».",
+      "application": "« Lorsque la lune se lève » a du sens : « Quand »."
+    },
+    {
+      "id": "homophones-020",
+      "notion": "hom-quand-peu-sans",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Tes amis partent ce soir. ___ à moi, je reste ici. »",
+      "choix": [
+        "Quand",
+        "Qu'en",
+        "Quant"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Quand » se remplace par « lorsque ». « Lorsque à moi, je reste ici » n'a pas de sens.",
+        "« Qu'en » = « que » + « en ». « Que en à moi » n'a pas de sens.",
+        "Oui : « quant à moi » signifie « en ce qui me concerne ». On écrit « quant », avec un t."
+      ],
+      "regle": "« quant à » (ou « quant au », « quant aux ») signifie « en ce qui concerne ». Il est toujours suivi de « à », « au » ou « aux ».",
+      "application": "« En ce qui me concerne, je reste ici » : « Quant à moi »."
+    },
+    {
+      "id": "homophones-021",
+      "notion": "hom-quand-peu-sans",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Complète : « Bram ___ porter ce coffre tout seul, mais il est un ___ maladroit. »",
+      "choix": [
+        "peu / peut",
+        "peut / peu",
+        "peux / peu",
+        "peut / peut"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'inverse : « Bram pouvait porter » a du sens, donc le premier est le verbe pouvoir, « peut ». Le second signifie « pas très » : c'est l'adverbe « peu ».",
+        "Oui : « Bram pouvait porter » → verbe pouvoir à la 3e personne, « peut ». « Un peu maladroit » → adverbe de quantité, « peu ».",
+        "« Peux » s'emploie avec « je » ou « tu » (je peux, tu peux). Le sujet « Bram » est à la 3e personne : « peut ».",
+        "Le second ne se remplace pas par « pouvait » : « un pouvait maladroit » n'a pas de sens. C'est l'adverbe « peu »."
+      ],
+      "regle": "« peut » et « peux » sont le verbe pouvoir (→ pouvait) : « peux » avec je et tu, « peut » avec il, elle, on. « peu » est un adverbe (= pas beaucoup, un petit peu).",
+      "application": "« Bram pouvait porter » : « peut ». « Un peu maladroit » : « peu »."
+    },
+    {
+      "id": "homophones-022",
+      "notion": "hom-quand-peu-sans",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? La phrase est correctement écrite.",
+      "affirmations": [
+        {
+          "texte": "Quand pars-tu ?",
+          "vrai": true,
+          "explication": "Vrai : question sur le temps : « quand »."
+        },
+        {
+          "texte": "Quant à lui, il dort.",
+          "vrai": true,
+          "explication": "Vrai : « en ce qui le concerne » : « quant à »."
+        },
+        {
+          "texte": "Qu'en penses-tu ?",
+          "vrai": true,
+          "explication": "Vrai : « que penses-tu de cela ? » : « que » + « en »."
+        },
+        {
+          "texte": "Quand à moi, je refuse.",
+          "vrai": false,
+          "explication": "Faux : « en ce qui me concerne » : « Quant à moi »."
+        },
+        {
+          "texte": "Je peux t'aider.",
+          "vrai": true,
+          "explication": "Vrai : verbe pouvoir avec « je » : « peux »."
+        },
+        {
+          "texte": "Il peu venir.",
+          "vrai": false,
+          "explication": "Faux : « il pouvait venir » : « il peut venir »."
+        },
+        {
+          "texte": "Tu peut entrer.",
+          "vrai": false,
+          "explication": "Faux : avec « tu », on écrit « peux » : « tu peux entrer »."
+        },
+        {
+          "texte": "Il part sans son épée.",
+          "vrai": true,
+          "explication": "Vrai : contraire de « avec » : « sans »."
+        },
+        {
+          "texte": "Il sans va.",
+          "vrai": false,
+          "explication": "Faux : verbe « s'en aller » (→ je m'en vais) : « il s'en va »."
+        },
+        {
+          "texte": "Elle s'en souvient.",
+          "vrai": true,
+          "explication": "Vrai : verbe « s'en souvenir » (→ je m'en souviens)."
+        }
+      ],
+      "regle": "quand (lorsque) / quant à (en ce qui concerne) / qu'en (que + en). peu (pas beaucoup) / peut, peux (pouvoir). sans (contraire de avec) / s'en (devant un verbe, → je m'en)."
+    },
+    {
+      "id": "homophones-023",
+      "notion": "hom-quand-peu-sans",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram raconte sa rencontre avec un dragon. Touche la première ligne qui contient une faute d'homophone.",
+      "lignes": [
+        "Quand j'ai vu le dragon, j'ai eu un peu peur.",
+        "Je me suis enfui sans mon bouclier.",
+        "Quant à mon maître, il m'a regardé sans rien dire.",
+        "Je sais que je ne peut pas fuir à chaque fois."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « lorsque j'ai vu » → « quand » ; « un petit peu » → « peu ».",
+        "Cette ligne est juste : contraire de « avec mon bouclier » → « sans ».",
+        "Cette ligne est juste : « en ce qui concerne mon maître » → « quant à » ; « sans rien dire » → « sans ».",
+        "C'est bien là ! Le sujet est « je » : le verbe pouvoir s'écrit « peux ». Il faut écrire « je ne peux pas »."
+      ],
+      "regle": "Le verbe pouvoir au présent s'écrit « je peux, tu peux, il peut ». « peu » est un adverbe (= pas beaucoup).",
+      "application": "Sujet « je » : « je ne peux pas fuir »."
+    },
+    {
+      "id": "homophones-024",
+      "notion": "hom-verbaux",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la forge, Grimbold a ___ une lame pour le tournoi. (forger)",
+      "choix": [
+        "forger",
+        "forgez",
+        "forgé"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Remplace par « vendre » : « Grimbold a vendre une lame » n'a pas de sens. Ce n'est donc pas l'infinitif.",
+        "« Forgez » est la terminaison de « vous » (vous forgez). Le sujet est « Grimbold », et il y a déjà l'auxiliaire « a ».",
+        "Oui : remplace par « vendu » : « Grimbold a vendu une lame ». Après l'auxiliaire avoir, c'est un participe passé en -é."
+      ],
+      "regle": "Pour choisir entre -é et -er, remplace le verbe par « vendu » ou « vendre ». Si « vendu » convient, c'est un participe passé en -é. Si « vendre » convient, c'est un infinitif en -er.",
+      "application": "« Grimbold a vendu une lame » : participe passé, « forgé »."
+    },
+    {
+      "id": "homophones-025",
+      "notion": "hom-verbaux",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète : « Il faut ___ avant la nuit. » (rentrer)",
+      "choix": [
+        "rentré",
+        "rentrer",
+        "rentrez",
+        "rentrait"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Remplace par « vendu » : « il faut vendu » n'a pas de sens. Ce n'est pas le participe passé.",
+        "Oui : remplace par « vendre » : « il faut vendre » a du sens. Après « il faut », on emploie l'infinitif : « rentrer ».",
+        "« Rentrez » est conjugué avec « vous ». Ici, il n'y a pas de sujet « vous » : après « il faut », le verbe reste à l'infinitif.",
+        "« Rentrait » est un verbe conjugué à l'imparfait. Mais « faut » est déjà le verbe conjugué : le second verbe reste à l'infinitif."
+      ],
+      "regle": "Après une préposition (à, de, pour, sans…) ou un verbe comme « il faut », « aller », « vouloir », « pouvoir », le second verbe est à l'infinitif. Test : remplace-le par « vendre ».",
+      "application": "« Il faut vendre » a du sens : infinitif, « rentrer »."
+    },
+    {
+      "id": "homophones-026",
+      "notion": "hom-verbaux",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram raconte sa traversée du lac. Touche la première ligne qui contient une faute.",
+      "lignes": [
+        "Hier, nous avons marché jusqu'au lac.",
+        "Le passeur voulait nous faire payé trop cher.",
+        "Nous avons refusé et nous avons longé la rive.",
+        "Vous auriez ri en nous voyant !"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : « nous avons vendu » → participe passé, « marché ».",
+        "C'est bien là ! Remplace par « vendre » : « nous faire vendre » a du sens. Après « faire », on emploie l'infinitif : « nous faire payer ».",
+        "Cette ligne est juste : « nous avons vendu » → « refusé » et « longé » sont des participes passés.",
+        "Cette ligne est juste : « ri » est le participe passé de « rire », avec l'auxiliaire avoir."
+      ],
+      "regle": "Après un verbe comme « faire », « vouloir » ou « aller », le verbe qui suit est à l'infinitif. Test : si « vendre » convient, on écrit -er.",
+      "application": "« Nous faire vendre » a du sens : infinitif, « payer »."
+    },
+    {
+      "id": "homophones-027",
+      "notion": "hom-verbaux",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Le dragon va (survoler) la vallée. » Remets dans l'ordre la méthode pour choisir la bonne terminaison.",
+      "elements": [
+        "Je repère le verbe à écrire, juste après « va ».",
+        "Je le remplace par un verbe comme « vendre » ou « vendu ».",
+        "« Le dragon va vendre » a du sens ; « le dragon va vendu » n'en a pas.",
+        "C'est donc un infinitif : j'écris « survoler »."
+      ],
+      "explication": "On repère le verbe, on fait le test du remplacement, on compare les deux phrases obtenues, puis on conclut.",
+      "regle": "Pour choisir entre -é et -er, remplace par « vendu » ou « vendre » : « vendre » → infinitif en -er ; « vendu » → participe passé en -é.",
+      "application": "« Le dragon va vendre la vallée » a du sens : « survoler »."
+    },
+    {
+      "id": "homophones-028",
+      "notion": "hom-verbaux",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Autour du feu, les gardes (chanter, imparfait). » Remets dans l'ordre la méthode pour écrire la terminaison.",
+      "elements": [
+        "Je cherche le sujet du verbe : « les gardes ».",
+        "Il est à la 3e personne du pluriel : on peut le remplacer par « ils ».",
+        "À l'imparfait, la terminaison de la 3e personne du pluriel est « -aient ».",
+        "J'écris : « Autour du feu, les gardes chantaient. »"
+      ],
+      "explication": "On trouve le sujet, on en déduit la personne, on choisit la terminaison de l'imparfait qui correspond, puis on écrit.",
+      "regle": "À l'imparfait, les terminaisons se prononcent souvent pareil mais s'écrivent différemment : je -ais, tu -ais, il -ait, ils -aient.",
+      "application": "« Les gardes » = ils : « chantaient »."
+    }
+  ]
+}

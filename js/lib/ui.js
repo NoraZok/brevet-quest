@@ -169,3 +169,24 @@ export async function ouvrirGrimoire(zoneId) {
   dlg.showModal();
   dlg.scrollTop = 0;
 }
+
+// ---------- Progression : pastilles, étoiles, états ----------
+
+/** Pastilles de maîtrise d'une notion (0 à 3). */
+export function htmlPastilles(m, max = 3) {
+  return `<span class="pastilles" role="img" aria-label="Maîtrise ${m} sur ${max}">${
+    Array.from({ length: max }, (_, i) => `<span class="pastille${i < m ? ' pastille--pleine' : ''}"></span>`).join('')
+  }</span>`;
+}
+
+/** Étoiles d'une zone conquise (0 à 3). */
+export function htmlEtoiles(n, max = 3) {
+  return `<span class="etoiles" role="img" aria-label="${n} étoile${n > 1 ? 's' : ''} sur ${max}">${
+    Array.from({ length: max }, (_, i) => `<svg class="etoile${i < n ? ' etoile--pleine' : ''}" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>`).join('')
+  }</span>`;
+}
+
+/** Étiquette d'état d'une zone. */
+export function htmlEtat(etat, nom) {
+  return `<span class="etat etat--${esc(etat)}">${esc(nom)}</span>`;
+}

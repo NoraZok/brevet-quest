@@ -1,0 +1,491 @@
+{
+  "zone": "francais-lexique",
+  "questions": [
+    {
+      "id": "lexique-001",
+      "notion": "lex-prefixes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans « préhistoire », « prévoir » et « prénom », que signifie le préfixe « pré- » ?",
+      "choix": ["après", "avant", "contre", "de nouveau"],
+      "bonne_reponse": 1,
+      "explications": [
+        "La préhistoire est la période **avant** l'invention de l'écriture, pas après. « Après » se dit plutôt « post- » (« post-scriptum »).",
+        "Oui : « pré- » vient du latin « prae » et signifie « avant » : la préhistoire vient avant l'histoire, prévoir, c'est voir avant.",
+        "« contre » se dit « anti- » (« antivol ») ou « contre- » (« contredire »).",
+        "« de nouveau » se dit « re- » ou « ré- » (« relire », « réécrire »)."
+      ],
+      "regle": "Un préfixe se place devant le radical et modifie le sens du mot sans changer sa classe grammaticale. « pré- » signifie « avant ».",
+      "application": "Préhistoire = avant l'histoire ; prévoir = voir avant ; prénom = le nom placé avant le nom de famille."
+    },
+    {
+      "id": "lexique-002",
+      "notion": "lex-prefixes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold cache sous son comptoir des objets interdits par la loi du royaume. Ce commerce est…",
+      "choix": ["inlégal", "imlégal", "illégal", "délégal"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Devant un mot qui commence par « l », le préfixe « in- » se transforme en « il- ».",
+        "« im- » s'emploie devant « m », « b » ou « p » (« immobile », « imbattable », « impossible »), pas devant « l ».",
+        "Oui : devant « l », le préfixe négatif « in- » devient « il- » : illégal, illisible, illimité.",
+        "« dé- » marque souvent l'action inverse (« faire » → « défaire »), mais le contraire de « légal » se forme avec « in- », qui devient « il- »."
+      ],
+      "regle": "Le préfixe « in- » (qui exprime le contraire) change de forme selon la lettre qui suit : « im- » devant m, b, p ; « il- » devant l ; « ir- » devant r.",
+      "application": "« légal » commence par « l » : in- devient il-, d'où « illégal », avec deux « l »."
+    },
+    {
+      "id": "lexique-003",
+      "notion": "lex-prefixes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans quel mot le préfixe signifie-t-il « contre » ?",
+      "choix": ["transporter", "relire", "antivol", "prévoir"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« trans- » signifie « à travers, au-delà » : transporter, c'est porter d'un lieu à un autre.",
+        "« re- » marque la répétition : relire, c'est lire de nouveau.",
+        "Oui : « anti- » signifie « contre ». Un antivol protège contre le vol.",
+        "« pré- » signifie « avant » : prévoir, c'est voir à l'avance."
+      ],
+      "regle": "« anti- » signifie « contre » : antivol, antidote, antibiotique.",
+      "application": "Antivol = dispositif contre le vol."
+    },
+    {
+      "id": "lexique-004",
+      "notion": "lex-prefixes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold te propose une cape « multicolore ». Que signifie le préfixe « multi- » ?",
+      "choix": ["une seule", "plusieurs, nombreux", "à moitié", "sans"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« une seule » se dit « mono- » (« monochrome » : d'une seule couleur). C'est l'inverse de « multi- ».",
+        "Oui : « multi- » vient du latin « multus » (nombreux). Une cape multicolore a plusieurs couleurs.",
+        "« à moitié » se dit « semi- » ou « demi- » (« semi-remorque », « demi-tour »).",
+        "« sans » s'exprime par exemple avec « a- » (« apesanteur ») ou « in- » (« incolore » : sans couleur)."
+      ],
+      "regle": "« multi- » signifie « plusieurs, nombreux » : multicolore, multiplier, multinationale.",
+      "application": "Multicolore = de plusieurs couleurs."
+    },
+    {
+      "id": "lexique-005",
+      "notion": "lex-prefixes",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai écrit la fiche des champions de l'arène. Il y a une faute d'orthographe dans un préfixe : où ?",
+      "lignes": [
+        "Le parchemin du mage est illisible.",
+        "Son armure semble irréelle tant elle brille.",
+        "Le champion de l'arène est inbattable.",
+        "Sa victoire paraissait impossible."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : devant « l », « in- » devient « il- » : illisible.",
+        "Cette ligne est juste : devant « r », « in- » devient « ir- » : irréel.",
+        "C'est bien là ! Devant « b », « in- » devient « im- » : il faut écrire « imbattable ».",
+        "Cette ligne est juste : devant « p », « in- » devient « im- » : impossible."
+      ],
+      "regle": "Le préfixe « in- » devient « im- » devant m, b, p ; « il- » devant l ; « ir- » devant r.",
+      "application": "« battable » commence par « b » : on écrit « imbattable »."
+    },
+    {
+      "id": "lexique-006",
+      "notion": "lex-prefixes",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Les préfixes.",
+      "affirmations": [
+        { "texte": "« inter- » signifie « entre » (international).", "vrai": true, "explication": "Vrai : international = entre les nations." },
+        { "texte": "« trans- » signifie « à travers » (transporter).", "vrai": true, "explication": "Vrai : transporter = porter d'un lieu à un autre." },
+        { "texte": "« anti- » signifie « avant ».", "vrai": false, "explication": "Faux : « anti- » signifie « contre ». « Avant » se dit « pré- »." },
+        { "texte": "« bi- » signifie « deux » (bicyclette).", "vrai": true, "explication": "Vrai : une bicyclette a deux roues." },
+        { "texte": "« dé- » peut marquer l'action inverse (défaire).", "vrai": true, "explication": "Vrai : défaire = annuler ce qui a été fait." },
+        { "texte": "« pré- » signifie « après ».", "vrai": false, "explication": "Faux : il signifie « avant » (préhistoire)." },
+        { "texte": "Devant « p », « in- » devient « im- » (impoli).", "vrai": true, "explication": "Vrai : de même devant m et b." },
+        { "texte": "Devant « r », « in- » devient « il- ».", "vrai": false, "explication": "Faux : il devient « ir- » (irréel, irrégulier)." },
+        { "texte": "Un préfixe change la classe grammaticale du mot.", "vrai": false, "explication": "Faux : « possible » et « impossible » sont tous deux des adjectifs. C'est le suffixe qui peut changer la classe." }
+      ],
+      "regle": "Le préfixe se place avant le radical et modifie le sens du mot sans changer sa classe. Exemples : pré- (avant), re- (de nouveau), anti- (contre), inter- (entre), trans- (à travers), bi- (deux), in-/im-/il-/ir- (contraire)."
+    },
+    {
+      "id": "lexique-007",
+      "notion": "lex-suffixes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "L'étiquette de la cape dit : « tissu lavable ». Que signifie « lavable » ?",
+      "choix": ["qui lave", "qui peut être lavé", "qui a déjà été lavé", "qui est mal lavé"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Celui qui lave serait un « laveur » : le suffixe « -eur » désigne celui qui fait l'action.",
+        "Oui : le suffixe « -able » signifie « qui peut être… ». Un tissu lavable peut être lavé.",
+        "« -able » exprime une possibilité, pas une action déjà faite.",
+        "Le suffixe « -able » n'a rien de péjoratif : il indique seulement une possibilité."
+      ],
+      "regle": "Le suffixe « -able » (ou « -ible ») forme des adjectifs qui signifient « qui peut être… » : lavable, mangeable, lisible.",
+      "application": "Laver + « -able » → lavable : qui peut être lavé."
+    },
+    {
+      "id": "lexique-008",
+      "notion": "lex-suffixes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "On ajoute le suffixe « -ment » à l'adjectif « rapide » : « rapidement ». Quelle est la classe du nouveau mot ?",
+      "choix": ["un adjectif", "un nom", "un verbe", "un adverbe"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« rapide » est un adjectif, mais le suffixe « -ment » le transforme : « rapidement » ne peut pas qualifier un nom.",
+        "« -ment » forme parfois des noms à partir de verbes (« changer » → « changement »). Mais ici, il s'ajoute à un adjectif.",
+        "« rapidement » ne se conjugue pas : ce n'est pas un verbe.",
+        "Oui : ajouté à un adjectif (au féminin), « -ment » forme un adverbe de manière. « Il court rapidement. »"
+      ],
+      "regle": "Le suffixe peut changer la classe grammaticale du mot. Ajouté à un adjectif (souvent au féminin), « -ment » forme un adverbe : lente → lentement, douce → doucement.",
+      "application": "« rapide » (adjectif) + « -ment » → « rapidement » (adverbe) : il modifie le verbe (« courir rapidement »)."
+    },
+    {
+      "id": "lexique-009",
+      "notion": "lex-suffixes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au fond de la forêt se cache une « maisonnette ». Qu'est-ce que c'est ?",
+      "choix": ["une grande maison", "une petite maison", "une maison en ruine", "l'action de construire une maison"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le suffixe « -ette » n'agrandit pas, il rapetisse : une grande maison serait plutôt une « demeure » ou un « manoir ».",
+        "Oui : « -ette » est un suffixe diminutif. Une maisonnette est une petite maison, comme une fillette est une petite fille.",
+        "« -ette » indique la petite taille, pas le mauvais état.",
+        "L'action de construire se dit « construction » (suffixe « -tion »). « -ette » ne désigne pas une action."
+      ],
+      "regle": "Les suffixes « -et », « -ette », « -on » sont souvent des diminutifs : ils expriment la petite taille. Exemples : maisonnette, fillette, chaton.",
+      "application": "Maison + « -ette » → maisonnette : une petite maison."
+    },
+    {
+      "id": "lexique-010",
+      "notion": "lex-suffixes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Un chauffard a grillé le feu rouge. » Quel sens le suffixe « -ard » donne-t-il au mot ?",
+      "choix": ["un sens diminutif (petit)", "un sens péjoratif (dévalorisant)", "le sens de « qui peut être »", "le sens de « l'action de »"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un chauffard n'est pas un petit conducteur : le diminutif se marque par « -ette » ou « -on ».",
+        "Oui : « -ard » est souvent péjoratif. Un chauffard est un mauvais conducteur, dangereux. De même, un vantard se vante trop.",
+        "Le sens « qui peut être » vient du suffixe « -able ».",
+        "« l'action de » se marque par des suffixes comme « -tion » ou « -age » (« construction », « lavage »)."
+      ],
+      "regle": "Certains suffixes donnent un sens péjoratif (dévalorisant) : « -ard » (chauffard, vantard), « -âtre » (rougeâtre : d'un rouge peu franc).",
+      "application": "Chauffard = conducteur dangereux : « -ard » ajoute un jugement négatif."
+    },
+    {
+      "id": "lexique-011",
+      "notion": "lex-suffixes",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé la formation du mot « chanteur ». Où est mon erreur ?",
+      "lignes": [
+        "« chanteur » est formé à partir du verbe « chanter ».",
+        "Le radical est « chant- ».",
+        "Le suffixe « -eur » désigne celui qui fait l'action.",
+        "Le suffixe ne change pas la classe du mot : « chanteur » est donc un verbe."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « chanteur » est dérivé de « chanter ».",
+        "Cette ligne est juste : « chant- » est la partie commune à chanter, chanteur, chanson.",
+        "Cette ligne est juste : le chanteur est celui qui chante, comme le danseur est celui qui danse.",
+        "C'est bien là ! Le suffixe peut changer la classe du mot : « -eur » forme ici un **nom** (« un chanteur ») à partir du verbe « chanter »."
+      ],
+      "regle": "Un suffixe se place après le radical et peut changer la classe du mot : verbe → nom (chanter → chanteur), adjectif → adverbe (lent → lentement), verbe → adjectif (laver → lavable).",
+      "application": "« chanter » (verbe) + « -eur » → « un chanteur » (nom)."
+    },
+    {
+      "id": "lexique-012",
+      "notion": "lex-suffixes",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets ces mots dans l'ordre de leur formation, du mot de base au mot le plus dérivé.",
+      "elements": ["nation", "national", "international", "internationalement"],
+      "explication": "On part du nom « nation ». Le suffixe « -al » forme l'adjectif « national ». Le préfixe « inter- » (entre) donne « international ». Enfin, le suffixe « -ment » forme l'adverbe « internationalement ».",
+      "regle": "La dérivation ajoute au radical des préfixes (devant) et des suffixes (derrière). Chaque suffixe peut changer la classe du mot.",
+      "application": "nation (nom) → national (adjectif) → international (adjectif) → internationalement (adverbe)."
+    },
+    {
+      "id": "lexique-013",
+      "notion": "lex-etymologie",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Pour l'épreuve de vitesse, Orla sort un « chronomètre ». Ce mot vient de deux mots grecs. Lesquels ?",
+      "choix": ["« vitesse » et « course »", "« temps » et « vitesse »", "« temps » et « mesure »", "« montre » et « aiguille »"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Aucun des deux éléments ne signifie « vitesse » ou « course » : « chrono- » renvoie au temps, « -mètre » à la mesure.",
+        "« chrono- » signifie bien « temps », mais « -mètre » ne signifie pas « vitesse » : on le retrouve dans thermomètre, qui mesure la chaleur.",
+        "Oui : « chronos » signifie « temps » et « metron » signifie « mesure ». Un chronomètre mesure le temps.",
+        "Ni « montre » ni « aiguille » : ce sont les sens de « temps » et de « mesure » qu'il faut retenir."
+      ],
+      "regle": "Beaucoup de mots savants sont formés de racines grecques ou latines. « chrono- » (grec chronos) = temps ; « -mètre » (grec metron) = mesure.",
+      "application": "Chronomètre = instrument qui mesure le temps ; même famille : chronologie, thermomètre."
+    },
+    {
+      "id": "lexique-014",
+      "notion": "lex-etymologie",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel mot n'appartient pas à la même famille que les autres ?",
+      "choix": ["terrain", "terrestre", "terreur", "atterrir"],
+      "bonne_reponse": 2,
+      "explications": [
+        "« terrain » vient du latin terra (la terre) : c'est une étendue de terre. Il est de la famille de « terre ».",
+        "« terrestre » signifie « qui vit sur la terre » : même famille que « terre », du latin terra.",
+        "Oui : « terreur » vient du latin terror (l'effroi). Il ressemble aux autres mais n'a rien à voir avec la terre : c'est un intrus.",
+        "« atterrir », c'est se poser sur la terre : même famille que « terre »."
+      ],
+      "regle": "Une famille de mots regroupe des mots formés sur le même radical et liés par le sens. Deux mots qui se ressemblent ne sont pas forcément de la même famille : il faut vérifier le sens.",
+      "application": "Terrain, terrestre, atterrir parlent de la terre (latin terra) ; « terreur » parle de la peur (latin terror)."
+    },
+    {
+      "id": "lexique-015",
+      "notion": "lex-etymologie",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la nuit, le chevalier entend le … de son cheval. Comment s'écrit le mot manquant ?",
+      "choix": ["galo", "galot", "galos", "galop"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Le mot se termine par une lettre muette : pense à un mot de la même famille.",
+        "Aucun mot de la famille ne fait entendre de « t ».",
+        "Aucun mot de la famille ne fait entendre de « s ».",
+        "Oui : on dit « galoper » et « galopade ». La lettre muette « p » s'entend dans les mots de la même famille."
+      ],
+      "regle": "Pour trouver la lettre muette à la fin d'un mot, on cherche un mot de la même famille où elle s'entend : dent → dentiste, grand → grandeur, chant → chanter.",
+      "application": "« galoper » fait entendre le « p » : on écrit « galop »."
+    },
+    {
+      "id": "lexique-016",
+      "notion": "lex-etymologie",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans trois de ces mots, « péd- » vient du latin pes, pedis (le pied). Lequel est l'intrus ?",
+      "choix": ["pédestre", "pédiatre", "pédale", "pédicure"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« pédestre » vient bien de pes, pedis : une randonnée pédestre se fait à pied.",
+        "Oui : « pédiatre » vient du grec pais, paidos (l'enfant) et iatros (le médecin). C'est le médecin des enfants, pas des pieds !",
+        "« pédale » est bien lié au pied : on l'actionne avec le pied.",
+        "« pédicure » vient bien de pes, pedis : c'est la personne qui soigne les pieds."
+      ],
+      "regle": "Deux racines peuvent se ressembler sans avoir le même sens : « péd- » latin (pes, pedis) = pied ; « péd- » grec (pais, paidos) = enfant.",
+      "application": "Pédiatre = médecin (grec iatros) des enfants (grec paidos) ; pédestre, pédale et pédicure concernent le pied."
+    },
+    {
+      "id": "lexique-017",
+      "notion": "lex-etymologie",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Racines latines et grecques.",
+      "affirmations": [
+        { "texte": "« aqua » en latin signifie « eau » (aquarium).", "vrai": true, "explication": "Vrai : aquatique, aquarelle sont de la même famille." },
+        { "texte": "« bio- » vient du grec et signifie « vie » (biologie).", "vrai": true, "explication": "Vrai : la biologie est la science du vivant." },
+        { "texte": "« -graphie » vient d'un mot grec qui signifie « écrire ».", "vrai": true, "explication": "Vrai : orthographe, biographie, calligraphie." },
+        { "texte": "« thermo- » signifie « froid ».", "vrai": false, "explication": "Faux : il signifie « chaud » (thermomètre, thermique)." },
+        { "texte": "« manus » en latin signifie « pied ».", "vrai": false, "explication": "Faux : « manus » signifie « main » (manuel, manuscrit)." },
+        { "texte": "« hippo- » signifie « cheval » (hippodrome).", "vrai": true, "explication": "Vrai : un hippodrome est un champ de courses de chevaux." },
+        { "texte": "« dent » et « dentiste » sont de la même famille.", "vrai": true, "explication": "Vrai : même radical et sens lié." },
+        { "texte": "« micro- » signifie « grand ».", "vrai": false, "explication": "Faux : il signifie « petit » (microscope)." },
+        { "texte": "« nocturne » vient du latin nox, noctis : la nuit.", "vrai": true, "explication": "Vrai : un animal nocturne vit la nuit." }
+      ],
+      "regle": "Connaître quelques racines grecques et latines aide à comprendre et à écrire des mots inconnus : aqua (eau), bio (vie), graphein (écrire), thermo (chaud), manus (main), hippos (cheval), micro (petit), nox (nuit)."
+    },
+    {
+      "id": "lexique-018",
+      "notion": "lex-etymologie",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Dans le grimoire, tu lis : « Ce tissu hydrophobe repousse l'eau. » Remets dans l'ordre la méthode pour comprendre « hydrophobe ».",
+      "elements": [
+        "Je découpe le mot en deux éléments : « hydro- » et « -phobe ».",
+        "Je cherche le sens de chaque élément : « hydro- » = eau, « -phobe » = qui craint.",
+        "Je reconstitue le sens du mot : « qui craint l'eau ».",
+        "Je vérifie que ce sens convient dans la phrase : un tissu qui repousse l'eau."
+      ],
+      "explication": "On découpe d'abord le mot, puis on donne un sens à chaque morceau, on les assemble, et on vérifie avec le contexte.",
+      "regle": "Pour comprendre un mot savant, on le découpe en racines, on cherche le sens de chacune, puis on vérifie avec le contexte. « hydro- » (grec) = eau ; « -phobe » (grec) = qui craint.",
+      "application": "Hydrophobe = qui craint l'eau, donc qui la repousse : le tissu ne se laisse pas mouiller."
+    },
+    {
+      "id": "lexique-019",
+      "notion": "lex-sens",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans quelle phrase le mot « glacial » est-il employé au sens figuré ?",
+      "choix": ["Un vent glacial souffle sur les remparts.", "L'eau du lac est glaciale en hiver.", "Le roi nous fit un accueil glacial."],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le vent est vraiment très froid : c'est le sens propre, concret.",
+        "L'eau est vraiment très froide : c'est le sens propre.",
+        "Oui : un accueil n'a pas de température. « Glacial » signifie ici « très froid dans l'attitude », sans chaleur humaine : c'est le sens figuré."
+      ],
+      "regle": "Le sens propre est le sens premier, concret, d'un mot. Le sens figuré est un sens imagé, obtenu par comparaison avec le sens propre.",
+      "application": "« Un accueil glacial » : on compare l'attitude du roi au froid de la glace. C'est le sens figuré."
+    },
+    {
+      "id": "lexique-020",
+      "notion": "lex-sens",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Bram dévore le grimoire d'Orla. » Que fait Bram ?",
+      "choix": ["Il le mange.", "Il le lit avec passion.", "Il le déchire.", "Il le recopie."],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est le sens propre de « dévorer » : manger avec avidité. Bram ne mange pas le livre !",
+        "Oui : « dévorer » est employé au sens figuré : Bram lit le grimoire avidement, avec passion, comme on mange quand on a très faim.",
+        "« dévorer » n'a pas le sens de détruire en déchirant dans cette phrase.",
+        "Recopier n'a aucun lien avec l'image de la faim que contient « dévorer »."
+      ],
+      "regle": "Un mot employé au sens figuré garde une image de son sens propre. C'est le contexte qui indique le sens.",
+      "application": "« Dévorer un livre » : on lit avec la même avidité que lorsqu'on dévore un repas. C'est le sens figuré."
+    },
+    {
+      "id": "lexique-021",
+      "notion": "lex-sens",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Qu'est-ce qu'un mot polysémique ?",
+      "choix": ["Un mot qui a plusieurs sens", "Un mot qui se prononce comme un autre mais s'écrit différemment", "Un mot formé de plusieurs mots", "Un mot qui a le même sens qu'un autre"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « poly- » signifie « plusieurs ». Un mot polysémique a plusieurs sens : « une feuille » d'arbre ou de papier.",
+        "Ce sont des homophones (« vert », « verre », « ver »).",
+        "C'est un mot composé (« arc-en-ciel », « porte-monnaie »).",
+        "Ce sont des synonymes (« colère » et « courroux »)."
+      ],
+      "regle": "Un mot polysémique a plusieurs sens. Le contexte permet de choisir le bon : « la pièce » peut être une salle, une monnaie ou une œuvre de théâtre.",
+      "application": "« feuille » est polysémique : feuille d'un arbre, feuille de papier."
+    },
+    {
+      "id": "lexique-022",
+      "notion": "lex-sens",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai classé des expressions selon leur sens. Une de mes réponses est fausse : laquelle ?",
+      "lignes": [
+        "« Le feu brûle dans la cheminée » : sens propre.",
+        "« Il brûle d'impatience » : sens figuré.",
+        "« Ce chat a une fourrure douce » : sens propre.",
+        "« Elle a un caractère doux » : sens propre."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : le feu brûle vraiment, c'est le sens concret.",
+        "Cette ligne est juste : personne ne prend feu, l'impatience est comparée à une brûlure.",
+        "Cette ligne est juste : « douce » décrit ce que l'on sent au toucher, c'est le sens concret.",
+        "C'est bien là ! Un caractère ne se touche pas : « doux » signifie ici « gentil, calme ». C'est le sens figuré."
+      ],
+      "regle": "Le sens propre est concret (ce que l'on peut voir, toucher, sentir). Le sens figuré transpose ce sens à une idée, un sentiment, un caractère.",
+      "application": "« doux » au toucher (fourrure) = sens propre ; « doux » pour un caractère = sens figuré."
+    },
+    {
+      "id": "lexique-023",
+      "notion": "lex-sens",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Sens propre et sens figuré.",
+      "affirmations": [
+        { "texte": "« Avoir un cœur de pierre » : sens figuré.", "vrai": true, "explication": "Vrai : cela signifie être insensible." },
+        { "texte": "« La pierre roule sur le chemin » : sens figuré.", "vrai": false, "explication": "Faux : c'est une vraie pierre, sens propre." },
+        { "texte": "Un mot polysémique a plusieurs sens.", "vrai": true, "explication": "Vrai : c'est la définition." },
+        { "texte": "Le sens propre est le sens premier, concret.", "vrai": true, "explication": "Vrai : le sens figuré en découle." },
+        { "texte": "« Une pluie de flèches » : sens propre.", "vrai": false, "explication": "Faux : les flèches tombent en grand nombre comme la pluie, c'est le sens figuré." },
+        { "texte": "« Il pleut des cordes » est une expression figée.", "vrai": true, "explication": "Vrai : elle signifie « il pleut très fort »." },
+        { "texte": "Le contexte aide à trouver le sens d'un mot.", "vrai": true, "explication": "Vrai : c'est lui qui permet de choisir entre les sens." },
+        { "texte": "« Être dans le brouillard » signifie toujours qu'il y a du brouillard.", "vrai": false, "explication": "Faux : au sens figuré, cela signifie ne pas y voir clair, ne pas comprendre." }
+      ],
+      "regle": "Sens propre : sens premier, concret. Sens figuré : sens imagé. Un mot polysémique a plusieurs sens, et c'est le contexte qui permet de choisir."
+    },
+    {
+      "id": "lexique-024",
+      "notion": "lex-relations",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Quand il apprit la trahison, le roi laissa éclater son courroux. » Quel est le synonyme de « courroux » ?",
+      "choix": ["courage", "colère", "chagrin", "joie"],
+      "bonne_reponse": 1,
+      "explications": [
+        "« courage » ressemble à « courroux » par le son, mais pas par le sens.",
+        "Oui : « courroux » est un synonyme de « colère », dans un niveau de langue soutenu.",
+        "Le chagrin est une tristesse. Une trahison peut en causer, mais « laisser éclater » et « courroux » expriment la colère.",
+        "Une trahison ne provoque pas la joie : « courroux » exprime au contraire un sentiment violent et négatif."
+      ],
+      "regle": "Des synonymes sont des mots de même classe qui ont un sens très proche. Ils peuvent différer par le niveau de langue ou l'intensité.",
+      "application": "« courroux » (soutenu) = « colère » (courant)."
+    },
+    {
+      "id": "lexique-025",
+      "notion": "lex-relations",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« J'ai oublié mon bouquin chez toi. » À quel niveau de langue appartient le mot « bouquin » ?",
+      "choix": ["familier", "courant", "soutenu"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « bouquin » est familier. On l'emploie à l'oral, entre proches.",
+        "Le mot courant est « livre ».",
+        "Un mot plus soutenu serait « ouvrage »."
+      ],
+      "regle": "On distingue trois niveaux de langue : familier (entre proches, à l'oral), courant (usage quotidien, à l'école), soutenu (écrits littéraires, situations solennelles).",
+      "application": "bouquin (familier) → livre (courant) → ouvrage (soutenu)."
+    },
+    {
+      "id": "lexique-026",
+      "notion": "lex-relations",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla voit toujours le bon côté des choses : elle est optimiste. Quel est l'antonyme d'« optimiste » ?",
+      "choix": ["réaliste", "inoptimiste", "pessimiste", "joyeux"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Un réaliste voit les choses telles qu'elles sont : ce n'est pas le contraire exact d'optimiste.",
+        "Ce mot n'existe pas : tous les contraires ne se forment pas avec un préfixe.",
+        "Oui : le pessimiste voit toujours le mauvais côté des choses. C'est le contraire d'optimiste.",
+        "« joyeux » est plutôt proche d'optimiste : ce n'est pas son contraire."
+      ],
+      "regle": "Les antonymes sont des mots de sens contraire. Ils peuvent être de forme différente (optimiste / pessimiste) ou formés avec un préfixe (possible / impossible).",
+      "application": "optimiste (voit le bon côté) ↔ pessimiste (voit le mauvais côté)."
+    },
+    {
+      "id": "lexique-027",
+      "notion": "lex-relations",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai classé des mots selon leur niveau de langue. Une de mes réponses est fausse : laquelle ?",
+      "lignes": [
+        "« voiture » : niveau courant.",
+        "« bagnole » : niveau familier.",
+        "« une demeure » : niveau soutenu.",
+        "« se hâter » : niveau familier."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : « voiture » s'emploie dans toutes les situations ordinaires.",
+        "Cette ligne est juste : « bagnole » est familier.",
+        "Cette ligne est juste : « demeure » est un mot soutenu pour « maison ».",
+        "C'est bien là ! « se hâter » est soutenu. L'équivalent courant est « se dépêcher »."
+      ],
+      "regle": "Familier : bagnole, bouquin, boulot. Courant : voiture, livre, travail. Soutenu : demeure, se hâter, courroux.",
+      "application": "« se hâter » (soutenu) = « se dépêcher » (courant)."
+    },
+    {
+      "id": "lexique-028",
+      "notion": "lex-relations",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Au fond de la forge, Grimbold teste la température de l'eau. Range ces adjectifs du moins chaud au plus chaud.",
+      "elements": ["glacé", "froid", "tiède", "chaud", "brûlant"],
+      "explication": "Ces mots appartiennent au même champ de la température, mais avec des intensités différentes : glacé est plus froid que froid, brûlant plus chaud que chaud, et tiède se situe entre les deux.",
+      "regle": "Des mots de sens proche peuvent se classer par degré d'intensité. Choisir le mot exact rend l'expression plus précise.",
+      "application": "glacé < froid < tiède < chaud < brûlant."
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "zone": "maths-puissances",
+  "questions": [
+    {
+      "id": "puissances-001",
+      "notion": "puis-definition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule 2⁵.",
+      "choix": [
+        "10",
+        "25",
+        "32",
+        "7"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "10, c'est 2 × 5 : l'exposant indique le nombre de facteurs, on ne multiplie pas 2 par 5.",
+        "25, c'est 5² : tu as inversé la base et l'exposant.",
+        "Oui : 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+        "7, c'est 2 + 5 : une puissance n'est pas une addition."
+      ],
+      "regle": "Pour un entier n ≥ 1, aⁿ est le produit de n facteurs égaux à a : aⁿ = a × a × … × a. L'exposant compte les facteurs, il ne multiplie pas a.",
+      "application": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32."
+    },
+    {
+      "id": "puissances-002",
+      "notion": "puis-definition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule (−2)³.",
+      "choix": [
+        "8",
+        "−8",
+        "−6",
+        "6"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Il y a 3 facteurs négatifs, un nombre impair : le résultat est négatif.",
+        "Oui : (−2)³ = (−2) × (−2) × (−2) = 4 × (−2) = −8.",
+        "−6, c'est (−2) × 3 : l'exposant compte les facteurs.",
+        "6, c'est 2 × 3, sans le signe : l'exposant ne multiplie pas la base."
+      ],
+      "regle": "Pour un entier n ≥ 1, aⁿ est le produit de n facteurs égaux à a : aⁿ = a × a × … × a. L'exposant compte les facteurs, il ne multiplie pas a.",
+      "application": "(−2)³ = (−2) × (−2) × (−2) = −8 : trois facteurs négatifs donnent un résultat négatif."
+    },
+    {
+      "id": "puissances-003",
+      "notion": "puis-definition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la Spirale, chaque nuit, chaque cristal magique se divise en 3 cristaux. Tu pars d'un seul cristal. Combien en as-tu après 4 nuits ?",
+      "choix": [
+        "12",
+        "81",
+        "64"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "12, c'est 3 × 4 : mais le nombre de cristaux est multiplié par 3 chaque nuit, il n'augmente pas de 3.",
+        "Oui : 3 après une nuit, 9 après deux, 27 après trois, 81 après quatre. C'est 3⁴ = 81.",
+        "64, c'est 4³ : tu as inversé la base et l'exposant. On multiplie 4 fois par 3."
+      ],
+      "regle": "Pour un entier n ≥ 1, aⁿ est le produit de n facteurs égaux à a : aⁿ = a × a × … × a. L'exposant compte les facteurs, il ne multiplie pas a.",
+      "application": "Après 4 nuits : 3 × 3 × 3 × 3 = 3⁴ = 81 cristaux."
+    },
+    {
+      "id": "puissances-004",
+      "notion": "puis-definition",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Pour graver la rune, j'ai calculé 2³ × 2². Où est mon erreur ?",
+      "lignes": [
+        "2³ = 2 × 2 × 2 et 2² = 2 × 2",
+        "2³ × 2² = 2 × 2 × 2 × 2 × 2",
+        "= 2⁵",
+        "= 10"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : c'est la définition d'une puissance.",
+        "Cette ligne est juste : on met bout à bout les 3 facteurs et les 2 facteurs.",
+        "Cette ligne est juste : il y a 5 facteurs égaux à 2.",
+        "C'est là ! 2⁵ n'est pas 2 × 5. 2⁵ = 2 × 2 × 2 × 2 × 2 = 32."
+      ],
+      "regle": "Pour un entier n ≥ 1, aⁿ est le produit de n facteurs égaux à a : aⁿ = a × a × … × a. L'exposant compte les facteurs, il ne multiplie pas a.",
+      "application": "2³ × 2² = 8 × 4 = 32, et c'est bien 2⁵ = 32."
+    },
+    {
+      "id": "puissances-005",
+      "notion": "puis-definition",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "3² = 9",
+          "vrai": true,
+          "explication": "Vrai : 3 × 3 = 9."
+        },
+        {
+          "texte": "2³ = 6",
+          "vrai": false,
+          "explication": "Faux : 2³ = 2 × 2 × 2 = 8."
+        },
+        {
+          "texte": "(−1)⁴ = 1",
+          "vrai": true,
+          "explication": "Vrai : 4 facteurs négatifs, nombre pair, résultat positif."
+        },
+        {
+          "texte": "(−1)³ = 1",
+          "vrai": false,
+          "explication": "Faux : 3 facteurs négatifs, (−1)³ = −1."
+        },
+        {
+          "texte": "5¹ = 5",
+          "vrai": true,
+          "explication": "Vrai : un seul facteur égal à 5."
+        },
+        {
+          "texte": "4² = 2⁴",
+          "vrai": true,
+          "explication": "Vrai : les deux valent 16."
+        },
+        {
+          "texte": "2⁴ = 8",
+          "vrai": false,
+          "explication": "Faux : 2⁴ = 2 × 2 × 2 × 2 = 16."
+        },
+        {
+          "texte": "7 × 7 × 7 = 3⁷",
+          "vrai": false,
+          "explication": "Faux : trois facteurs égaux à 7, c'est 7³."
+        },
+        {
+          "texte": "(−3)² = 9",
+          "vrai": true,
+          "explication": "Vrai : (−3) × (−3) = 9."
+        }
+      ],
+      "regle": "Pour un entier n ≥ 1, aⁿ est le produit de n facteurs égaux à a : aⁿ = a × a × … × a. L'exposant compte les facteurs, il ne multiplie pas a."
+    },
+    {
+      "id": "puissances-006",
+      "notion": "puis-definition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur le mur de la Spirale est gravé : 5 × 5 × 5 × 5 × 5 × 5. Comment l'écrire sous forme d'une puissance ?",
+      "choix": [
+        "6⁵",
+        "5⁶",
+        "30"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "6⁵ = 6 × 6 × 6 × 6 × 6 : la base est le facteur répété (5), l'exposant le nombre de facteurs (6).",
+        "Oui : il y a 6 facteurs égaux à 5, donc c'est 5⁶.",
+        "30, c'est 5 × 6 : ce n'est pas une puissance, et ce n'est pas égal au produit (5⁶ = 15 625)."
+      ],
+      "regle": "Pour un entier n ≥ 1, aⁿ est le produit de n facteurs égaux à a : aⁿ = a × a × … × a. L'exposant compte les facteurs, il ne multiplie pas a.",
+      "application": "6 facteurs égaux à 5 : 5 × 5 × 5 × 5 × 5 × 5 = 5⁶."
+    },
+    {
+      "id": "puissances-007",
+      "notion": "puis-dix",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Que vaut 10⁻³ ?",
+      "choix": [
+        "−1 000",
+        "0,001",
+        "0,0001",
+        "−30"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un exposant négatif ne rend pas le nombre négatif : 10⁻³ est positif.",
+        "Oui : 10⁻³ = 1/10³ = 1/1 000 = 0,001.",
+        "0,0001 = 10⁻⁴ : dans 10⁻³, le chiffre 1 est au 3e rang après la virgule.",
+        "−30, c'est 10 × (−3) : l'exposant ne multiplie pas la base."
+      ],
+      "regle": "Pour n entier positif, 10ⁿ s'écrit 1 suivi de n zéros, et 10⁻ⁿ = 1/10ⁿ s'écrit 0,0…01 avec le chiffre 1 au n-ième rang après la virgule. Par convention, 10⁰ = 1.",
+      "application": "10⁻³ = 1/1 000 = 0,001 : le 1 est au 3e rang après la virgule."
+    },
+    {
+      "id": "puissances-008",
+      "notion": "puis-dix",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Écris 10⁴ × 10³ sous la forme d'une seule puissance de 10.",
+      "choix": [
+        "10¹²",
+        "10⁷",
+        "100⁷",
+        "10¹"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "10¹², c'est comme si on avait multiplié les exposants. Or 10⁴ × 10³ = 10 000 × 1 000 = 10 000 000.",
+        "Oui : 10 000 × 1 000 = 10 000 000, un 1 suivi de 4 + 3 = 7 zéros : 10⁷.",
+        "On ne multiplie pas les bases : le résultat est 10 000 000, une puissance de 10, pas de 100.",
+        "10¹ = 10 vient de 4 − 3 : on multiplie, donc les zéros s'ajoutent."
+      ],
+      "regle": "Pour n entier positif, 10ⁿ s'écrit 1 suivi de n zéros, et 10⁻ⁿ = 1/10ⁿ s'écrit 0,0…01 avec le chiffre 1 au n-ième rang après la virgule. Par convention, 10⁰ = 1.",
+      "application": "10⁴ × 10³ = 10 000 × 1 000 = 10 000 000 = 10⁷."
+    },
+    {
+      "id": "puissances-009",
+      "notion": "puis-dix",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un essaim de 10⁵ lucioles se répartit également dans 10² lanternes. Combien de lucioles y a-t-il dans chaque lanterne ?",
+      "choix": [
+        "10³",
+        "10⁷",
+        "10⁻³"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 100 000 ÷ 100 = 1 000 = 10³.",
+        "10⁷ = 10⁵ × 10² : tu as multiplié au lieu de diviser.",
+        "10⁻³ = 0,001 : il y aurait moins d'une luciole par lanterne ! Tu as calculé 10² ÷ 10⁵, à l'envers."
+      ],
+      "regle": "Pour n entier positif, 10ⁿ s'écrit 1 suivi de n zéros, et 10⁻ⁿ = 1/10ⁿ s'écrit 0,0…01 avec le chiffre 1 au n-ième rang après la virgule. Par convention, 10⁰ = 1.",
+      "application": "10⁵ ÷ 10² = 100 000 ÷ 100 = 1 000 = 10³ lucioles par lanterne."
+    },
+    {
+      "id": "puissances-010",
+      "notion": "puis-dix",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla mesure l'épaisseur d'une page du grimoire : 0,0001 m. Comment s'écrit ce nombre avec une puissance de 10 ?",
+      "choix": [
+        "10⁻⁴",
+        "10⁻³",
+        "10⁴",
+        "−10⁴"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : dans 0,0001, le 1 est au 4e rang après la virgule, donc 0,0001 = 10⁻⁴.",
+        "10⁻³ = 0,001. Compte les rangs après la virgule : le 1 de 0,0001 est au 4e rang.",
+        "10⁴ = 10 000 : c'est énorme ! Une page mince correspond à un exposant négatif.",
+        "−10⁴ = −10 000 est négatif : une épaisseur ne peut pas l'être."
+      ],
+      "regle": "Pour n entier positif, 10ⁿ s'écrit 1 suivi de n zéros, et 10⁻ⁿ = 1/10ⁿ s'écrit 0,0…01 avec le chiffre 1 au n-ième rang après la virgule. Par convention, 10⁰ = 1.",
+      "application": "0,0001 = 1/10 000 = 10⁻⁴ m."
+    },
+    {
+      "id": "puissances-011",
+      "notion": "puis-dix",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Range ces nombres dans l'ordre croissant.",
+      "elements": [
+        "10⁻³",
+        "10⁻¹",
+        "10⁰",
+        "10²",
+        "10⁵"
+      ],
+      "explication": "Les puissances de 10 sont d'autant plus grandes que l'exposant est grand : 0,001 < 0,1 < 1 < 100 < 100 000.",
+      "regle": "Pour n entier positif, 10ⁿ s'écrit 1 suivi de n zéros, et 10⁻ⁿ = 1/10ⁿ s'écrit 0,0…01 avec le chiffre 1 au n-ième rang après la virgule. Par convention, 10⁰ = 1.",
+      "application": "10⁻³ = 0,001 ; 10⁻¹ = 0,1 ; 10⁰ = 1 ; 10² = 100 ; 10⁵ = 100 000."
+    },
+    {
+      "id": "puissances-012",
+      "notion": "puis-dix",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Pour régler mon télescope, j'ai calculé 10³ × 10⁻⁵. Où est mon erreur ?",
+      "lignes": [
+        "10³ = 1 000",
+        "10⁻⁵ = 0,00001",
+        "1 000 × 0,00001 = 0,01",
+        "0,01 = 10⁻³"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : 1 suivi de 3 zéros.",
+        "Cette ligne est juste : le 1 est au 5e rang après la virgule.",
+        "Cette ligne est juste : multiplier par 1 000 décale la virgule de 3 rangs vers la droite.",
+        "C'est là ! Dans 0,01, le 1 est au 2e rang après la virgule : 0,01 = 1/100 = 10⁻²."
+      ],
+      "regle": "Pour n entier positif, 10ⁿ s'écrit 1 suivi de n zéros, et 10⁻ⁿ = 1/10ⁿ s'écrit 0,0…01 avec le chiffre 1 au n-ième rang après la virgule. Par convention, 10⁰ = 1.",
+      "application": "10³ × 10⁻⁵ = 1 000 × 0,00001 = 0,01 = 10⁻²."
+    },
+    {
+      "id": "puissances-013",
+      "notion": "puis-scientifique",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la notation scientifique de 45 000 ?",
+      "choix": [
+        "45 × 10³",
+        "4,5 × 10⁴",
+        "4,5 × 10³",
+        "0,45 × 10⁵"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "45 × 10³ = 45 000, mais 45 a deux chiffres avant la virgule : ce n'est pas la notation scientifique.",
+        "Oui : 4,5 a un seul chiffre non nul avant la virgule, et 4,5 × 10 000 = 45 000.",
+        "4,5 × 10³ = 4 500 : il manque une puissance de 10.",
+        "0,45 × 10⁵ = 45 000, mais le chiffre avant la virgule est 0 : ce n'est pas la notation scientifique."
+      ],
+      "regle": "La notation scientifique d'un nombre décimal positif est a × 10ⁿ, où a est un nombre décimal avec un seul chiffre non nul avant la virgule (1 ≤ a < 10) et n est un entier relatif.",
+      "application": "45 000 = 4,5 × 10 000 = 4,5 × 10⁴."
+    },
+    {
+      "id": "puissances-014",
+      "notion": "puis-scientifique",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la notation scientifique de 0,00072 ?",
+      "choix": [
+        "7,2 × 10⁴",
+        "7,2 × 10⁻⁴",
+        "7,2 × 10⁻³",
+        "72 × 10⁻⁵"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "7,2 × 10⁴ = 72 000 : pour un nombre plus petit que 1, l'exposant est négatif.",
+        "Oui : 7,2 × 0,0001 = 0,00072. La virgule se déplace de 4 rangs.",
+        "7,2 × 10⁻³ = 0,0072 : c'est 10 fois trop grand.",
+        "72 × 10⁻⁵ = 0,00072, mais 72 a deux chiffres avant la virgule : ce n'est pas la notation scientifique."
+      ],
+      "regle": "La notation scientifique d'un nombre décimal positif est a × 10ⁿ, où a est un nombre décimal avec un seul chiffre non nul avant la virgule (1 ≤ a < 10) et n est un entier relatif.",
+      "application": "0,00072 = 7,2 × 0,0001 = 7,2 × 10⁻⁴."
+    },
+    {
+      "id": "puissances-015",
+      "notion": "puis-scientifique",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans le registre d'Orla, une seule écriture est en notation scientifique. Laquelle ?",
+      "choix": [
+        "30,8 × 10⁶",
+        "0,308 × 10⁸",
+        "3,08 × 10⁷",
+        "3,08 + 10⁷"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "30,8 a deux chiffres avant la virgule : il faut 1 ≤ a < 10.",
+        "0,308 commence par 0 : le nombre devant la puissance doit être au moins égal à 1.",
+        "Oui : 3,08 est entre 1 et 10, et il est multiplié par une puissance de 10.",
+        "La notation scientifique est un produit (×), pas une somme."
+      ],
+      "regle": "La notation scientifique d'un nombre décimal positif est a × 10ⁿ, où a est un nombre décimal avec un seul chiffre non nul avant la virgule (1 ≤ a < 10) et n est un entier relatif.",
+      "application": "3,08 × 10⁷ : 1 ≤ 3,08 < 10, multiplié par 10⁷. Les trois autres écritures ne respectent pas la forme a × 10ⁿ avec 1 ≤ a < 10."
+    },
+    {
+      "id": "puissances-016",
+      "notion": "puis-scientifique",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "La distance moyenne Terre-Soleil est d'environ 1,5 × 10⁸ km, et la distance moyenne Terre-Lune d'environ 3,8 × 10⁵ km. Combien de fois, environ, la première est-elle plus grande que la seconde ?",
+      "choix": [
+        "Environ 0,4 fois",
+        "Environ 400 fois",
+        "Environ 4 000 fois"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "0,4 vient de 1,5 ÷ 3,8 sans tenir compte des puissances de 10. Or 10⁸ ÷ 10⁵ = 10³.",
+        "Oui : 1,5 ÷ 3,8 ≈ 0,4 et 10⁸ ÷ 10⁵ = 10³, donc environ 0,4 × 1 000 = 400 fois.",
+        "1,5 ÷ 3,8 vaut environ 0,4, pas 4 : 1,5 est plus petit que 3,8. Donc (1,5 ÷ 3,8) × 10³ ≈ 0,4 × 1 000 = 400."
+      ],
+      "regle": "La notation scientifique d'un nombre décimal positif est a × 10ⁿ, où a est un nombre décimal avec un seul chiffre non nul avant la virgule (1 ≤ a < 10) et n est un entier relatif.",
+      "application": "(1,5 × 10⁸) ÷ (3,8 × 10⁵) = (1,5 ÷ 3,8) × 10³ ≈ 0,39 × 1 000 ≈ 400."
+    },
+    {
+      "id": "puissances-017",
+      "notion": "puis-scientifique",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai écrit 0,0503 en notation scientifique. Où est mon erreur ?",
+      "lignes": [
+        "Je place la virgule après le premier chiffre non nul : 5,03.",
+        "Pour passer de 0,0503 à 5,03, la virgule s'est déplacée de 2 rangs vers la droite.",
+        "Donc 0,0503 = 5,03 × 10².",
+        "Vérification : 5,03 × 10² = 503."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 5,03 a un seul chiffre non nul avant la virgule.",
+        "Cette ligne est juste : 0,0503 → 0,503 → 5,03, soit 2 rangs.",
+        "C'est là ! 5,03 est plus grand que 0,0503 : il faut le multiplier par 10⁻², pas par 10². Donc 0,0503 = 5,03 × 10⁻².",
+        "Le calcul 5,03 × 100 = 503 est juste, et il montre que la ligne précédente est fausse : 503 ≠ 0,0503."
+      ],
+      "regle": "La notation scientifique d'un nombre décimal positif est a × 10ⁿ, où a est un nombre décimal avec un seul chiffre non nul avant la virgule (1 ≤ a < 10) et n est un entier relatif.",
+      "application": "0,0503 = 5,03 × 0,01 = 5,03 × 10⁻²."
+    },
+    {
+      "id": "puissances-018",
+      "notion": "puis-scientifique",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Orla dicte ses mesures astronomiques. Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "2,5 × 10³ = 2 500",
+          "vrai": true,
+          "explication": "Vrai : 2,5 × 1 000 = 2 500."
+        },
+        {
+          "texte": "12 × 10⁴ est une notation scientifique.",
+          "vrai": false,
+          "explication": "Faux : 12 a deux chiffres avant la virgule. On écrit 1,2 × 10⁵."
+        },
+        {
+          "texte": "6 × 10⁻² = 0,06",
+          "vrai": true,
+          "explication": "Vrai : 6 × 0,01 = 0,06."
+        },
+        {
+          "texte": "0,8 × 10³ est une notation scientifique.",
+          "vrai": false,
+          "explication": "Faux : 0,8 est plus petit que 1. On écrit 8 × 10²."
+        },
+        {
+          "texte": "3 400 = 3,4 × 10³",
+          "vrai": true,
+          "explication": "Vrai : 3,4 × 1 000 = 3 400."
+        },
+        {
+          "texte": "5,1 × 10⁻³ = 0,0051",
+          "vrai": true,
+          "explication": "Vrai : 5,1 × 0,001 = 0,0051."
+        },
+        {
+          "texte": "7,2 × 10⁵ < 9,1 × 10⁴",
+          "vrai": false,
+          "explication": "Faux : 7,2 × 10⁵ = 720 000 et 9,1 × 10⁴ = 91 000. On compare d'abord les exposants."
+        },
+        {
+          "texte": "1,5 × 10⁻² > 1,5 × 10⁻³",
+          "vrai": true,
+          "explication": "Vrai : 0,015 > 0,0015."
+        },
+        {
+          "texte": "4 × 10² = 4 000",
+          "vrai": false,
+          "explication": "Faux : 4 × 100 = 400."
+        }
+      ],
+      "regle": "La notation scientifique d'un nombre décimal positif est a × 10ⁿ, où a est un nombre décimal avec un seul chiffre non nul avant la virgule (1 ≤ a < 10) et n est un entier relatif."
+    },
+    {
+      "id": "puissances-019",
+      "notion": "puis-prefixes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un nanomètre (1 nm), c'est :",
+      "choix": [
+        "10⁻⁶ m",
+        "10⁻⁹ m",
+        "10⁹ m",
+        "10⁻³ m"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "10⁻⁶ m, c'est un micromètre (µm).",
+        "Oui : nano signifie 10⁻⁹, un milliardième.",
+        "10⁹ m, ce serait un gigamètre : le préfixe giga, pas nano.",
+        "10⁻³ m, c'est un millimètre (mm)."
+      ],
+      "regle": "Préfixes : giga (G) = 10⁹, méga (M) = 10⁶, kilo (k) = 10³, milli (m) = 10⁻³, micro (µ) = 10⁻⁶, nano (n) = 10⁻⁹.",
+      "application": "nano = 10⁻⁹, donc 1 nm = 10⁻⁹ m."
+    },
+    {
+      "id": "puissances-020",
+      "notion": "puis-prefixes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le cristal d'Orla vibre à la fréquence de 4 MHz, c'est-à-dire 4 mégahertz. Un hertz correspond à une vibration par seconde. Combien de vibrations par seconde le cristal fait-il ?",
+      "choix": [
+        "4 × 10³",
+        "4 × 10⁶",
+        "4 × 10⁹",
+        "4 × 10⁻⁶"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "4 × 10³, ce serait 4 kHz : kilo vaut 10³.",
+        "Oui : méga vaut 10⁶, donc 4 MHz = 4 × 10⁶ Hz = 4 000 000 vibrations par seconde.",
+        "4 × 10⁹, ce serait 4 GHz : giga vaut 10⁹.",
+        "10⁻⁶ correspond au préfixe micro (µ), pas méga (M). Attention : M majuscule pour méga."
+      ],
+      "regle": "Préfixes : giga (G) = 10⁹, méga (M) = 10⁶, kilo (k) = 10³, milli (m) = 10⁻³, micro (µ) = 10⁻⁶, nano (n) = 10⁻⁹.",
+      "application": "4 MHz = 4 × 10⁶ Hz."
+    },
+    {
+      "id": "puissances-021",
+      "notion": "puis-prefixes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un globule rouge mesure environ 7 µm de diamètre. Combien cela fait-il en mètre ?",
+      "choix": [
+        "7 × 10⁻³ m",
+        "7 × 10⁻⁶ m",
+        "7 × 10⁻⁹ m",
+        "7 × 10⁶ m"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "7 × 10⁻³ m = 7 mm : c'est le millimètre, mille fois trop grand.",
+        "Oui : micro (µ) vaut 10⁻⁶, donc 7 µm = 7 × 10⁻⁶ m.",
+        "7 × 10⁻⁹ m = 7 nm : c'est le nanomètre, mille fois trop petit.",
+        "7 × 10⁶ m = 7 000 km : un exposant positif donne une très grande longueur."
+      ],
+      "regle": "Préfixes : giga (G) = 10⁹, méga (M) = 10⁶, kilo (k) = 10³, milli (m) = 10⁻³, micro (µ) = 10⁻⁶, nano (n) = 10⁻⁹.",
+      "application": "7 µm = 7 × 10⁻⁶ m."
+    },
+    {
+      "id": "puissances-022",
+      "notion": "puis-prefixes",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Grimbold range ses étiquettes de préfixes de la plus petite valeur à la plus grande. Remets-les dans l'ordre.",
+      "elements": [
+        "nano (n)",
+        "micro (µ)",
+        "milli (m)",
+        "kilo (k)",
+        "méga (M)",
+        "giga (G)"
+      ],
+      "explication": "nano = 10⁻⁹, micro = 10⁻⁶, milli = 10⁻³, kilo = 10³, méga = 10⁶, giga = 10⁹ : chaque préfixe vaut 1 000 fois le précédent.",
+      "regle": "Préfixes : giga (G) = 10⁹, méga (M) = 10⁶, kilo (k) = 10³, milli (m) = 10⁻³, micro (µ) = 10⁻⁶, nano (n) = 10⁻⁹.",
+      "application": "10⁻⁹ < 10⁻⁶ < 10⁻³ < 10³ < 10⁶ < 10⁹."
+    },
+    {
+      "id": "puissances-023",
+      "notion": "puis-prefixes",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "1 km = 10³ m",
+          "vrai": true,
+          "explication": "Vrai : kilo vaut 10³."
+        },
+        {
+          "texte": "1 mg = 10⁻³ g",
+          "vrai": true,
+          "explication": "Vrai : milli vaut 10⁻³."
+        },
+        {
+          "texte": "Le préfixe micro vaut 10⁻⁹.",
+          "vrai": false,
+          "explication": "Faux : micro vaut 10⁻⁶ ; c'est nano qui vaut 10⁻⁹."
+        },
+        {
+          "texte": "1 mm = 10⁻² m",
+          "vrai": false,
+          "explication": "Faux : 1 mm = 10⁻³ m. 10⁻² m, c'est 1 cm."
+        },
+        {
+          "texte": "Le préfixe méga vaut 10⁶.",
+          "vrai": true,
+          "explication": "Vrai : un mégawatt vaut un million de watts."
+        },
+        {
+          "texte": "1 ns dure plus longtemps que 1 µs.",
+          "vrai": false,
+          "explication": "Faux : 1 ns = 10⁻⁹ s est mille fois plus court que 1 µs = 10⁻⁶ s."
+        },
+        {
+          "texte": "1 GW = 10⁹ W",
+          "vrai": true,
+          "explication": "Vrai : giga vaut 10⁹."
+        },
+        {
+          "texte": "1 kg = 10⁻³ g",
+          "vrai": false,
+          "explication": "Faux : 1 kg = 10³ g = 1 000 g."
+        },
+        {
+          "texte": "1 µm = 10⁻⁶ m",
+          "vrai": true,
+          "explication": "Vrai : micro vaut 10⁻⁶."
+        }
+      ],
+      "regle": "Préfixes : giga (G) = 10⁹, méga (M) = 10⁶, kilo (k) = 10³, milli (m) = 10⁻³, micro (µ) = 10⁻⁶, nano (n) = 10⁻⁹."
+    },
+    {
+      "id": "puissances-024",
+      "notion": "puis-racine",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Que vaut √81 ?",
+      "choix": [
+        "40,5",
+        "9",
+        "−9",
+        "6 561"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "40,5, c'est 81 ÷ 2 : la racine carrée n'est pas la moitié.",
+        "Oui : 9 est positif et 9² = 81.",
+        "(−9)² = 81 aussi, mais la racine carrée est, par définition, le nombre positif.",
+        "6 561, c'est 81² : tu as calculé le carré au lieu de la racine carrée."
+      ],
+      "regle": "La racine carrée d'un nombre positif a, notée √a, est le nombre positif dont le carré vaut a. Les carrés parfaits de 1 à 144 sont 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121 et 144.",
+      "application": "9 ≥ 0 et 9² = 81, donc √81 = 9."
+    },
+    {
+      "id": "puissances-025",
+      "notion": "puis-racine",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La salle du trésor de la Spirale est carrée et son aire est de 121 m². Quelle est la longueur d'un côté ?",
+      "choix": [
+        "11 m",
+        "30,25 m",
+        "60,5 m"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : l'aire d'un carré est côté², et 11² = 121, donc côté = √121 = 11 m.",
+        "30,25, c'est 121 ÷ 4 : on divise par 4 pour passer du périmètre au côté, pas de l'aire au côté.",
+        "60,5, c'est 121 ÷ 2 : la racine carrée n'est pas la moitié."
+      ],
+      "regle": "La racine carrée d'un nombre positif a, notée √a, est le nombre positif dont le carré vaut a. Les carrés parfaits de 1 à 144 sont 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121 et 144.",
+      "application": "côté² = 121, donc côté = √121 = 11 m."
+    },
+    {
+      "id": "puissances-026",
+      "notion": "puis-racine",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Entre quels entiers consécutifs se trouve √50 ?",
+      "choix": [
+        "6 et 7",
+        "7 et 8",
+        "25 et 26"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "6² = 36 et 7² = 49 : ces deux carrés sont plus petits que 50, donc √50 est plus grand que 7.",
+        "Oui : 7² = 49 < 50 < 64 = 8², donc 7 < √50 < 8.",
+        "25, c'est 50 ÷ 2 : la racine carrée n'est pas la moitié. D'ailleurs 25² = 625."
+      ],
+      "regle": "La racine carrée d'un nombre positif a, notée √a, est le nombre positif dont le carré vaut a. Les carrés parfaits de 1 à 144 sont 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121 et 144.",
+      "application": "49 < 50 < 64, donc √49 < √50 < √64, soit 7 < √50 < 8 (√50 ≈ 7,07)."
+    },
+    {
+      "id": "puissances-027",
+      "notion": "puis-racine",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Pour connaître la diagonale de la dalle, je dois calculer √(36 + 64). Où est mon erreur ?",
+      "lignes": [
+        "√(36 + 64) = √36 + √64",
+        "= 6 + 8",
+        "= 14"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "C'est là ! La racine carrée d'une somme n'est pas la somme des racines carrées. Il faut d'abord calculer la somme : √(36 + 64) = √100 = 10.",
+        "Le calcul √36 = 6 et √64 = 8 est juste, mais cette ligne découle de l'erreur précédente.",
+        "Cette ligne découle de l'erreur : le bon résultat est 10. Vérification : 14² = 196, pas 100."
+      ],
+      "regle": "La racine carrée d'un nombre positif a, notée √a, est le nombre positif dont le carré vaut a. Les carrés parfaits de 1 à 144 sont 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121 et 144.",
+      "application": "√(36 + 64) = √100 = 10, car 10² = 100."
+    },
+    {
+      "id": "puissances-028",
+      "notion": "puis-racine",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Les cinq clés de la Spirale portent ces nombres. Range-les dans l'ordre croissant.",
+      "elements": [
+        "√4",
+        "2,5",
+        "√9",
+        "√12",
+        "4"
+      ],
+      "explication": "√4 = 2 et √9 = 3. Comme 9 < 12 < 16, on a 3 < √12 < 4 (√12 ≈ 3,46). Donc 2 < 2,5 < 3 < √12 < 4.",
+      "regle": "La racine carrée d'un nombre positif a, notée √a, est le nombre positif dont le carré vaut a. Les carrés parfaits de 1 à 144 sont 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121 et 144.",
+      "application": "√4 = 2 ; 2,5 ; √9 = 3 ; √12 ≈ 3,46 ; 4."
+    }
+  ]
+}

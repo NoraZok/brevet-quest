@@ -1,0 +1,48 @@
+{
+  "zone": "francais-argumenter",
+  "titre": "L'argumentation",
+  "regles": [
+    {
+      "titre": "Thèse, argument, exemple",
+      "texte": "La **thèse** est l'opinion défendue. L'**argument** est une raison qui la justifie (il répond à « pourquoi ? »). L'**exemple** est un cas précis qui illustre l'argument. La **thèse adverse** est l'opinion combattue. Avec « **certes… mais…** », on concède une idée adverse pour mieux défendre la sienne, celle qui suit « mais »."
+    },
+    {
+      "titre": "Les connecteurs logiques",
+      "texte": "**Cause** : car, parce que, en effet, puisque. **Conséquence** : donc, par conséquent, c'est pourquoi. **Addition** : de plus, en outre, par ailleurs. **Opposition et concession** : mais, cependant, pourtant, toutefois, néanmoins, certes… mais. **Illustration** : par exemple. **Énumération** : tout d'abord, ensuite, enfin. **Conclusion** : en conclusion, finalement."
+    },
+    {
+      "titre": "Convaincre ou persuader",
+      "texte": "**Convaincre**, c'est s'adresser à la **raison** : arguments organisés, faits, chiffres, exemples, connecteurs logiques. **Persuader**, c'est toucher les **sentiments** : apostrophe, flatterie, questions rhétoriques, exclamations, appel à la peur ou à la pitié. Un texte peut combiner les deux."
+    },
+    {
+      "titre": "La modalisation",
+      "texte": "Elle montre le **jugement** et le **degré de certitude** de celui qui parle : adverbes (**peut-être**, **assurément**), verbes (**sembler**, **paraître**, **croire**), **conditionnel** pour une information non vérifiée (« il aurait fui »), mots **mélioratifs** (qui valorisent) ou **péjoratifs** (qui dévalorisent), interjections (« hélas »)."
+    },
+    {
+      "titre": "Construire une rédaction argumentative",
+      "texte": "**Introduction** : amorce, présentation du sujet, question posée, annonce du plan. **Développement** : un paragraphe par argument (argument, explication, exemple, bilan), avec un alinéa et un connecteur au début de chaque paragraphe ; range les arguments du moins fort au plus fort. **Conclusion** : bilan, réponse nette à la question, ouverture éventuelle."
+    },
+    {
+      "titre": "Conseils pour la rédaction du brevet",
+      "texte": "Au brevet, la rédaction propose en général deux sujets au choix : un sujet d'**imagination** et un sujet de **réflexion**. Pour le sujet de réflexion : relis bien la consigne (faut-il donner ton avis ou examiner plusieurs points de vue ?), cherche des **exemples précis** (lectures, films, histoire, expérience personnelle), fais un **plan au brouillon**, et garde du temps pour **relire** : l'orthographe et la syntaxe comptent dans la note."
+    }
+  ],
+  "methode": [
+    "Lis le sujet et reformule la question posée avec tes mots.",
+    "Au brouillon, note tes arguments et trouve un exemple précis pour chacun.",
+    "Classe tes arguments du moins fort au plus fort et construis ton plan.",
+    "Rédige l'introduction, puis un paragraphe par argument, avec des connecteurs logiques.",
+    "Termine par une conclusion qui répond clairement à la question.",
+    "Relis-toi pour corriger les accords, la conjugaison et la ponctuation."
+  ],
+  "exemple": {
+    "enonce": "Rédige un paragraphe argumentatif pour défendre l'idée qu'il est utile de lire.",
+    "solution": [
+      "Argument : « Tout d'abord, lire développe l'imagination. »",
+      "Explication : « En effet, le lecteur doit se représenter les lieux et les personnages à partir des seuls mots. »",
+      "Exemple : « Par exemple, en lisant Vingt mille lieues sous les mers de Jules Verne, on imagine le Nautilus explorant les fonds marins. »",
+      "Bilan : « La lecture est donc un véritable entraînement pour l'esprit. »"
+    ]
+  },
+  "piege": "Confondre argument et exemple : un exemple seul ne prouve rien, il doit illustrer une idée générale clairement formulée. Autre piège : choisir un connecteur au hasard. « Pourtant » annonce une opposition, « donc » une conséquence : vérifie le lien logique entre tes idées."
+}

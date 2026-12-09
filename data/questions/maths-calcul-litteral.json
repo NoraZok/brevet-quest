@@ -1,0 +1,515 @@
+{
+  "zone": "maths-calcul-litteral",
+  "questions": [
+    {
+      "id": "calcul-litteral-001",
+      "notion": "lit-expression",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Chez Grimbold, une potion coûte 4 écus et la sacoche pour les ranger coûte 3 écus. Tu achètes n potions et une sacoche. Quelle expression donne le prix total en écus ?",
+      "choix": ["4n + 3", "7n", "4(n + 3)", "4 + 3n"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : n potions à 4 écus coûtent 4 × n = 4n écus, et on ajoute une seule fois les 3 écus de la sacoche.",
+        "7n reviendrait à payer 7 écus par potion : la sacoche serait comptée une fois par potion. Or tu n'en achètes qu'une.",
+        "4(n + 3) = 4n + 12 : cela revient à payer la sacoche 4 fois, comme si elle coûtait 12 écus.",
+        "4 + 3n, c'est l'inverse : 3 écus par potion et 4 écus pour la sacoche. Le nombre qui multiplie n doit être le prix d'une potion."
+      ],
+      "regle": "Pour écrire une expression littérale, on traduit chaque étape : « n objets à 4 écus » s'écrit 4 × n, c'est-à-dire 4n.",
+      "application": "Prix des potions : 4n. Prix de la sacoche : 3. Prix total : 4n + 3."
+    },
+    {
+      "id": "calcul-litteral-002",
+      "notion": "lit-expression",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule la valeur de l'expression 3x² − 2x pour x = −2.",
+      "choix": ["16", "−8", "8", "40"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 3 × (−2)² − 2 × (−2) = 3 × 4 + 4 = 12 + 4 = 16.",
+        "−8 vient de (−2)² = −4. Or un carré n'est jamais négatif : (−2)² = (−2) × (−2) = 4.",
+        "8 vient de 12 − 4 : tu as oublié que −2 × (−2) = +4. On ajoute 4, on ne le retire pas.",
+        "40 vient de (3 × (−2))² = 36, puis 36 + 4. Mais dans 3x², seul x est au carré, pas 3x."
+      ],
+      "regle": "Pour calculer une expression, on remplace la lettre par sa valeur entre parenthèses si elle est négative, puis on respecte les priorités : d'abord les puissances, puis les multiplications, enfin les additions et soustractions.",
+      "application": "3x² − 2x = 3 × (−2)² − 2 × (−2) = 3 × 4 − (−4) = 12 + 4 = 16."
+    },
+    {
+      "id": "calcul-litteral-003",
+      "notion": "lit-expression",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est l'écriture simplifiée de 5 × x × x ?",
+      "choix": ["10x", "5x²", "25x²", "5 + x²"],
+      "bonne_reponse": 1,
+      "explications": [
+        "10x reviendrait à calculer 5 × (x + x). Or x × x n'est pas x + x : x × x = x².",
+        "Oui : x × x = x², donc 5 × x × x = 5x².",
+        "25x², c'est (5x)² = 5x × 5x. Ici, le 5 n'apparaît qu'une seule fois.",
+        "Le signe × ne devient jamais un + : 5 × x² s'écrit 5x², sans signe entre 5 et x²."
+      ],
+      "regle": "On peut supprimer le signe × devant une lettre ou une parenthèse. Et x × x s'écrit x² (« x au carré »).",
+      "application": "5 × x × x = 5 × x² = 5x²."
+    },
+    {
+      "id": "calcul-litteral-004",
+      "notion": "lit-expression",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "2 × a s'écrit 2a.", "vrai": true, "explication": "Vrai : on peut supprimer le signe × devant une lettre." },
+        { "texte": "a × a = 2a", "vrai": false, "explication": "Faux : a × a = a². Et 2a, c'est a + a." },
+        { "texte": "4 + x = 4x", "vrai": false, "explication": "Faux : 4x veut dire 4 × x. Le signe + ne se supprime jamais." },
+        { "texte": "a × b × 3 = 3ab", "vrai": true, "explication": "Vrai : on écrit le nombre en premier, puis les lettres." },
+        { "texte": "x³ = 3x", "vrai": false, "explication": "Faux : x³ = x × x × x, alors que 3x = x + x + x." },
+        { "texte": "Pour x = 5, 2x vaut 25.", "vrai": false, "explication": "Faux : 2x = 2 × 5 = 10. Ce n'est pas « 2 suivi de 5 »." },
+        { "texte": "Pour a = 3, a² vaut 9.", "vrai": true, "explication": "Vrai : 3² = 3 × 3 = 9." },
+        { "texte": "3 × (x + 1) s'écrit 3(x + 1).", "vrai": true, "explication": "Vrai : on peut supprimer le signe × devant une parenthèse." },
+        { "texte": "Pour y = 0, 7y vaut 7.", "vrai": false, "explication": "Faux : 7y = 7 × 0 = 0." },
+        { "texte": "1 × x s'écrit x.", "vrai": true, "explication": "Vrai : multiplier par 1 ne change rien, on écrit simplement x." }
+      ],
+      "regle": "On peut supprimer le signe × devant une lettre ou une parenthèse : 2 × a = 2a. Mais un + ne disparaît jamais, et x × x = x², pas 2x."
+    },
+    {
+      "id": "calcul-litteral-005",
+      "notion": "lit-expression",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le cercle d'invocation est tracé dans un enclos rectangulaire de longueur x + 3 mètres et de largeur x mètres. Quelle expression donne le périmètre de l'enclos, en mètres ?",
+      "choix": ["2x + 3", "x² + 3x", "4x + 6", "4x + 3"],
+      "bonne_reponse": 2,
+      "explications": [
+        "2x + 3, c'est (x + 3) + x : tu n'as compté qu'une longueur et une largeur. Le périmètre fait le tour complet : deux longueurs et deux largeurs.",
+        "x² + 3x = x(x + 3), c'est l'aire du rectangle (longueur × largeur), pas son périmètre.",
+        "Oui : périmètre = 2 × (x + 3) + 2 × x = 2x + 6 + 2x = 4x + 6.",
+        "4x + 3 oublie de doubler le 3 : il y a deux longueurs, donc deux fois 3 mètres, soit 6."
+      ],
+      "regle": "Périmètre d'un rectangle = 2 × longueur + 2 × largeur. On développe puis on réduit l'expression.",
+      "application": "2(x + 3) + 2x = 2x + 6 + 2x = 4x + 6."
+    },
+    {
+      "id": "calcul-litteral-006",
+      "notion": "lit-expression",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai calculé la puissance du sort, donnée par 5 − 2x², pour x = 3. Où est mon erreur ?",
+      "lignes": [
+        "Je remplace x par 3 : 5 − 2 × 3²",
+        "= 5 − 6²",
+        "= 5 − 36",
+        "= −31"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : x est bien remplacé par 3.",
+        "C'est ici ! J'ai multiplié 2 × 3 avant de calculer le carré. Or la puissance est prioritaire : 2 × 3² = 2 × 9 = 18.",
+        "Cette ligne découle de l'erreur précédente : 6² = 36 est juste, mais il ne fallait pas calculer 6².",
+        "Ce résultat découle de l'erreur de la ligne 2. Le bon résultat est 5 − 18 = −13."
+      ],
+      "regle": "Priorités de calcul : d'abord les parenthèses, puis les puissances, puis les multiplications et divisions, enfin les additions et soustractions.",
+      "application": "5 − 2 × 3² = 5 − 2 × 9 = 5 − 18 = −13."
+    },
+    {
+      "id": "calcul-litteral-007",
+      "notion": "lit-reduire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Réduis l'expression 3x + 5x.",
+      "choix": ["15x", "8x²", "8x", "15x²"],
+      "bonne_reponse": 2,
+      "explications": [
+        "15x vient de 3 × 5. Mais on additionne 3x et 5x : on additionne donc 3 et 5.",
+        "8x² confond addition et multiplication : x + x = 2x, pas x². Les x ne se multiplient pas ici.",
+        "Oui : 3x + 5x = (3 + 5)x = 8x. Trois x plus cinq x, cela fait huit x.",
+        "15x² serait le résultat de 3x × 5x, une multiplication. Ici, c'est une addition."
+      ],
+      "regle": "Pour réduire une somme de termes en x, on additionne leurs coefficients : ax + bx = (a + b)x.",
+      "application": "3x + 5x = (3 + 5)x = 8x."
+    },
+    {
+      "id": "calcul-litteral-008",
+      "notion": "lit-reduire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Réduis l'expression 4a + 3 − a + 2.",
+      "choix": ["5a + 5", "8a", "3a + 1", "3a + 5"],
+      "bonne_reponse": 3,
+      "explications": [
+        "5a + 5 vient de 4a + a : tu as ajouté a au lieu de le retirer. Le signe − devant a lui appartient.",
+        "8a additionne tout ensemble (4 + 3 − 1 + 2 = 8). Mais on ne peut pas regrouper des termes en a avec des nombres seuls.",
+        "3a + 1 vient de 3 − 2. Mais le 2 est précédé d'un +, on l'ajoute : 3 + 2 = 5.",
+        "Oui : on regroupe les termes en a (4a − a = 3a) et les nombres (3 + 2 = 5). On obtient 3a + 5."
+      ],
+      "regle": "Réduire, c'est regrouper les termes de même nature : les termes en a ensemble, les nombres seuls ensemble. Chaque terme garde le signe qui le précède.",
+      "application": "4a − a = 3a et 3 + 2 = 5, donc 4a + 3 − a + 2 = 3a + 5."
+    },
+    {
+      "id": "calcul-litteral-009",
+      "notion": "lit-reduire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla note la valeur d'un coffre de gemmes avec l'expression 2x² + 3x + x² − x. Quelle est sa forme réduite ?",
+      "choix": ["3x² + 2x", "5x²", "3x⁴ + 2x", "3x² + 4x"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 2x² + x² = 3x² et 3x − x = 2x. On obtient 3x² + 2x.",
+        "5x² mélange les termes en x² et les termes en x. Or x² et x ne sont pas de même nature : on ne peut pas les regrouper.",
+        "3x⁴ vient de x² + x² = x⁴. Mais quand on additionne, l'exposant ne change pas : 2x² + x² = 3x².",
+        "3x² + 4x vient de 3x + x : tu as oublié le signe − devant x. On a 3x − x = 2x."
+      ],
+      "regle": "On ne regroupe que les termes de même nature : les x² avec les x², les x avec les x. Quand on additionne des x², l'exposant reste 2.",
+      "application": "(2x² + x²) + (3x − x) = 3x² + 2x."
+    },
+    {
+      "id": "calcul-litteral-010",
+      "notion": "lit-reduire",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai réduit A = 5x + 2 − (3x − 4). Où est mon erreur ?",
+      "lignes": [
+        "A = 5x + 2 − (3x − 4)",
+        "A = 5x + 2 − 3x − 4",
+        "A = 2x − 2"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : c'est l'expression de départ.",
+        "C'est ici ! Les parenthèses sont précédées d'un signe − : il faut changer le signe de chaque terme à l'intérieur. −(3x − 4) = −3x + 4.",
+        "Ce résultat découle de l'erreur de la ligne 2. Le bon calcul : 5x + 2 − 3x + 4 = 2x + 6."
+      ],
+      "regle": "Pour supprimer des parenthèses précédées d'un signe −, on change le signe de chaque terme entre les parenthèses.",
+      "application": "A = 5x + 2 − 3x + 4 = 2x + 6."
+    },
+    {
+      "id": "calcul-litteral-011",
+      "notion": "lit-reduire",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "x + x = 2x", "vrai": true, "explication": "Vrai : un x plus un x, cela fait deux x." },
+        { "texte": "x × x = 2x", "vrai": false, "explication": "Faux : x × x = x²." },
+        { "texte": "3x + 2 = 5x", "vrai": false, "explication": "Faux : 3x et 2 ne sont pas de même nature, on ne peut pas les regrouper." },
+        { "texte": "4x − x = 4", "vrai": false, "explication": "Faux : 4x − x = 3x. Le x ne disparaît pas." },
+        { "texte": "2x × 3x = 6x²", "vrai": true, "explication": "Vrai : 2 × 3 = 6 et x × x = x²." },
+        { "texte": "5a − 5a = 0", "vrai": true, "explication": "Vrai : un nombre moins lui-même donne 0." },
+        { "texte": "x² + x² = 2x²", "vrai": true, "explication": "Vrai : on additionne les coefficients, l'exposant reste 2." },
+        { "texte": "x² + x = x³", "vrai": false, "explication": "Faux : x² et x ne sont pas de même nature, x² + x ne se réduit pas." },
+        { "texte": "−(x − 2) = −x + 2", "vrai": true, "explication": "Vrai : le signe − devant la parenthèse change le signe de chaque terme." },
+        { "texte": "7y − 2y = 5", "vrai": false, "explication": "Faux : 7y − 2y = 5y." }
+      ],
+      "regle": "On additionne les coefficients des termes de même nature (x avec x, x² avec x²). Dans un produit, on multiplie les nombres entre eux et les lettres entre elles."
+    },
+    {
+      "id": "calcul-litteral-012",
+      "notion": "lit-reduire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "À la forge, Grimbold commande une plaque runique rectangulaire de 3x sur 4x. Quelle expression réduite donne son aire, 3x × 4x ?",
+      "choix": ["7x", "12x", "7x²", "12x²"],
+      "bonne_reponse": 3,
+      "explications": [
+        "7x vient de 3x + 4x : tu as additionné au lieu de multiplier.",
+        "12x oublie que x × x = x² : il y a un x dans chaque facteur.",
+        "7x² additionne les nombres (3 + 4) au lieu de les multiplier.",
+        "Oui : 3x × 4x = 3 × 4 × x × x = 12x²."
+      ],
+      "regle": "Pour réduire un produit, on multiplie les nombres entre eux et les lettres entre elles : ax × bx = (a × b)x².",
+      "application": "3x × 4x = (3 × 4) × (x × x) = 12x²."
+    },
+    {
+      "id": "calcul-litteral-013",
+      "notion": "lit-developper",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Développe 3(x + 4).",
+      "choix": ["3x + 4", "3x + 12", "7x", "3x + 7"],
+      "bonne_reponse": 1,
+      "explications": [
+        "3x + 4 oublie de multiplier le 4 par 3. Le facteur 3 multiplie chaque terme de la parenthèse.",
+        "Oui : 3(x + 4) = 3 × x + 3 × 4 = 3x + 12.",
+        "7x additionne 3 et 4 comme si c'étaient des x. Il faut multiplier chaque terme par 3.",
+        "3x + 7 ajoute 3 au 4 au lieu de le multiplier : 3 × 4 = 12."
+      ],
+      "regle": "Distributivité simple : k(a + b) = ka + kb. Le facteur devant la parenthèse multiplie chaque terme.",
+      "application": "3(x + 4) = 3 × x + 3 × 4 = 3x + 12."
+    },
+    {
+      "id": "calcul-litteral-014",
+      "notion": "lit-developper",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Développe −2(x − 5).",
+      "choix": ["−2x − 10", "−2x − 5", "−2x + 10", "2x − 10"],
+      "bonne_reponse": 2,
+      "explications": [
+        "−2x − 10 oublie la règle des signes pour le deuxième terme : (−2) × (−5) = +10.",
+        "−2x − 5 oublie de multiplier le 5 par −2.",
+        "Oui : (−2) × x + (−2) × (−5) = −2x + 10.",
+        "2x − 10 a les deux signes inversés : (−2) × x = −2x, et (−2) × (−5) = +10."
+      ],
+      "regle": "Distributivité simple : k(a − b) = ka − kb. Avec un facteur négatif, applique la règle des signes à chaque produit.",
+      "application": "−2(x − 5) = (−2) × x + (−2) × (−5) = −2x + 10."
+    },
+    {
+      "id": "calcul-litteral-015",
+      "notion": "lit-developper",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au pied du rempart, le jardin des herbes magiques est un rectangle de largeur 5 m et de longueur x + 7 mètres. Quelle expression développée donne son aire en m² ?",
+      "choix": ["5x + 35", "5x + 7", "2x + 24", "35x"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : aire = 5 × (x + 7) = 5x + 35.",
+        "5x + 7 oublie de multiplier le 7 par 5.",
+        "2x + 24, c'est le périmètre : 2 × (x + 7) + 2 × 5. On demande l'aire.",
+        "35x vient de 5 × 7 × x : mais x et 7 sont additionnés dans la parenthèse, pas multipliés."
+      ],
+      "regle": "Aire d'un rectangle = longueur × largeur. Pour développer k(a + b), on multiplie k par chaque terme : ka + kb.",
+      "application": "Aire = 5(x + 7) = 5 × x + 5 × 7 = 5x + 35."
+    },
+    {
+      "id": "calcul-litteral-016",
+      "notion": "lit-developper",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai développé et réduit l'incantation B = 4(2x − 3) − 5x. Où est mon erreur ?",
+      "lignes": [
+        "B = 4(2x − 3) − 5x",
+        "B = 4 × 2x − 4 × 3 − 5x",
+        "B = 8x − 12 − 5x",
+        "B = 13x − 12"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : c'est l'expression de départ.",
+        "Cette ligne est juste : le 4 multiplie bien chaque terme de la parenthèse.",
+        "Cette ligne est juste : 4 × 2x = 8x et 4 × 3 = 12.",
+        "C'est ici ! J'ai calculé 8x + 5x. Mais le 5x est précédé d'un − : 8x − 5x = 3x. Donc B = 3x − 12."
+      ],
+      "regle": "Après avoir développé, on réduit en regroupant les termes en x, chacun avec le signe qui le précède.",
+      "application": "B = 8x − 12 − 5x = (8 − 5)x − 12 = 3x − 12."
+    },
+    {
+      "id": "calcul-litteral-017",
+      "notion": "lit-developper",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes pour développer et réduire C = 2(3x + 1) + 3(x − 4).",
+      "elements": [
+        "C = 2(3x + 1) + 3(x − 4)",
+        "C = 2 × 3x + 2 × 1 + 3 × x − 3 × 4",
+        "C = 6x + 2 + 3x − 12",
+        "C = 9x − 10"
+      ],
+      "explication": "On part de l'expression, on distribue chaque facteur, on calcule chaque produit, puis on regroupe : 6x + 3x = 9x et 2 − 12 = −10.",
+      "regle": "Pour développer et réduire : on distribue chaque facteur sur sa parenthèse, on calcule les produits, puis on regroupe les termes de même nature.",
+      "application": "2(3x + 1) = 6x + 2 et 3(x − 4) = 3x − 12, donc C = 6x + 2 + 3x − 12 = 9x − 10."
+    },
+    {
+      "id": "calcul-litteral-018",
+      "notion": "lit-factoriser",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Factorise 6x + 15.",
+      "choix": ["3(2x + 15)", "2(3x + 5)", "3(2x + 5)", "6(x + 15)"],
+      "bonne_reponse": 2,
+      "explications": [
+        "3(2x + 15) = 6x + 45 : tu n'as pas divisé 15 par 3.",
+        "2(3x + 5) = 6x + 10. D'ailleurs 2 ne divise pas 15 : ce n'est pas un facteur commun.",
+        "Oui : 6x = 3 × 2x et 15 = 3 × 5, donc 6x + 15 = 3(2x + 5).",
+        "6(x + 15) = 6x + 90 : 6 n'est pas un diviseur de 15."
+      ],
+      "regle": "Factoriser, c'est écrire une somme sous forme de produit : ka + kb = k(a + b). On cherche un facteur commun à tous les termes.",
+      "application": "Le facteur commun à 6x et 15 est 3 : 6x + 15 = 3 × 2x + 3 × 5 = 3(2x + 5)."
+    },
+    {
+      "id": "calcul-litteral-019",
+      "notion": "lit-factoriser",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Factorise x² + 4x.",
+      "choix": ["x(x + 4)", "4x(x + 1)", "x(x + 4x)", "5x²"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : x² = x × x et 4x = x × 4, donc le facteur commun est x : x² + 4x = x(x + 4).",
+        "4x(x + 1) = 4x² + 4x : le premier terme serait 4x², pas x².",
+        "x(x + 4x) = x² + 4x² = 5x² : tu as laissé le x dans le deuxième terme alors qu'il a été mis en facteur.",
+        "5x² n'est pas une factorisation, et c'est faux : x² et 4x ne sont pas de même nature, on ne peut pas les additionner."
+      ],
+      "regle": "Le facteur commun peut être une lettre : ka + kb = k(a + b). Ici, x apparaît dans les deux termes.",
+      "application": "x² + 4x = x × x + x × 4 = x(x + 4)."
+    },
+    {
+      "id": "calcul-litteral-020",
+      "notion": "lit-factoriser",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold vend 37 fioles puis 63 fioles, toutes à 12 écus. Pour calculer de tête 12 × 37 + 12 × 63, quelle écriture égale utilise-t-il ?",
+      "choix": ["24 × 100", "(12 + 37) × (12 + 63)", "12 × 37 + 63", "12 × (37 + 63)"],
+      "bonne_reponse": 3,
+      "explications": [
+        "24 × 100 compte le 12 deux fois. Le facteur commun 12 ne s'écrit qu'une fois : le résultat serait doublé.",
+        "(12 + 37) × (12 + 63) transforme les produits en sommes : ce n'est pas du tout la même expression.",
+        "12 × 37 + 63 oublie de multiplier 63 par 12 : les 63 fioles coûtent aussi 12 écus chacune.",
+        "Oui : 12 est un facteur commun. 12 × 37 + 12 × 63 = 12 × (37 + 63) = 12 × 100 = 1 200 écus."
+      ],
+      "regle": "Factoriser : k × a + k × b = k × (a + b). C'est très utile pour le calcul mental.",
+      "application": "12 × 37 + 12 × 63 = 12 × (37 + 63) = 12 × 100 = 1 200."
+    },
+    {
+      "id": "calcul-litteral-021",
+      "notion": "lit-factoriser",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai factorisé 10x − 25. Où est mon erreur ?",
+      "lignes": [
+        "10x = 5 × 2x et 25 = 5 × 5",
+        "Le facteur commun est 5.",
+        "10x − 25 = 5 × 2x − 5 × 5",
+        "10x − 25 = 5(2x + 5)"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : 5 × 2x = 10x et 5 × 5 = 25.",
+        "Cette ligne est juste : 5 divise 10x et 25.",
+        "Cette ligne est juste : le signe − est bien conservé.",
+        "C'est ici ! Le signe − a disparu. On a 5 × 2x − 5 × 5 = 5(2x − 5). Vérifie en développant : 5(2x + 5) = 10x + 25."
+      ],
+      "regle": "Pour factoriser ka − kb, on écrit k(a − b) : le signe entre les termes reste dans la parenthèse. On vérifie toujours en redéveloppant.",
+      "application": "10x − 25 = 5 × 2x − 5 × 5 = 5(2x − 5)."
+    },
+    {
+      "id": "calcul-litteral-022",
+      "notion": "lit-factoriser",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Pour ouvrir le coffre, il faut factoriser la rune 8x + 12 le plus possible. Remets les étapes dans l'ordre.",
+      "elements": [
+        "Je cherche le plus grand diviseur commun à 8 et à 12 : c'est 4.",
+        "J'écris chaque terme avec ce facteur : 8x + 12 = 4 × 2x + 4 × 3.",
+        "Je factorise : 8x + 12 = 4(2x + 3).",
+        "Je vérifie en développant : 4(2x + 3) = 8x + 12."
+      ],
+      "explication": "On trouve d'abord le facteur commun, on fait apparaître ce facteur dans chaque terme, on factorise, puis on vérifie en développant.",
+      "regle": "Pour factoriser : trouver le facteur commun, l'écrire dans chaque terme, appliquer ka + kb = k(a + b), puis vérifier en développant.",
+      "application": "4 divise 8 et 12 : 8x + 12 = 4 × 2x + 4 × 3 = 4(2x + 3)."
+    },
+    {
+      "id": "calcul-litteral-023",
+      "notion": "lit-factoriser",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "5x + 5 = 5(x + 1)", "vrai": true, "explication": "Vrai : 5(x + 1) = 5x + 5." },
+        { "texte": "3x + 6 = 3(x + 6)", "vrai": false, "explication": "Faux : 3(x + 6) = 3x + 18. Le bon résultat est 3(x + 2)." },
+        { "texte": "x² + x = x(x + 1)", "vrai": true, "explication": "Vrai : x(x + 1) = x² + x." },
+        { "texte": "2(x + 3) = 2x + 3", "vrai": false, "explication": "Faux : 2(x + 3) = 2x + 6." },
+        { "texte": "4x − 8 = 4(x − 2)", "vrai": true, "explication": "Vrai : 4(x − 2) = 4x − 8." },
+        { "texte": "−3(x + 2) = −3x + 6", "vrai": false, "explication": "Faux : (−3) × 2 = −6, donc −3(x + 2) = −3x − 6." },
+        { "texte": "7x + 7y = 7(x + y)", "vrai": true, "explication": "Vrai : 7 est le facteur commun." },
+        { "texte": "a(b + c) = ab + c", "vrai": false, "explication": "Faux : a multiplie aussi c, donc a(b + c) = ab + ac." },
+        { "texte": "9x − 3 = 3(3x − 1)", "vrai": true, "explication": "Vrai : 3(3x − 1) = 9x − 3." },
+        { "texte": "10x + 4 = 2(5x + 4)", "vrai": false, "explication": "Faux : 2(5x + 4) = 10x + 8. Le bon résultat est 2(5x + 2)." }
+      ],
+      "regle": "k(a + b) = ka + kb, dans les deux sens : développer, c'est passer du produit à la somme ; factoriser, c'est l'inverse. On vérifie une factorisation en redéveloppant."
+    },
+    {
+      "id": "calcul-litteral-024",
+      "notion": "lit-programme",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Formule d'Orla : « Choisis un nombre. Ajoute 3. Multiplie le résultat par 2. Soustrais 6. » Quel résultat obtiens-tu en choisissant 5 ?",
+      "choix": ["5", "10", "16"],
+      "bonne_reponse": 1,
+      "explications": [
+        "5 vient du calcul 5 + 3 × 2 − 6, sans parenthèses. Mais le programme multiplie le résultat de l'addition : (5 + 3) × 2.",
+        "Oui : 5 + 3 = 8, puis 8 × 2 = 16, puis 16 − 6 = 10.",
+        "16 est le résultat avant la dernière étape. Il reste à soustraire 6."
+      ],
+      "regle": "On applique un programme de calcul étape par étape, dans l'ordre. « Multiplie le résultat » porte sur tout ce qui a été calculé avant.",
+      "application": "5 → 5 + 3 = 8 → 8 × 2 = 16 → 16 − 6 = 10."
+    },
+    {
+      "id": "calcul-litteral-025",
+      "notion": "lit-programme",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Programme : « Choisis un nombre. Ajoute 3. Multiplie le résultat par 2. Soustrais 6. » Quelle expression donne le résultat si le nombre de départ est x ?",
+      "choix": ["x + 3 × 2 − 6", "2x + 3 − 6", "(x + 3) × (2 − 6)", "2(x + 3) − 6"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Sans parenthèses, on calculerait 3 × 2 en premier. Or le programme multiplie toute la somme x + 3 par 2.",
+        "2x + 3 − 6 multiplie x par 2 avant d'ajouter 3 : ce n'est pas l'ordre du programme.",
+        "(2 − 6) n'apparaît nulle part dans le programme : on multiplie par 2, puis on soustrait 6 au résultat.",
+        "Oui : x + 3, puis 2(x + 3), puis 2(x + 3) − 6."
+      ],
+      "regle": "Pour traduire un programme de calcul, on écrit chaque étape à la suite. Quand une étape porte sur tout le résultat précédent, on met ce résultat entre parenthèses.",
+      "application": "x → x + 3 → 2(x + 3) → 2(x + 3) − 6."
+    },
+    {
+      "id": "calcul-litteral-026",
+      "notion": "lit-programme",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Bram affirme que la formule d'Orla, 2(x + 3) − 6, donne toujours le double du nombre de départ. Quelle justification le prouve ?",
+      "choix": [
+        "Avec 5, on obtient 10, qui est bien le double de 5.",
+        "2(x + 3) − 6 = 2x + 6 − 6 = 2x, quel que soit x.",
+        "Le programme contient une multiplication par 2.",
+        "Avec 5 et avec 10, on obtient bien le double."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un exemple montre que ça marche pour 5, mais pas pour tous les nombres. Un exemple ne prouve rien en général.",
+        "Oui : en développant et en réduisant, on obtient 2x pour n'importe quel nombre x. C'est une preuve.",
+        "Contenir « × 2 » ne suffit pas : 2(x + 3) tout seul ne donne pas le double de x.",
+        "Deux exemples ne prouvent pas non plus que c'est vrai pour tous les nombres. Seul le calcul littéral le prouve."
+      ],
+      "regle": "Pour prouver qu'un programme donne toujours le même type de résultat, on le traduit par une expression littérale et on la développe et la réduit. Des exemples ne suffisent pas.",
+      "application": "2(x + 3) − 6 = 2x + 6 − 6 = 2x : le résultat est toujours le double du nombre de départ."
+    },
+    {
+      "id": "calcul-litteral-027",
+      "notion": "lit-programme",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Programme : « Choisis un nombre x. Multiplie-le par 4. Soustrais 7. Multiplie le résultat par 3. » Remets dans l'ordre les expressions obtenues, de la première à la forme développée finale.",
+      "elements": [
+        "x",
+        "4x",
+        "4x − 7",
+        "3(4x − 7)",
+        "12x − 21"
+      ],
+      "explication": "On suit le programme : x, puis 4x, puis 4x − 7, puis 3(4x − 7), qu'on développe enfin : 3 × 4x − 3 × 7 = 12x − 21.",
+      "regle": "On traduit un programme étape par étape, en mettant entre parenthèses le résultat précédent quand on le multiplie. On peut ensuite développer.",
+      "application": "3(4x − 7) = 12x − 21."
+    },
+    {
+      "id": "calcul-litteral-028",
+      "notion": "lit-programme",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Programme du portail : « Choisis un nombre. Multiplie-le par 3. Ajoute 5. Multiplie le résultat par 2. » J'ai choisi −4. Où est mon erreur ?",
+      "lignes": [
+        "Je choisis −4.",
+        "−4 × 3 = −12",
+        "−12 + 5 = −17",
+        "−17 × 2 = −34"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est le nombre de départ.",
+        "Cette ligne est juste : un négatif fois un positif donne un négatif, et 4 × 3 = 12.",
+        "C'est ici ! J'ai calculé comme si c'était −12 − 5. Or ajouter 5 rapproche de zéro : −12 + 5 = −7.",
+        "Cette ligne découle de l'erreur précédente. Le bon résultat : −7 × 2 = −14."
+      ],
+      "regle": "Pour ajouter un positif à un négatif, on fait la différence des distances à zéro et on garde le signe du nombre le plus éloigné de zéro.",
+      "application": "−12 + 5 = −7, puis −7 × 2 = −14."
+    }
+  ]
+}

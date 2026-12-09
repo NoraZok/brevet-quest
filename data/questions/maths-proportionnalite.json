@@ -1,0 +1,633 @@
+{
+  "zone": "maths-proportionnalite",
+  "questions": [
+    {
+      "id": "proportionnalite-001",
+      "notion": "prop-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold affiche ses prix : 2 fioles pour 7 écus, 4 fioles pour 14 écus, 10 fioles pour 30 écus. Le prix est-il proportionnel au nombre de fioles ?",
+      "choix": [
+        "Oui, le coefficient de proportionnalité est 3,5",
+        "Non, car 7 ÷ 2 = 3,5 alors que 30 ÷ 10 = 3",
+        "Oui, car le prix augmente quand le nombre de fioles augmente",
+        "Non, car 10 n'est pas le double de 4"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le coefficient 3,5 marche pour 2 et 4 fioles (7 ÷ 2 = 14 ÷ 4 = 3,5), mais pas pour 10 fioles : 10 × 3,5 = 35, pas 30. Il faut vérifier toutes les colonnes.",
+        "Oui : pour que ce soit proportionnel, le quotient prix ÷ nombre de fioles doit être le même partout. Ici 3,5 ; 3,5 puis 3 : ce n'est pas proportionnel (le lot de 10 est moins cher à la fiole).",
+        "Deux grandeurs peuvent augmenter ensemble sans être proportionnelles. Ce qu'il faut vérifier, c'est que le quotient est toujours le même.",
+        "On n'a pas besoin que les nombres de fioles soient doubles les uns des autres. On vérifie que prix ÷ nombre de fioles donne toujours le même résultat."
+      ],
+      "regle": "Deux grandeurs sont proportionnelles si on passe de l'une à l'autre en multipliant toujours par le même nombre : le coefficient de proportionnalité. Dans un tableau, tous les quotients doivent être égaux.",
+      "application": "7 ÷ 2 = 3,5 ; 14 ÷ 4 = 3,5 ; 30 ÷ 10 = 3. Les quotients ne sont pas tous égaux : le prix n'est pas proportionnel au nombre de fioles."
+    },
+    {
+      "id": "proportionnalite-002",
+      "notion": "prop-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces situations est une situation de proportionnalité ?",
+      "choix": [
+        "L'âge d'un adolescent et sa taille",
+        "L'aire d'un carré et la longueur de son côté",
+        "Le prix payé à la pompe et le nombre de litres d'essence (prix au litre fixe)",
+        "Le prix d'une course en taxi (prise en charge + prix par km) et la distance parcourue"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "La taille ne double pas quand l'âge double : à 14 ans, on ne mesure pas le double de sa taille à 7 ans.",
+        "Si le côté double, l'aire est multipliée par 4 (côté × côté). Ce n'est donc pas proportionnel.",
+        "Oui : prix = prix au litre × nombre de litres. On multiplie toujours par le même nombre, le prix au litre.",
+        "À cause de la prise en charge, 0 km ne coûte pas 0 €. Une situation proportionnelle associe toujours 0 à 0."
+      ],
+      "regle": "Une situation est proportionnelle si une grandeur s'obtient en multipliant l'autre par un nombre fixe. Indice utile : 0 correspond alors toujours à 0, et doubler l'une double l'autre.",
+      "application": "Prix = prix au litre × nombre de litres : le prix au litre est le coefficient de proportionnalité."
+    },
+    {
+      "id": "proportionnalite-003",
+      "notion": "prop-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un repère, comment reconnaît-on la représentation graphique d'une situation de proportionnalité ?",
+      "choix": [
+        "Les points sont alignés sur une droite qui ne passe pas par l'origine",
+        "Les points sont alignés sur une droite qui passe par l'origine",
+        "Les points montent de gauche à droite, même s'ils ne sont pas alignés"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Des points alignés sur une droite qui ne passe pas par l'origine : 0 n'est pas associé à 0, donc ce n'est pas proportionnel (comme un abonnement avec des frais fixes).",
+        "Oui : une situation de proportionnalité est représentée par des points alignés avec l'origine du repère.",
+        "Monter ne suffit pas : des points non alignés traduisent une situation qui n'est pas proportionnelle."
+      ],
+      "regle": "Une situation de proportionnalité est représentée par des points alignés avec l'origine du repère. Réciproquement, si les points sont alignés avec l'origine, la situation est proportionnelle.",
+      "application": "Il faut les deux conditions à la fois : des points alignés, et une droite qui passe par l'origine."
+    },
+    {
+      "id": "proportionnalite-004",
+      "notion": "prop-reconnaitre",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Proportionnel ou pas ? Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Le périmètre d'un carré est proportionnel à la longueur de son côté.",
+          "vrai": true,
+          "explication": "Vrai : périmètre = 4 × côté. Le coefficient est 4."
+        },
+        {
+          "texte": "L'aire d'un carré est proportionnelle à la longueur de son côté.",
+          "vrai": false,
+          "explication": "Faux : si le côté double, l'aire est multipliée par 4."
+        },
+        {
+          "texte": "Le tableau 3 → 6 ; 5 → 10 ; 8 → 16 est un tableau de proportionnalité.",
+          "vrai": true,
+          "explication": "Vrai : on multiplie toujours par 2."
+        },
+        {
+          "texte": "Le tableau 2 → 5 ; 4 → 9 est un tableau de proportionnalité.",
+          "vrai": false,
+          "explication": "Faux : 5 ÷ 2 = 2,5 mais 9 ÷ 4 = 2,25."
+        },
+        {
+          "texte": "Dans une situation de proportionnalité, 0 correspond toujours à 0.",
+          "vrai": true,
+          "explication": "Vrai : 0 multiplié par le coefficient donne 0."
+        },
+        {
+          "texte": "L'âge d'une personne et sa taille sont proportionnels.",
+          "vrai": false,
+          "explication": "Faux : on ne mesure pas le double à 20 ans de sa taille à 10 ans."
+        },
+        {
+          "texte": "La longueur d'un cercle est proportionnelle à son rayon.",
+          "vrai": true,
+          "explication": "Vrai : longueur = 2 × π × rayon. Le coefficient est 2π."
+        },
+        {
+          "texte": "Un abonnement à 10 € plus 2 € par séance : le prix est proportionnel au nombre de séances.",
+          "vrai": false,
+          "explication": "Faux : 0 séance coûte déjà 10 €. Avec des frais fixes, ce n'est pas proportionnel."
+        }
+      ],
+      "regle": "Deux grandeurs sont proportionnelles si l'une s'obtient en multipliant l'autre par un nombre fixe. Frais fixes ou carré d'une longueur : ce n'est pas proportionnel."
+    },
+    {
+      "id": "proportionnalite-005",
+      "notion": "prop-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Pour louer une monture, l'écurie du royaume demande un dépôt de 8 écus, plus 3 écus par jour. Le prix total est-il proportionnel au nombre de jours ?",
+      "choix": [
+        "Oui, le coefficient de proportionnalité est 3",
+        "Oui, le coefficient de proportionnalité est 11",
+        "Non : 2 jours coûtent 14 écus et 4 jours coûtent 20 écus, pas le double",
+        "Non, car le prix par jour diminue avec le temps"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "3 écus par jour, c'est vrai, mais il y a aussi le dépôt de 8 écus. 2 jours coûtent 8 + 6 = 14 écus, pas 2 × 3 = 6 écus.",
+        "11 = 8 + 3, c'est le prix pour 1 jour. Mais 2 jours coûtent 14 écus, pas 22 : le coefficient n'est pas fixe.",
+        "Oui : 2 jours coûtent 8 + 2 × 3 = 14 écus et 4 jours 8 + 4 × 3 = 20 écus. Le nombre de jours double, mais pas le prix : ce n'est pas proportionnel.",
+        "Le prix par jour reste toujours 3 écus. Ce qui casse la proportionnalité, c'est le dépôt fixe de 8 écus."
+      ],
+      "regle": "Une situation avec une partie fixe (dépôt, abonnement, prise en charge) n'est pas proportionnelle : doubler une grandeur ne double pas l'autre.",
+      "application": "Prix = 8 + 3 × nombre de jours. Pour 2 jours : 14 écus ; pour 4 jours : 20 écus. 20 n'est pas le double de 14 : pas de proportionnalité."
+    },
+    {
+      "id": "proportionnalite-006",
+      "notion": "prop-quatrieme",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "5 cahiers identiques coûtent 8,50 €. Combien coûtent 7 de ces cahiers ?",
+      "choix": ["10,50 €", "11,90 €", "1,70 €", "59,50 €"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as ajouté 2 € pour 2 cahiers de plus. Mais un cahier ne coûte pas 1 € : il coûte 8,50 ÷ 5 = 1,70 €.",
+        "Oui : un cahier coûte 8,50 ÷ 5 = 1,70 €, donc 7 cahiers coûtent 7 × 1,70 = 11,90 €.",
+        "1,70 € est le prix d'un seul cahier. Il reste à multiplier par 7.",
+        "59,50 € = 8,50 × 7 : tu as multiplié par 7 sans d'abord diviser par 5. C'est le prix de 35 cahiers."
+      ],
+      "regle": "Pour calculer une quatrième proportionnelle, on peut passer par l'unité : on calcule la valeur pour 1, puis on multiplie.",
+      "application": "Pour 1 cahier : 8,50 ÷ 5 = 1,70 €. Pour 7 cahiers : 7 × 1,70 = 11,90 €."
+    },
+    {
+      "id": "proportionnalite-007",
+      "notion": "prop-quatrieme",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla t'explique sa recette : pour 4 fioles de potion d'aurore, il faut 6 plumes de phénix. Combien de plumes faut-il pour 10 fioles ?",
+      "choix": ["12 plumes", "15 plumes", "24 plumes", "Environ 6,7 plumes"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as raisonné en ajoutant : 4 → 10, c'est + 6, alors tu as ajouté 6 plumes. En proportionnalité, on multiplie, on n'ajoute pas.",
+        "Oui : 10 ÷ 4 = 2,5, donc il faut 2,5 fois plus de plumes : 6 × 2,5 = 15 plumes.",
+        "24 = 4 × 6 : tu as multiplié les deux données entre elles, ce qui n'a pas de sens ici.",
+        "6,7 vient de 4 × 10 ÷ 6 : le produit en croix est mal placé. Il faut 6 × 10 ÷ 4."
+      ],
+      "regle": "Dans une situation de proportionnalité, si une grandeur est multipliée par un nombre, l'autre est multipliée par le même nombre.",
+      "application": "On passe de 4 à 10 fioles en multipliant par 2,5. Donc on multiplie aussi les plumes par 2,5 : 6 × 2,5 = 15."
+    },
+    {
+      "id": "proportionnalite-008",
+      "notion": "prop-quatrieme",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "« 3 kg de farine coûtent 4,20 €. J'ai calculé le prix de 5 kg avec un produit en croix. Où est mon erreur ? »",
+      "lignes": [
+        "Le prix est proportionnel à la masse de farine.",
+        "Tableau : 3 kg → 4,20 € ; 5 kg → x €.",
+        "Produit en croix : x = 3 × 5 ÷ 4,20",
+        "x ≈ 3,57 €"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : le prix au kilo est fixe, donc le prix est proportionnel à la masse.",
+        "Cette ligne est juste : Bram a bien rangé les données correspondantes.",
+        "C'est bien là ! Dans le produit en croix, on multiplie les deux nombres placés en diagonale (4,20 et 5), puis on divise par le troisième (3) : x = 4,20 × 5 ÷ 3.",
+        "Cette ligne est fausse, mais seulement parce qu'elle utilise le calcul faux de la ligne 3. D'ailleurs, 5 kg ne peuvent pas coûter moins cher que 3 kg !"
+      ],
+      "regle": "Produit en croix : si a correspond à b et c correspond à x, alors x = b × c ÷ a. On multiplie les deux nombres en diagonale et on divise par le troisième.",
+      "application": "x = 4,20 × 5 ÷ 3 = 21 ÷ 3 = 7. Les 5 kg de farine coûtent 7 €."
+    },
+    {
+      "id": "proportionnalite-009",
+      "notion": "prop-quatrieme",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Ce tableau est un tableau de proportionnalité : 6 correspond à 15, et 10 correspond à un nombre manquant. Quel est ce nombre ?",
+      "choix": ["19", "25", "4", "150"],
+      "bonne_reponse": 1,
+      "explications": [
+        "19 = 15 + 4 : tu as ajouté la même chose qu'entre 6 et 10. En proportionnalité, on multiplie.",
+        "Oui : le coefficient est 15 ÷ 6 = 2,5, donc 10 × 2,5 = 25.",
+        "4 vient de 6 × 10 ÷ 15 : le produit en croix est inversé. Il faut 15 × 10 ÷ 6.",
+        "150 = 15 × 10 : il manque la division par 6."
+      ],
+      "regle": "Dans un tableau de proportionnalité, on passe d'une ligne à l'autre en multipliant par le coefficient de proportionnalité.",
+      "application": "Coefficient : 15 ÷ 6 = 2,5. Nombre manquant : 10 × 2,5 = 25."
+    },
+    {
+      "id": "proportionnalite-010",
+      "notion": "prop-quatrieme",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "La recette d'élixir de Braise pour 6 portions demande 450 g de racine de feu. Remets dans l'ordre les étapes pour trouver la masse nécessaire pour 8 portions.",
+      "elements": [
+        "La masse de racine est proportionnelle au nombre de portions.",
+        "Je range les données : 6 portions → 450 g ; 8 portions → x g.",
+        "Produit en croix : x = 450 × 8 ÷ 6.",
+        "450 × 8 = 3 600, puis 3 600 ÷ 6 = 600.",
+        "Il faut 600 g de racine de feu pour 8 portions."
+      ],
+      "explication": "On justifie d'abord la proportionnalité, on organise les données, on écrit le produit en croix, on calcule, puis on conclut avec une phrase et l'unité.",
+      "regle": "Produit en croix : si a correspond à b et c correspond à x, alors x = b × c ÷ a.",
+      "application": "x = 450 × 8 ÷ 6 = 600 g."
+    },
+    {
+      "id": "proportionnalite-011",
+      "notion": "prop-quatrieme",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au marché noir, un marchand échange 12 gemmes contre 30 écus, toujours au même tarif. Combien d'écus pour 18 gemmes ?",
+      "choix": ["36 écus", "45 écus", "7,2 écus", "540 écus"],
+      "bonne_reponse": 1,
+      "explications": [
+        "36 = 30 + 6 : tu as ajouté 6 écus parce qu'il y a 6 gemmes de plus. Mais 6 gemmes valent 15 écus, pas 6.",
+        "Oui : 18 = 12 + 6, et 6 gemmes, c'est la moitié de 12, donc 15 écus. Au total : 30 + 15 = 45 écus.",
+        "7,2 vient de 12 × 18 ÷ 30 : le calcul est inversé. Plus de gemmes doit donner plus d'écus.",
+        "540 = 30 × 18 : il manque la division par 12. C'est le prix de 216 gemmes."
+      ],
+      "regle": "Linéarité : dans une situation de proportionnalité, on peut additionner des colonnes. Si a → b et c → d, alors a + c → b + d.",
+      "application": "12 gemmes → 30 écus, donc 6 gemmes → 15 écus. 18 gemmes = 12 + 6 → 30 + 15 = 45 écus."
+    },
+    {
+      "id": "proportionnalite-012",
+      "notion": "prop-pourcentage",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien vaut 15 % de 80 ?",
+      "choix": ["12", "1 200", "65", "0,12"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 15 % de 80 = 15 ÷ 100 × 80 = 0,15 × 80 = 12.",
+        "1 200 = 15 × 80 : tu as oublié de diviser par 100.",
+        "65 = 80 − 15 : tu as enlevé 15, pas 15 %. Un pourcentage se calcule par une multiplication.",
+        "0,12 : tu as divisé par 100 une fois de trop. 0,15 × 80 = 12."
+      ],
+      "regle": "Prendre t % d'un nombre, c'est le multiplier par t ÷ 100.",
+      "application": "15 % de 80 = 0,15 × 80 = 12."
+    },
+    {
+      "id": "proportionnalite-013",
+      "notion": "prop-pourcentage",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur les 40 gardes du rempart, 14 sont des archers. Quel pourcentage des gardes sont des archers ?",
+      "choix": ["14 %", "26 %", "Environ 2,86 %", "35 %"],
+      "bonne_reponse": 3,
+      "explications": [
+        "14 est un nombre de gardes, pas un pourcentage. Il faut le comparer au total de 40.",
+        "26 = 40 − 14, c'est le nombre de gardes qui ne sont pas archers, pas un pourcentage.",
+        "2,86 vient de 40 ÷ 14 : la division est inversée. On divise la partie (14) par le total (40).",
+        "Oui : 14 ÷ 40 = 0,35, soit 35 %."
+      ],
+      "regle": "Pour exprimer une partie en pourcentage du total : on calcule partie ÷ total, puis on multiplie par 100.",
+      "application": "14 ÷ 40 = 0,35 et 0,35 × 100 = 35. Donc 35 % des gardes sont des archers."
+    },
+    {
+      "id": "proportionnalite-014",
+      "notion": "prop-pourcentage",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Pourcentages de tête : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "50 % d'un nombre, c'est sa moitié.",
+          "vrai": true,
+          "explication": "Vrai : 50 % = 50/100 = 1/2."
+        },
+        {
+          "texte": "25 % de 60, c'est 15.",
+          "vrai": true,
+          "explication": "Vrai : 25 %, c'est un quart, et 60 ÷ 4 = 15."
+        },
+        {
+          "texte": "10 % de 350, c'est 3,5.",
+          "vrai": false,
+          "explication": "Faux : 10 %, c'est diviser par 10. 350 ÷ 10 = 35."
+        },
+        {
+          "texte": "1 % de 200, c'est 2.",
+          "vrai": true,
+          "explication": "Vrai : 1 %, c'est diviser par 100. 200 ÷ 100 = 2."
+        },
+        {
+          "texte": "75 % de 40, c'est 30.",
+          "vrai": true,
+          "explication": "Vrai : 75 %, ce sont les trois quarts. 40 ÷ 4 × 3 = 30."
+        },
+        {
+          "texte": "20 % de 45, c'est 4,5.",
+          "vrai": false,
+          "explication": "Faux : 20 %, c'est un cinquième. 45 ÷ 5 = 9."
+        },
+        {
+          "texte": "Prendre 30 % d'un nombre, c'est le multiplier par 0,3.",
+          "vrai": true,
+          "explication": "Vrai : 30 % = 30 ÷ 100 = 0,3."
+        },
+        {
+          "texte": "200 % d'un nombre, c'est le double de ce nombre.",
+          "vrai": true,
+          "explication": "Vrai : 200 % = 200 ÷ 100 = 2."
+        },
+        {
+          "texte": "5 % de 80, c'est 16.",
+          "vrai": false,
+          "explication": "Faux : 10 % de 80 = 8, donc 5 % de 80 = 4."
+        },
+        {
+          "texte": "Prendre 3 % d'un nombre, c'est le multiplier par 0,3.",
+          "vrai": false,
+          "explication": "Faux : 3 % = 3 ÷ 100 = 0,03. Multiplier par 0,3, c'est prendre 30 %."
+        }
+      ],
+      "regle": "Prendre t % d'un nombre, c'est le multiplier par t ÷ 100. Repères : 10 % = diviser par 10 ; 25 % = un quart ; 50 % = la moitié ; 75 % = les trois quarts."
+    },
+    {
+      "id": "proportionnalite-015",
+      "notion": "prop-pourcentage",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un collège compte 650 élèves, dont 52 % de filles. Combien y a-t-il de filles ?",
+      "choix": ["312", "338", "1 250", "33 800"],
+      "bonne_reponse": 1,
+      "explications": [
+        "312 = 48 % de 650 : c'est le nombre de garçons. Tu as calculé le complément.",
+        "Oui : 52 % de 650 = 0,52 × 650 = 338.",
+        "1 250 = 650 ÷ 0,52 : tu as divisé au lieu de multiplier. Le nombre de filles ne peut pas dépasser le nombre d'élèves.",
+        "33 800 = 650 × 52 : tu as oublié de diviser par 100."
+      ],
+      "regle": "Pour calculer t % d'une quantité, on la multiplie par t ÷ 100.",
+      "application": "Filles : 0,52 × 650 = 338."
+    },
+    {
+      "id": "proportionnalite-016",
+      "notion": "prop-pourcentage",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "« Grimbold a vendu 18 de ses 24 lanternes. J'ai calculé le pourcentage de lanternes vendues. Où est mon erreur ? »",
+      "lignes": [
+        "Je cherche quelle part représentent les 18 lanternes vendues sur les 24.",
+        "Je calcule le quotient 24 ÷ 18.",
+        "24 ÷ 18 ≈ 1,33",
+        "Grimbold a vendu environ 133 % de ses lanternes."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : on compare bien la partie (18) au total (24).",
+        "C'est bien là ! Bram a inversé : on divise la partie par le total, donc 18 ÷ 24, et non 24 ÷ 18.",
+        "Le calcul est juste, mais il découle de l'erreur de la ligne 2 : ce n'est pas le bon quotient.",
+        "Cette conclusion découle de l'erreur. Un indice qu'il y a un problème : on ne peut pas vendre plus de 100 % de ses lanternes !"
+      ],
+      "regle": "Pourcentage d'une partie = partie ÷ total × 100. Une partie d'un total représente toujours au plus 100 %.",
+      "application": "18 ÷ 24 = 0,75, soit 75 %. Grimbold a vendu 75 % de ses lanternes."
+    },
+    {
+      "id": "proportionnalite-017",
+      "notion": "prop-pourcentage",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une potion contient 12 % d'essence d'aurore. Quel volume de potion faut-il préparer pour qu'elle contienne 30 mL d'essence d'aurore ?",
+      "choix": ["3,6 mL", "250 mL", "360 mL", "42 mL"],
+      "bonne_reponse": 1,
+      "explications": [
+        "3,6 mL, c'est 12 % de 30 mL. Mais ici, 30 mL est la partie, pas le total.",
+        "Oui : 12 % du volume total vaut 30 mL. Volume × 0,12 = 30, donc volume = 30 ÷ 0,12 = 250 mL.",
+        "360 = 30 × 12 : il manque la division par 100. Vérifie : 12 % de 360 mL, c'est 43,2 mL, pas 30 mL.",
+        "42 = 30 + 12 : on n'ajoute pas un pourcentage à une quantité."
+      ],
+      "regle": "Si t % d'une quantité inconnue vaut une valeur connue, alors quantité × t/100 = valeur, donc quantité = valeur ÷ (t/100).",
+      "application": "Volume × 0,12 = 30, donc volume = 30 ÷ 0,12 = 250 mL. Vérification : 12 % de 250 = 30."
+    },
+    {
+      "id": "proportionnalite-018",
+      "notion": "prop-pourcentage",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Sur 250 votants, 90 ont voté pour un projet. Remets dans l'ordre les étapes pour trouver le pourcentage de votes pour.",
+      "elements": [
+        "On repère la partie (90) et le total (250).",
+        "On écrit le quotient 90 ÷ 250.",
+        "On calcule : 90 ÷ 250 = 0,36.",
+        "On multiplie par 100 : 0,36 × 100 = 36.",
+        "Conclusion : 36 % des votants ont voté pour le projet."
+      ],
+      "explication": "On identifie la partie et le total, on divise la partie par le total, puis on multiplie par 100 pour obtenir un pourcentage.",
+      "regle": "Pourcentage d'une partie = partie ÷ total × 100.",
+      "application": "90 ÷ 250 × 100 = 36, soit 36 %."
+    },
+    {
+      "id": "proportionnalite-019",
+      "notion": "prop-echelle",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur ta carte au trésor, l'échelle est 1/50 000. Deux tours de guet sont à 6 cm l'une de l'autre sur la carte. Quelle est leur distance réelle ?",
+      "choix": ["3 km", "30 km", "300 m", "50 006 cm"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 6 × 50 000 = 300 000 cm, et 300 000 cm = 3 000 m = 3 km.",
+        "Le calcul 6 × 50 000 = 300 000 cm est bon, mais la conversion est fausse : 100 000 cm = 1 km, donc 300 000 cm = 3 km.",
+        "La conversion est fausse : 300 000 cm = 3 000 m, pas 300 m (1 m = 100 cm).",
+        "On n'ajoute pas l'échelle : on multiplie. 1 cm sur la carte représente 50 000 cm en réalité."
+      ],
+      "regle": "À l'échelle 1/n, 1 cm sur le plan représente n cm en réalité. Distance réelle = distance sur le plan × n, dans la même unité.",
+      "application": "6 cm × 50 000 = 300 000 cm = 3 km."
+    },
+    {
+      "id": "proportionnalite-020",
+      "notion": "prop-echelle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Sur un plan à l'échelle 1/200, une pièce mesure 2,5 cm de long. Quelle est sa longueur réelle ?",
+      "choix": ["50 m", "5 m", "0,5 m", "80 cm"],
+      "bonne_reponse": 1,
+      "explications": [
+        "2,5 × 200 = 500 cm, et 500 cm = 5 m, pas 50 m. Attention à la conversion : 1 m = 100 cm.",
+        "Oui : 2,5 × 200 = 500 cm = 5 m.",
+        "500 cm = 5 m, pas 0,5 m : tu as divisé par 1 000 au lieu de 100.",
+        "80 = 200 ÷ 2,5 : on divise l'échelle par la mesure, ce qui n'a pas de sens. On multiplie la mesure sur le plan par 200."
+      ],
+      "regle": "À l'échelle 1/n : longueur réelle = longueur sur le plan × n (dans la même unité), puis on convertit si besoin.",
+      "application": "2,5 cm × 200 = 500 cm = 5 m."
+    },
+    {
+      "id": "proportionnalite-021",
+      "notion": "prop-echelle",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la carte du royaume, le grand rempart, long de 120 m, est représenté par un segment de 6 cm. Quelle est l'échelle de la carte ?",
+      "choix": ["1/20", "1/200", "1/2 000", "1/72 000"],
+      "bonne_reponse": 2,
+      "explications": [
+        "1/20 vient de 120 ÷ 6 sans conversion : les deux longueurs doivent être dans la même unité. 120 m = 12 000 cm.",
+        "Il y a une erreur de conversion : 120 m = 12 000 cm, pas 1 200 cm.",
+        "Oui : 120 m = 12 000 cm, et 12 000 ÷ 6 = 2 000. 1 cm sur la carte représente 2 000 cm en réalité.",
+        "72 000 = 12 000 × 6 : il faut diviser la longueur réelle par la longueur sur la carte, pas multiplier."
+      ],
+      "regle": "Échelle = longueur sur le plan ÷ longueur réelle, les deux longueurs étant exprimées dans la même unité. On l'écrit sous la forme 1/n.",
+      "application": "6 cm ÷ 12 000 cm = 1/2 000. L'échelle est 1/2 000."
+    },
+    {
+      "id": "proportionnalite-022",
+      "notion": "prop-echelle",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "« Sur la carte d'Orla, à l'échelle 1/25 000, j'ai cherché la distance entre le pont et le moulin, qui sont à 2 km l'un de l'autre en réalité. Où est mon erreur ? »",
+      "lignes": [
+        "2 km = 200 000 cm.",
+        "Sur la carte, les distances sont 25 000 fois plus petites.",
+        "200 000 ÷ 25 000 = 80",
+        "Sur la carte, le pont et le moulin sont à 80 cm l'un de l'autre."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 2 km = 2 000 m = 200 000 cm.",
+        "Cette ligne est juste : à l'échelle 1/25 000, on divise les distances réelles par 25 000.",
+        "C'est bien là ! 200 000 ÷ 25 000 = 8, pas 80. Astuce : 25 000 × 8 = 200 000.",
+        "Cette conclusion découle de l'erreur de calcul. Une carte où 2 km font 80 cm serait d'ailleurs énorme."
+      ],
+      "regle": "À l'échelle 1/n : distance sur le plan = distance réelle ÷ n, les deux distances étant dans la même unité.",
+      "application": "200 000 cm ÷ 25 000 = 8 cm. Sur la carte, ils sont à 8 cm."
+    },
+    {
+      "id": "proportionnalite-023",
+      "notion": "prop-echelle",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Échelles : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "À l'échelle 1/100, 1 cm sur le plan représente 1 m en réalité.",
+          "vrai": true,
+          "explication": "Vrai : 1 cm représente 100 cm, soit 1 m."
+        },
+        {
+          "texte": "À l'échelle 1/1 000 000, 1 cm représente 10 km.",
+          "vrai": true,
+          "explication": "Vrai : 1 000 000 cm = 10 000 m = 10 km."
+        },
+        {
+          "texte": "À l'échelle 1/10 000, 5 cm représentent 500 m.",
+          "vrai": true,
+          "explication": "Vrai : 5 × 10 000 = 50 000 cm = 500 m."
+        },
+        {
+          "texte": "Une maquette à l'échelle 1/50 est plus grande que l'objet réel.",
+          "vrai": false,
+          "explication": "Faux : elle est 50 fois plus petite."
+        },
+        {
+          "texte": "À l'échelle 1/20 000, 1 cm représente 20 km.",
+          "vrai": false,
+          "explication": "Faux : 20 000 cm = 200 m."
+        },
+        {
+          "texte": "Pour utiliser une échelle, les longueurs doivent être dans la même unité.",
+          "vrai": true,
+          "explication": "Vrai : l'échelle compare deux longueurs exprimées dans la même unité."
+        },
+        {
+          "texte": "Sur un plan à l'échelle 1/500, un mur de 10 m mesure 5 cm.",
+          "vrai": false,
+          "explication": "Faux : 10 m = 1 000 cm et 1 000 ÷ 500 = 2 cm."
+        },
+        {
+          "texte": "Une échelle 2/1 correspond à un agrandissement.",
+          "vrai": true,
+          "explication": "Vrai : les longueurs du dessin sont 2 fois plus grandes que les vraies."
+        },
+        {
+          "texte": "À l'échelle 1/50 000, 2 cm représentent 100 m.",
+          "vrai": false,
+          "explication": "Faux : 2 × 50 000 = 100 000 cm = 1 km."
+        }
+      ],
+      "regle": "À l'échelle 1/n, 1 cm sur le plan représente n cm en réalité. Repères : 100 cm = 1 m ; 100 000 cm = 1 km."
+    },
+    {
+      "id": "proportionnalite-024",
+      "notion": "prop-ratio",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold et Orla se partagent 140 écus dans le ratio 3 : 4 (3 parts pour Grimbold, 4 pour Orla). Combien reçoit Grimbold ?",
+      "choix": ["105 écus", "20 écus", "70 écus", "60 écus"],
+      "bonne_reponse": 3,
+      "explications": [
+        "105 = 3/4 de 140. Mais le total n'est pas fait de 4 parts : il y en a 3 + 4 = 7.",
+        "20 écus, c'est la valeur d'une seule part (140 ÷ 7). Grimbold en reçoit 3.",
+        "70 écus, c'est la moitié : ce serait le cas avec un ratio 1 : 1, pas 3 : 4.",
+        "Oui : il y a 3 + 4 = 7 parts. Une part vaut 140 ÷ 7 = 20 écus, donc Grimbold reçoit 3 × 20 = 60 écus (et Orla 80)."
+      ],
+      "regle": "Pour partager une quantité selon le ratio a : b, on la divise en a + b parts égales. La première personne reçoit a parts, la seconde b parts.",
+      "application": "7 parts de 140 ÷ 7 = 20 écus. Grimbold : 3 × 20 = 60 écus ; Orla : 4 × 20 = 80 écus. Vérification : 60 + 80 = 140."
+    },
+    {
+      "id": "proportionnalite-025",
+      "notion": "prop-ratio",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Deux nombres a et b sont dans le ratio 2 : 5, et a = 8. Que vaut b ?",
+      "choix": ["11", "20", "3,2", "40"],
+      "bonne_reponse": 1,
+      "explications": [
+        "11 = 8 + 3 : tu as ajouté l'écart entre 2 et 5. Un ratio se traite par multiplication.",
+        "Oui : a/2 = b/5. Ici a/2 = 8/2 = 4, donc b = 5 × 4 = 20.",
+        "3,2 = 8 × 2 ÷ 5 : le calcul est inversé. Comme 5 > 2, b doit être plus grand que a.",
+        "40 = 8 × 5 : il faut d'abord diviser 8 par 2 pour trouver la valeur d'une part."
+      ],
+      "regle": "a et b sont dans le ratio 2 : 5 signifie que a/2 = b/5 : a vaut 2 parts et b vaut 5 parts de même taille.",
+      "application": "Une part vaut 8 ÷ 2 = 4. Donc b = 5 × 4 = 20."
+    },
+    {
+      "id": "proportionnalite-026",
+      "notion": "prop-ratio",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Trois aventuriers se partagent un butin de 250 gemmes dans le ratio 2 : 3 : 5. Remets les étapes dans l'ordre.",
+      "elements": [
+        "On repère le ratio 2 : 3 : 5 et le total de 250 gemmes.",
+        "On compte les parts : 2 + 3 + 5 = 10 parts.",
+        "Une part vaut 250 ÷ 10 = 25 gemmes.",
+        "Les aventuriers reçoivent 2 × 25 = 50, 3 × 25 = 75 et 5 × 25 = 125 gemmes.",
+        "Vérification : 50 + 75 + 125 = 250."
+      ],
+      "explication": "On compte d'abord le nombre total de parts, on calcule la valeur d'une part, on multiplie pour chaque aventurier, et on vérifie que la somme redonne le total.",
+      "regle": "Pour partager selon le ratio a : b : c, on divise le total par a + b + c pour obtenir une part, puis on multiplie par a, b et c.",
+      "application": "250 ÷ 10 = 25 gemmes par part, d'où 50, 75 et 125 gemmes."
+    },
+    {
+      "id": "proportionnalite-027",
+      "notion": "prop-ratio",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "« Il fallait partager 72 € entre Léa et Tom dans le ratio 5 : 3. Où est mon erreur ? »",
+      "lignes": [
+        "Le ratio 5 : 3 signifie 5 parts pour Léa et 3 parts pour Tom.",
+        "Nombre total de parts : 5 × 3 = 15.",
+        "Une part vaut 72 ÷ 15 = 4,80 €.",
+        "Léa reçoit 5 × 4,80 = 24 € et Tom 3 × 4,80 = 14,40 €."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : c'est le sens du ratio 5 : 3.",
+        "C'est bien là ! Le nombre total de parts est 5 + 3 = 8 : on additionne les parts, on ne les multiplie pas.",
+        "Le calcul 72 ÷ 15 = 4,80 est juste, mais il découle de l'erreur : il fallait diviser par 8.",
+        "Ces montants découlent de l'erreur. Vérification : 24 + 14,40 = 38,40 €, pas 72 € !"
+      ],
+      "regle": "Pour partager selon le ratio a : b, le nombre total de parts est a + b. On vérifie à la fin que la somme des parts redonne le total.",
+      "application": "8 parts : 72 ÷ 8 = 9 €. Léa : 5 × 9 = 45 € ; Tom : 3 × 9 = 27 €. Vérification : 45 + 27 = 72."
+    },
+    {
+      "id": "proportionnalite-028",
+      "notion": "prop-ratio",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la garnison d'Orla, archers et lanciers sont dans le ratio 4 : 3. Il y a 12 archers. Combien y a-t-il de soldats en tout ?",
+      "choix": ["9", "21", "28", "19"],
+      "bonne_reponse": 1,
+      "explications": [
+        "9, c'est le nombre de lanciers seulement. La question porte sur tous les soldats.",
+        "Oui : 12 archers = 4 parts, donc une part = 3 soldats. Lanciers : 3 × 3 = 9. Total : 12 + 9 = 21.",
+        "28 = 7 × 4 : tu as pris 4 soldats par part, comme si les 12 archers faisaient 3 parts. Mais les archers correspondent au 4 du ratio.",
+        "19 = 12 + 7 : tu as ajouté le nombre de parts au nombre d'archers."
+      ],
+      "regle": "Si deux quantités sont dans le ratio a : b et qu'on connaît la première, une part vaut première quantité ÷ a ; la seconde vaut b parts.",
+      "application": "Une part : 12 ÷ 4 = 3. Lanciers : 3 × 3 = 9. Total : 12 + 9 = 21 soldats (soit 7 parts de 3)."
+    }
+  ]
+}

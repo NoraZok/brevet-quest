@@ -1,0 +1,43 @@
+{
+  "zone": "maths-arithmetique",
+  "titre": "Divisibilité et nombres premiers",
+  "regles": [
+    {
+      "titre": "Multiples et diviseurs",
+      "texte": "a est un **multiple** de b, et b un **diviseur** de a, quand **a = b × k** avec k entier : 84 = 12 × 7, donc 12 divise 84. **Critères** : par 2 si le chiffre des unités est pair ; par 5 s'il finit par 0 ou 5 ; par 10 s'il finit par 0 ; par 3 ou par 9 si la **somme des chiffres** est divisible par 3 ou par 9."
+    },
+    {
+      "titre": "Nombres premiers",
+      "texte": "Un nombre **premier** a **exactement deux diviseurs** : 1 et lui-même. **1 n'est pas premier**, **2 est le seul premier pair**. Jusqu'à 30 : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29. Pour tester un nombre, essaie 2, 3, 5, 7, 11… tant que le carré du diviseur testé ne dépasse pas le nombre."
+    },
+    {
+      "titre": "Décomposition en facteurs premiers",
+      "texte": "Tout entier ≥ 2 s'écrit comme un **produit de nombres premiers**, de façon **unique** (à l'ordre près) : 252 = 2² × 3² × 7. Vérifie que **chaque facteur est premier** (15 ou 9 ne le sont pas)."
+    },
+    {
+      "titre": "Fraction irréductible",
+      "texte": "Une fraction est **irréductible** quand numérateur et dénominateur n'ont que **1 comme diviseur commun**. On décompose les deux nombres et on simplifie par **tous** les facteurs communs : 84/126 = (2 × 3 × 7 × 2)/(2 × 3 × 7 × 3) = 2/3."
+    },
+    {
+      "titre": "Problèmes de partage",
+      "texte": "Pour faire des lots identiques sans reste, le nombre de lots est un **diviseur commun**. Le maximum de lots est le **plus grand diviseur commun** : on prend les facteurs premiers communs avec le **plus petit exposant**. Pour des événements qui se répètent, on cherche un **multiple commun**."
+    }
+  ],
+  "methode": [
+    "Décompose chaque nombre en produit de facteurs premiers en divisant par 2, 3, 5, 7… tant que c'est possible.",
+    "Repère les facteurs premiers communs aux deux décompositions.",
+    "Multiplie ces facteurs communs, chacun avec le plus petit exposant : tu obtiens le plus grand diviseur commun.",
+    "Utilise-le pour simplifier une fraction ou pour trouver le nombre maximal de lots.",
+    "Vérifie le résultat : le quotient de chaque nombre par ce diviseur doit être entier."
+  ],
+  "exemple": {
+    "enonce": "Rends la fraction 72/120 irréductible.",
+    "solution": [
+      "72 = 2³ × 3² et 120 = 2³ × 3 × 5.",
+      "Facteurs communs : 2³ et 3, soit 2³ × 3 = 24.",
+      "72/120 = (24 × 3)/(24 × 5) = 3/5.",
+      "3 et 5 sont premiers et différents : 3/5 est irréductible."
+    ]
+  },
+  "piege": "Croire qu'un nombre impair est forcément premier : 91 = 7 × 13, 51 = 3 × 17 et 119 = 7 × 17 ne sont pas premiers. Autre piège : s'arrêter trop tôt dans une décomposition (150 = 2 × 5 × 15 n'est pas fini, car 15 = 3 × 5)."
+}

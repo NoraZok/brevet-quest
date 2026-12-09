@@ -1,0 +1,516 @@
+{
+  "zone": "maths-equations",
+  "questions": [
+    {
+      "id": "equations-001",
+      "notion": "eq-tester",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces nombres est solution de l'équation 2x + 5 = 11 ?",
+      "choix": ["8", "3", "6", "5,5"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Pour x = 8 : 2 × 8 + 5 = 21, pas 11.",
+        "Oui : 2 × 3 + 5 = 6 + 5 = 11. L'égalité est vraie.",
+        "6 est la valeur de 2x, pas de x. Pour x = 6 : 2 × 6 + 5 = 17, pas 11.",
+        "5,5, c'est 11 ÷ 2 : tu as oublié le + 5. Pour x = 5,5 : 2 × 5,5 + 5 = 16, pas 11."
+      ],
+      "regle": "Un nombre est solution d'une équation si, en remplaçant l'inconnue par ce nombre, l'égalité est vraie.",
+      "application": "Pour x = 3 : 2 × 3 + 5 = 11. Les deux membres sont égaux, donc 3 est solution."
+    },
+    {
+      "id": "equations-002",
+      "notion": "eq-tester",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le nombre −2 est-il solution de l'équation x² + 3x = −2 ?",
+      "choix": [
+        "Non, car (−2)² + 3 × (−2) = −4 − 6 = −10.",
+        "Oui, car (−2)² + 3 × (−2) = 4 − 6 = −2.",
+        "Non, car (−2)² + 3 × (−2) = 4 + 6 = 10.",
+        "On ne peut pas savoir sans résoudre l'équation."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "(−2)² = (−2) × (−2) = +4, pas −4. Un carré n'est jamais négatif.",
+        "Oui : (−2)² = 4 et 3 × (−2) = −6, donc 4 − 6 = −2. On retrouve le membre de droite.",
+        "3 × (−2) = −6, pas +6 : un positif fois un négatif donne un négatif.",
+        "Pas besoin de résoudre : il suffit de remplacer x par −2 et de vérifier si l'égalité est vraie."
+      ],
+      "regle": "Pour tester un nombre, on le remplace dans chaque membre (entre parenthèses s'il est négatif) et on compare les deux résultats.",
+      "application": "Membre de gauche : (−2)² + 3 × (−2) = 4 − 6 = −2. Membre de droite : −2. Ils sont égaux, donc −2 est solution."
+    },
+    {
+      "id": "equations-003",
+      "notion": "eq-tester",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold note x le prix d'une épée en écus. Il affirme que 3x − 4 = 2x + 6. Quel prix rend son égalité vraie ?",
+      "choix": ["2 écus", "6 écus", "10 écus", "4 écus"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Pour x = 2 : à gauche 3 × 2 − 4 = 2, à droite 2 × 2 + 6 = 10. Ce n'est pas égal.",
+        "Pour x = 6 : à gauche 3 × 6 − 4 = 14, à droite 2 × 6 + 6 = 18. Ce n'est pas égal.",
+        "Oui : à gauche 3 × 10 − 4 = 26, à droite 2 × 10 + 6 = 26. L'égalité est vraie.",
+        "Pour x = 4 : à gauche 3 × 4 − 4 = 8, à droite 2 × 4 + 6 = 14. Ce n'est pas égal."
+      ],
+      "regle": "Un nombre est solution si les deux membres de l'équation prennent la même valeur quand on remplace l'inconnue par ce nombre.",
+      "application": "Pour x = 10 : 3 × 10 − 4 = 26 et 2 × 10 + 6 = 26. Le prix est 10 écus."
+    },
+    {
+      "id": "equations-004",
+      "notion": "eq-tester",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "3 est solution de x + 4 = 7.", "vrai": true, "explication": "Vrai : 3 + 4 = 7." },
+        { "texte": "5 est solution de 2x = 25.", "vrai": false, "explication": "Faux : 2 × 5 = 10, pas 25." },
+        { "texte": "0 est solution de 7x = 0.", "vrai": true, "explication": "Vrai : 7 × 0 = 0." },
+        { "texte": "−1 est solution de x + 1 = 0.", "vrai": true, "explication": "Vrai : −1 + 1 = 0." },
+        { "texte": "4 est solution de 3x − 2 = 14.", "vrai": false, "explication": "Faux : 3 × 4 − 2 = 10, pas 14." },
+        { "texte": "2 est solution de x² = 4.", "vrai": true, "explication": "Vrai : 2² = 4." },
+        { "texte": "−3 est solution de 2x + 6 = 12.", "vrai": false, "explication": "Faux : 2 × (−3) + 6 = 0, pas 12." },
+        { "texte": "10 est solution de x ÷ 2 = 5.", "vrai": true, "explication": "Vrai : 10 ÷ 2 = 5." },
+        { "texte": "1 est solution de 5x − 5 = 5.", "vrai": false, "explication": "Faux : 5 × 1 − 5 = 0, pas 5." },
+        { "texte": "6 est solution de 4x = x + 12.", "vrai": false, "explication": "Faux : à gauche 24, à droite 18." }
+      ],
+      "regle": "Un nombre est solution d'une équation si l'égalité est vraie quand on remplace l'inconnue par ce nombre."
+    },
+    {
+      "id": "equations-005",
+      "notion": "eq-tester",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Orla m'a demandé si 4 est solution de 5x − 3 = 2x + 9. Voici ma vérification. Où est mon erreur ?",
+      "lignes": [
+        "Je remplace x par 4 dans chaque membre.",
+        "Membre de gauche : 5 × 4 − 3 = 20 − 3 = 17",
+        "Membre de droite : 2 × 4 + 9 = 2 × 13 = 26",
+        "17 ≠ 26, donc 4 n'est pas solution."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est la bonne méthode.",
+        "Cette ligne est juste : 5 × 4 = 20 et 20 − 3 = 17.",
+        "C'est ici ! J'ai additionné 4 + 9 avant de multiplier. La multiplication est prioritaire : 2 × 4 + 9 = 8 + 9 = 17.",
+        "Cette conclusion découle de l'erreur précédente. En fait, les deux membres valent 17 : 4 est solution."
+      ],
+      "regle": "Pour tester un nombre, on calcule chaque membre en respectant les priorités : la multiplication avant l'addition.",
+      "application": "À gauche : 5 × 4 − 3 = 17. À droite : 2 × 4 + 9 = 17. Les deux membres sont égaux : 4 est solution."
+    },
+    {
+      "id": "equations-006",
+      "notion": "eq-tester",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces nombres est solution de l'équation 4 − x = 2x + 13 ?",
+      "choix": ["3", "9", "−1", "−3"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Pour x = 3 : à gauche 4 − 3 = 1, à droite 2 × 3 + 13 = 19. Ce n'est pas égal.",
+        "Pour x = 9 : à gauche 4 − 9 = −5, à droite 2 × 9 + 13 = 31. Ce n'est pas égal.",
+        "Pour x = −1 : à gauche 4 − (−1) = 5, à droite 2 × (−1) + 13 = 11. Ce n'est pas égal.",
+        "Oui : à gauche 4 − (−3) = 7, à droite 2 × (−3) + 13 = −6 + 13 = 7. L'égalité est vraie."
+      ],
+      "regle": "Pour tester un nombre négatif, on le remplace entre parenthèses dans chaque membre, puis on compare.",
+      "application": "Pour x = −3 : 4 − (−3) = 7 et 2 × (−3) + 13 = 7. Donc −3 est solution."
+    },
+    {
+      "id": "equations-007",
+      "notion": "eq-tester",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au sommet de sa tour, Orla affirme que 1,5 est solution de l'équation 4x − 1 = 5. A-t-elle raison ?",
+      "choix": [
+        "Non, car 4 × 1,5 − 1 = 4 × 0,5 = 2.",
+        "Oui, car 4 × 1,5 − 1 = 6 − 1 = 5.",
+        "Non, car une solution est toujours un nombre entier."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as soustrait 1 avant de multiplier. La multiplication est prioritaire : 4 × 1,5 = 6, puis 6 − 1 = 5.",
+        "Oui : 4 × 1,5 = 6, puis 6 − 1 = 5. L'égalité est vraie, Orla a raison.",
+        "Une solution peut être un nombre décimal, une fraction ou un nombre négatif."
+      ],
+      "regle": "Un nombre (entier, décimal, négatif…) est solution si l'égalité est vraie quand on remplace l'inconnue par ce nombre.",
+      "application": "4 × 1,5 − 1 = 6 − 1 = 5 : l'égalité est vraie, donc 1,5 est solution."
+    },
+    {
+      "id": "equations-008",
+      "notion": "eq-simple",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Résous l'équation 3x + 7 = 22.",
+      "choix": ["x = 15", "x = 29/3", "x = 45", "x = 5"],
+      "bonne_reponse": 3,
+      "explications": [
+        "15 est la valeur de 3x. Il reste à diviser par 3 : x = 5.",
+        "29/3 vient de 22 + 7 : pour faire disparaître + 7, on soustrait 7, on n'ajoute pas.",
+        "45 vient de 15 × 3 : pour isoler x dans 3x = 15, on divise par 3, on ne multiplie pas.",
+        "Oui : 3x = 22 − 7 = 15, puis x = 15 ÷ 3 = 5. Vérification : 3 × 5 + 7 = 22."
+      ],
+      "regle": "Pour résoudre ax + b = c : on soustrait b aux deux membres, puis on divise les deux membres par a.",
+      "application": "3x + 7 = 22, donc 3x = 15, donc x = 15 ÷ 3 = 5."
+    },
+    {
+      "id": "equations-009",
+      "notion": "eq-simple",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Résous l'équation −4x = 20.",
+      "choix": ["x = 5", "x = −5", "x = 24", "x = 16"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Erreur de signe : −4 × 5 = −20, pas 20. On divise par −4 : 20 ÷ (−4) = −5.",
+        "Oui : x = 20 ÷ (−4) = −5. Vérification : −4 × (−5) = 20.",
+        "24 vient de 20 + 4 : −4x veut dire −4 × x, on divise donc par −4, on n'ajoute pas 4.",
+        "16 vient de 20 − 4 : −4x est un produit, on divise par −4."
+      ],
+      "regle": "Pour résoudre ax = c (avec a non nul), on divise les deux membres par a, en gardant son signe : x = c ÷ a.",
+      "application": "−4x = 20, donc x = 20 ÷ (−4) = −5."
+    },
+    {
+      "id": "equations-010",
+      "notion": "eq-simple",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Résous l'équation x ÷ 4 − 2 = 3.",
+      "choix": ["x = 20", "x = 1,25", "x = 4"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : x ÷ 4 = 3 + 2 = 5, donc x = 5 × 4 = 20. Vérification : 20 ÷ 4 − 2 = 5 − 2 = 3.",
+        "1,25, c'est 5 ÷ 4 : pour annuler une division par 4, on multiplie par 4.",
+        "4 vient de x ÷ 4 = 3 − 2 = 1 : pour faire disparaître − 2, on ajoute 2 aux deux membres."
+      ],
+      "regle": "Pour isoler x, on fait l'opération inverse des deux côtés : on annule une soustraction par une addition, une division par une multiplication.",
+      "application": "x ÷ 4 − 2 = 3, donc x ÷ 4 = 5, donc x = 20."
+    },
+    {
+      "id": "equations-011",
+      "notion": "eq-simple",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Le grimoire du sanctuaire demande de résoudre 5x − 8 = 12. Où est mon erreur ?",
+      "lignes": [
+        "5x − 8 + 8 = 12 + 8",
+        "5x = 20",
+        "x = 20 − 5",
+        "x = 15"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : on ajoute 8 aux deux membres.",
+        "Cette ligne est juste : −8 + 8 = 0 et 12 + 8 = 20.",
+        "C'est ici ! 5x veut dire 5 × x : on divise par 5, on ne soustrait pas 5. x = 20 ÷ 5.",
+        "Ce résultat découle de l'erreur précédente. La bonne solution est x = 4. Vérification : 5 × 4 − 8 = 12."
+      ],
+      "regle": "Pour isoler x dans ax = c, on divise les deux membres par a.",
+      "application": "5x = 20, donc x = 20 ÷ 5 = 4."
+    },
+    {
+      "id": "equations-012",
+      "notion": "eq-simple",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes de la résolution de 7 − 2x = 15.",
+      "elements": [
+        "7 − 2x = 15",
+        "−2x = 15 − 7",
+        "−2x = 8",
+        "x = 8 ÷ (−2)",
+        "x = −4"
+      ],
+      "explication": "On retire 7 aux deux membres, on calcule, puis on divise par −2. Vérification : 7 − 2 × (−4) = 7 + 8 = 15.",
+      "regle": "Pour résoudre ax + b = c : on soustrait b aux deux membres, puis on divise par a (en gardant son signe).",
+      "application": "−2x = 8, donc x = 8 ÷ (−2) = −4."
+    },
+    {
+      "id": "equations-013",
+      "notion": "eq-simple",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le pont-levis s'abaisse si tu trouves x tel que 6x + 2,5 = 17,5. Quelle est la valeur de x ?",
+      "choix": ["x = 15", "x = 2,5", "x = 90"],
+      "bonne_reponse": 1,
+      "explications": [
+        "15 est la valeur de 6x. Il reste à diviser par 6.",
+        "Oui : 6x = 17,5 − 2,5 = 15, donc x = 15 ÷ 6 = 2,5. Vérification : 6 × 2,5 + 2,5 = 15 + 2,5 = 17,5.",
+        "90 vient de 15 × 6 : pour isoler x dans 6x = 15, on divise par 6."
+      ],
+      "regle": "Pour résoudre ax + b = c : on soustrait b aux deux membres, puis on divise par a.",
+      "application": "6x = 17,5 − 2,5 = 15, donc x = 15 ÷ 6 = 2,5."
+    },
+    {
+      "id": "equations-014",
+      "notion": "eq-simple",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Si x + 5 = 9, alors x = 4.", "vrai": true, "explication": "Vrai : x = 9 − 5 = 4." },
+        { "texte": "Si 3x = 12, alors x = 9.", "vrai": false, "explication": "Faux : on divise par 3, x = 4." },
+        { "texte": "Si x − 2 = 6, alors x = 8.", "vrai": true, "explication": "Vrai : x = 6 + 2 = 8." },
+        { "texte": "Si −x = 7, alors x = 7.", "vrai": false, "explication": "Faux : x = −7." },
+        { "texte": "Si 2x + 1 = 11, alors x = 5.", "vrai": true, "explication": "Vrai : 2x = 10, donc x = 5." },
+        { "texte": "Si x ÷ 3 = 4, alors x = 12.", "vrai": true, "explication": "Vrai : x = 4 × 3 = 12." },
+        { "texte": "Si 5x = 0, alors x = 5.", "vrai": false, "explication": "Faux : x = 0 ÷ 5 = 0." },
+        { "texte": "Si 4x − 4 = 0, alors x = 1.", "vrai": true, "explication": "Vrai : 4x = 4, donc x = 1." },
+        { "texte": "Si 10 − x = 3, alors x = 13.", "vrai": false, "explication": "Faux : x = 10 − 3 = 7." },
+        { "texte": "Si 2x = 7, alors x = 5.", "vrai": false, "explication": "Faux : x = 7 ÷ 2 = 3,5." }
+      ],
+      "regle": "On peut ajouter ou soustraire un même nombre aux deux membres, et les multiplier ou les diviser par un même nombre non nul, sans changer les solutions."
+    },
+    {
+      "id": "equations-015",
+      "notion": "eq-deux-membres",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Résous l'équation 5x + 3 = 2x + 15.",
+      "choix": ["x = 4", "x = 6", "x = 12/7", "x = −4"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 5x − 2x = 15 − 3, donc 3x = 12 et x = 4. Vérification : 23 = 23.",
+        "6 vient de 3x = 15 + 3 = 18 : pour retirer + 3, on soustrait 3 aux deux membres, on n'ajoute pas.",
+        "12/7 vient de 5x + 2x : pour faire passer 2x à gauche, on soustrait 2x aux deux membres. Cela donne 3x.",
+        "Erreur de signe : 3x = 12 donne x = 4, positif. Vérification : 5 × 4 + 3 = 23 et 2 × 4 + 15 = 23."
+      ],
+      "regle": "Quand l'inconnue est des deux côtés, on regroupe les termes en x dans un membre et les nombres dans l'autre, en faisant la même opération des deux côtés.",
+      "application": "On soustrait 2x et 3 aux deux membres : 3x = 12, donc x = 4."
+    },
+    {
+      "id": "equations-016",
+      "notion": "eq-deux-membres",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Résous l'équation 3(x − 2) = x + 4.",
+      "choix": ["x = 3", "x = 5", "x = 2,5", "x = −1"],
+      "bonne_reponse": 1,
+      "explications": [
+        "3 vient de 3x − 2 = x + 4 : tu as oublié de multiplier le 2 par 3. 3(x − 2) = 3x − 6.",
+        "Oui : 3x − 6 = x + 4, donc 2x = 10 et x = 5. Vérification : 3 × 3 = 9 et 5 + 4 = 9.",
+        "2,5 vient de 4x = 10 : tu as ajouté x au lieu de le soustraire. 3x − x = 2x.",
+        "−1 vient de 2x = 4 − 6 : pour faire disparaître − 6, on ajoute 6 aux deux membres. 2x = 4 + 6 = 10."
+      ],
+      "regle": "On développe d'abord, puis on regroupe les x d'un côté et les nombres de l'autre.",
+      "application": "3x − 6 = x + 4, donc 3x − x = 4 + 6, donc 2x = 10 et x = 5."
+    },
+    {
+      "id": "equations-017",
+      "notion": "eq-deux-membres",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai résolu 7x − 4 = 3x + 8. Où est mon erreur ?",
+      "lignes": [
+        "7x − 3x − 4 = 8",
+        "4x − 4 = 8",
+        "4x = 8 − 4",
+        "4x = 4",
+        "x = 1"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : on a soustrait 3x aux deux membres.",
+        "Cette ligne est juste : 7x − 3x = 4x.",
+        "C'est ici ! Pour faire disparaître − 4, on ajoute 4 aux deux membres : 4x = 8 + 4.",
+        "Cette ligne découle de l'erreur précédente : il fallait 4x = 12.",
+        "Ce résultat découle de l'erreur. La bonne solution est x = 3. Vérification : 7 × 3 − 4 = 17 et 3 × 3 + 8 = 17."
+      ],
+      "regle": "Pour supprimer un terme d'un membre, on fait l'opération inverse dans les deux membres : on annule « − 4 » en ajoutant 4.",
+      "application": "4x − 4 = 8, donc 4x = 12, donc x = 3."
+    },
+    {
+      "id": "equations-018",
+      "notion": "eq-deux-membres",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Sur l'autel du sanctuaire est gravée l'équation 2x + 9 = 5x − 3. Remets dans l'ordre les étapes de sa résolution.",
+      "elements": [
+        "2x + 9 = 5x − 3",
+        "9 = 5x − 2x − 3",
+        "9 = 3x − 3",
+        "12 = 3x",
+        "x = 4"
+      ],
+      "explication": "On soustrait 2x aux deux membres, on réduit, on ajoute 3 aux deux membres, puis on divise par 3. Vérification : 2 × 4 + 9 = 17 et 5 × 4 − 3 = 17.",
+      "regle": "On regroupe les x d'un côté et les nombres de l'autre, en faisant toujours la même opération sur les deux membres.",
+      "application": "9 = 3x − 3, donc 12 = 3x, donc x = 4."
+    },
+    {
+      "id": "equations-019",
+      "notion": "eq-deux-membres",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la porte du sanctuaire est gravé : 4x − 7 = x + 8. La porte s'ouvre pour la solution. Laquelle ?",
+      "choix": ["x = 15", "x = 1/3", "x = 3", "x = 5"],
+      "bonne_reponse": 3,
+      "explications": [
+        "15 est la valeur de 3x. Il reste à diviser par 3.",
+        "1/3 vient de 3x = 8 − 7 = 1 : pour faire disparaître − 7, on ajoute 7, donc 3x = 15.",
+        "3 vient de 5x = 15 : tu as ajouté x au lieu de le soustraire. 4x − x = 3x.",
+        "Oui : 4x − x = 8 + 7, donc 3x = 15 et x = 5. Vérification : 4 × 5 − 7 = 13 et 5 + 8 = 13."
+      ],
+      "regle": "On regroupe les termes en x dans un membre et les nombres dans l'autre, puis on divise par le coefficient de x.",
+      "application": "4x − 7 = x + 8, donc 3x = 15, donc x = 5."
+    },
+    {
+      "id": "equations-020",
+      "notion": "eq-deux-membres",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Résous l'équation −2x + 5 = 3x − 10.",
+      "choix": ["x = −3", "x = 15", "x = 3"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Erreur de signe : −5x = −15 donne x = (−15) ÷ (−5) = 3, positif.",
+        "15 vient d'une erreur en déplaçant −2x : on a écrit 5 = 3x − 2x − 10. Il fallait ajouter 2x aux deux membres : 5 = 5x − 10.",
+        "Oui : −2x − 3x = −10 − 5, donc −5x = −15 et x = 3. Vérification : −6 + 5 = −1 et 9 − 10 = −1."
+      ],
+      "regle": "On fait la même opération sur les deux membres. Pour faire disparaître −2x d'un membre, on ajoute 2x aux deux membres.",
+      "application": "En ajoutant 2x et 10 aux deux membres : 15 = 5x, donc x = 3."
+    },
+    {
+      "id": "equations-021",
+      "notion": "eq-deux-membres",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "On peut ajouter le même nombre aux deux membres sans changer les solutions.", "vrai": true, "explication": "Vrai : l'égalité reste vraie pour les mêmes valeurs." },
+        { "texte": "On peut multiplier les deux membres par 0 sans changer les solutions.", "vrai": false, "explication": "Faux : on obtiendrait 0 = 0, vrai pour tous les nombres. On ne multiplie que par un nombre non nul." },
+        { "texte": "Diviser les deux membres par 3 ne change pas les solutions.", "vrai": true, "explication": "Vrai : 3 n'est pas nul." },
+        { "texte": "Si 5x = 2x + 9, alors 3x = 9.", "vrai": true, "explication": "Vrai : on soustrait 2x aux deux membres." },
+        { "texte": "Si 4x + 1 = x + 7, alors 5x = 6.", "vrai": false, "explication": "Faux : on soustrait x, donc 3x = 6." },
+        { "texte": "Si x + 3 = 2x, alors x = 3.", "vrai": true, "explication": "Vrai : on soustrait x aux deux membres, 3 = x." },
+        { "texte": "Si 6x = 6x + 1, alors x = 0.", "vrai": false, "explication": "Faux : pour x = 0, on a 0 = 1. Cette équation n'a aucune solution." },
+        { "texte": "Si 3x − 1 = x + 5, alors x = 3.", "vrai": true, "explication": "Vrai : 2x = 6, donc x = 3." },
+        { "texte": "Si 7 − x = x + 1, alors x = 4.", "vrai": false, "explication": "Faux : 6 = 2x, donc x = 3." },
+        { "texte": "Si 2x + 5 = x, alors x = 5.", "vrai": false, "explication": "Faux : on soustrait x et 5, donc x = −5." }
+      ],
+      "regle": "On ne change pas les solutions d'une équation en ajoutant ou soustrayant un même nombre (ou un même terme en x) aux deux membres, ni en les multipliant ou divisant par un même nombre non nul."
+    },
+    {
+      "id": "equations-022",
+      "notion": "eq-mise-en-equation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold : « Je pense à un nombre. Je le triple, puis j'ajoute 7 : j'obtiens 31. » Quelle équation traduit son énigme, si x est son nombre ?",
+      "choix": ["3(x + 7) = 31", "x + 3 + 7 = 31", "3x + 7 = 31", "3x = 31 + 7"],
+      "bonne_reponse": 2,
+      "explications": [
+        "3(x + 7) ajoute 7 avant de tripler. Or Grimbold triple d'abord, puis ajoute 7.",
+        "« Tripler » veut dire multiplier par 3, pas ajouter 3.",
+        "Oui : le triple de x est 3x, on ajoute 7 : 3x + 7 = 31. La solution est x = 8.",
+        "3x = 31 + 7 donnerait 3x = 38. Pour enlever le + 7, il faudrait écrire 3x = 31 − 7."
+      ],
+      "regle": "Pour mettre un problème en équation, on choisit l'inconnue, puis on traduit chaque phrase de l'énoncé dans l'ordre.",
+      "application": "Triple de x : 3x. Plus 7 : 3x + 7. Égal à 31 : 3x + 7 = 31, d'où 3x = 24 et x = 8."
+    },
+    {
+      "id": "equations-023",
+      "notion": "eq-mise-en-equation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "La longueur d'un rectangle est le double de sa largeur. Son périmètre mesure 36 cm. Quelle est sa largeur ?",
+      "choix": ["9 cm", "12 cm", "6 cm", "18 cm"],
+      "bonne_reponse": 2,
+      "explications": [
+        "9 cm, c'est 36 ÷ 4 : ce serait le côté d'un carré. Ici, la longueur vaut le double de la largeur.",
+        "12 cm est la longueur (2 × 6), pas la largeur.",
+        "Oui : avec ℓ la largeur, la longueur est 2ℓ. Périmètre : 2(2ℓ + ℓ) = 6ℓ = 36, donc ℓ = 6 cm.",
+        "18 cm est le demi-périmètre (longueur + largeur), pas la largeur."
+      ],
+      "regle": "Mise en équation : on nomme l'inconnue, on exprime les autres grandeurs en fonction d'elle, on écrit l'équation, on la résout, puis on vérifie.",
+      "application": "Largeur ℓ, longueur 2ℓ : 2 × (2ℓ + ℓ) = 36, donc 6ℓ = 36 et ℓ = 6 cm. Vérification : 2 × (12 + 6) = 36."
+    },
+    {
+      "id": "equations-024",
+      "notion": "eq-mise-en-equation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la crypte, deux torches sont allumées en même temps. La première mesure 30 cm et raccourcit de 2 cm par heure. La seconde mesure 18 cm et raccourcit de 1 cm par heure. Au bout de combien d'heures ont-elles la même longueur ?",
+      "choix": ["4 h", "6 h", "12 h"],
+      "bonne_reponse": 2,
+      "explications": [
+        "4 h vient de 30 − 2t = 18 + t : la seconde torche raccourcit aussi, sa longueur est 18 − t.",
+        "6 h vient de (30 − 18) ÷ 2 : tu as oublié que la seconde torche raccourcit aussi. Après 6 h : 18 cm et 12 cm.",
+        "Oui : 30 − 2t = 18 − t, donc 12 = t. Vérification : après 12 h, 30 − 24 = 6 cm et 18 − 12 = 6 cm."
+      ],
+      "regle": "On nomme l'inconnue (ici t, le nombre d'heures), on exprime chaque longueur en fonction de t, puis on écrit qu'elles sont égales.",
+      "application": "30 − 2t = 18 − t, donc 30 − 18 = 2t − t, donc t = 12 h."
+    },
+    {
+      "id": "equations-025",
+      "notion": "eq-mise-en-equation",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Orla possède 3 fois plus de gemmes que moi. À nous deux, nous en avons 48. J'ai cherché combien j'en ai. Où est mon erreur ?",
+      "lignes": [
+        "Je note x mon nombre de gemmes.",
+        "Orla en a 3x.",
+        "À nous deux : 3x = 48.",
+        "x = 48 ÷ 3 = 16"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : on choisit l'inconnue.",
+        "Cette ligne est juste : 3 fois plus que x, c'est 3x.",
+        "C'est ici ! J'ai oublié mes propres gemmes. À nous deux : x + 3x = 48, soit 4x = 48.",
+        "Ce résultat découle de l'erreur. La bonne réponse est x = 48 ÷ 4 = 12. Vérification : 12 + 36 = 48."
+      ],
+      "regle": "Pour traduire « à nous deux », on additionne les quantités de chaque personne, exprimées avec l'inconnue.",
+      "application": "x + 3x = 48, donc 4x = 48 et x = 12 : Bram a 12 gemmes, Orla en a 36."
+    },
+    {
+      "id": "equations-026",
+      "notion": "eq-mise-en-equation",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes pour résoudre un problème à l'aide d'une équation.",
+      "elements": [
+        "Choisir l'inconnue et la nommer, par exemple x.",
+        "Traduire l'énoncé par une équation.",
+        "Résoudre l'équation.",
+        "Vérifier que la solution convient au problème.",
+        "Rédiger une phrase de réponse."
+      ],
+      "explication": "On ne peut pas écrire d'équation sans inconnue, ni résoudre avant d'avoir l'équation. On vérifie la solution trouvée, puis on répond avec une phrase.",
+      "regle": "Mise en équation : choix de l'inconnue, équation, résolution, vérification, phrase de réponse.",
+      "application": "Ces cinq étapes s'appliquent à tous les problèmes de mise en équation."
+    },
+    {
+      "id": "equations-027",
+      "notion": "eq-mise-en-equation",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "À la forge, une épée coûte 15 écus de plus qu'un bouclier. Les deux ensemble coûtent 85 écus. Quel est le prix du bouclier ?",
+      "choix": ["42,5 écus", "35 écus", "50 écus", "70 écus"],
+      "bonne_reponse": 1,
+      "explications": [
+        "42,5 écus, c'est 85 ÷ 2 : ce serait vrai si les deux objets avaient le même prix.",
+        "Oui : avec b le prix du bouclier, b + (b + 15) = 85, donc 2b = 70 et b = 35. L'épée coûte 50 écus.",
+        "50 écus, c'est le prix de l'épée (35 + 15), pas celui du bouclier.",
+        "70 est la valeur de 2b. Il reste à diviser par 2."
+      ],
+      "regle": "On nomme l'inconnue, on exprime l'autre prix avec elle, puis on écrit l'équation de la somme.",
+      "application": "b + b + 15 = 85, donc 2b = 70, donc b = 35 écus. Vérification : 35 + 50 = 85."
+    },
+    {
+      "id": "equations-028",
+      "notion": "eq-mise-en-equation",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un triangle équilatéral a des côtés de longueur x + 2 (en cm). Son périmètre vaut 27 cm. Quelle équation traduit cette situation ?",
+      "choix": ["3x + 2 = 27", "3(x + 2) = 27", "x + 2 + 3 = 27", "(x + 2) ÷ 3 = 27"],
+      "bonne_reponse": 1,
+      "explications": [
+        "3x + 2 ne multiplie que x par 3. Or chacun des trois côtés mesure x + 2 : le 2 compte trois fois.",
+        "Oui : le périmètre est 3 fois la longueur d'un côté, soit 3(x + 2) = 27. On trouve x = 7 : chaque côté mesure 9 cm.",
+        "Un triangle a 3 côtés : on multiplie la longueur d'un côté par 3, on n'ajoute pas 3.",
+        "Diviser par 3 donnerait un tiers d'un côté. Le périmètre est la somme des trois côtés."
+      ],
+      "regle": "Le périmètre d'un triangle équilatéral est 3 fois la longueur d'un côté. Quand un côté est une somme, on la met entre parenthèses.",
+      "application": "3(x + 2) = 27, donc x + 2 = 9 et x = 7."
+    }
+  ]
+}

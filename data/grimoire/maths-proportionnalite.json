@@ -1,0 +1,43 @@
+{
+  "zone": "maths-proportionnalite",
+  "titre": "Proportionnalité, pourcentages et ratios",
+  "regles": [
+    {
+      "titre": "Reconnaître la proportionnalité",
+      "texte": "Deux grandeurs sont **proportionnelles** si on passe de l'une à l'autre en multipliant toujours par le même nombre : le **coefficient de proportionnalité**. Dans un tableau, tous les quotients sont égaux. Sur un graphique, les points sont **alignés avec l'origine**. Une partie fixe (abonnement, dépôt) casse la proportionnalité."
+    },
+    {
+      "titre": "Calculer une quatrième proportionnelle",
+      "texte": "Trois méthodes : **passer par l'unité** (valeur pour 1, puis multiplier), utiliser le **coefficient**, ou le **produit en croix** : si a correspond à b et c à x, alors **x = b × c ÷ a**. On peut aussi additionner des colonnes (linéarité)."
+    },
+    {
+      "titre": "Les pourcentages",
+      "texte": "Prendre **t % d'un nombre**, c'est le multiplier par **t ÷ 100**. Pour exprimer une partie en pourcentage : **partie ÷ total × 100**. Repères : 10 % = diviser par 10 ; 25 % = un quart ; 50 % = la moitié."
+    },
+    {
+      "titre": "Les échelles",
+      "texte": "Une échelle **1/n** signifie que 1 cm sur le plan représente **n cm** en réalité. Les longueurs sur le plan et réelles sont proportionnelles. Échelle = longueur sur le plan ÷ longueur réelle, **dans la même unité**."
+    },
+    {
+      "titre": "Partager selon un ratio",
+      "texte": "a et b sont dans le **ratio 2 : 3** si a/2 = b/3. Pour partager une quantité selon le ratio a : b (ou a : b : c), on compte **a + b parts**, on calcule la **valeur d'une part** (total ÷ nombre de parts), puis on multiplie."
+    }
+  ],
+  "methode": [
+    "Vérifie que la situation est bien proportionnelle (pas de partie fixe, 0 donne 0).",
+    "Range les données dans un petit tableau en mettant les grandeurs correspondantes face à face.",
+    "Choisis ta méthode : passage par l'unité, coefficient, linéarité ou produit en croix.",
+    "Calcule en gardant les unités cohérentes (même unité pour une échelle).",
+    "Contrôle la vraisemblance (plus de quantité donne plus de prix, un pourcentage d'une partie ne dépasse pas 100 %) et conclus par une phrase."
+  ],
+  "exemple": {
+    "enonce": "Partager 72 € entre Léa et Tom dans le ratio 5 : 3.",
+    "solution": [
+      "Nombre de parts : 5 + 3 = 8.",
+      "Valeur d'une part : 72 ÷ 8 = 9 €.",
+      "Léa : 5 × 9 = 45 € ; Tom : 3 × 9 = 27 €.",
+      "Vérification : 45 + 27 = 72 €."
+    ]
+  },
+  "piege": "Raisonner en ajoutant au lieu de multiplier (« 2 de plus, donc 2 € de plus »). En proportionnalité, on multiplie toujours. Autres pièges : multiplier les parts d'un ratio au lieu de les additionner, et oublier de convertir dans la même unité avant d'utiliser une échelle."
+}

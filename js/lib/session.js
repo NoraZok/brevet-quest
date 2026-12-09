@@ -1,8 +1,10 @@
 // Logique d'une session de questions, indépendante de l'affichage.
 
 import { melanger } from './dom.js';
+import { aujourdhui } from './dates.js';
+import { appliquerResultats, appliquerZone } from './progression.js';
+import { validerQuetes } from './quetes.js';
 
-export const NB_QUESTIONS_ESSAI = 10;
 export const ECLAIR_NB_AFFIRMATIONS = 6;
 export const ECLAIR_SECONDES = 10;
 
@@ -41,16 +43,64 @@ function preparer(q, hasard) {
   return p;
 }
 
+export const MODES = {
+  rapide: { nom: 'Rapide', detail: '5 questions · environ 3 min' },
+  'points-faibles': { nom: 'Points faibles', detail: '6 à 12 questions sur tes notions fragiles' },
+  standard: { nom: 'Standard', detail: '10 questions · environ 6 min' },
+  tout: { nom: 'Tout revoir', detail: 'Toutes les notions · 15 à 25 questions' },
+  gardien: { nom: 'Épreuve du gardien', detail: '10 questions sur toutes les notions · 8 bonnes réponses pour conquérir la zone' },
+  revanche: { nom: 'Revanche', detail: 'Les questions ratées de cette zone' },
+};
+
+/** Nombre de questions d'une session selon le mode. */
+export function nombreQuestions(mode, { disponibles, fragiles = 0 }) {
+  const n = {
+    rapide: 5,
+    standard: 10,
+    gardien: 10,
+    'points-faibles': Math.min(12, Math.max(6, 3 * fragiles)),
+    tout: Math.min(25, Math.max(15, disponibles)),
+    revanche: 12,
+  }[mode] ?? 10;
+  return Math.min(n, disponibles);
+}
+
 /**
- * Tire `nombre` questions au hasard, en garantissant au moins une question
- * de chaque format disponible dans la zone.
+ * Tire `nombre` questions au hasard :
+ * - au moins une question de chaque format disponible ;
+ * - pas trop de rafales Éclair (une pour 5 questions) ;
+ * - réparties sur les notions, en commençant par les moins maîtrisées
+ *   (`priorite` donne l'ordre des notions).
  */
-function tirer(questions, nombre, hasard) {
+function tirer(questions, nombre, hasard, priorite = []) {
   const melangees = melanger(questions, hasard);
+  const maxEclair = Math.max(1, Math.floor(nombre / 5));
   const choisies = [];
+  const peutAjouter = (q) => !choisies.includes(q)
+    && (q.format !== 'eclair' || choisies.filter((c) => c.format === 'eclair').length < maxEclair);
+  const rang = (q) => {
+    const i = priorite.indexOf(q.notion);
+    return i === -1 ? priorite.length : i;
+  };
+
+  // 1. Un exemplaire de chaque format, de préférence sur une notion prioritaire.
   for (const format of new Set(melangees.map((q) => q.format))) {
-    if (choisies.length < nombre) choisies.push(melangees.find((q) => q.format === format));
+    if (choisies.length >= nombre) break;
+    const candidates = melangees.filter((q) => q.format === format).sort((a, b) => rang(a) - rang(b));
+    choisies.push(candidates[0]);
   }
+  // 2. Tour à tour sur chaque notion, dans l'ordre de priorité.
+  const notions = [...new Set([...priorite, ...melangees.map((q) => q.notion)])];
+  let ajout = true;
+  while (choisies.length < nombre && ajout) {
+    ajout = false;
+    for (const n of notions) {
+      if (choisies.length >= nombre) break;
+      const q = melangees.find((x) => x.notion === n && peutAjouter(x));
+      if (q) { choisies.push(q); ajout = true; }
+    }
+  }
+  // 3. Complément éventuel (si la limite d'Éclair a bloqué le tirage).
   for (const q of melangees) {
     if (choisies.length >= nombre) break;
     if (!choisies.includes(q)) choisies.push(q);
@@ -58,10 +108,21 @@ function tirer(questions, nombre, hasard) {
   return melanger(choisies, hasard);
 }
 
-export function construireSession(zone, questions, { nombre = NB_QUESTIONS_ESSAI, hasard = Math.random } = {}) {
-  const choisies = tirer(questions, nombre, hasard);
+/**
+ * Construit une session.
+ * `options.mode` : voir MODES. `options.priorite` : notions, de la plus fragile à la plus solide.
+ * `options.filtre` : ne garder que certaines questions (points faibles, revanche).
+ */
+export function construireSession(zone, questions, {
+  mode = 'standard', nombre = null, hasard = Math.random, priorite = [], filtre = null, fragiles = 0,
+} = {}) {
+  let pool = filtre ? questions.filter(filtre) : questions;
+  if (mode === 'gardien') pool = pool.filter((q) => q.format !== 'eclair');
+  const n = nombre ?? nombreQuestions(mode, { disponibles: pool.length, fragiles });
+  const choisies = tirer(pool, n, hasard, priorite);
   return {
     zone,
+    mode,
     questions: varierFormats(choisies).map((q) => preparer(q, hasard)),
     index: 0,
     combo: 0,
@@ -102,12 +163,18 @@ export function bilan(session) {
   };
 }
 
-/** Met à jour la sauvegarde à la fin d'une session. */
-export function enregistrerSession(sauvegarde, session) {
+/**
+ * Met à jour la sauvegarde à la fin d'une session : historique, Revanche,
+ * maîtrise des notions, état de la zone et quêtes.
+ * `etatAvant` : état de la zone au début de la session.
+ */
+export function enregistrerSession(sauvegarde, session, { etatAvant, jour = aujourdhui() } = {}) {
   const b = bilan(session);
   sauvegarde.historique.push({
     date: new Date().toISOString(),
+    jour,
     zone: session.zone.id,
+    mode: session.mode,
     duree: b.duree,
     comboMax: b.comboMax,
     resultats: session.resultats,
@@ -118,5 +185,9 @@ export function enregistrerSession(sauvegarde, session) {
     if (!deja.has(id)) sauvegarde.revanche.push({ q: id, zone: session.zone.id, depuis: new Date().toISOString() });
   }
   sauvegarde.revanche = sauvegarde.revanche.filter((r) => !session.reussies.has(r.q));
-  return b;
+
+  const notions = appliquerResultats(sauvegarde.notions, session.resultats, jour);
+  const evenement = appliquerZone(sauvegarde, session.zone, { mode: session.mode, taux: b.taux, etatAvant, jour });
+  const quetes = validerQuetes(sauvegarde, session.zone.id, session.mode);
+  return { ...b, notions, evenement, quetes };
 }

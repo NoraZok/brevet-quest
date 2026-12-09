@@ -1,0 +1,712 @@
+{
+  "zone": "maths-thales",
+  "questions": [
+    {
+      "id": "thales-001",
+      "notion": "thales-configuration",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "ABC est un triangle, M est un point de [AB] et N un point de [AC]. Quelle condition faut-il en plus pour appliquer le théorème de Thalès ?",
+      "choix": [
+        "(MN) ⊥ (AB)",
+        "M est le milieu de [AB].",
+        "(MN) // (BC)",
+        "AM = AN"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Une perpendiculaire ne suffit pas : le théorème de Thalès a besoin de deux droites parallèles.",
+        "Ce n'est pas nécessaire : M peut être n'importe où sur [AB]. Ce qui compte, c'est le parallélisme.",
+        "Oui : avec (MN) // (BC), les triangles AMN et ABC forment une configuration de Thalès.",
+        "Des longueurs égales ne donnent pas des droites parallèles. Il faut (MN) // (BC)."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC.",
+      "application": "Il faut que la droite (MN) soit parallèle au troisième côté (BC)."
+    },
+    {
+      "id": "thales-002",
+      "notion": "thales-configuration",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la charpente du pont, PQR est un triangle, S est sur [PQ], T est sur [PR] et (ST) // (QR). Quel triangle est une réduction du triangle PQR ?",
+      "choix": [
+        "SQR",
+        "PST",
+        "STR",
+        "QST"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "SQR ne contient pas le sommet P, il n'est pas formé par la parallèle (ST) : ce n'est pas le petit triangle de Thalès.",
+        "Oui : PST a le sommet commun P, et son côté [ST] est parallèle à [QR]. Ses longueurs sont proportionnelles à celles de PQR.",
+        "STR ne contient pas le sommet commun P : ce n'est pas le petit triangle de Thalès.",
+        "QST ne contient pas le sommet commun P : ce n'est pas le petit triangle de Thalès."
+      ],
+      "regle": "Dans la configuration de Thalès, le petit triangle et le grand ont un sommet commun, et le troisième côté du petit est parallèle au troisième côté du grand.",
+      "application": "Le sommet commun est P, et (ST) // (QR) : le petit triangle est PST."
+    },
+    {
+      "id": "thales-003",
+      "notion": "thales-configuration",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Dans ces affirmations, ABC est un triangle, M est sur [AB] et N est sur [AC].",
+      "affirmations": [
+        {
+          "texte": "Pour appliquer Thalès, il faut deux droites parallèles.",
+          "vrai": true,
+          "explication": "Vrai : ici, il faut (MN) // (BC)."
+        },
+        {
+          "texte": "Le théorème de Thalès ne s'applique qu'aux triangles rectangles.",
+          "vrai": false,
+          "explication": "Faux : il s'applique à tous les triangles. C'est Pythagore qui demande un angle droit."
+        },
+        {
+          "texte": "Les triangles AMN et ABC ont le sommet A en commun.",
+          "vrai": true,
+          "explication": "Vrai : c'est la configuration des triangles emboîtés."
+        },
+        {
+          "texte": "Si (MN) // (BC), les côtés de AMN sont proportionnels à ceux de ABC.",
+          "vrai": true,
+          "explication": "Vrai : c'est ce que dit le théorème de Thalès."
+        },
+        {
+          "texte": "Le théorème de Thalès permet de calculer des longueurs.",
+          "vrai": true,
+          "explication": "Vrai : c'est son usage principal."
+        },
+        {
+          "texte": "Dans la configuration de Thalès, (MN) est parallèle à (AB).",
+          "vrai": false,
+          "explication": "Faux : (MN) coupe (AB) en M. C'est à (BC) qu'elle doit être parallèle."
+        },
+        {
+          "texte": "Si (MN) n'est pas parallèle à (BC), on peut quand même appliquer Thalès.",
+          "vrai": false,
+          "explication": "Faux : sans parallèles, pas de Thalès."
+        },
+        {
+          "texte": "Si (MN) // (BC), le côté [MN] correspond au côté [BC].",
+          "vrai": true,
+          "explication": "Vrai : ce sont les deux côtés parallèles."
+        },
+        {
+          "texte": "Le point A est sur la droite (MN).",
+          "vrai": false,
+          "explication": "Faux : A est le sommet commun, (MN) est le côté opposé à A dans AMN."
+        },
+        {
+          "texte": "Si (MN) // (BC), les triangles AMN et ABC ont les mêmes angles.",
+          "vrai": true,
+          "explication": "Vrai : le petit triangle est une réduction du grand, sa forme est la même."
+        }
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC."
+    },
+    {
+      "id": "thales-004",
+      "notion": "thales-configuration",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). Dans le triangle AMN, quel côté correspond au côté [BC] du triangle ABC ?",
+      "choix": [
+        "[AM]",
+        "[MN]",
+        "[AN]",
+        "[MB]"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "[AM] correspond à [AB] : ils sont sur la même droite et partent tous les deux de A.",
+        "Oui : [MN] et [BC] sont les côtés parallèles, ils se correspondent.",
+        "[AN] correspond à [AC] : ils sont sur la même droite et partent tous les deux de A.",
+        "[MB] n'est pas un côté du triangle AMN."
+      ],
+      "regle": "Dans la configuration de Thalès, les côtés qui se correspondent sont : [AM] et [AB], [AN] et [AC], [MN] et [BC] (les côtés parallèles).",
+      "application": "[MN] // [BC] : ces deux côtés se correspondent, d'où le rapport MN/BC."
+    },
+    {
+      "id": "thales-005",
+      "notion": "thales-configuration",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur le rempart, DEF est un triangle. G est sur [DE], H est sur [DF] et la poutre (GH) est perpendiculaire à (DE). Peut-on appliquer le théorème de Thalès aux triangles DGH et DEF ?",
+      "choix": [
+        "Oui, car G et H sont sur les côtés du triangle.",
+        "Oui, car il y a un angle droit.",
+        "Non, car on ne sait pas si (GH) est parallèle à (EF).",
+        "Non, car Thalès ne marche que dans les triangles rectangles."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Ce n'est pas suffisant : il faut aussi que (GH) soit parallèle à (EF).",
+        "Un angle droit sert pour Pythagore ou la trigonométrie, pas pour Thalès.",
+        "Oui : l'énoncé ne dit pas que (GH) // (EF). Sans parallèles, pas de Thalès.",
+        "Faux : Thalès s'applique à tous les triangles. Ce qui manque ici, ce sont des droites parallèles."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC.",
+      "application": "On sait seulement que (GH) ⊥ (DE). Rien ne dit que (GH) // (EF) : on ne peut pas appliquer Thalès."
+    },
+    {
+      "id": "thales-006",
+      "notion": "thales-configuration",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle KLM, P est un point de [KL] et Q un point de [KM]. Quelle droite doit être parallèle à (LM) pour avoir une configuration de Thalès ?",
+      "choix": [
+        "(KL)",
+        "(PM)",
+        "(PQ)",
+        "(LQ)"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "(KL) coupe (LM) en L : elle ne peut pas lui être parallèle.",
+        "(PM) passe par M, qui est sur (LM) : elle ne peut pas lui être parallèle.",
+        "Oui : la droite qui relie les deux points P et Q placés sur les côtés doit être parallèle au troisième côté [LM].",
+        "(LQ) passe par L, qui est sur (LM) : elle ne peut pas lui être parallèle."
+      ],
+      "regle": "Dans la configuration de Thalès, la droite qui joint les deux points placés sur deux côtés doit être parallèle au troisième côté.",
+      "application": "P est sur [KL], Q est sur [KM] : il faut (PQ) // (LM)."
+    },
+    {
+      "id": "thales-007",
+      "notion": "thales-egalite",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle RST, U est sur [RS], V est sur [RT] et (UV) // (ST). Quelle égalité est vraie ?",
+      "choix": [
+        "RU/RS = RV/RT = UV/ST",
+        "RU/RT = RV/RS = UV/ST",
+        "RU/RS = RV/RT = ST/UV",
+        "RS/RU = RV/RT = UV/ST"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : chaque rapport met une longueur du petit triangle RUV au-dessus de la longueur correspondante du grand triangle RST.",
+        "RU est sur (RS), pas sur (RT) : il faut associer RU avec RS et RV avec RT.",
+        "Le troisième rapport est à l'envers : le grand côté ST est en haut alors que dans les deux autres, c'est le petit triangle qui est en haut.",
+        "Le premier rapport est à l'envers : RS (grand triangle) est en haut, alors que dans les autres c'est le petit triangle qui est en haut."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC. On met toujours le même triangle en haut de chaque fraction.",
+      "application": "Petit triangle RUV en haut, grand triangle RST en bas : RU/RS = RV/RT = UV/ST."
+    },
+    {
+      "id": "thales-008",
+      "notion": "thales-egalite",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le marchand Grimbold découpe un petit triangle AMN dans un grand triangle ABC de cuir : M est sur [AB], N sur [AC], (MN) // (BC), AM = 2 cm et AB = 8 cm. Par quel nombre faut-il multiplier les longueurs de ABC pour obtenir celles de AMN ?",
+      "choix": [
+        "4",
+        "6",
+        "0,25",
+        "0,5"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "4, c'est 8 ÷ 2 : c'est le nombre qui permet de passer du petit triangle au grand, pas l'inverse.",
+        "6, c'est 8 − 2 : les longueurs ne diminuent pas en retirant la même quantité, elles sont multipliées par un même nombre.",
+        "Oui : AM/AB = 2/8 = 0,25. Toutes les longueurs de AMN sont celles de ABC multipliées par 0,25.",
+        "0,5 voudrait dire que M est le milieu de [AB], donc AM = 4 cm. Ici AM = 2 cm."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC. Ce rapport commun est le coefficient de réduction.",
+      "application": "AM/AB = 2/8 = 0,25 : AMN est une réduction de ABC de coefficient 0,25."
+    },
+    {
+      "id": "thales-009",
+      "notion": "thales-egalite",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). Bram écrit l'égalité de Thalès. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Les points A, M, B sont alignés, ainsi que les points A, N, C.",
+        "Les droites (MN) et (BC) sont parallèles.",
+        "D'après le théorème de Thalès : AM/MB = AN/NC = MN/BC.",
+        "Je peux maintenant remplacer par les longueurs connues."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : M est sur [AB] et N est sur [AC].",
+        "Cette ligne est juste : c'est la donnée essentielle.",
+        "C'est bien là ! Il faut comparer chaque longueur du petit triangle AMN à celle du grand ABC : AM/AB = AN/AC = MN/BC. [MB] et [NC] ne sont pas des côtés de ces triangles.",
+        "Cette ligne n'est pas fausse en soi, mais les calculs seraient faux à cause de l'égalité mal écrite juste avant."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC.",
+      "application": "Les rapports comparent les côtés de AMN à ceux de ABC : AM/AB = AN/AC = MN/BC."
+    },
+    {
+      "id": "thales-010",
+      "notion": "thales-egalite",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla trace dans le triangle EFG un point I sur [EF] et un point J sur [EG], avec (IJ) // (FG). Lequel de ces rapports est égal à EI/EF ?",
+      "choix": [
+        "EJ/EG",
+        "IJ/EG",
+        "EF/EI",
+        "IF/EF"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : d'après le théorème de Thalès, EI/EF = EJ/EG = IJ/FG.",
+        "IJ correspond à FG, pas à EG : le bon rapport serait IJ/FG.",
+        "C'est le rapport à l'envers : EF/EI est l'inverse de EI/EF.",
+        "IF n'est pas un côté du petit triangle EIJ. IF/EF n'est pas égal à EI/EF en général."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC.",
+      "application": "Dans EFG avec (IJ) // (FG) : EI/EF = EJ/EG = IJ/FG."
+    },
+    {
+      "id": "thales-011",
+      "notion": "thales-egalite",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC).",
+      "affirmations": [
+        {
+          "texte": "AM/AB = AN/AC",
+          "vrai": true,
+          "explication": "Vrai : c'est le théorème de Thalès."
+        },
+        {
+          "texte": "AM/AB = MN/BC",
+          "vrai": true,
+          "explication": "Vrai : c'est le théorème de Thalès."
+        },
+        {
+          "texte": "AM/MB = MN/BC",
+          "vrai": false,
+          "explication": "Faux : MB n'est pas un côté du petit triangle. Le bon rapport est AM/AB."
+        },
+        {
+          "texte": "AB/AM = AC/AN",
+          "vrai": true,
+          "explication": "Vrai : ce sont les inverses de deux rapports égaux, ils sont donc égaux."
+        },
+        {
+          "texte": "AM/AB = AC/AN",
+          "vrai": false,
+          "explication": "Faux : le second rapport est à l'envers."
+        },
+        {
+          "texte": "AN/AC = MN/BC",
+          "vrai": true,
+          "explication": "Vrai : c'est le théorème de Thalès."
+        },
+        {
+          "texte": "MN/BC = AB/AM",
+          "vrai": false,
+          "explication": "Faux : le second rapport est à l'envers."
+        },
+        {
+          "texte": "AM/AB = BC/MN",
+          "vrai": false,
+          "explication": "Faux : le second rapport est à l'envers."
+        },
+        {
+          "texte": "Si AM/AB = 0,5, alors MN = BC ÷ 2.",
+          "vrai": true,
+          "explication": "Vrai : MN/BC = 0,5, donc MN est la moitié de BC."
+        }
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC."
+    },
+    {
+      "id": "thales-012",
+      "notion": "thales-egalite",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). On sait que AM = 3 cm, AB = 5 cm, AN = 4,2 cm, AC = 7 cm et BC = 10 cm. Quelle égalité est correcte ?",
+      "choix": [
+        "3/5 = 7/4,2 = MN/10",
+        "5/3 = 4,2/7 = 10/MN",
+        "3/5 = 4,2/7 = MN/10",
+        "3/5 = 4,2/7 = 10/MN"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le deuxième rapport est à l'envers : il faut AN/AC = 4,2/7.",
+        "Les rapports ne sont pas tous dans le même sens : 5/3 met le grand triangle en haut, 4,2/7 le petit.",
+        "Oui : AM/AB = AN/AC = MN/BC, soit 3/5 = 4,2/7 = MN/10.",
+        "Le troisième rapport est à l'envers : il faut MN/BC = MN/10."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC.",
+      "application": "AM/AB = AN/AC = MN/BC donne 3/5 = 4,2/7 = MN/10. D'ailleurs 3/5 = 0,6 et 4,2/7 = 0,6."
+    },
+    {
+      "id": "thales-013",
+      "notion": "thales-calcul",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). AM = 3 cm, AB = 5 cm et AC = 7,5 cm. Combien mesure AN ?",
+      "choix": [
+        "2 cm",
+        "4,5 cm",
+        "5,5 cm",
+        "12,5 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "2 cm vient de 3 × 5 ÷ 7,5 : tu as mélangé les longueurs dans le produit en croix. N est sur [AC], donc AN est plus petit que AC, mais il faut AN = 3 × 7,5 ÷ 5.",
+        "Oui : 3/5 = AN/7,5, donc AN = 3 × 7,5 ÷ 5 = 4,5 cm.",
+        "5,5 cm vient de 7,5 − 2 : tu as retiré à AC la même longueur que MB. Mais Thalès dit que les longueurs sont proportionnelles, pas qu'elles diffèrent de la même quantité.",
+        "12,5 cm vient de 7,5 × 5 ÷ 3 : le rapport est à l'envers. Et AN ne peut pas dépasser AC = 7,5 cm."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC. Pour trouver la longueur cherchée, on utilise un produit en croix.",
+      "application": "AM/AB = AN/AC donne 3/5 = AN/7,5, donc AN = 3 × 7,5 ÷ 5 = 4,5 cm."
+    },
+    {
+      "id": "thales-014",
+      "notion": "thales-calcul",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). AM = 4 cm, AB = 10 cm et BC = 6 cm. Combien mesure MN ?",
+      "choix": [
+        "2,4 cm",
+        "15 cm",
+        "3 cm",
+        "3,6 cm"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : AM/AB = MN/BC donne 4/10 = MN/6, donc MN = 4 × 6 ÷ 10 = 2,4 cm.",
+        "15 cm vient de 6 × 10 ÷ 4 : le rapport est à l'envers. Or MN est un côté du petit triangle, il doit être plus court que BC.",
+        "3 cm, c'est la moitié de BC : ce serait vrai si M était le milieu de [AB]. Ici, AM = 4 cm et AB = 10 cm.",
+        "3,6 cm vient de 6 × 6 ÷ 10 : tu as utilisé MB = 6 cm au lieu de AM = 4 cm."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC.",
+      "application": "4/10 = MN/6, donc MN = 4 × 6 ÷ 10 = 2,4 cm."
+    },
+    {
+      "id": "thales-015",
+      "notion": "thales-calcul",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Pour mesurer la tour du nécromancien, tu plantes un bâton vertical de 1,5 m. Le bout de l'ombre du bâton et celui de l'ombre de la tour coïncident. L'ombre du bâton mesure 2 m et celle de la tour 18 m (mesurées depuis le bout de l'ombre). La tour est verticale, le sol horizontal et les rayons du soleil sont parallèles. Quelle est la hauteur de la tour ?",
+      "choix": [
+        "24 m",
+        "17,5 m",
+        "13,5 m",
+        "27 m"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "24 m vient de 18 × 2 ÷ 1,5 : le rapport est à l'envers.",
+        "17,5 m, c'est 1,5 + 16 : tu as ajouté la différence des ombres. Mais les longueurs sont proportionnelles, elles ne se décalent pas d'une même quantité.",
+        "Oui : le bâton et la tour sont parallèles (tous deux verticaux). Thalès donne 2/18 = 1,5/h, donc h = 1,5 × 18 ÷ 2 = 13,5 m.",
+        "27 m, c'est 1,5 × 18 : il manque la division par 2."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC. Deux objets verticaux sont parallèles entre eux.",
+      "application": "Rapport des ombres : 2/18 = 1,5/h, donc h = 1,5 × 18 ÷ 2 = 13,5 m."
+    },
+    {
+      "id": "thales-016",
+      "notion": "thales-calcul",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Sur le plan d'une catapulte, ABC est un triangle, M est sur [AB], N est sur [AC], (MN) // (BC), AM = 6 cm, AB = 8 cm et AN = 4,5 cm. Bram a calculé AC. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "M est sur [AB], N est sur [AC] et (MN) // (BC), donc d'après le théorème de Thalès : AM/AB = AN/AC = MN/BC.",
+        "6/8 = 4,5/AC",
+        "AC = 4,5 × 6 ÷ 8",
+        "AC = 3,375 cm"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : la configuration est correcte et l'égalité bien écrite.",
+        "Cette ligne est juste : Bram a bien remplacé AM, AB et AN.",
+        "C'est bien là ! Le produit en croix est faux : AC = 4,5 × 8 ÷ 6 = 6 cm.",
+        "Cette ligne découle de l'erreur précédente. D'ailleurs, AC ne peut pas être plus petit que AN = 4,5 cm, puisque N est sur [AC]."
+      ],
+      "regle": "Produit en croix : si a/b = c/x, alors x = b × c ÷ a.",
+      "application": "6/8 = 4,5/AC, donc AC = 8 × 4,5 ÷ 6 = 6 cm."
+    },
+    {
+      "id": "thales-017",
+      "notion": "thales-calcul",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, M est sur [AB], N est sur [AC] et (MN) // (BC). AM = 2 cm, AB = 5 cm et AN = 3 cm. Combien mesure NC ?",
+      "choix": [
+        "7,5 cm",
+        "4,5 cm",
+        "3 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "7,5 cm, c'est AC. Il reste à retirer AN : NC = AC − AN.",
+        "Oui : 2/5 = 3/AC, donc AC = 5 × 3 ÷ 2 = 7,5 cm, puis NC = 7,5 − 3 = 4,5 cm.",
+        "3 cm, c'est MB = 5 − 2 recopié : tu as supposé que NC = MB. Les longueurs sont proportionnelles, pas égales."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC. Pour une longueur comme NC, on calcule d'abord AC, puis NC = AC − AN.",
+      "application": "AC = 5 × 3 ÷ 2 = 7,5 cm, donc NC = 7,5 − 3 = 4,5 cm."
+    },
+    {
+      "id": "thales-018",
+      "notion": "thales-calcul",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, M est sur [AB], N est sur [AC], (MN) // (BC), AM = 2 cm, AB = 8 cm et BC = 10 cm. Remets dans l'ordre la rédaction du calcul de MN.",
+      "elements": [
+        "Les points A, M, B sont alignés, ainsi que A, N, C, et (MN) // (BC).",
+        "D'après le théorème de Thalès : AM/AB = AN/AC = MN/BC.",
+        "On remplace : 2/8 = MN/10.",
+        "Produit en croix : MN = 2 × 10 ÷ 8.",
+        "MN = 2,5 cm."
+      ],
+      "explication": "On justifie la configuration, on cite le théorème avec l'égalité, on remplace par les valeurs, on fait le produit en croix et on conclut avec l'unité.",
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC.",
+      "application": "2/8 = MN/10, donc MN = 2 × 10 ÷ 8 = 2,5 cm."
+    },
+    {
+      "id": "thales-019",
+      "notion": "thales-calcul",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le Pont de Thalès est soutenu par un triangle ABC de poutres. M est sur [AB], N est sur [AC] et la poutre [MN] est parallèle à [BC]. On sait que AM = 2 m, MN = 3 m et BC = 7,5 m. Quelle est la longueur AB ?",
+      "choix": [
+        "0,8 m",
+        "6,5 m",
+        "11,25 m",
+        "5 m"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "0,8 m vient de 2 × 3 ÷ 7,5 : le rapport est à l'envers. AB doit être plus long que AM.",
+        "6,5 m, c'est 2 + 4,5 : tu as ajouté à AM la différence 7,5 − 3. Les longueurs sont proportionnelles, pas décalées.",
+        "11,25 m vient de 3 × 7,5 ÷ 2 : tu as mélangé les longueurs dans le produit en croix.",
+        "Oui : AM/AB = MN/BC donne 2/AB = 3/7,5, donc AB = 2 × 7,5 ÷ 3 = 5 m."
+      ],
+      "regle": "Théorème de Thalès : dans un triangle ABC, si M est sur [AB], N est sur [AC] et (MN) // (BC), alors AM/AB = AN/AC = MN/BC.",
+      "application": "2/AB = 3/7,5, donc AB = 2 × 7,5 ÷ 3 = 5 m."
+    },
+    {
+      "id": "thales-020",
+      "notion": "thales-reciproque",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "M est sur [AB] et N est sur [AC], avec AM = 3 cm, AB = 5 cm, AN = 4,2 cm et AC = 7 cm. Les droites (MN) et (BC) sont-elles parallèles ?",
+      "choix": [
+        "Oui, car AM/AB = AN/AC = 0,6.",
+        "Non, car AM ≠ AN.",
+        "Non, car 5 − 3 ≠ 7 − 4,2.",
+        "On ne peut pas savoir sans mesurer MN et BC."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 3/5 = 0,6 et 4,2/7 = 0,6. Les rapports sont égaux et les points sont dans le même ordre, donc (MN) // (BC) d'après la réciproque de Thalès.",
+        "Les longueurs AM et AN n'ont pas à être égales : ce sont les rapports AM/AB et AN/AC qu'il faut comparer.",
+        "On ne compare pas des différences : on compare les rapports AM/AB et AN/AC.",
+        "Pas besoin : la réciproque utilise seulement AM/AB et AN/AC."
+      ],
+      "regle": "Réciproque du théorème de Thalès : si A, M, B et A, N, C sont alignés dans le même ordre et si AM/AB = AN/AC, alors (MN) // (BC).",
+      "application": "AM/AB = 3/5 = 0,6 et AN/AC = 4,2/7 = 0,6 : les rapports sont égaux, donc (MN) // (BC)."
+    },
+    {
+      "id": "thales-021",
+      "notion": "thales-reciproque",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Dans le triangle RST, U est sur [RS] et V est sur [RT], avec RU = 2 cm, RS = 5 cm, RV = 2,8 cm et RT = 7 cm. Remets dans l'ordre la démonstration qui prouve que (UV) // (ST).",
+      "elements": [
+        "D'une part, RU/RS = 2/5 = 0,4.",
+        "D'autre part, RV/RT = 2,8/7 = 0,4.",
+        "Donc RU/RS = RV/RT.",
+        "Comme R, U, S et R, V, T sont alignés dans le même ordre, d'après la réciproque du théorème de Thalès, (UV) // (ST)."
+      ],
+      "explication": "On calcule séparément les deux rapports, on constate qu'ils sont égaux, puis on conclut avec la réciproque, sans oublier l'alignement dans le même ordre.",
+      "regle": "Réciproque du théorème de Thalès : si A, M, B et A, N, C sont alignés dans le même ordre et si AM/AB = AN/AC, alors (MN) // (BC).",
+      "application": "RU/RS = 0,4 = RV/RT, donc (UV) // (ST)."
+    },
+    {
+      "id": "thales-022",
+      "notion": "thales-reciproque",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "M est sur [AB] et N est sur [AC], avec AM = 2,4 cm, AB = 4 cm, AN = 3 cm et AC = 5 cm. Bram cherche si (MN) // (BC). Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Les points A, M, B et A, N, C sont alignés dans le même ordre.",
+        "AM/AB = 2,4/4 = 0,6",
+        "AN/NC = 3/2 = 1,5",
+        "0,6 ≠ 1,5, donc (MN) et (BC) ne sont pas parallèles."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : M est sur [AB] et N est sur [AC].",
+        "Cette ligne est juste : 2,4 ÷ 4 = 0,6.",
+        "C'est bien là ! Il faut comparer AM/AB avec AN/AC, pas avec AN/NC. AN/AC = 3/5 = 0,6.",
+        "Cette ligne découle de l'erreur précédente. En réalité 0,6 = 0,6, donc (MN) // (BC)."
+      ],
+      "regle": "Réciproque du théorème de Thalès : si A, M, B et A, N, C sont alignés dans le même ordre et si AM/AB = AN/AC, alors (MN) // (BC).",
+      "application": "AM/AB = 0,6 et AN/AC = 3/5 = 0,6 : les rapports sont égaux, donc (MN) // (BC)."
+    },
+    {
+      "id": "thales-023",
+      "notion": "thales-reciproque",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le forgeron d'Orla veut vérifier qu'une barre de renfort est bien parallèle au bas de son chevalet triangulaire ABC. La barre va de M, sur [AB], à N, sur [AC]. AM = 1,8 dm, AB = 3 dm, AN = 2,4 dm et AC = 4 dm. La barre (MN) est-elle parallèle à (BC) ?",
+      "choix": [
+        "Non, car AM ≠ AN.",
+        "Oui, car AM/AB = AN/AC = 0,6.",
+        "Oui, car MB = 1,2 dm et NC = 1,6 dm.",
+        "On ne peut pas conclure sans mesurer un angle."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "AM et AN n'ont pas à être égaux : ce sont les rapports AM/AB et AN/AC qu'il faut comparer.",
+        "Oui : 1,8/3 = 0,6 et 2,4/4 = 0,6, et les points sont dans le même ordre : d'après la réciproque de Thalès, (MN) // (BC).",
+        "Ces deux longueurs sont exactes, mais les citer ne prouve rien. Il faut comparer AM/AB et AN/AC.",
+        "Pas besoin d'angle : la réciproque de Thalès utilise seulement des longueurs."
+      ],
+      "regle": "Réciproque du théorème de Thalès : si A, M, B et A, N, C sont alignés dans le même ordre et si AM/AB = AN/AC, alors (MN) // (BC).",
+      "application": "1,8/3 = 0,6 et 2,4/4 = 0,6 : la barre est parallèle à (BC)."
+    },
+    {
+      "id": "thales-024",
+      "notion": "thales-reciproque",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Dans ces affirmations, M est sur [AB] et N est sur [AC].",
+      "affirmations": [
+        {
+          "texte": "Si AM/AB = AN/AC, alors (MN) // (BC).",
+          "vrai": true,
+          "explication": "Vrai : c'est la réciproque du théorème de Thalès."
+        },
+        {
+          "texte": "Pour prouver que deux droites sont parallèles, on peut utiliser la réciproque de Thalès.",
+          "vrai": true,
+          "explication": "Vrai : c'est même son rôle."
+        },
+        {
+          "texte": "Pour la réciproque, il faut connaître MN et BC.",
+          "vrai": false,
+          "explication": "Faux : on compare seulement AM/AB et AN/AC."
+        },
+        {
+          "texte": "2/5 = 4/10",
+          "vrai": true,
+          "explication": "Vrai : les deux valent 0,4."
+        },
+        {
+          "texte": "3/4 = 4/5",
+          "vrai": false,
+          "explication": "Faux : 3/4 = 0,75 et 4/5 = 0,8."
+        },
+        {
+          "texte": "Si AM/AB = 0,4 et AN/AC = 0,4, alors (MN) // (BC).",
+          "vrai": true,
+          "explication": "Vrai : les rapports sont égaux."
+        },
+        {
+          "texte": "Pour comparer deux quotients, on peut comparer les produits en croix.",
+          "vrai": true,
+          "explication": "Vrai : a/b = c/d revient à a × d = b × c."
+        },
+        {
+          "texte": "Si AM = AN, alors (MN) // (BC).",
+          "vrai": false,
+          "explication": "Faux : ce sont les rapports qu'il faut comparer, pas les longueurs."
+        },
+        {
+          "texte": "Si les droites ont l'air parallèles sur la figure, c'est prouvé.",
+          "vrai": false,
+          "explication": "Faux : une figure ne prouve rien, il faut calculer."
+        },
+        {
+          "texte": "1,5/2 = 3/4",
+          "vrai": true,
+          "explication": "Vrai : les deux valent 0,75."
+        }
+      ],
+      "regle": "Réciproque du théorème de Thalès : si A, M, B et A, N, C sont alignés dans le même ordre et si AM/AB = AN/AC, alors (MN) // (BC)."
+    },
+    {
+      "id": "thales-025",
+      "notion": "thales-non-paralleles",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "M est sur [AB] et N est sur [AC], avec AM = 4 cm, AB = 6 cm, AN = 5 cm et AC = 7 cm. Les droites (MN) et (BC) sont-elles parallèles ?",
+      "choix": [
+        "Oui, car 6 − 4 = 7 − 5.",
+        "Non, car 4/6 ≠ 5/7.",
+        "Oui, car les deux rapports sont proches de 0,7.",
+        "On ne peut pas conclure."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "On ne compare pas des différences, mais des rapports : 6 − 4 = 7 − 5 ne prouve rien.",
+        "Oui : 4 × 7 = 28 et 6 × 5 = 30. Les produits en croix sont différents, donc 4/6 ≠ 5/7 et les droites ne sont pas parallèles.",
+        "« Proches » ne veut pas dire « égaux » : 4/6 ≈ 0,667 et 5/7 ≈ 0,714. Les rapports sont différents.",
+        "On peut conclure : les rapports sont différents, donc les droites ne sont pas parallèles."
+      ],
+      "regle": "Si AM/AB ≠ AN/AC, alors (MN) et (BC) ne sont pas parallèles : si elles l'étaient, le théorème de Thalès donnerait l'égalité.",
+      "application": "4 × 7 = 28 et 6 × 5 = 30 : AM/AB ≠ AN/AC, donc (MN) et (BC) ne sont pas parallèles."
+    },
+    {
+      "id": "thales-026",
+      "notion": "thales-non-paralleles",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans les plans de la citadelle, M est sur [AB] et N est sur [AC], avec AM = 5 m, AB = 8 m, AN = 6 m et AC = 9,5 m. Quel calcul prouve que (MN) n'est pas parallèle à (BC) ?",
+      "choix": [
+        "5 × 9,5 = 47,5 et 8 × 6 = 48, donc 5/8 ≠ 6/9,5.",
+        "5 + 9,5 = 14,5 et 8 + 6 = 14, donc 5/8 ≠ 6/9,5.",
+        "8 − 5 = 3 et 9,5 − 6 = 3,5, donc 5/8 ≠ 6/9,5.",
+        "5/8 ≈ 0,6 et 6/9,5 ≈ 0,6, donc elles sont parallèles."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : les produits en croix sont différents, donc les rapports AM/AB et AN/AC sont différents : (MN) et (BC) ne sont pas parallèles.",
+        "Comparer des sommes ne permet pas de comparer deux quotients. Il faut les produits en croix.",
+        "Comparer des différences ne permet pas de comparer deux quotients. Il faut les produits en croix ou les valeurs des quotients.",
+        "Des arrondis égaux ne prouvent pas l'égalité : 5/8 = 0,625 et 6/9,5 ≈ 0,632."
+      ],
+      "regle": "Pour comparer a/b et c/d, on compare les produits en croix a × d et b × c. Si AM/AB ≠ AN/AC, alors (MN) et (BC) ne sont pas parallèles : si elles l'étaient, le théorème de Thalès donnerait l'égalité.",
+      "application": "5 × 9,5 = 47,5 ≠ 48 = 8 × 6, donc AM/AB ≠ AN/AC : les droites ne sont pas parallèles."
+    },
+    {
+      "id": "thales-027",
+      "notion": "thales-non-paralleles",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Sur la carte des marais, M est sur [AB] et N est sur [AC], avec AM = 2 km, AB = 3 km, AN = 3 km et AC = 4,6 km. Bram veut savoir si (MN) // (BC). Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "AM/AB = 2/3 ≈ 0,67",
+        "AN/AC = 3/4,6 ≈ 0,65",
+        "Arrondis au dixième, les deux rapports valent 0,7, donc ils sont égaux.",
+        "D'après la réciproque de Thalès, (MN) // (BC)."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 2 ÷ 3 = 0,666…",
+        "Cette ligne est juste : 3 ÷ 4,6 = 0,652…",
+        "C'est bien là ! Deux nombres qui ont le même arrondi ne sont pas forcément égaux. Produits en croix : 2 × 4,6 = 9,2 et 3 × 3 = 9. Les rapports sont différents.",
+        "Cette ligne découle de l'erreur précédente : en réalité, (MN) et (BC) ne sont pas parallèles."
+      ],
+      "regle": "Pour prouver que deux rapports sont égaux, on utilise des valeurs exactes ou les produits en croix, jamais des arrondis. Si AM/AB ≠ AN/AC, alors (MN) et (BC) ne sont pas parallèles : si elles l'étaient, le théorème de Thalès donnerait l'égalité.",
+      "application": "2 × 4,6 = 9,2 et 3 × 3 = 9, donc AM/AB ≠ AN/AC : (MN) et (BC) ne sont pas parallèles."
+    },
+    {
+      "id": "thales-028",
+      "notion": "thales-non-paralleles",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Dans le triangle EFG, I est sur [EF] et J est sur [EG], avec EI = 3 cm, EF = 8 cm, EJ = 4 cm et EG = 10 cm. Remets dans l'ordre la démonstration qui prouve que (IJ) et (FG) ne sont pas parallèles.",
+      "elements": [
+        "D'une part, EI/EF = 3/8 = 0,375.",
+        "D'autre part, EJ/EG = 4/10 = 0,4.",
+        "Donc EI/EF ≠ EJ/EG.",
+        "Or, si (IJ) et (FG) étaient parallèles, le théorème de Thalès donnerait EI/EF = EJ/EG.",
+        "Donc les droites (IJ) et (FG) ne sont pas parallèles."
+      ],
+      "explication": "On calcule les deux rapports, on constate qu'ils sont différents, puis on explique pourquoi cela empêche les droites d'être parallèles.",
+      "regle": "Si AM/AB ≠ AN/AC, alors (MN) et (BC) ne sont pas parallèles : si elles l'étaient, le théorème de Thalès donnerait l'égalité.",
+      "application": "EI/EF = 0,375 et EJ/EG = 0,4 : les rapports sont différents, donc (IJ) et (FG) ne sont pas parallèles."
+    }
+  ]
+}

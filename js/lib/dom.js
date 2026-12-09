@@ -12,9 +12,11 @@ export function esc(valeur) {
 
 export const $ = (selecteur, racine = document) => racine.querySelector(selecteur);
 
-/** Texte de contenu : protégé, avec **gras** autorisé. */
+/** Texte de contenu : protégé, avec **gras** et retours à la ligne autorisés. */
 export function riche(texte) {
-  return esc(texte).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  return esc(texte)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\n/g, '<br>');
 }
 
 /** Mélange un tableau (copie), algorithme de Fisher-Yates. */

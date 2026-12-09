@@ -1,0 +1,518 @@
+{
+  "zone": "maths-developper-factoriser",
+  "questions": [
+    {
+      "id": "developper-factoriser-001",
+      "notion": "df-double",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Développe et réduis (x + 2)(x + 5).",
+      "choix": ["x² + 10", "x² + 7x + 10", "x² + 10x + 7", "2x + 7"],
+      "bonne_reponse": 1,
+      "explications": [
+        "x² + 10 ne garde que x × x et 2 × 5. Il manque les deux produits croisés : x × 5 et 2 × x.",
+        "Oui : x × x + x × 5 + 2 × x + 2 × 5 = x² + 5x + 2x + 10 = x² + 7x + 10.",
+        "x² + 10x + 7 inverse les rôles : 10 est un produit (2 × 5), il va avec le nombre seul ; les termes en x sont 5x + 2x = 7x.",
+        "2x + 7 additionne au lieu de multiplier : (x + 2) + (x + 5) = 2x + 7. Ici, les parenthèses sont multipliées."
+      ],
+      "regle": "Double distributivité : (a + b)(c + d) = ac + ad + bc + bd. Chaque terme de la première parenthèse multiplie chaque terme de la seconde : 4 produits.",
+      "application": "(x + 2)(x + 5) = x² + 5x + 2x + 10 = x² + 7x + 10."
+    },
+    {
+      "id": "developper-factoriser-002",
+      "notion": "df-double",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Développe et réduis (2x − 3)(x + 4).",
+      "choix": ["2x² − 5x − 12", "2x² + 5x + 12", "2x² − 12", "2x² + 5x − 12"],
+      "bonne_reponse": 3,
+      "explications": [
+        "2x² − 5x − 12 inverse le signe du terme en x : 8x − 3x = +5x, pas −5x.",
+        "2x² + 5x + 12 oublie un signe : (−3) × 4 = −12.",
+        "2x² − 12 oublie les produits croisés 2x × 4 = 8x et (−3) × x = −3x.",
+        "Oui : 2x × x + 2x × 4 − 3 × x − 3 × 4 = 2x² + 8x − 3x − 12 = 2x² + 5x − 12."
+      ],
+      "regle": "Double distributivité : (a + b)(c + d) = ac + ad + bc + bd. Chaque terme garde son signe : ici, b = −3.",
+      "application": "(2x − 3)(x + 4) = 2x² + 8x − 3x − 12 = 2x² + 5x − 12."
+    },
+    {
+      "id": "developper-factoriser-003",
+      "notion": "df-double",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La salle du trésor est un carré de côté x + 3 mètres. Quelle expression développée donne son aire en m² ?",
+      "choix": ["x² + 6x + 9", "x² + 9", "x² + 3x + 9", "2x + 6"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : (x + 3)² = (x + 3)(x + 3) = x² + 3x + 3x + 9 = x² + 6x + 9.",
+        "x² + 9, c'est l'erreur classique : (x + 3)² n'est pas x² + 3². Il manque les produits croisés 3x + 3x.",
+        "x² + 3x + 9 ne compte qu'un seul produit croisé. Il y en a deux : x × 3 et 3 × x.",
+        "2x + 6 = 2(x + 3), c'est le double, pas le carré. Le carré, c'est (x + 3) × (x + 3)."
+      ],
+      "regle": "Pour développer un carré, on l'écrit comme un produit et on applique la double distributivité : (a + b)² = (a + b)(a + b).",
+      "application": "(x + 3)² = (x + 3)(x + 3) = x² + 3x + 3x + 9 = x² + 6x + 9."
+    },
+    {
+      "id": "developper-factoriser-004",
+      "notion": "df-double",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Grimbold m'a demandé de développer (x − 4)(3x + 2) pour graver la rune. Où est mon erreur ?",
+      "lignes": [
+        "(x − 4)(3x + 2) = x × 3x + x × 2 + (−4) × 3x + (−4) × 2",
+        "= 3x² + 2x − 12x + 8",
+        "= 3x² − 10x + 8"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : les quatre produits sont bien écrits, avec le signe de −4.",
+        "C'est ici ! (−4) × 2 = −8, pas +8. Le produit d'un négatif par un positif est négatif.",
+        "Cette ligne découle de l'erreur précédente. Le bon résultat : 3x² − 10x − 8."
+      ],
+      "regle": "Double distributivité : (a + b)(c + d) = ac + ad + bc + bd. Applique la règle des signes à chacun des quatre produits.",
+      "application": "(x − 4)(3x + 2) = 3x² + 2x − 12x − 8 = 3x² − 10x − 8."
+    },
+    {
+      "id": "developper-factoriser-005",
+      "notion": "df-double",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes du développement de (2x + 1)(x − 3).",
+      "elements": [
+        "(2x + 1)(x − 3)",
+        "2x × x + 2x × (−3) + 1 × x + 1 × (−3)",
+        "2x² − 6x + x − 3",
+        "2x² − 5x − 3"
+      ],
+      "explication": "On écrit les quatre produits, on les calcule, puis on réduit les termes en x : −6x + x = −5x.",
+      "regle": "Double distributivité : (a + b)(c + d) = ac + ad + bc + bd, puis on réduit.",
+      "application": "(2x + 1)(x − 3) = 2x² − 6x + x − 3 = 2x² − 5x − 3."
+    },
+    {
+      "id": "developper-factoriser-006",
+      "notion": "df-double",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "(x + 1)(x + 2) = x² + 3x + 2", "vrai": true, "explication": "Vrai : x² + 2x + x + 2 = x² + 3x + 2." },
+        { "texte": "(x + 3)² = x² + 9", "vrai": false, "explication": "Faux : (x + 3)² = x² + 6x + 9." },
+        { "texte": "(a + b)(c + d) = ac + ad + bc + bd", "vrai": true, "explication": "Vrai : c'est la double distributivité." },
+        { "texte": "(x − 1)(x + 1) = x² − 1", "vrai": true, "explication": "Vrai : x² + x − x − 1 = x² − 1." },
+        { "texte": "(2x)² = 2x²", "vrai": false, "explication": "Faux : (2x)² = 2x × 2x = 4x²." },
+        { "texte": "(x + 5)(x − 2) = x² + 3x − 10", "vrai": true, "explication": "Vrai : x² − 2x + 5x − 10 = x² + 3x − 10." },
+        { "texte": "(x − 2)(x − 3) = x² − 5x − 6", "vrai": false, "explication": "Faux : (−2) × (−3) = +6, donc x² − 5x + 6." },
+        { "texte": "(x + 4)(x + 4) = x² + 16", "vrai": false, "explication": "Faux : x² + 4x + 4x + 16 = x² + 8x + 16." },
+        { "texte": "x(x + 7) = x² + 7x", "vrai": true, "explication": "Vrai : distributivité simple." },
+        { "texte": "(x + 2)(x + 3) = x² + 6", "vrai": false, "explication": "Faux : il manque 3x + 2x. On obtient x² + 5x + 6." }
+      ],
+      "regle": "Double distributivité : (a + b)(c + d) = ac + ad + bc + bd. Il y a toujours 4 produits, et le carré d'une somme n'est pas la somme des carrés."
+    },
+    {
+      "id": "developper-factoriser-007",
+      "notion": "df-difference-carres",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Factorise x² − 25.",
+      "choix": ["(x − 5)²", "(x − 25)(x + 25)", "(x − 5)(x + 5)", "(x + 5)²"],
+      "bonne_reponse": 2,
+      "explications": [
+        "(x − 5)² = x² − 10x + 25 : on obtient un terme en x et +25. Ce n'est pas x² − 25.",
+        "(x − 25)(x + 25) = x² − 625 : il fallait prendre b = 5, car 25 = 5².",
+        "Oui : x² − 25 = x² − 5² = (x − 5)(x + 5).",
+        "(x + 5)² = x² + 10x + 25 : ce n'est pas x² − 25."
+      ],
+      "regle": "Pour tous nombres a et b : a² − b² = (a − b)(a + b).",
+      "application": "x² − 25 = x² − 5², avec a = x et b = 5 : x² − 25 = (x − 5)(x + 5)."
+    },
+    {
+      "id": "developper-factoriser-008",
+      "notion": "df-difference-carres",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Factorise 9x² − 4.",
+      "choix": ["(3x − 2)(3x + 2)", "(9x − 2)(9x + 2)", "(3x − 4)(3x + 4)", "(3x − 2)²"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 9x² = (3x)² et 4 = 2², donc 9x² − 4 = (3x − 2)(3x + 2).",
+        "(9x − 2)(9x + 2) = 81x² − 4. Le carré de 9x est 81x², pas 9x². Il faut a = 3x.",
+        "(3x − 4)(3x + 4) = 9x² − 16. Il fallait b = 2, car 4 = 2².",
+        "(3x − 2)² = 9x² − 12x + 4 : il y a un terme en x et le signe de 4 est +."
+      ],
+      "regle": "a² − b² = (a − b)(a + b). Il faut d'abord écrire chaque terme comme un carré.",
+      "application": "9x² − 4 = (3x)² − 2² = (3x − 2)(3x + 2)."
+    },
+    {
+      "id": "developper-factoriser-009",
+      "notion": "df-difference-carres",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Énigme d'Orla, à résoudre sans calculatrice : « Combien vaut 101² − 99² ? »",
+      "choix": ["4", "400", "2", "40 000"],
+      "bonne_reponse": 1,
+      "explications": [
+        "4, c'est (101 − 99)² = 2². Mais a² − b² n'est pas (a − b)².",
+        "Oui : 101² − 99² = (101 − 99)(101 + 99) = 2 × 200 = 400.",
+        "2, c'est seulement 101 − 99. Il faut multiplier par 101 + 99 = 200.",
+        "40 000, c'est (101 + 99)² = 200². Il faut multiplier (a − b) par (a + b)."
+      ],
+      "regle": "a² − b² = (a − b)(a + b). Cette factorisation rend certains calculs faciles de tête.",
+      "application": "101² − 99² = (101 − 99)(101 + 99) = 2 × 200 = 400."
+    },
+    {
+      "id": "developper-factoriser-010",
+      "notion": "df-difference-carres",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai factorisé (x + 3)² − 16. Où est mon erreur ?",
+      "lignes": [
+        "(x + 3)² − 16 = (x + 3)² − 4²",
+        "= [(x + 3) − 4][(x + 3) + 4]",
+        "= (x + 3 − 4)(x + 3 + 4)",
+        "= (x + 1)(x + 7)"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : 16 = 4².",
+        "Cette ligne est juste : a² − b² = (a − b)(a + b) avec a = x + 3 et b = 4.",
+        "Cette ligne est juste : on enlève les crochets, il n'y a aucun signe − devant eux.",
+        "C'est ici ! 3 − 4 = −1, pas +1. Le bon résultat est (x − 1)(x + 7)."
+      ],
+      "regle": "a² − b² = (a − b)(a + b), même quand a est une expression comme x + 3. Mets a entre parenthèses pour ne pas te tromper.",
+      "application": "(x + 3)² − 4² = (x + 3 − 4)(x + 3 + 4) = (x − 1)(x + 7)."
+    },
+    {
+      "id": "developper-factoriser-011",
+      "notion": "df-difference-carres",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur le parchemin, quatre expressions sont gravées. Laquelle est une différence de deux carrés, qu'on peut factoriser avec a² − b² = (a − b)(a + b) ?",
+      "choix": ["x² + 36", "6x − 36", "x² − 6x", "x² − 36"],
+      "bonne_reponse": 3,
+      "explications": [
+        "x² + 36 est une somme de deux carrés, pas une différence. Elle ne se factorise pas avec a² − b².",
+        "6x − 36 se factorise par 6 : 6(x − 6). Mais 6x n'est pas un carré, donc ce n'est pas la forme a² − b².",
+        "x² − 6x se factorise par x : x(x − 6). Mais 6x n'est pas un carré, donc ce n'est pas la forme a² − b².",
+        "Oui : x² − 36 = x² − 6² = (x − 6)(x + 6)."
+      ],
+      "regle": "On reconnaît a² − b² à deux termes : deux carrés, séparés par un signe −.",
+      "application": "x² − 36 = x² − 6² : c'est a² − b² avec a = x et b = 6, donc x² − 36 = (x − 6)(x + 6)."
+    },
+    {
+      "id": "developper-factoriser-012",
+      "notion": "df-preuve",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "On veut prouver que la somme de trois nombres entiers consécutifs est toujours un multiple de 3. On note n le plus petit. Quel calcul le prouve ?",
+      "choix": [
+        "1 + 2 + 3 = 6, et 6 est un multiple de 3.",
+        "n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1)",
+        "n + (n + 1) + (n + 2) = 3n + 2",
+        "n × (n + 1) × (n + 2)"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un exemple ne prouve pas que c'est vrai pour tous les entiers : il montre seulement un cas.",
+        "Oui : la somme vaut 3(n + 1), et n + 1 est un entier. C'est donc toujours un multiple de 3.",
+        "Erreur de réduction : 1 + 2 = 3, donc la somme vaut 3n + 3, pas 3n + 2.",
+        "C'est un produit, pas une somme. L'énoncé parle de la somme des trois nombres."
+      ],
+      "regle": "Pour prouver une propriété vraie pour tous les entiers, on les écrit avec une lettre (n, n + 1, n + 2…) et on transforme l'expression par le calcul littéral.",
+      "application": "n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1) : c'est 3 fois un entier, donc un multiple de 3."
+    },
+    {
+      "id": "developper-factoriser-013",
+      "notion": "df-preuve",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Formule d'Orla : « Choisis un nombre x. Ajoute 1. Élève le résultat au carré. Soustrais le carré du nombre de départ. » Quelle expression réduite donne le résultat ?",
+      "choix": ["1", "2x² + 2x + 1", "2x + 1"],
+      "bonne_reponse": 2,
+      "explications": [
+        "1 vient de (x + 1)² = x² + 1, qui est faux. Il manque les produits croisés : (x + 1)² = x² + 2x + 1.",
+        "2x² + 2x + 1 vient de (x + 1)² + x² : tu as ajouté le carré au lieu de le soustraire.",
+        "Oui : (x + 1)² − x² = x² + 2x + 1 − x² = 2x + 1."
+      ],
+      "regle": "Pour trouver le résultat d'un programme dans tous les cas, on le traduit par une expression puis on développe et on réduit.",
+      "application": "(x + 1)² − x² = x² + 2x + 1 − x² = 2x + 1. Si x est entier, le résultat est donc toujours impair."
+    },
+    {
+      "id": "developper-factoriser-014",
+      "notion": "df-preuve",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Je veux prouver que (n + 1)² − (n − 1)² = 4n pour tout nombre n. Mon calcul ne marche pas. Où est mon erreur ?",
+      "lignes": [
+        "(n + 1)² = n² + 2n + 1",
+        "(n − 1)² = n² − 2n + 1",
+        "(n + 1)² − (n − 1)² = n² + 2n + 1 − n² − 2n + 1",
+        "= 2"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : (n + 1)(n + 1) = n² + n + n + 1 = n² + 2n + 1.",
+        "Cette ligne est juste : (n − 1)(n − 1) = n² − n − n + 1 = n² − 2n + 1.",
+        "C'est ici ! On soustrait toute l'expression (n² − 2n + 1) : il faut changer le signe de chaque terme. On obtient − n² + 2n − 1.",
+        "Ce résultat découle de l'erreur précédente. Le bon calcul : n² + 2n + 1 − n² + 2n − 1 = 4n."
+      ],
+      "regle": "Pour soustraire une expression, on la met entre parenthèses et on change le signe de chacun de ses termes.",
+      "application": "(n + 1)² − (n − 1)² = n² + 2n + 1 − (n² − 2n + 1) = n² + 2n + 1 − n² + 2n − 1 = 4n."
+    },
+    {
+      "id": "developper-factoriser-015",
+      "notion": "df-preuve",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre la preuve que le carré d'un nombre impair, diminué de 1, est toujours un multiple de 4.",
+      "elements": [
+        "Un nombre impair s'écrit 2n + 1, avec n entier.",
+        "(2n + 1)² − 1 = (2n + 1)(2n + 1) − 1",
+        "= 4n² + 2n + 2n + 1 − 1",
+        "= 4n² + 4n",
+        "= 4(n² + n), et n² + n est un entier : c'est un multiple de 4."
+      ],
+      "explication": "On écrit d'abord le nombre impair avec une lettre, on développe, on réduit, puis on factorise par 4 pour conclure.",
+      "regle": "Une preuve littérale : on nomme les nombres avec une lettre, on transforme l'expression, et on conclut. Un multiple de 4 s'écrit 4 × (un entier).",
+      "application": "(2n + 1)² − 1 = 4n² + 4n = 4(n² + n) : multiple de 4."
+    },
+    {
+      "id": "developper-factoriser-016",
+      "notion": "df-preuve",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Bram affirme : « (x + 1)² = x² + 1, pour tout nombre x. » Comment prouver qu'il a tort ?",
+      "choix": [
+        "On teste avec x = 0 : (0 + 1)² = 1 et 0² + 1 = 1.",
+        "On teste avec x = 1 : (1 + 1)² = 4 et 1² + 1 = 2. Comme 4 ≠ 2, l'égalité est fausse.",
+        "On ne peut pas, car il faudrait tester tous les nombres.",
+        "On développe : (x + 1)² = x² + 1, donc Bram a raison."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Avec x = 0, l'égalité est vraie ! Cet exemple ne contredit pas Bram.",
+        "Oui : un seul contre-exemple suffit pour prouver qu'une égalité n'est pas toujours vraie.",
+        "Pour prouver qu'une égalité est fausse, un seul contre-exemple suffit. Pas besoin de tester tous les nombres.",
+        "Ce développement est faux : (x + 1)² = x² + 2x + 1."
+      ],
+      "regle": "Pour prouver qu'une égalité n'est pas toujours vraie, il suffit d'un contre-exemple : une valeur pour laquelle les deux membres sont différents.",
+      "application": "Pour x = 1 : (1 + 1)² = 4 mais 1² + 1 = 2. Donc (x + 1)² = x² + 1 est fausse en général."
+    },
+    {
+      "id": "developper-factoriser-017",
+      "notion": "df-preuve",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? (n désigne un nombre entier)",
+      "affirmations": [
+        { "texte": "Un exemple suffit pour prouver qu'une égalité est toujours vraie.", "vrai": false, "explication": "Faux : il faut une preuve littérale, valable pour tous les nombres." },
+        { "texte": "Un contre-exemple suffit pour prouver qu'une égalité n'est pas toujours vraie.", "vrai": true, "explication": "Vrai : un seul cas où elle est fausse suffit." },
+        { "texte": "Un nombre pair s'écrit 2n.", "vrai": true, "explication": "Vrai : c'est 2 fois un entier." },
+        { "texte": "Un nombre impair s'écrit 2n + 1.", "vrai": true, "explication": "Vrai : c'est un nombre pair plus 1." },
+        { "texte": "3n + 6 est toujours un multiple de 3.", "vrai": true, "explication": "Vrai : 3n + 6 = 3(n + 2)." },
+        { "texte": "2n + 3 est toujours pair.", "vrai": false, "explication": "Faux : 2n + 3 = 2(n + 1) + 1, il est toujours impair." },
+        { "texte": "Deux entiers consécutifs s'écrivent n et 2n.", "vrai": false, "explication": "Faux : ils s'écrivent n et n + 1." },
+        { "texte": "n² + n = n(n + 1)", "vrai": true, "explication": "Vrai : on factorise par n." },
+        { "texte": "(n + 1)² = n² + 1", "vrai": false, "explication": "Faux : (n + 1)² = n² + 2n + 1." },
+        { "texte": "4n + 2 est toujours un multiple de 4.", "vrai": false, "explication": "Faux : pour n = 0, on obtient 2, qui n'est pas un multiple de 4." }
+      ],
+      "regle": "Un exemple ne prouve pas qu'une propriété est toujours vraie : il faut un calcul littéral. Mais un seul contre-exemple prouve qu'elle est fausse."
+    },
+    {
+      "id": "developper-factoriser-018",
+      "notion": "df-equation-produit",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelles sont les solutions de l'équation (x − 3)(x + 5) = 0 ?",
+      "choix": ["−3 et 5", "3 et −5", "3 seulement", "3 et 5"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Signes inversés : pour x = −3, x − 3 = −6, qui n'est pas nul. Il faut résoudre x − 3 = 0, ce qui donne x = 3.",
+        "Oui : x − 3 = 0 donne x = 3, et x + 5 = 0 donne x = −5.",
+        "Il y a deux facteurs, donc deux possibilités. Le second facteur s'annule aussi pour x = −5.",
+        "Pour x = 5, x + 5 = 10, qui n'est pas nul. Il faut résoudre x + 5 = 0, ce qui donne x = −5."
+      ],
+      "regle": "Un produit est nul si et seulement si l'un au moins de ses facteurs est nul : A × B = 0 équivaut à A = 0 ou B = 0.",
+      "application": "(x − 3)(x + 5) = 0 équivaut à x − 3 = 0 ou x + 5 = 0, soit x = 3 ou x = −5."
+    },
+    {
+      "id": "developper-factoriser-019",
+      "notion": "df-equation-produit",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelles sont les solutions de l'équation (2x + 6)(x − 1) = 0 ?",
+      "choix": ["−6 et 1", "3 et 1", "−3 et 1", "−3 seulement"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as oublié de diviser par 2 : 2x + 6 = 0 donne 2x = −6, puis x = −3.",
+        "Erreur de signe : 2x + 6 = 0 donne 2x = −6, donc x = −3, pas 3.",
+        "Oui : 2x + 6 = 0 donne x = −3, et x − 1 = 0 donne x = 1.",
+        "Il manque la solution du second facteur : x − 1 = 0 donne x = 1."
+      ],
+      "regle": "Un produit est nul si et seulement si l'un de ses facteurs est nul. On résout ensuite chaque petite équation du premier degré.",
+      "application": "2x + 6 = 0 ou x − 1 = 0, donc x = −3 ou x = 1."
+    },
+    {
+      "id": "developper-factoriser-020",
+      "notion": "df-equation-produit",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Pour désamorcer le piège, j'ai résolu (3x − 12)(x + 2) = 0. Où est mon erreur ?",
+      "lignes": [
+        "Un produit est nul si et seulement si l'un de ses facteurs est nul.",
+        "3x − 12 = 0 ou x + 2 = 0",
+        "3x = 12 ou x = −2",
+        "x = 9 ou x = −2"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : c'est la propriété du produit nul.",
+        "Cette ligne est juste : on annule chaque facteur.",
+        "Cette ligne est juste : on ajoute 12 d'un côté, on retire 2 de l'autre.",
+        "C'est ici ! J'ai soustrait 3 au lieu de diviser : 3x = 12 donne x = 12 ÷ 3 = 4. Les solutions sont 4 et −2."
+      ],
+      "regle": "A × B = 0 équivaut à A = 0 ou B = 0. Pour isoler x dans 3x = 12, on divise par 3.",
+      "application": "3x − 12 = 0 donne x = 4 ; x + 2 = 0 donne x = −2. Les solutions sont 4 et −2."
+    },
+    {
+      "id": "developper-factoriser-021",
+      "notion": "df-equation-produit",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre la résolution de l'équation x² − 4x = 0.",
+      "elements": [
+        "x² − 4x = 0",
+        "x(x − 4) = 0",
+        "x = 0 ou x − 4 = 0",
+        "x = 0 ou x = 4",
+        "Les solutions sont 0 et 4."
+      ],
+      "explication": "On factorise d'abord par x pour obtenir un produit, puis on applique la propriété du produit nul et on résout chaque équation.",
+      "regle": "Pour résoudre une équation qui n'est pas du premier degré, on la ramène à un produit nul en factorisant, puis : A × B = 0 équivaut à A = 0 ou B = 0.",
+      "application": "x² − 4x = x(x − 4) = 0, donc x = 0 ou x = 4."
+    },
+    {
+      "id": "developper-factoriser-022",
+      "notion": "df-equation-produit",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La serrure runique s'ouvre pour les nombres x tels que (x + 7)(2x − 1) = 0. Quels sont ces nombres ?",
+      "choix": ["7 et 0,5", "−7 et 2", "−7 et −0,5", "−7 et 0,5"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Pour x = 7, x + 7 = 14 n'est pas nul. x + 7 = 0 donne x = −7.",
+        "2x − 1 = 0 donne 2x = 1, puis x = 1 ÷ 2 = 0,5. Tu as fait 2 ÷ 1.",
+        "2x − 1 = 0 donne 2x = +1 : on ajoute 1 aux deux membres, donc x = 0,5 et non −0,5.",
+        "Oui : x + 7 = 0 donne x = −7, et 2x − 1 = 0 donne x = 0,5."
+      ],
+      "regle": "A × B = 0 équivaut à A = 0 ou B = 0. On résout chaque équation du premier degré séparément.",
+      "application": "x + 7 = 0 donne x = −7 ; 2x − 1 = 0 donne 2x = 1, donc x = 0,5."
+    },
+    {
+      "id": "developper-factoriser-023",
+      "notion": "df-equation-produit",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Si A × B = 0, alors A = 0 ou B = 0.", "vrai": true, "explication": "Vrai : c'est la propriété du produit nul." },
+        { "texte": "(x − 2)(x + 3) = 0 a pour solutions 2 et −3.", "vrai": true, "explication": "Vrai : x − 2 = 0 ou x + 3 = 0." },
+        { "texte": "x(x + 1) = 0 a une seule solution.", "vrai": false, "explication": "Faux : il y en a deux, 0 et −1." },
+        { "texte": "Si A × B = 6, alors A = 6 ou B = 6.", "vrai": false, "explication": "Faux : par exemple 2 × 3 = 6. La propriété ne marche qu'avec 0." },
+        { "texte": "x² = 25 a pour solutions 5 et −5.", "vrai": true, "explication": "Vrai : 5² = 25 et (−5)² = 25." },
+        { "texte": "x² = −9 a pour solutions 3 et −3.", "vrai": false, "explication": "Faux : un carré n'est jamais négatif, il n'y a pas de solution." },
+        { "texte": "x² = 0 a une seule solution : 0.", "vrai": true, "explication": "Vrai : seul 0 a pour carré 0." },
+        { "texte": "(x + 4)(x − 4) = 0 a pour solutions −4 et 4.", "vrai": true, "explication": "Vrai : x + 4 = 0 ou x − 4 = 0." },
+        { "texte": "x² = 7 n'a pas de solution.", "vrai": false, "explication": "Faux : 7 est positif, les solutions sont √7 et −√7." },
+        { "texte": "x² = 49 a pour seule solution 7.", "vrai": false, "explication": "Faux : −7 est aussi solution, car (−7)² = 49." }
+      ],
+      "regle": "A × B = 0 équivaut à A = 0 ou B = 0. L'équation x² = a a deux solutions √a et −√a si a > 0, une seule (0) si a = 0, aucune si a < 0."
+    },
+    {
+      "id": "developper-factoriser-024",
+      "notion": "df-carre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelles sont les solutions de l'équation x² = 49 ?",
+      "choix": ["7 seulement", "24,5", "−7 et 7", "Il n'y a pas de solution."],
+      "bonne_reponse": 2,
+      "explications": [
+        "7 est solution, mais il en manque une : (−7)² = 49 aussi.",
+        "24,5, c'est 49 ÷ 2 : tu as confondu carré et double. x² = x × x, pas 2 × x.",
+        "Oui : 7² = 49 et (−7)² = 49. Comme 49 > 0, il y a deux solutions.",
+        "49 est positif : l'équation a deux solutions. Elle n'en a aucune seulement si le nombre est négatif."
+      ],
+      "regle": "Si a > 0, l'équation x² = a a deux solutions : √a et −√a. Si a = 0, une seule : 0. Si a < 0, aucune.",
+      "application": "49 > 0, donc x² = 49 a deux solutions : √49 = 7 et −7."
+    },
+    {
+      "id": "developper-factoriser-025",
+      "notion": "df-carre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelles sont les solutions de l'équation x² = −4 ?",
+      "choix": ["−2 et 2", "Il n'y a pas de solution.", "−2 seulement", "2 seulement"],
+      "bonne_reponse": 1,
+      "explications": [
+        "(−2)² = 4 et 2² = 4 : aucun des deux ne donne −4.",
+        "Oui : un carré est toujours positif ou nul. Aucun nombre n'a pour carré −4.",
+        "(−2)² = (−2) × (−2) = +4, pas −4.",
+        "2² = 4, pas −4."
+      ],
+      "regle": "Un carré n'est jamais négatif. Si a < 0, l'équation x² = a n'a aucune solution.",
+      "application": "−4 < 0, donc x² = −4 n'a pas de solution."
+    },
+    {
+      "id": "developper-factoriser-026",
+      "notion": "df-carre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une dalle carrée de la salle du trône a une aire de 2,25 m². Quelle est la longueur de son côté ?",
+      "choix": ["1,125 m", "1,5 m", "−1,5 m ou 1,5 m", "0,5625 m"],
+      "bonne_reponse": 1,
+      "explications": [
+        "1,125, c'est 2,25 ÷ 2 : tu as confondu carré et double.",
+        "Oui : c² = 2,25 et c est une longueur, donc positive : c = √2,25 = 1,5 m. Vérification : 1,5 × 1,5 = 2,25.",
+        "L'équation c² = 2,25 a bien deux solutions, mais une longueur est positive : on garde seulement 1,5 m.",
+        "0,5625, c'est 2,25 ÷ 4 : ce calcul donnerait le côté à partir du périmètre, pas de l'aire."
+      ],
+      "regle": "Si a > 0, x² = a a deux solutions √a et −√a. Dans un problème de longueur, on ne garde que la solution positive.",
+      "application": "c² = 2,25, donc c = √2,25 = 1,5 m (la solution −1,5 ne convient pas pour une longueur)."
+    },
+    {
+      "id": "developper-factoriser-027",
+      "notion": "df-carre",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Pour trouver le code du coffre, j'ai résolu 2x² = 50. Où est mon erreur ?",
+      "lignes": [
+        "2x² = 50",
+        "x² = 25",
+        "La seule solution est x = 5."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est l'équation de départ.",
+        "Cette ligne est juste : on divise les deux membres par 2.",
+        "C'est ici ! 25 > 0, donc il y a deux solutions : 5 et −5. En effet, 2 × (−5)² = 2 × 25 = 50."
+      ],
+      "regle": "Si a > 0, l'équation x² = a a deux solutions : √a et −√a. N'oublie pas la solution négative.",
+      "application": "x² = 25 donne x = 5 ou x = −5."
+    },
+    {
+      "id": "developper-factoriser-028",
+      "notion": "df-carre",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre la résolution de l'équation 3x² + 1 = 28.",
+      "elements": [
+        "3x² + 1 = 28",
+        "3x² = 27",
+        "x² = 9",
+        "x = 3 ou x = −3"
+      ],
+      "explication": "On isole x² : on retire 1 aux deux membres, puis on divise par 3. Comme 9 > 0, il y a deux solutions : 3 et −3.",
+      "regle": "Pour résoudre une équation avec x², on isole x² comme pour une équation du premier degré, puis on applique : si a > 0, x² = a donne x = √a ou x = −√a.",
+      "application": "3x² = 28 − 1 = 27, donc x² = 27 ÷ 3 = 9, donc x = 3 ou x = −3."
+    }
+  ]
+}

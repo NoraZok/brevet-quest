@@ -1,0 +1,47 @@
+{
+  "zone": "maths-probabilites",
+  "titre": "Les probabilités",
+  "regles": [
+    {
+      "titre": "Le vocabulaire",
+      "texte": "Une **expérience aléatoire** a plusieurs résultats possibles, mais on ne peut pas prévoir lequel sortira. Chaque résultat possible est une **issue**. Un **événement** est un ensemble d'issues : il est réalisé si l'issue obtenue en fait partie."
+    },
+    {
+      "titre": "L'échelle des probabilités",
+      "texte": "Une probabilité est un nombre **entre 0 et 1**. Un événement **impossible** a une probabilité de 0, un événement **certain** une probabilité de 1. On peut l'écrire en fraction, en décimal ou en pourcentage : 1/4 = 0,25 = 25 %."
+    },
+    {
+      "titre": "Calculer une probabilité",
+      "texte": "Quand toutes les issues ont la même chance (dé équilibré, tirage au hasard…), la situation est **équiprobable** et : **probabilité = nombre d'issues favorables ÷ nombre total d'issues**. Sinon (roue à secteurs inégaux…), chaque issue a sa propre probabilité, et leur somme vaut 1."
+    },
+    {
+      "titre": "L'événement contraire",
+      "texte": "L'événement contraire de A, noté « non A », est réalisé quand A ne l'est pas. **P(non A) = 1 − P(A)**."
+    },
+    {
+      "titre": "Deux épreuves",
+      "texte": "Pour deux épreuves (deux dés, deux tirages…), on construit un **tableau à double entrée** : la 1re épreuve en ligne, la 2de en colonne. Chaque case est une issue. Avec deux dés à 6 faces, il y a **6 × 6 = 36** cases."
+    },
+    {
+      "titre": "Fréquences",
+      "texte": "**Fréquence = effectif ÷ effectif total.** Elle varie d'une série d'essais à l'autre. Sur un **grand nombre** d'essais, elle se stabilise autour de la probabilité : on peut alors s'en servir pour estimer une probabilité inconnue."
+    }
+  ],
+  "methode": [
+    "Décris l'expérience et fais la liste de toutes les issues (avec un tableau à double entrée s'il y a deux épreuves).",
+    "Vérifie si les issues sont équiprobables.",
+    "Compte les issues qui réalisent l'événement.",
+    "Divise par le nombre total d'issues et simplifie la fraction.",
+    "Contrôle : le résultat doit être entre 0 et 1. Pour l'événement contraire, calcule 1 − P(A)."
+  ],
+  "exemple": {
+    "enonce": "On lance deux dés équilibrés à 6 faces et on additionne les résultats. Quelle est la probabilité d'obtenir une somme égale à 10 ? Et une somme différente de 10 ?",
+    "solution": [
+      "Tableau à double entrée 6 × 6 : il y a 36 issues équiprobables.",
+      "La somme 10 s'obtient avec (4 ; 6), (5 ; 5) et (6 ; 4) : 3 cases.",
+      "P(somme = 10) = 3/36 = 1/12.",
+      "« Somme différente de 10 » est l'événement contraire : P = 1 − 1/12 = 11/12."
+    ]
+  },
+  "piege": "Compter les sommes ou les couleurs au lieu des issues équiprobables : avec deux dés, la somme 7 sort bien plus souvent que la somme 2. Autre piège : croire qu'une pièce « compense » après une série de Pile. Elle n'a pas de mémoire : chaque lancer repart à 1 chance sur 2."
+}

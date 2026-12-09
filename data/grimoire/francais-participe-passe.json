@@ -4,7 +4,7 @@
   "regles": [
     {
       "titre": "Avec l'auxiliaire être",
-      "texte": "Le participe passé s'accorde en genre et en nombre avec le **sujet**, comme un adjectif. Exemple : « Les sorcières sont **parties**. »"
+      "texte": "Le participe passé s'accorde en genre et en nombre avec le **sujet**, comme un adjectif. Exemple : « Les sorcières sont **parties**. » À la voix passive aussi : « Les portes ont été **ouvertes** » (« été » reste toujours invariable)."
     },
     {
       "titre": "Avec l'auxiliaire avoir : la règle de base",
@@ -16,7 +16,7 @@
     },
     {
       "titre": "Trouver la terminaison",
-      "texte": "Mets le participe au **féminin** pour entendre la lettre finale : prise → pris, faite → fait, finie → fini. Pour choisir entre -é et -er, remplace par « vendu » ou « vendre » : « il a vendu » → participe passé en **-é**."
+      "texte": "Mets le participe au **féminin** pour entendre la lettre finale : prise → pris, faite → fait, finie → fini. Pour choisir entre -é et -er, remplace par « vendu » ou « vendre » : « il a vendu » → participe passé en **-é**. Si « vendre » convient, c'est un **infinitif en -er** : « il va **survoler** », « il faut **traverser** »."
     }
   ],
   "methode": [

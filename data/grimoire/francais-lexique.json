@@ -1,0 +1,47 @@
+{
+  "zone": "francais-lexique",
+  "titre": "Formation et sens des mots",
+  "regles": [
+    {
+      "titre": "Les préfixes",
+      "texte": "Le préfixe se place **avant le radical**. Il change le sens du mot mais **pas sa classe** : possible → impossible (deux adjectifs). À connaître : **pré-** (avant), **re-/ré-** (de nouveau), **anti-** (contre), **inter-** (entre), **trans-** (à travers), **bi-** (deux), **multi-** (plusieurs), **dé-** (action inverse). Le préfixe négatif **in-** devient **im-** devant m, b, p (immobile, imbattable, impossible), **il-** devant l (illisible), **ir-** devant r (irréel)."
+    },
+    {
+      "titre": "Les suffixes",
+      "texte": "Le suffixe se place **après le radical** et peut **changer la classe** du mot : chanter (verbe) → chant**eur** (nom) ; lent (adjectif) → lente**ment** (adverbe) ; laver (verbe) → lav**able** (adjectif). Certains ajoutent une nuance : **-ette**, **-on** (petit : maisonnette, chaton), **-ard**, **-âtre** (péjoratif : chauffard, rougeâtre), **-able/-ible** (qui peut être)."
+    },
+    {
+      "titre": "Familles de mots et étymologie",
+      "texte": "Une **famille de mots** regroupe des mots formés sur le **même radical** et liés par le **sens** : terre, terrain, terrestre, atterrir. Attention aux faux amis : « terreur » (latin terror, l'effroi) n'en fait pas partie. Racines utiles : grec **chronos** (temps), **metron** (mesure), **bios** (vie), **graphein** (écrire), **hudôr** (eau) ; latin **aqua** (eau), **manus** (main), **pes, pedis** (pied), **nox, noctis** (nuit)."
+    },
+    {
+      "titre": "La famille au service de l'orthographe",
+      "texte": "Pour trouver la **lettre muette** finale d'un mot, cherche un mot de la même famille où elle s'entend : galop → galo**p**er, dent → den**t**iste, grand → gran**d**eur, chant → chan**t**er."
+    },
+    {
+      "titre": "Sens propre, sens figuré, polysémie",
+      "texte": "Le **sens propre** est le sens premier, concret (« un vent glacial »). Le **sens figuré** est un sens imagé tiré du sens propre (« un accueil glacial »). Un mot **polysémique** a plusieurs sens (« feuille » d'arbre ou de papier) : c'est le **contexte** qui permet de choisir."
+    },
+    {
+      "titre": "Synonymes, antonymes, niveaux de langue",
+      "texte": "**Synonymes** : sens très proche (colère, courroux). **Antonymes** : sens contraire (optimiste / pessimiste, possible / impossible). Les mots proches peuvent se classer par **intensité** (froid, glacé). **Niveaux de langue** : familier (bouquin, bagnole), courant (livre, voiture), soutenu (ouvrage, demeure, se hâter)."
+    }
+  ],
+  "methode": [
+    "Découpe le mot : préfixe, radical, suffixe.",
+    "Donne le sens de chaque élément (préfixe, suffixe, racine latine ou grecque).",
+    "Reconstitue le sens du mot et repère sa classe grammaticale.",
+    "Vérifie que ce sens convient dans la phrase : sens propre ou figuré ?",
+    "Pour l'orthographe, appuie-toi sur un mot de la même famille."
+  ],
+  "exemple": {
+    "enonce": "« Ce vieux parchemin est illisible. » Explique la formation et le sens de « illisible ».",
+    "solution": [
+      "Radical : « lis- », celui de « lire » (on le retrouve dans « lisible », « lisons »).",
+      "Suffixe « -ible » : qui peut être… → « lisible » = qui peut être lu (adjectif).",
+      "Préfixe « in- », qui exprime le contraire, devenu « il- » devant « l ».",
+      "« illisible » = qui ne peut pas être lu. C'est un adjectif, avec deux « l »."
+    ]
+  },
+  "piege": "Croire que deux mots qui se ressemblent sont de la même famille : « terreur » n'a rien à voir avec « terre », et le « péd- » de « pédiatre » (grec : l'enfant) n'est pas celui de « pédestre » (latin : le pied). Vérifie toujours le sens."
+}

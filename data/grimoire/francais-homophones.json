@@ -1,0 +1,42 @@
+{
+  "zone": "francais-homophones",
+  "titre": "Les homophones grammaticaux",
+  "regles": [
+    {
+      "titre": "a / à, et / est, son / sont, on / ont",
+      "texte": "**a** → avait (« il a faim ») ; **à** ne se remplace pas (« à la forge »). **est** → était ; **et** → et puis. **sont** → étaient ; **son** → mon (devant un nom). **ont** → avaient ; **on** → il (pronom sujet)."
+    },
+    {
+      "titre": "ces / ses, c'est / s'est, ce / se",
+      "texte": "**ces** montre (ces corbeaux-là) ; **ses** indique à qui c'est (les siens). **c'est** → cela est, c'était ; **s'est** appartient à un verbe pronominal suivi d'un participe passé (il s'est trompé → je me suis trompé). **ce** est devant un nom (ce combat-là) ; **se** est devant un verbe et devient me, te (il se prépare → je me prépare)."
+    },
+    {
+      "titre": "leur / leurs, ou / où, la / l'a / là",
+      "texte": "Devant un **verbe**, **leur** est un pronom (= à eux) : **toujours invariable** (« je leur parle »). Devant un **nom**, c'est un déterminant qui s'accorde (« leurs boucliers »). **ou** → ou bien ; **où** indique le lieu ou le temps. **la** est un article ou un pronom ; **l'a** → l'avait ; **là** indique un lieu (ici, là-bas)."
+    },
+    {
+      "titre": "quand / quant / qu'en, peu / peut / peux, sans / s'en",
+      "texte": "**quand** → lorsque ; **quant à** → en ce qui concerne ; **qu'en** = que + en (« Qu'en penses-tu ? »). **peu** → pas beaucoup ; **peux** (je, tu) et **peut** (il, elle, on) → pouvait. **sans** est le contraire de « avec » ; **s'en** est devant un verbe et devient « m'en » (il s'en va → je m'en vais)."
+    },
+    {
+      "titre": "-é, -er, -ez, -ait : la fin des verbes",
+      "texte": "Remplace par un verbe du 3e groupe : **vendu** convient → participe passé en **-é** (« il a forgé ») ; **vendre** convient → infinitif en **-er** (« il va survoler », « il faut rentrer »). **-ez** va avec « vous » (« vous chantez »). À l'imparfait : je, tu **-ais** ; il, elle, on **-ait** ; ils, elles **-aient**."
+    }
+  ],
+  "methode": [
+    "Repère l'homophone et le mot qui le suit (nom, verbe, participe passé…).",
+    "Essaie le remplacement qui correspond (avait, était, cela est, lorsque, vendu ou vendre…).",
+    "Si la phrase garde son sens, tu as trouvé la bonne écriture ; sinon, essaie l'autre homophone.",
+    "Pour les verbes, cherche aussi le sujet pour choisir la bonne terminaison."
+  ],
+  "exemple": {
+    "enonce": "« Les gardes (on/ont) (leur/leurs) épées : (on/ont) peut entrer. »",
+    "solution": [
+      "« Les gardes avaient leurs épées » a du sens : « ont ».",
+      "« Leur » est devant le nom pluriel « épées » : déterminant, « leurs ».",
+      "« Il peut entrer » a du sens : pronom sujet, « on ».",
+      "On écrit : « Les gardes ont leurs épées : on peut entrer. »"
+    ]
+  },
+  "piege": "Mettre un -s à « leur » devant un verbe : on écrit « je leur ai demandé », jamais « je leurs ai demandé ». Autre piège : écrire « -é » après « aller », « faire » ou « il faut » : « il va manger », « il faut rentrer »."
+}

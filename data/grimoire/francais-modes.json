@@ -1,0 +1,42 @@
+{
+  "zone": "francais-modes",
+  "titre": "Impératif, conditionnel et subjonctif",
+  "regles": [
+    {
+      "titre": "Les quatre modes conjugués",
+      "texte": "L'**indicatif** présente une action comme réelle (présent, imparfait, futur, passé simple…). L'**impératif** donne un ordre ou un conseil. Le **conditionnel** présente une action soumise à une condition, une demande polie, un souhait ou une information non vérifiée. Le **subjonctif** présente une action envisagée : souhait, volonté, doute."
+    },
+    {
+      "titre": "L'impératif",
+      "texte": "Trois personnes, **pas de sujet** : chante, chantons, chantez. Verbes en -er et « aller » : **pas de s** à la 2e personne du singulier (écoute, va), sauf devant en et y (vas-y). Autres verbes : finis, prends, fais. Formes particulières : **sois, aie, sache, veuille**."
+    },
+    {
+      "titre": "Le conditionnel présent",
+      "texte": "**Radical du futur + terminaisons de l'imparfait** : -ais, -ais, -ait, -ions, -iez, -aient. Je pourr**ais**, nous verr**ions**, ils voudr**aient**. Avec « si » + imparfait, la conséquence est au conditionnel : **si j'avais des ailes, je volerais**."
+    },
+    {
+      "titre": "Le subjonctif présent : la forme",
+      "texte": "Le plus souvent : **radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent** (ils finiss-ent → que je finisse). Irréguliers : que je **sois**, que j'**aie**, que je **fasse**, que j'**aille**, que je **puisse**, que je **sache**, que je **veuille**, que je **vienne**, que je **prenne**, que je **dise**, que je **voie**. Jamais de « i » après « y » : que nous **soyons**, que nous **ayons**."
+    },
+    {
+      "titre": "Le subjonctif : l'emploi",
+      "texte": "Après un verbe de **volonté, de souhait, d'ordre ou de doute** (je veux que, il faut que, je souhaite que, je doute que) et après **bien que, pour que, afin que, avant que, à condition que, de crainte que**. Mais l'**indicatif** après parce que, puisque, lorsque, je sais que, je pense que, j'espère que."
+    }
+  ],
+  "methode": [
+    "Le verbe a-t-il un sujet ? Sans sujet, et pour un ordre, c'est l'impératif.",
+    "Est-il introduit par « que » après un souhait, une volonté, un doute, ou par « bien que », « pour que »… ? C'est le subjonctif.",
+    "Entends-tu le « r » du futur suivi de « -ais, -ait, -ions… » ? C'est le conditionnel.",
+    "Sinon, c'est l'indicatif : cherche alors le temps.",
+    "Pour hésiter entre deux formes proches, remplace « je » par « nous » (je voudrai / je voudrais → nous voudrons / nous voudrions)."
+  ],
+  "exemple": {
+    "enonce": "Complète : « Il faut que nous (être) prêts : si nous étions en retard, le capitaine (être) furieux. »",
+    "solution": [
+      "« Il faut que » exprime une obligation : subjonctif. « Être » avec « nous » : que nous soyons.",
+      "Le second verbe dit ce qui arriverait si la condition « si nous étions en retard » (si + imparfait) se réalisait : conditionnel. Radical du futur « ser- » + « -ait » : il serait.",
+      "Phrase complète : « Il faut que nous soyons prêts : si nous étions en retard, le capitaine serait furieux. »"
+    ]
+  },
+  "piege": "Écrire « que nous soyions » ou « que nous ayions » : jamais de « i » après le « y » ! Autre piège : mettre un « s » à l'impératif des verbes en -er (« écoutes-moi ») ou utiliser l'indicatif après « bien que » (« bien qu'il est »)."
+}

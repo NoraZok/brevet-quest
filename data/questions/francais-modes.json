@@ -1,0 +1,757 @@
+{
+  "zone": "francais-modes",
+  "questions": [
+    {
+      "id": "modes-001",
+      "notion": "mode-imperatif",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla te conseille : « ___ bien ta carte avant de partir ! » Complète avec « regarder » à l'impératif, 2e personne du singulier.",
+      "choix": [
+        "Regardes",
+        "Regarde",
+        "Regardez",
+        "Regarder"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Pour les verbes en -er, l'impératif à la 2e personne du singulier ne prend pas de « s » : regarde.",
+        "Oui : verbe en -er, pas de « s » à l'impératif : regarde.",
+        "« Regardez » est la 2e personne du pluriel. Orla te tutoie : regarde.",
+        "« Regarder » est l'infinitif, pas l'impératif."
+      ],
+      "regle": "À l'impératif, 2e personne du singulier, les verbes en -er (et « aller ») ne prennent pas de « s » : regarde, chante, va. Les autres verbes en ont un : finis, prends, fais.",
+      "application": "« Regarder » est en -er : regarde ta carte."
+    },
+    {
+      "id": "modes-002",
+      "notion": "mode-imperatif",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel est l'impératif de « aller » à la 2e personne du singulier ?",
+      "choix": [
+        "vas",
+        "va",
+        "allez",
+        "aille"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Sans « s » : « va ! ». On n'ajoute un « s » que devant « y » pour la liaison : « vas-y ».",
+        "Oui : comme les verbes en -er, « aller » ne prend pas de « s » à l'impératif : va.",
+        "« Allez » est la 2e personne du pluriel.",
+        "« Aille » est le subjonctif présent (« que tu ailles », « qu'il aille »)."
+      ],
+      "regle": "L'impératif de « aller » : va, allons, allez. Exception : « vas-y », avec un « s » pour la liaison.",
+      "application": "À la 2e personne du singulier : va !"
+    },
+    {
+      "id": "modes-003",
+      "notion": "mode-imperatif",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le capitaine s'adresse à ses soldats : « ___ que je reviendrai avant l'aube. » Complète avec « savoir » à l'impératif, 2e personne du pluriel.",
+      "choix": [
+        "Savez",
+        "Sachez",
+        "Sachiez",
+        "Saviez"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Vous savez » est le présent de l'indicatif. L'impératif de « savoir » se forme sur un autre radical : sachez.",
+        "Oui : l'impératif de « savoir » est sache, sachons, sachez.",
+        "« Que vous sachiez » est le subjonctif présent. À l'impératif, il n'y a pas de « i » : sachez.",
+        "« Vous saviez » est l'imparfait de l'indicatif."
+      ],
+      "regle": "Quatre verbes ont un impératif particulier : être (sois, soyons, soyez), avoir (aie, ayons, ayez), savoir (sache, sachons, sachez), vouloir (veuille, veuillez).",
+      "application": "2e personne du pluriel : sachez."
+    },
+    {
+      "id": "modes-004",
+      "notion": "mode-imperatif",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai recopié la recette de la potion de vigueur à l'impératif. Il y a une faute : où ?",
+      "lignes": [
+        "Prends trois plumes de corbeau.",
+        "Verse-les dans le chaudron.",
+        "Ajoutes une pincée de sel.",
+        "Mélange doucement.",
+        "Attends que la potion devienne verte."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « prendre » n'est pas en -er, il garde son « s » : prends.",
+        "Cette ligne est juste : verbe en -er, pas de « s » : verse.",
+        "C'est bien là ! « Ajouter » est en -er : pas de « s » à l'impératif. Il faut écrire « Ajoute ».",
+        "Cette ligne est juste : verbe en -er, pas de « s » : mélange.",
+        "Cette ligne est juste : « attendre » garde son « s » : attends."
+      ],
+      "regle": "À l'impératif, 2e personne du singulier, les verbes en -er ne prennent pas de « s » ; les autres verbes gardent leur « s ».",
+      "application": "« Ajouter » est en -er : ajoute une pincée de sel."
+    },
+    {
+      "id": "modes-005",
+      "notion": "mode-imperatif",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "« Chante ! » est à l'impératif.",
+          "vrai": true,
+          "explication": "Vrai : ordre, sans sujet exprimé."
+        },
+        {
+          "texte": "L'impératif n'a que trois personnes.",
+          "vrai": true,
+          "explication": "Vrai : 2e du singulier, 1re et 2e du pluriel."
+        },
+        {
+          "texte": "À l'impératif, on exprime toujours le sujet.",
+          "vrai": false,
+          "explication": "Faux : le sujet n'est jamais exprimé."
+        },
+        {
+          "texte": "« Sois prudent ! » est correct.",
+          "vrai": true,
+          "explication": "Vrai : impératif de « être » : sois, soyons, soyez."
+        },
+        {
+          "texte": "« Ais confiance ! » est correct.",
+          "vrai": false,
+          "explication": "Faux : impératif de « avoir » : aie confiance."
+        },
+        {
+          "texte": "« Allons-y ! » est à l'impératif.",
+          "vrai": true,
+          "explication": "Vrai : 1re personne du pluriel."
+        },
+        {
+          "texte": "« Finis ton travail ! » est correct.",
+          "vrai": true,
+          "explication": "Vrai : « finir » n'est pas en -er, il garde le « s »."
+        },
+        {
+          "texte": "« Vas chercher de l'eau ! » est correct.",
+          "vrai": false,
+          "explication": "Faux : va chercher de l'eau. Le « s » seulement dans « vas-y »."
+        },
+        {
+          "texte": "« Écoutes-moi ! » est correct.",
+          "vrai": false,
+          "explication": "Faux : verbe en -er, pas de « s » : écoute-moi."
+        },
+        {
+          "texte": "« Faites silence ! » est correct.",
+          "vrai": true,
+          "explication": "Vrai : impératif de « faire » : fais, faisons, faites."
+        }
+      ],
+      "regle": "L'impératif exprime un ordre ou un conseil, sans sujet, à trois personnes. Verbes en -er : pas de « s » (écoute). Formes à retenir : sois, aie, sache, va, fais, faites, dites."
+    },
+    {
+      "id": "modes-006",
+      "notion": "mode-conditionnel",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « éviter » : « Si tu étais plus prudent, tu ___ les pièges. »",
+      "choix": [
+        "éviteras",
+        "évitais",
+        "éviterais",
+        "éviterait"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Éviteras » est le futur. Après « si » + imparfait, on emploie le conditionnel.",
+        "« Évitais » est l'imparfait : il va après « si », pas dans la conséquence.",
+        "Oui : « si » + imparfait, puis conditionnel : tu éviterais.",
+        "« -rait » va avec « il » ou « elle ». Avec « tu », la terminaison est « -rais »."
+      ],
+      "regle": "Pour exprimer une condition imaginée : « si » + imparfait, puis conditionnel présent dans la conséquence.",
+      "application": "« Si tu étais » (imparfait) → tu éviterais (conditionnel)."
+    },
+    {
+      "id": "modes-007",
+      "notion": "mode-conditionnel",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans l'échoppe de Grimbold : « Je ___ une lanterne, s'il vous plaît. » Complète avec « vouloir » au conditionnel présent.",
+      "choix": [
+        "voudrai",
+        "voudrais",
+        "voudrait",
+        "vouldrais"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Je voudrai » est le futur. La consigne demande le conditionnel. Test : « nous voudrions », donc « -rais ».",
+        "Oui : conditionnel de politesse, radical « voudr- » + « -ais ».",
+        "« -rait » va avec « il » ou « elle ». Avec « je » : je voudrais.",
+        "Le radical du futur et du conditionnel de « vouloir » est « voudr- », sans « l »."
+      ],
+      "regle": "Le conditionnel sert aussi à demander poliment : je voudrais, pourriez-vous… Il se forme sur le radical du futur.",
+      "application": "Radical du futur « voudr- » + « -ais » : je voudrais."
+    },
+    {
+      "id": "modes-008",
+      "notion": "mode-conditionnel",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Selon un témoin, le dragon dormirait dans la grotte du nord. » Que marque ici le conditionnel ?",
+      "choix": [
+        "une demande polie",
+        "une information non vérifiée",
+        "un ordre",
+        "une action certaine dans le futur"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Personne ne demande rien ici : il n'y a pas de politesse en jeu.",
+        "Oui : « selon un témoin » montre qu'on n'est pas sûr. Le conditionnel présente une information incertaine, comme dans les journaux.",
+        "Un ordre s'exprime à l'impératif, pas au conditionnel.",
+        "Une action certaine dans le futur serait au futur : « le dragon dormira »."
+      ],
+      "regle": "Le conditionnel a plusieurs emplois : la conséquence d'une condition (si…), la politesse, le souhait, et l'information non vérifiée.",
+      "application": "« Selon un témoin » + conditionnel : le fait n'est pas confirmé."
+    },
+    {
+      "id": "modes-009",
+      "notion": "mode-conditionnel",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « pouvoir » : « Nous ___ partir ce soir si la pluie cessait. »",
+      "choix": [
+        "pourrons",
+        "pourions",
+        "pourrions",
+        "pouvions"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Pourrons » est le futur. Après « si » + imparfait (« si la pluie cessait »), il faut le conditionnel.",
+        "Il faut deux « r » : le radical est celui du futur, « pourr- ».",
+        "Oui : radical du futur « pourr- » + terminaison de l'imparfait « -ions ».",
+        "« Pouvions » est l'imparfait : il manque le « r » du radical du futur."
+      ],
+      "regle": "Conditionnel présent = radical du futur + terminaisons de l'imparfait (-ais, -ais, -ait, -ions, -iez, -aient).",
+      "application": "Pouvoir → radical « pourr- » + « -ions » : nous pourrions."
+    },
+    {
+      "id": "modes-010",
+      "notion": "mode-conditionnel",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai imaginé ma vie de dragon, au conditionnel. Une forme est fausse : laquelle ?",
+      "lignes": [
+        "Si j'étais un dragon, je volerais très haut.",
+        "Je cracherais du feu sur les nuages.",
+        "Les villageois me voieraient de loin.",
+        "Mes amis voudraient voler avec moi."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « si » + imparfait, puis conditionnel : je volerais.",
+        "Cette ligne est juste : radical « cracher- » + « -ais ».",
+        "C'est bien là ! Le conditionnel se forme sur le radical du futur. « Voir » fait « je verrai » au futur, donc « ils verraient ».",
+        "Cette ligne est juste : radical « voudr- » + « -aient »."
+      ],
+      "regle": "Le conditionnel se forme sur le radical du futur : si le futur est irrégulier, le conditionnel l'est aussi (je verrai → je verrais).",
+      "application": "Futur : ils verront → conditionnel : ils verraient."
+    },
+    {
+      "id": "modes-011",
+      "notion": "mode-conditionnel",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre la méthode pour conjuguer « pouvoir » au conditionnel présent avec « nous ».",
+      "elements": [
+        "Je repère l'infinitif : pouvoir.",
+        "Je cherche le futur : « je pourrai », donc le radical est « pourr- ».",
+        "J'ajoute la terminaison de l'imparfait pour « nous » : « -ions ».",
+        "J'écris « nous pourrions », avec deux « r »."
+      ],
+      "explication": "Le conditionnel emprunte d'abord le radical du futur, puis la terminaison de l'imparfait. Le résultat vient à la fin.",
+      "regle": "Conditionnel présent = radical du futur + terminaisons de l'imparfait.",
+      "application": "Pourr- (radical du futur) + -ions (imparfait) = nous pourrions."
+    },
+    {
+      "id": "modes-012",
+      "notion": "mode-subjonctif-forme",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « faire » au subjonctif présent : « Il faut que tu ___ attention. »",
+      "choix": [
+        "fais",
+        "fasse",
+        "fasses",
+        "faisses"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Tu fais » est l'indicatif présent. Après « il faut que », on emploie le subjonctif.",
+        "« Fasse » va avec « je » ou « il ». Avec « tu », on ajoute « -s » : que tu fasses.",
+        "Oui : « faire » au subjonctif : que je fasse, que tu fasses, qu'il fasse.",
+        "Il n'y a pas de « i » : le radical du subjonctif de « faire » est « fass- »."
+      ],
+      "regle": "« Faire » au subjonctif présent : que je fasse, que tu fasses, qu'il fasse, que nous fassions, que vous fassiez, qu'ils fassent.",
+      "application": "Avec « tu » : que tu fasses."
+    },
+    {
+      "id": "modes-013",
+      "notion": "mode-subjonctif-forme",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Complète avec « être » au subjonctif présent : « Il faut que nous ___ prêts à l'aube. »",
+      "choix": [
+        "soyions",
+        "sommes",
+        "soyons",
+        "soions"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "C'est un piège classique : après le « y », il n'y a pas de « i ». On écrit « soyons ».",
+        "« Nous sommes » est l'indicatif présent. Après « il faut que », il faut le subjonctif.",
+        "Oui : « être » au subjonctif : que je sois, que nous soyons, que vous soyez.",
+        "Il faut un « y » : que nous soyons."
+      ],
+      "regle": "« Être » au subjonctif : que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient. « Avoir » : que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient. Jamais de « i » après le « y ».",
+      "application": "Avec « nous » : que nous soyons, sans « i »."
+    },
+    {
+      "id": "modes-014",
+      "notion": "mode-subjonctif-forme",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla veut que vous ___ lire les étoiles avant la prochaine lune. Complète avec « savoir » au subjonctif présent.",
+      "choix": [
+        "sachez",
+        "sachiez",
+        "savez",
+        "saviez"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Sachez » est l'impératif. Au subjonctif, avec « vous », la terminaison est « -iez » : que vous sachiez.",
+        "Oui : « savoir » au subjonctif : que je sache, que nous sachions, que vous sachiez.",
+        "« Vous savez » est l'indicatif présent. Après « vouloir que », on emploie le subjonctif.",
+        "« Vous saviez » est l'imparfait de l'indicatif. Le subjonctif de « savoir » a le radical « sach- »."
+      ],
+      "regle": "Après un verbe de volonté (vouloir que, exiger que), on emploie le subjonctif. « Savoir » au subjonctif : que je sache, que vous sachiez.",
+      "application": "Orla veut que vous sachiez."
+    },
+    {
+      "id": "modes-015",
+      "notion": "mode-subjonctif-forme",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Avant la nuit, il faut que la messagère ___ au marché. Complète avec « aller » au subjonctif présent.",
+      "choix": [
+        "aille",
+        "ailles",
+        "va",
+        "alle"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « aller » au subjonctif : que j'aille, que tu ailles, qu'elle aille.",
+        "« Ailles » va avec « tu ». Le sujet « la messagère » est à la 3e personne : qu'elle aille.",
+        "« Va » est l'indicatif présent (elle va). Après « il faut que », il faut le subjonctif.",
+        "Le radical du subjonctif de « aller » est « aill- » : qu'elle aille."
+      ],
+      "regle": "« Aller » au subjonctif : que j'aille, que tu ailles, qu'il aille, que nous allions, que vous alliez, qu'ils aillent.",
+      "application": "« La messagère » = elle : qu'elle aille."
+    },
+    {
+      "id": "modes-016",
+      "notion": "mode-subjonctif-forme",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Ces formes sont-elles bien écrites au subjonctif présent ?",
+      "affirmations": [
+        {
+          "texte": "que j'aie",
+          "vrai": true,
+          "explication": "Vrai : avoir : que j'aie, que tu aies, qu'il ait."
+        },
+        {
+          "texte": "que nous ayions",
+          "vrai": false,
+          "explication": "Faux : pas de « i » après le « y » : que nous ayons."
+        },
+        {
+          "texte": "qu'il puisse",
+          "vrai": true,
+          "explication": "Vrai : pouvoir : que je puisse, qu'il puisse."
+        },
+        {
+          "texte": "qu'il prend",
+          "vrai": false,
+          "explication": "Faux : c'est l'indicatif. Subjonctif : qu'il prenne."
+        },
+        {
+          "texte": "que je voie",
+          "vrai": true,
+          "explication": "Vrai : voir : que je voie, que nous voyions."
+        },
+        {
+          "texte": "que tu veuilles",
+          "vrai": true,
+          "explication": "Vrai : vouloir : que je veuille, que tu veuilles."
+        },
+        {
+          "texte": "qu'elle dit",
+          "vrai": false,
+          "explication": "Faux : c'est l'indicatif. Subjonctif : qu'elle dise."
+        },
+        {
+          "texte": "que vous faisiez",
+          "vrai": false,
+          "explication": "Faux : c'est l'imparfait. Subjonctif : que vous fassiez."
+        },
+        {
+          "texte": "que nous allions",
+          "vrai": true,
+          "explication": "Vrai : aller : que nous allions, que vous alliez."
+        },
+        {
+          "texte": "qu'ils soient",
+          "vrai": true,
+          "explication": "Vrai : être : qu'ils soient."
+        }
+      ],
+      "regle": "Le subjonctif présent se forme le plus souvent sur le radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent. Formes irrégulières à connaître : sois, aie, fasse, aille, puisse, sache, veuille."
+    },
+    {
+      "id": "modes-017",
+      "notion": "mode-subjonctif-forme",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre la méthode pour conjuguer « finir » au subjonctif présent.",
+      "elements": [
+        "Je conjugue le verbe au présent de l'indicatif avec « ils » : ils finissent.",
+        "Je retire la terminaison « -ent » : il reste « finiss- ».",
+        "J'ajoute la terminaison du subjonctif : -e, -es, -e, -ions, -iez, -ent.",
+        "J'obtiens : que je finisse, que nous finissions."
+      ],
+      "explication": "Pour la plupart des verbes, le radical du subjonctif vient de « ils » au présent. On l'isole d'abord, puis on ajoute la terminaison.",
+      "regle": "Subjonctif présent (verbes réguliers) : radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent.",
+      "application": "Ils finissent → finiss- → que je finisse, que tu finisses, qu'il finisse."
+    },
+    {
+      "id": "modes-018",
+      "notion": "mode-subjonctif-emploi",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces conjonctions est toujours suivie du subjonctif ?",
+      "choix": [
+        "parce que",
+        "bien que",
+        "puisque",
+        "lorsque"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Parce que » exprime une cause réelle : il est suivi de l'indicatif (parce qu'il pleut).",
+        "Oui : « bien que » est toujours suivi du subjonctif : bien qu'il pleuve.",
+        "« Puisque » exprime une cause : il est suivi de l'indicatif (puisqu'il pleut).",
+        "« Lorsque » exprime le temps : il est suivi de l'indicatif (lorsqu'il pleut)."
+      ],
+      "regle": "On emploie le subjonctif après certaines conjonctions : bien que, pour que, afin que, avant que, à condition que, de crainte que.",
+      "application": "« Bien que » appelle le subjonctif : bien qu'il pleuve."
+    },
+    {
+      "id": "modes-019",
+      "notion": "mode-subjonctif-emploi",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la plus haute tour, le guetteur attend que le soleil ___. Complète avec « revenir ».",
+      "choix": [
+        "revient",
+        "reviendra",
+        "revienne",
+        "revenait"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "« Revient » est l'indicatif présent. Après « attendre que », on emploie le subjonctif.",
+        "« Reviendra » est le futur de l'indicatif. « Attendre que » demande le subjonctif.",
+        "Oui : « attendre que » est suivi du subjonctif : que le soleil revienne.",
+        "« Revenait » est l'imparfait de l'indicatif. Il faut le subjonctif : revienne."
+      ],
+      "regle": "Après « attendre que », « vouloir que », « souhaiter que », « il faut que », on emploie le subjonctif : ce qui suit n'est pas encore réel.",
+      "application": "« Revenir » au subjonctif : que le soleil revienne."
+    },
+    {
+      "id": "modes-020",
+      "notion": "mode-subjonctif-emploi",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans quelle phrase le verbe entre crochets doit-il être au subjonctif ?",
+      "choix": [
+        "Je sais que tu [venir] demain.",
+        "Je veux que tu [venir] demain.",
+        "Il est certain que tu [venir] demain.",
+        "Je pense que tu [venir] demain."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "« Savoir que » présente un fait comme sûr : indicatif. « Je sais que tu viendras. »",
+        "Oui : « vouloir que » exprime une volonté, il appelle le subjonctif : je veux que tu viennes.",
+        "« Il est certain que » présente un fait comme sûr : indicatif. « Il est certain que tu viendras. »",
+        "« Penser que » à la forme affirmative est suivi de l'indicatif : « Je pense que tu viendras. »"
+      ],
+      "regle": "Le subjonctif présente une action envisagée (souhait, volonté, ordre, doute). L'indicatif présente une action comme réelle ou certaine.",
+      "application": "« Je veux que » : volonté → subjonctif : je veux que tu viennes."
+    },
+    {
+      "id": "modes-021",
+      "notion": "mode-subjonctif-emploi",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai écrit une lettre pour inviter Orla. Il y a une faute de mode : où ?",
+      "lignes": [
+        "Je souhaite que tu viennes à la fête.",
+        "Il faut que nous préparions le banquet.",
+        "Bien que la route est longue, nous t'attendrons.",
+        "Je pense que tu seras ravie."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « souhaiter que » appelle le subjonctif : que tu viennes.",
+        "Cette ligne est juste : « il faut que » appelle le subjonctif : que nous préparions.",
+        "C'est bien là ! « Bien que » est toujours suivi du subjonctif : bien que la route soit longue.",
+        "Cette ligne est juste : « penser que » à la forme affirmative est suivi de l'indicatif : tu seras."
+      ],
+      "regle": "« Bien que » est toujours suivi du subjonctif.",
+      "application": "« Être » au subjonctif : bien que la route soit longue."
+    },
+    {
+      "id": "modes-022",
+      "notion": "mode-subjonctif-emploi",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? La phrase est-elle correcte ?",
+      "affirmations": [
+        {
+          "texte": "Il faut que tu fasses tes devoirs.",
+          "vrai": true,
+          "explication": "Vrai : « il faut que » + subjonctif."
+        },
+        {
+          "texte": "Je crois qu'il vient.",
+          "vrai": true,
+          "explication": "Vrai : « croire que » affirmatif + indicatif."
+        },
+        {
+          "texte": "Bien qu'il pleut, je sors.",
+          "vrai": false,
+          "explication": "Faux : bien qu'il pleuve."
+        },
+        {
+          "texte": "Je te le dis pour que tu comprends.",
+          "vrai": false,
+          "explication": "Faux : pour que tu comprennes."
+        },
+        {
+          "texte": "Je doute qu'il soit là.",
+          "vrai": true,
+          "explication": "Vrai : le doute appelle le subjonctif."
+        },
+        {
+          "texte": "Il reste parce qu'il soit malade.",
+          "vrai": false,
+          "explication": "Faux : cause réelle, indicatif : parce qu'il est malade."
+        },
+        {
+          "texte": "Rentrons avant que la nuit tombe.",
+          "vrai": true,
+          "explication": "Vrai : « avant que » + subjonctif."
+        },
+        {
+          "texte": "J'espère que tu vas bien.",
+          "vrai": true,
+          "explication": "Vrai : « espérer que » + indicatif."
+        },
+        {
+          "texte": "Il faut que tu dis la vérité.",
+          "vrai": false,
+          "explication": "Faux : il faut que tu dises la vérité."
+        },
+        {
+          "texte": "Je souhaite qu'il réussisse.",
+          "vrai": true,
+          "explication": "Vrai : souhait → subjonctif."
+        }
+      ],
+      "regle": "Subjonctif : après un souhait, une volonté, un ordre, un doute, et après bien que, pour que, avant que, à condition que. Indicatif : après parce que, puisque, je sais que, je pense que, j'espère que."
+    },
+    {
+      "id": "modes-023",
+      "notion": "mode-subjonctif-emploi",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "« Bien que la route (être) longue, nous partirons. » Remets dans l'ordre la méthode pour écrire le bon verbe.",
+      "elements": [
+        "Je repère le mot qui introduit le verbe : « bien que ».",
+        "Je me demande quel mode il exige : « bien que » est toujours suivi du subjonctif.",
+        "Je conjugue « être » au subjonctif présent avec « la route » : qu'elle soit.",
+        "J'écris : « Bien que la route soit longue, nous partirons. »"
+      ],
+      "explication": "C'est le mot introducteur qui décide du mode. On choisit donc le mode avant de conjuguer, et on écrit la phrase en dernier.",
+      "regle": "Le mode d'un verbe dépend souvent du mot qui l'introduit : « bien que », « pour que », « il faut que » appellent le subjonctif.",
+      "application": "« Bien que » → subjonctif → « soit »."
+    },
+    {
+      "id": "modes-024",
+      "notion": "mode-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le chef de la garde crie : « Ferme la herse ! » À quel mode est « ferme » ?",
+      "choix": [
+        "indicatif",
+        "impératif",
+        "subjonctif",
+        "conditionnel"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "À l'indicatif, le verbe aurait un sujet : « tu fermes la herse ».",
+        "Oui : c'est un ordre, et le verbe n'a pas de sujet exprimé : c'est l'impératif.",
+        "Au subjonctif, le verbe serait précédé de « que » : « que tu fermes ».",
+        "Au conditionnel, on aurait « tu fermerais »."
+      ],
+      "regle": "L'impératif se reconnaît à l'absence de sujet exprimé. Il sert à donner un ordre, un conseil, une consigne.",
+      "application": "« Ferme la herse ! » : ordre, pas de sujet : impératif."
+    },
+    {
+      "id": "modes-025",
+      "notion": "mode-reconnaitre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "« Il faut que tu partes avant l'aube. » À quel mode est « partes » ?",
+      "choix": [
+        "indicatif",
+        "impératif",
+        "conditionnel",
+        "subjonctif"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "À l'indicatif présent, on écrit « tu pars ». « Partes » est une forme du subjonctif.",
+        "L'impératif n'a pas de sujet. Ici, le sujet « tu » est exprimé.",
+        "Au conditionnel, on aurait « tu partirais ».",
+        "Oui : « il faut que » est suivi du subjonctif : que tu partes."
+      ],
+      "regle": "Le subjonctif s'emploie dans une proposition introduite par « que » après un verbe de volonté, d'obligation (il faut que), de souhait ou de doute.",
+      "application": "« Il faut que » → subjonctif : que tu partes."
+    },
+    {
+      "id": "modes-026",
+      "notion": "mode-reconnaitre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Nous chanterions » est au…",
+      "choix": [
+        "futur simple de l'indicatif",
+        "conditionnel présent",
+        "imparfait de l'indicatif",
+        "subjonctif présent"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Au futur, on aurait « nous chanterons » (« -rons »).",
+        "Oui : radical du futur « chanter- » + terminaison de l'imparfait « -ions ».",
+        "À l'imparfait, on aurait « nous chantions », sans le « r » du futur.",
+        "Au subjonctif présent, on aurait « que nous chantions », sans le « r » du futur."
+      ],
+      "regle": "Le conditionnel présent se reconnaît au « r » du futur suivi des terminaisons de l'imparfait : -rais, -rait, -rions, -riez, -raient.",
+      "application": "« Chante-r-ions » : radical du futur + « -ions » = conditionnel présent."
+    },
+    {
+      "id": "modes-027",
+      "notion": "mode-reconnaitre",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le mode est-il bien identifié ?",
+      "affirmations": [
+        {
+          "texte": "« Que je sois » : subjonctif.",
+          "vrai": true,
+          "explication": "Vrai : subjonctif présent de « être »."
+        },
+        {
+          "texte": "« Je serais » : conditionnel.",
+          "vrai": true,
+          "explication": "Vrai : conditionnel présent de « être »."
+        },
+        {
+          "texte": "« Je serai » : conditionnel.",
+          "vrai": false,
+          "explication": "Faux : c'est le futur de l'indicatif (« nous serons »)."
+        },
+        {
+          "texte": "« Sois sage ! » : impératif.",
+          "vrai": true,
+          "explication": "Vrai : ordre, sans sujet."
+        },
+        {
+          "texte": "« Nous mangions hier soir » : subjonctif.",
+          "vrai": false,
+          "explication": "Faux : c'est l'imparfait de l'indicatif."
+        },
+        {
+          "texte": "« Qu'il prenne » : subjonctif.",
+          "vrai": true,
+          "explication": "Vrai : subjonctif présent de « prendre »."
+        },
+        {
+          "texte": "« Tu viendrais » : futur.",
+          "vrai": false,
+          "explication": "Faux : c'est le conditionnel (« -rais »)."
+        },
+        {
+          "texte": "« Partons ! » : indicatif.",
+          "vrai": false,
+          "explication": "Faux : pas de sujet, c'est l'impératif."
+        },
+        {
+          "texte": "« Vous pourriez » : conditionnel.",
+          "vrai": true,
+          "explication": "Vrai : « pourr- » + « -iez »."
+        },
+        {
+          "texte": "« Ils savent » : indicatif.",
+          "vrai": true,
+          "explication": "Vrai : présent de l'indicatif de « savoir »."
+        }
+      ],
+      "regle": "Impératif : pas de sujet. Subjonctif : souvent après « que ». Conditionnel : « -rais, -rait, -rions… ». Indicatif : tous les autres cas (présent, imparfait, futur, passé simple…)."
+    },
+    {
+      "id": "modes-028",
+      "notion": "mode-reconnaitre",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai indiqué le mode de chaque verbe en gras. Une étiquette est fausse : laquelle ?",
+      "lignes": [
+        "« **Écoute**-moi ! » → impératif",
+        "« Je **voudrais** partir. » → conditionnel",
+        "« Il faut que tu **dormes**. » → indicatif",
+        "« Nous **partirons** demain. » → indicatif"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : ordre sans sujet exprimé, c'est l'impératif.",
+        "Cette ligne est juste : « voudr- » + « -ais », c'est le conditionnel.",
+        "C'est bien là ! Après « il faut que », le verbe est au subjonctif : que tu dormes. À l'indicatif, on écrirait « tu dors ».",
+        "Cette ligne est juste : « partirons » est le futur de l'indicatif."
+      ],
+      "regle": "Après « il faut que », le verbe est au subjonctif.",
+      "application": "« Dormir » au subjonctif : que tu dormes (indicatif : tu dors)."
+    }
+  ]
+}

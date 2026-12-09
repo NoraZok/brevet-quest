@@ -8,7 +8,7 @@
     },
     {
       "titre": "Le théorème",
-      "texte": "Si un triangle est rectangle, alors le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés. Si ABC est rectangle en A : **BC² = AB² + AC²**."
+      "texte": "Si un triangle est rectangle, alors le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés. Si ABC est rectangle en A : **BC² = AB² + AC²**. Pour calculer un côté de l'angle droit, on **soustrait** : **AB² = BC² − AC²**."
     },
     {
       "titre": "La réciproque",
@@ -21,6 +21,10 @@
     {
       "titre": "La racine carrée",
       "texte": "La racine carrée d'un nombre positif a, notée √a, est le nombre positif dont le carré vaut a. Exemple : √144 = 12 car 12² = 144. Connais par cœur les carrés de 1 à 12 : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144."
+    },
+    {
+      "titre": "Repérer les triangles rectangles cachés",
+      "texte": "Une **diagonale de rectangle** forme deux triangles rectangles dont elle est l'hypoténuse. Dans un **triangle isocèle**, la hauteur issue du sommet principal coupe la base en son milieu et forme deux triangles rectangles. Un mur vertical sur un sol horizontal forme aussi un angle droit."
     }
   ],
   "methode": [
@@ -38,5 +42,5 @@
       "BC = √25 = 5 cm"
     ]
   },
-  "piege": "Oublier la racine carrée à la fin, ou additionner alors qu'on cherche un côté de l'angle droit. Pour te contrôler : l'hypoténuse doit toujours être le plus long côté."
+  "piege": "Oublier la racine carrée à la fin, ou additionner alors qu'on cherche un côté de l'angle droit. Autre piège : confondre carré et double (1,2² = 1,44, pas 2,4). Pour te contrôler : l'hypoténuse doit toujours être le plus long côté."
 }

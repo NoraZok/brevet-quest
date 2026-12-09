@@ -1,0 +1,44 @@
+{
+  "zone": "maths-quadrilateres",
+  "titre": "Parallélogrammes et quadrilatères particuliers",
+  "regles": [
+    {
+      "titre": "Le parallélogramme",
+      "texte": "Un parallélogramme est un quadrilatère dont les **côtés opposés sont parallèles deux à deux**. Ses côtés opposés ont aussi la **même longueur**, ses **diagonales se coupent en leur milieu**, ses angles opposés sont égaux et deux angles consécutifs ont une somme de 180°."
+    },
+    {
+      "titre": "Prouver qu'un quadrilatère est un parallélogramme",
+      "texte": "Il suffit de montrer l'une de ces propriétés : côtés opposés **parallèles deux à deux** ; **diagonales de même milieu** ; quadrilatère non croisé à côtés opposés **de même longueur deux à deux** ; quadrilatère non croisé avec **deux côtés opposés parallèles et de même longueur**."
+    },
+    {
+      "titre": "Rectangle, losange, carré",
+      "texte": "Un **rectangle** est un parallélogramme avec un angle droit ; ses diagonales ont la **même longueur**. Un **losange** a quatre côtés égaux ; ses diagonales sont **perpendiculaires**. Un **carré** est à la fois un rectangle et un losange."
+    },
+    {
+      "titre": "Reconnaître un rectangle ou un losange",
+      "texte": "Un parallélogramme est un rectangle s'il a **un angle droit** ou des **diagonales de même longueur**. C'est un losange s'il a **deux côtés consécutifs égaux** ou des **diagonales perpendiculaires**."
+    },
+    {
+      "titre": "La symétrie centrale",
+      "texte": "A' est le symétrique de A par rapport à O quand **O est le milieu de [AA']**. C'est un demi-tour autour de O : elle conserve les **longueurs, les angles, l'alignement et le parallélisme**. Un parallélogramme a pour **centre de symétrie** le point d'intersection de ses diagonales."
+    }
+  ],
+  "methode": [
+    "Repère ce que tu sais : côtés parallèles, longueurs égales, milieux, angles droits.",
+    "Choisis la propriété qui utilise exactement ces données.",
+    "Rédige : « On sait que… Or, si… alors… Donc… ».",
+    "Si tu dois aller plus loin (rectangle, losange), prouve d'abord que c'est un parallélogramme, puis ajoute la propriété en plus.",
+    "Ne te fie jamais à la figure : seules les données comptent."
+  ],
+  "exemple": {
+    "enonce": "Les diagonales du quadrilatère EFGH se coupent en leur milieu I, et EG = FH = 8 cm. Quelle est la nature de EFGH ?",
+    "solution": [
+      "On sait que les diagonales [EG] et [FH] ont le même milieu I.",
+      "Or, si les diagonales d'un quadrilatère ont le même milieu, alors c'est un parallélogramme. Donc EFGH est un parallélogramme.",
+      "De plus, ses diagonales ont la même longueur : EG = FH = 8 cm.",
+      "Or, si un parallélogramme a ses diagonales de même longueur, alors c'est un rectangle.",
+      "Donc EFGH est un rectangle."
+    ]
+  },
+  "piege": "Se fier à la figure (« ça a l'air d'un parallélogramme ») ou utiliser des conditions qui ne suffisent pas : une seule paire de côtés parallèles, ou des diagonales de même longueur, ne prouvent pas qu'un quadrilatère est un parallélogramme (pense au trapèze isocèle). Autre piège : dire « O est le milieu » juste parce que OA = OB, sans vérifier l'alignement."
+}

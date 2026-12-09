@@ -1,0 +1,43 @@
+{
+  "zone": "francais-valeurs-temps",
+  "titre": "Les valeurs des temps et des modes",
+  "regles": [
+    {
+      "titre": "Les valeurs du présent",
+      "texte": "Le présent ne parle pas toujours du moment présent. **Énonciation** : ce qui se passe quand on parle (« Chut, il dort »). **Habitude** : « Chaque soir, je lis ». **Vérité générale** : « L'eau gèle à 0 °C ». **Narration** (ou présent historique) : un fait passé raconté au présent pour le rendre vivant (« En 1429, Jeanne d'Arc délivre Orléans »). **Futur proche** ou **passé récent** : « Je reviens dans cinq minutes », « Je sors à l'instant de la bibliothèque »."
+    },
+    {
+      "titre": "Imparfait et passé simple dans le récit",
+      "texte": "Le **passé simple** raconte les actions de **premier plan**, celles qui font avancer l'histoire : il les présente en entier, avec un début et une fin (action **bornée**). L'**imparfait** installe l'**arrière-plan** : décor, descriptions, habitudes, actions en cours (action **non bornée**). Exemple : « Il **lisait** quand la porte **s'ouvrit**. »"
+    },
+    {
+      "titre": "Accompli et non accompli",
+      "texte": "Les temps simples montrent l'action **en cours** (non accompli). Les temps composés la montrent **achevée** (accompli) et marquent souvent l'**antériorité** : présent → **passé composé** ; imparfait → **plus-que-parfait** ; passé simple → **passé antérieur** ; futur → **futur antérieur**. Exemple : « Quand j'**aurai fini**, je **sortirai**. »"
+    },
+    {
+      "titre": "Les valeurs du conditionnel",
+      "texte": "**Hypothèse** : « Si j'avais des ailes, je **volerais** » ; « Si j'avais su, je **serais venu** ». **Futur dans le passé** : « Il disait qu'il **viendrait** ». **Information non vérifiée** : « Le roi **serait** malade ». **Politesse** : « **Pourrais**-tu m'aider ? ». **Souhait** : « J'**aimerais** voyager »."
+    },
+    {
+      "titre": "Le subjonctif après certaines conjonctions",
+      "texte": "Toujours suivies du **subjonctif** : bien que, quoique, pour que, afin que, avant que, jusqu'à ce que, à condition que, pourvu que, sans que, de peur que, de crainte que. Suivies de l'**indicatif** : parce que, puisque, pendant que, quand, lorsque, dès que, même si, si. Astuce : remplace le verbe par « faire » pour entendre le mode (« bien qu'il **fasse** », « parce qu'il **fait** »)."
+    }
+  ],
+  "methode": [
+    "Repère le verbe et identifie son temps et son mode.",
+    "Cherche les indices autour : indicateurs de temps (« chaque soir », « soudain », « demain »), conjonction, « si ».",
+    "Demande-toi si l'action est en cours ou achevée, décor ou événement, réelle ou supposée.",
+    "Nomme la valeur avec le vocabulaire précis (habitude, premier plan, antériorité, hypothèse…).",
+    "Justifie ta réponse en citant l'indice qui t'a guidé."
+  ],
+  "exemple": {
+    "enonce": "« Le village dormait. Soudain, un cri retentit. Le garde, qui avait entendu du bruit, saisit sa lanterne. » Donne la valeur de chaque temps.",
+    "solution": [
+      "« dormait » : imparfait, il décrit la situation, c'est l'arrière-plan.",
+      "« retentit » : passé simple, annoncé par « soudain », c'est un événement de premier plan.",
+      "« avait entendu » : plus-que-parfait, l'action est achevée avant « saisit » : c'est l'antériorité.",
+      "« saisit » : passé simple, une nouvelle action de premier plan qui fait avancer l'histoire."
+    ]
+  },
+  "piege": "Mettre le conditionnel après « si » : on écrit « si j'avais su », jamais « si j'aurais su ». Autre piège : croire que le passé simple ne sert qu'aux actions courtes. « Il régna trente ans » est au passé simple, car l'action est vue en entier, du début à la fin."
+}

@@ -1,0 +1,697 @@
+{
+  "zone": "maths-trigonometrie",
+  "questions": [
+    {
+      "id": "trigo-001",
+      "notion": "trigo-vocabulaire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur le plan de la Tour des Trois Rapports, le triangle ABC est rectangle en B. Pour l'angle BAC (l'angle en A), quel est le côté adjacent ?",
+      "choix": [
+        "[AB]",
+        "[BC]",
+        "[AC]",
+        "Il y en a deux : [AB] et [AC]"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : [AB] touche l'angle en A et ce n'est pas l'hypoténuse. C'est le côté adjacent.",
+        "[BC] ne touche pas le point A : c'est le côté opposé à l'angle en A.",
+        "[AC] touche bien A, mais il est opposé à l'angle droit en B : c'est l'hypoténuse, pas le côté adjacent.",
+        "Deux côtés touchent l'angle en A, mais l'un d'eux, [AC], est l'hypoténuse. Le côté adjacent est le seul autre : [AB]."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu donné : l'hypoténuse est le côté opposé à l'angle droit ; le côté opposé est le côté qui ne touche pas l'angle ; le côté adjacent est le côté de l'angle qui n'est pas l'hypoténuse.",
+      "application": "L'angle droit est en B, donc l'hypoténuse est [AC]. Les côtés qui touchent A sont [AB] et [AC] ; on enlève l'hypoténuse : le côté adjacent est [AB]."
+    },
+    {
+      "id": "trigo-002",
+      "notion": "trigo-vocabulaire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle MNP est rectangle en M. Quel est le côté opposé à l'angle MNP ?",
+      "choix": [
+        "[MN]",
+        "[NP]",
+        "[MP]"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "[MN] passe par N, le sommet de l'angle étudié : c'est le côté adjacent, pas le côté opposé.",
+        "[NP] est opposé à l'angle droit en M : c'est l'hypoténuse.",
+        "Oui : [MP] est le seul côté qui ne passe pas par N, le sommet de l'angle MNP."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu donné : l'hypoténuse est le côté opposé à l'angle droit ; le côté opposé est le côté qui ne touche pas l'angle ; le côté adjacent est le côté de l'angle qui n'est pas l'hypoténuse.",
+      "application": "L'angle MNP a pour sommet N. Le côté qui ne touche pas N est [MP] : c'est le côté opposé."
+    },
+    {
+      "id": "trigo-003",
+      "notion": "trigo-vocabulaire",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? Le triangle ABC est rectangle en A.",
+      "affirmations": [
+        {
+          "texte": "L'hypoténuse est [BC].",
+          "vrai": true,
+          "explication": "Vrai : [BC] est le côté opposé à l'angle droit en A."
+        },
+        {
+          "texte": "Pour l'angle en B, le côté opposé est [AC].",
+          "vrai": true,
+          "explication": "Vrai : [AC] ne touche pas le point B."
+        },
+        {
+          "texte": "Pour l'angle en B, le côté adjacent est [BC].",
+          "vrai": false,
+          "explication": "Faux : [BC] est l'hypoténuse. Le côté adjacent à l'angle en B est [AB]."
+        },
+        {
+          "texte": "Pour l'angle en C, le côté adjacent est [AC].",
+          "vrai": true,
+          "explication": "Vrai : [AC] touche C et ce n'est pas l'hypoténuse."
+        },
+        {
+          "texte": "Pour l'angle en C, le côté opposé est [AC].",
+          "vrai": false,
+          "explication": "Faux : [AC] touche C. Le côté opposé à l'angle en C est [AB]."
+        },
+        {
+          "texte": "[AB] est adjacent à l'angle en B et opposé à l'angle en C.",
+          "vrai": true,
+          "explication": "Vrai : un même côté change de nom selon l'angle qu'on regarde."
+        },
+        {
+          "texte": "On peut parler de côté adjacent à l'angle droit.",
+          "vrai": false,
+          "explication": "Faux : les mots adjacent et opposé ne servent que pour les angles aigus du triangle rectangle."
+        },
+        {
+          "texte": "L'hypoténuse est le plus long côté.",
+          "vrai": true,
+          "explication": "Vrai : dans un triangle rectangle, l'hypoténuse est toujours le plus long côté."
+        },
+        {
+          "texte": "L'hypoténuse change selon l'angle aigu choisi.",
+          "vrai": false,
+          "explication": "Faux : l'hypoténuse est toujours le côté opposé à l'angle droit ; seuls l'opposé et l'adjacent changent."
+        }
+      ],
+      "regle": "L'hypoténuse est fixe (opposée à l'angle droit). Le côté opposé et le côté adjacent dépendent de l'angle aigu choisi."
+    },
+    {
+      "id": "trigo-004",
+      "notion": "trigo-vocabulaire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle RST est rectangle en T. Le côté [RT] est le côté adjacent à quel angle ?",
+      "choix": [
+        "L'angle SRT (en R)",
+        "L'angle RST (en S)",
+        "L'angle RTS (en T)"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : [RT] touche R et ce n'est pas l'hypoténuse, donc il est adjacent à l'angle en R.",
+        "[RT] ne touche pas le point S : pour l'angle en S, c'est le côté opposé.",
+        "L'angle en T est l'angle droit. On ne parle de côté adjacent que pour un angle aigu."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu donné : l'hypoténuse est le côté opposé à l'angle droit ; le côté opposé est le côté qui ne touche pas l'angle ; le côté adjacent est le côté de l'angle qui n'est pas l'hypoténuse.",
+      "application": "L'hypoténuse est [RS]. [RT] touche R et T ; T est l'angle droit, donc [RT] est le côté adjacent à l'angle aigu en R (et le côté opposé à l'angle en S)."
+    },
+    {
+      "id": "trigo-005",
+      "notion": "trigo-vocabulaire",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Le triangle KLM est rectangle en L. J'ai nommé les côtés pour l'angle LKM (en K), afin d'écrire sa tangente. Où est mon erreur ?",
+      "lignes": [
+        "L'angle droit est en L, donc l'hypoténuse est [KM].",
+        "Le côté opposé à l'angle en K est [KL].",
+        "Le côté adjacent à l'angle en K est [LM].",
+        "Donc tan(LKM) = KL ÷ LM."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : [KM] est bien le côté opposé à l'angle droit en L.",
+        "C'est bien là ! [KL] touche le point K : il ne peut pas être opposé à l'angle en K. Le côté opposé est [LM], le seul qui ne passe pas par K.",
+        "Cette ligne est fausse parce qu'elle découle de l'erreur précédente : le côté adjacent à l'angle en K est [KL].",
+        "Cette ligne découle des erreurs précédentes. La bonne formule est tan(LKM) = LM ÷ KL."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu donné : l'hypoténuse est le côté opposé à l'angle droit ; le côté opposé est le côté qui ne touche pas l'angle ; le côté adjacent est le côté de l'angle qui n'est pas l'hypoténuse.",
+      "application": "Pour l'angle en K : hypoténuse [KM], côté opposé [LM] (il ne touche pas K), côté adjacent [KL]. Donc tan(LKM) = LM ÷ KL."
+    },
+    {
+      "id": "trigo-006",
+      "notion": "trigo-vocabulaire",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une échelle [EP] est posée contre la muraille : E est au sol, P contre le mur, et M est le pied du mur. La muraille est verticale et le sol horizontal. Pour l'angle PEM (entre l'échelle et le sol), quel est le côté opposé ?",
+      "choix": [
+        "Le mur [MP]",
+        "Le sol [EM]",
+        "L'échelle [EP]"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le triangle EMP est rectangle en M, et [MP] est le seul côté qui ne touche pas E.",
+        "[EM] touche E et n'est pas l'hypoténuse : c'est le côté adjacent à l'angle en E.",
+        "L'échelle est opposée à l'angle droit en M : c'est l'hypoténuse."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu donné : l'hypoténuse est le côté opposé à l'angle droit ; le côté opposé est le côté qui ne touche pas l'angle ; le côté adjacent est le côté de l'angle qui n'est pas l'hypoténuse.",
+      "application": "Le mur et le sol forment un angle droit en M, donc l'échelle [EP] est l'hypoténuse. Pour l'angle en E, le côté opposé est le mur [MP], le côté adjacent est le sol [EM]."
+    },
+    {
+      "id": "trigo-007",
+      "notion": "trigo-vocabulaire",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un triangle rectangle, comment reconnaît-on le côté adjacent à un angle aigu ?",
+      "choix": [
+        "C'est le côté qui touche cet angle et qui n'est pas l'hypoténuse",
+        "C'est le côté qui ne touche pas cet angle",
+        "C'est le côté opposé à l'angle droit",
+        "C'est toujours le plus court côté"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : deux côtés forment l'angle ; l'un est l'hypoténuse, l'autre est le côté adjacent.",
+        "Le côté qui ne touche pas l'angle, c'est le côté opposé.",
+        "Le côté opposé à l'angle droit, c'est l'hypoténuse.",
+        "Pas forcément : selon l'angle choisi, le côté adjacent peut être le plus court ou non. Seule la position compte."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu donné : l'hypoténuse est le côté opposé à l'angle droit ; le côté opposé est le côté qui ne touche pas l'angle ; le côté adjacent est le côté de l'angle qui n'est pas l'hypoténuse.",
+      "application": "Un angle aigu est formé par deux côtés : l'hypoténuse et le côté adjacent. Le troisième côté, en face de l'angle, est le côté opposé."
+    },
+    {
+      "id": "trigo-008",
+      "notion": "trigo-formules",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans un triangle rectangle, le cosinus d'un angle aigu est égal à :",
+      "choix": [
+        "côté adjacent ÷ hypoténuse",
+        "côté opposé ÷ hypoténuse",
+        "côté opposé ÷ côté adjacent",
+        "hypoténuse ÷ côté adjacent"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : c'est le « CAH » de CAH SOH TOA : Cosinus = Adjacent ÷ Hypoténuse.",
+        "Opposé ÷ hypoténuse, c'est le sinus (SOH).",
+        "Opposé ÷ adjacent, c'est la tangente (TOA).",
+        "C'est le rapport à l'envers. Le cosinus d'un angle aigu est toujours inférieur à 1, car on divise par l'hypoténuse, le plus long côté."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu : cosinus = adjacent ÷ hypoténuse ; sinus = opposé ÷ hypoténuse ; tangente = opposé ÷ adjacent (moyen mnémotechnique : CAH SOH TOA).",
+      "application": "Cosinus = côté adjacent ÷ hypoténuse."
+    },
+    {
+      "id": "trigo-009",
+      "notion": "trigo-formules",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle ABC est rectangle en A, avec AB = 3 cm, AC = 4 cm et BC = 5 cm. Que vaut tan(ABC) ?",
+      "choix": [
+        "3/4",
+        "4/3",
+        "4/5",
+        "3/5"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "3/4, c'est adjacent ÷ opposé : le rapport est à l'envers. Tangente = opposé ÷ adjacent.",
+        "Oui : pour l'angle en B, le côté opposé est [AC] = 4 cm et le côté adjacent est [AB] = 3 cm. tan(ABC) = 4/3.",
+        "4/5, c'est opposé ÷ hypoténuse : c'est le sinus de l'angle en B, pas sa tangente.",
+        "3/5, c'est adjacent ÷ hypoténuse : c'est le cosinus de l'angle en B."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu : cosinus = adjacent ÷ hypoténuse ; sinus = opposé ÷ hypoténuse ; tangente = opposé ÷ adjacent (moyen mnémotechnique : CAH SOH TOA).",
+      "application": "Pour l'angle en B : opposé AC = 4, adjacent AB = 3. tan(ABC) = AC ÷ AB = 4/3."
+    },
+    {
+      "id": "trigo-010",
+      "notion": "trigo-formules",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla te souffle sa formule secrète pour ne jamais oublier les rapports : « CAH SOH TOA ». Que signifie « SOH » ?",
+      "choix": [
+        "Sinus = Opposé ÷ Hypoténuse",
+        "Sinus = Hypoténuse ÷ Opposé",
+        "Sécante = Opposé ÷ Hauteur",
+        "Somme = Opposé + Hypoténuse"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : S pour sinus, O pour opposé, H pour hypoténuse. Le premier côté cité est au numérateur.",
+        "L'ordre compte : le côté cité en premier (Opposé) est au-dessus de la fraction.",
+        "Il n'y a pas de « sécante » au programme, ni de « hauteur » dans la formule : SOH parle du sinus.",
+        "Ce n'est pas une somme : chaque rapport est une division de deux longueurs."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu : cosinus = adjacent ÷ hypoténuse ; sinus = opposé ÷ hypoténuse ; tangente = opposé ÷ adjacent (moyen mnémotechnique : CAH SOH TOA).",
+      "application": "SOH : sin = opposé ÷ hypoténuse. De même, CAH : cos = adjacent ÷ hypoténuse et TOA : tan = opposé ÷ adjacent."
+    },
+    {
+      "id": "trigo-011",
+      "notion": "trigo-formules",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? (x est un angle aigu d'un triangle rectangle)",
+      "affirmations": [
+        {
+          "texte": "cos x = adjacent ÷ hypoténuse",
+          "vrai": true,
+          "explication": "Vrai : c'est le CAH de CAH SOH TOA."
+        },
+        {
+          "texte": "sin x = adjacent ÷ hypoténuse",
+          "vrai": false,
+          "explication": "Faux : sin x = opposé ÷ hypoténuse. Adjacent ÷ hypoténuse, c'est le cosinus."
+        },
+        {
+          "texte": "tan x = opposé ÷ adjacent",
+          "vrai": true,
+          "explication": "Vrai : c'est le TOA."
+        },
+        {
+          "texte": "tan x = hypoténuse ÷ opposé",
+          "vrai": false,
+          "explication": "Faux : l'hypoténuse n'intervient pas dans la tangente. tan x = opposé ÷ adjacent."
+        },
+        {
+          "texte": "cos 60° = 0,5",
+          "vrai": true,
+          "explication": "Vrai : vérifie à la calculatrice, en mode degrés."
+        },
+        {
+          "texte": "sin x peut valoir 2.",
+          "vrai": false,
+          "explication": "Faux : on divise par l'hypoténuse, le plus long côté. Le sinus d'un angle aigu est entre 0 et 1."
+        },
+        {
+          "texte": "tan 45° = 1",
+          "vrai": true,
+          "explication": "Vrai : avec un angle de 45°, le triangle rectangle est isocèle, donc opposé = adjacent."
+        },
+        {
+          "texte": "cos x est toujours supérieur à 1.",
+          "vrai": false,
+          "explication": "Faux : c'est l'inverse, le cosinus d'un angle aigu est compris entre 0 et 1."
+        },
+        {
+          "texte": "La tangente d'un angle aigu peut dépasser 1.",
+          "vrai": true,
+          "explication": "Vrai : si le côté opposé est plus long que le côté adjacent, tan x > 1 (par exemple tan 60° ≈ 1,73)."
+        }
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu : cosinus = adjacent ÷ hypoténuse ; sinus = opposé ÷ hypoténuse ; tangente = opposé ÷ adjacent (moyen mnémotechnique : CAH SOH TOA)."
+    },
+    {
+      "id": "trigo-012",
+      "notion": "trigo-formules",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Le triangle DEF est rectangle en F, avec DE = 10 cm, EF = 6 cm et DF = 8 cm. J'ai calculé sin(EDF). Où est mon erreur ?",
+      "lignes": [
+        "L'angle droit est en F, donc l'hypoténuse est [DE].",
+        "Pour l'angle en D, le côté opposé est [EF].",
+        "sin(EDF) = DE ÷ EF",
+        "sin(EDF) = 10 ÷ 6 ≈ 1,67"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : [DE] est le côté opposé à l'angle droit en F.",
+        "Cette ligne est juste : [EF] ne touche pas le point D.",
+        "C'est bien là ! Bram a écrit le rapport à l'envers. sin = opposé ÷ hypoténuse, donc sin(EDF) = EF ÷ DE.",
+        "Cette ligne découle de l'erreur précédente. D'ailleurs, un sinus supérieur à 1 est impossible : c'était un signal d'alarme. Le bon résultat est 6 ÷ 10 = 0,6."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu : cosinus = adjacent ÷ hypoténuse ; sinus = opposé ÷ hypoténuse ; tangente = opposé ÷ adjacent (moyen mnémotechnique : CAH SOH TOA).",
+      "application": "sin(EDF) = opposé ÷ hypoténuse = EF ÷ DE = 6 ÷ 10 = 0,6."
+    },
+    {
+      "id": "trigo-013",
+      "notion": "trigo-formules",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle RST est rectangle en S, avec RS = 5 cm, ST = 12 cm et RT = 13 cm. Que vaut cos(SRT) ?",
+      "choix": [
+        "5/13",
+        "12/13",
+        "5/12",
+        "13/5"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : pour l'angle en R, le côté adjacent est [RS] = 5 cm et l'hypoténuse est [RT] = 13 cm.",
+        "12/13, c'est opposé ÷ hypoténuse pour l'angle en R : c'est son sinus. (C'est aussi le cosinus de l'autre angle aigu, en T.)",
+        "5/12, c'est adjacent ÷ opposé : ce n'est aucun des trois rapports (la tangente serait 12/5).",
+        "13/5 est plus grand que 1 : impossible pour un cosinus. Le rapport est à l'envers."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu : cosinus = adjacent ÷ hypoténuse ; sinus = opposé ÷ hypoténuse ; tangente = opposé ÷ adjacent (moyen mnémotechnique : CAH SOH TOA).",
+      "application": "Pour l'angle en R : adjacent RS = 5, hypoténuse RT = 13. cos(SRT) = 5/13."
+    },
+    {
+      "id": "trigo-014",
+      "notion": "trigo-formules",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur une pente du rempart, Grimbold a tracé un triangle rectangle. Pour l'angle aigu x, le côté opposé mesure 7 m, le côté adjacent 24 m et l'hypoténuse 25 m. Quel rapport vaut 24/25 ?",
+      "choix": [
+        "cos x",
+        "sin x",
+        "tan x"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 24/25 = adjacent ÷ hypoténuse, c'est le cosinus.",
+        "sin x = opposé ÷ hypoténuse = 7/25, pas 24/25.",
+        "tan x = opposé ÷ adjacent = 7/24, pas 24/25."
+      ],
+      "regle": "Dans un triangle rectangle, pour un angle aigu : cosinus = adjacent ÷ hypoténuse ; sinus = opposé ÷ hypoténuse ; tangente = opposé ÷ adjacent (moyen mnémotechnique : CAH SOH TOA).",
+      "application": "24 est le côté adjacent et 25 l'hypoténuse : adjacent ÷ hypoténuse = cos x, donc cos x = 24/25."
+    },
+    {
+      "id": "trigo-015",
+      "notion": "trigo-longueur",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle ABC est rectangle en A. L'angle ABC mesure 40° et BC = 8 cm. Quelle est la longueur AB, arrondie au dixième ?",
+      "choix": [
+        "6,1 cm",
+        "5,1 cm",
+        "10,4 cm",
+        "6,7 cm"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : [AB] est adjacent à l'angle en B et [BC] est l'hypoténuse. cos 40° = AB ÷ 8, donc AB = 8 × cos 40° ≈ 6,128… soit 6,1 cm.",
+        "5,1 cm vient de 8 × sin 40° : le sinus utilise le côté opposé [AC], pas [AB].",
+        "10,4 cm vient de 8 ÷ cos 40° : tu as divisé au lieu de multiplier. AB est un côté de l'angle droit, il doit être plus court que l'hypoténuse (8 cm).",
+        "6,7 cm vient de 8 × tan 40° : la tangente ne fait pas intervenir l'hypoténuse."
+      ],
+      "regle": "Pour calculer une longueur : choisis le rapport (cos, sin ou tan) qui relie l'angle connu, le côté connu et le côté cherché, écris l'égalité, puis isole la longueur (produit en croix). Calculatrice en mode degrés.",
+      "application": "cos(ABC) = AB ÷ BC, donc cos 40° = AB ÷ 8, puis AB = 8 × cos 40° ≈ 6,1 cm."
+    },
+    {
+      "id": "trigo-016",
+      "notion": "trigo-longueur",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une échelle de 5 m est appuyée contre le mur vertical de la tour. Elle fait un angle de 70° avec le sol horizontal. À quelle hauteur arrive le haut de l'échelle ? (arrondi au dixième)",
+      "choix": [
+        "4,7 m",
+        "1,7 m",
+        "13,7 m",
+        "5,3 m"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la hauteur est le côté opposé à l'angle de 70°, l'échelle est l'hypoténuse. sin 70° = h ÷ 5, donc h = 5 × sin 70° ≈ 4,698… soit 4,7 m.",
+        "1,7 m vient de 5 × cos 70° : c'est la distance entre le pied de l'échelle et le mur (le côté adjacent), pas la hauteur.",
+        "13,7 m vient de 5 × tan 70° : impossible, la hauteur ne peut pas dépasser la longueur de l'échelle.",
+        "5,3 m vient de 5 ÷ sin 70° : tu as divisé au lieu de multiplier. La hauteur doit être plus petite que l'échelle (5 m)."
+      ],
+      "regle": "Pour calculer une longueur : choisis le rapport (cos, sin ou tan) qui relie l'angle connu, le côté connu et le côté cherché, écris l'égalité, puis isole la longueur (produit en croix). Calculatrice en mode degrés.",
+      "application": "Le mur, le sol et l'échelle forment un triangle rectangle. sin 70° = hauteur ÷ 5, donc hauteur = 5 × sin 70° ≈ 4,7 m."
+    },
+    {
+      "id": "trigo-017",
+      "notion": "trigo-longueur",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Le triangle DEF est rectangle en E, l'angle EDF mesure 35° et DE = 6 cm. J'ai calculé l'hypoténuse DF, arrondie au dixième. Où est mon erreur ?",
+      "lignes": [
+        "Pour l'angle en D, [DE] est le côté adjacent et [DF] l'hypoténuse, donc cos(EDF) = DE ÷ DF.",
+        "cos 35° = 6 ÷ DF",
+        "DF = 6 × cos 35°",
+        "DF ≈ 4,9 cm"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : le cosinus relie le côté adjacent et l'hypoténuse.",
+        "Cette ligne est juste : Bram a bien remplacé l'angle et DE par leurs valeurs.",
+        "C'est bien là ! DF est au dénominateur : le produit en croix donne DF = 6 ÷ cos 35°, pas 6 × cos 35°.",
+        "Ce résultat découle de l'erreur précédente. Il est absurde : l'hypoténuse (4,9 cm) serait plus courte que DE (6 cm). Le bon résultat est DF = 6 ÷ cos 35° ≈ 7,3 cm."
+      ],
+      "regle": "Pour calculer une longueur : choisis le rapport (cos, sin ou tan) qui relie l'angle connu, le côté connu et le côté cherché, écris l'égalité, puis isole la longueur (produit en croix). Calculatrice en mode degrés.",
+      "application": "cos 35° = 6 ÷ DF, donc DF = 6 ÷ cos 35° ≈ 7,3 cm. Contrôle : l'hypoténuse est bien plus longue que DE."
+    },
+    {
+      "id": "trigo-018",
+      "notion": "trigo-longueur",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle MNP est rectangle en M. L'angle MNP mesure 25° et MN = 10 cm. Quelle est la longueur MP, arrondie au dixième ?",
+      "choix": [
+        "21,4 cm",
+        "4,2 cm",
+        "4,7 cm",
+        "9,1 cm"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "21,4 cm vient de 10 ÷ tan 25° : MP est au numérateur de la tangente, on multiplie.",
+        "4,2 cm vient de 10 × sin 25° : le sinus utilise l'hypoténuse [NP], or on connaît [MN], le côté adjacent.",
+        "Oui : pour l'angle en N, [MP] est opposé et [MN] adjacent. tan 25° = MP ÷ 10, donc MP = 10 × tan 25° ≈ 4,663… soit 4,7 cm.",
+        "9,1 cm vient de 10 × cos 25° : le cosinus utilise l'hypoténuse, qu'on ne connaît pas ici."
+      ],
+      "regle": "Pour calculer une longueur : choisis le rapport (cos, sin ou tan) qui relie l'angle connu, le côté connu et le côté cherché, écris l'égalité, puis isole la longueur (produit en croix). Calculatrice en mode degrés.",
+      "application": "On connaît l'adjacent et on cherche l'opposé : c'est la tangente. tan 25° = MP ÷ MN, donc MP = 10 × tan 25° ≈ 4,7 cm."
+    },
+    {
+      "id": "trigo-019",
+      "notion": "trigo-longueur",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Le triangle ABC est rectangle en A, l'angle ABC mesure 52° et BC = 7 cm. Remets dans l'ordre la rédaction du calcul de AB (arrondi au dixième).",
+      "elements": [
+        "Le triangle ABC est rectangle en A.",
+        "Pour l'angle en B, [AB] est le côté adjacent et [BC] l'hypoténuse, donc cos(ABC) = AB ÷ BC.",
+        "cos 52° = AB ÷ 7",
+        "AB = 7 × cos 52°",
+        "AB ≈ 4,3 cm"
+      ],
+      "explication": "On justifie d'abord que le triangle est rectangle, on choisit le bon rapport, on remplace par les valeurs, on isole AB, puis on calcule et on arrondit.",
+      "regle": "Pour calculer une longueur : choisis le rapport (cos, sin ou tan) qui relie l'angle connu, le côté connu et le côté cherché, écris l'égalité, puis isole la longueur (produit en croix). Calculatrice en mode degrés.",
+      "application": "cos 52° = AB ÷ 7, donc AB = 7 × cos 52° ≈ 4,309… soit 4,3 cm."
+    },
+    {
+      "id": "trigo-020",
+      "notion": "trigo-longueur",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Pour mesurer la Tour des Trois Rapports, tu te places à 30 m de son pied, sur un sol horizontal. Tu vois le sommet sous un angle de 50° avec le sol (on néglige ta taille). La tour est verticale. Quelle est sa hauteur, arrondie au mètre ?",
+      "choix": [
+        "36 m",
+        "23 m",
+        "19 m",
+        "25 m"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la hauteur est opposée à l'angle de 50°, et les 30 m sont le côté adjacent. h = 30 × tan 50° ≈ 35,75… soit 36 m.",
+        "23 m vient de 30 × sin 50° : le sinus utilise l'hypoténuse (la ligne de visée), or les 30 m sont au sol, c'est le côté adjacent.",
+        "19 m vient de 30 × cos 50° : le cosinus relie l'adjacent et l'hypoténuse ; ici on cherche le côté opposé.",
+        "25 m vient de 30 ÷ tan 50° : la hauteur est au numérateur de la tangente, il faut multiplier."
+      ],
+      "regle": "Pour calculer une longueur : choisis le rapport (cos, sin ou tan) qui relie l'angle connu, le côté connu et le côté cherché, écris l'égalité, puis isole la longueur (produit en croix). Calculatrice en mode degrés.",
+      "application": "tan 50° = hauteur ÷ 30, donc hauteur = 30 × tan 50° ≈ 36 m."
+    },
+    {
+      "id": "trigo-021",
+      "notion": "trigo-longueur",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Sur la carte au trésor, un triangle est rectangle. Son hypoténuse mesure 12 m et un angle aigu mesure 30°. J'ai calculé le côté opposé à cet angle. Où est mon erreur ?",
+      "lignes": [
+        "sin 30° = opposé ÷ 12",
+        "opposé = 12 × sin 30°",
+        "Ma calculatrice affiche sin(30) ≈ −0,988.",
+        "opposé ≈ 12 × (−0,988) ≈ −11,9 m"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : le sinus relie le côté opposé et l'hypoténuse.",
+        "Cette ligne est juste : on isole le côté opposé en multipliant par 12.",
+        "C'est bien là ! La calculatrice de Bram est en mode radians. En mode degrés, sin 30° = 0,5. Un sinus d'angle aigu n'est jamais négatif.",
+        "Cette ligne découle de l'erreur précédente : une longueur négative est impossible. Le bon résultat est 12 × 0,5 = 6 m."
+      ],
+      "regle": "Pour calculer une longueur : choisis le rapport (cos, sin ou tan) qui relie l'angle connu, le côté connu et le côté cherché, écris l'égalité, puis isole la longueur (produit en croix). Calculatrice en mode degrés.",
+      "application": "Calculatrice en mode degrés : sin 30° = 0,5, donc opposé = 12 × 0,5 = 6 m."
+    },
+    {
+      "id": "trigo-022",
+      "notion": "trigo-angle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle ABC est rectangle en C, avec AC = 4 cm et AB = 9 cm. Quelle est la mesure de l'angle BAC, arrondie au degré ?",
+      "choix": [
+        "64°",
+        "26°",
+        "24°",
+        "0,44°"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : pour l'angle en A, [AC] est adjacent et [AB] est l'hypoténuse. cos(BAC) = 4/9, donc BAC = arccos(4/9) ≈ 63,6… soit 64°.",
+        "26° vient de arcsin(4/9) : le sinus utilise le côté opposé [BC], or [AC] touche A, c'est le côté adjacent. 26° est en fait l'angle en B.",
+        "24° vient de arctan(4/9) : la tangente n'utilise pas l'hypoténuse, or AB = 9 cm est l'hypoténuse.",
+        "4/9 ≈ 0,44 est le cosinus de l'angle, pas l'angle. Il manque l'étape arccos."
+      ],
+      "regle": "Pour calculer un angle : calcule le rapport (cos, sin ou tan) avec les deux longueurs connues, puis utilise la touche inverse de la calculatrice (arccos, arcsin ou arctan, notées aussi cos⁻¹, sin⁻¹, tan⁻¹), en mode degrés.",
+      "application": "cos(BAC) = AC ÷ AB = 4/9, donc BAC = arccos(4/9) ≈ 64°."
+    },
+    {
+      "id": "trigo-023",
+      "notion": "trigo-angle",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La rampe d'accès au pont-levis monte de 3 m pour une distance horizontale de 8 m. Quel angle fait-elle avec l'horizontale, arrondi au degré ?",
+      "choix": [
+        "21°",
+        "22°",
+        "68°",
+        "0,375°"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 3 m est le côté opposé à l'angle et 8 m le côté adjacent. tan x = 3/8, donc x = arctan(3/8) ≈ 20,6… soit 21°.",
+        "22° vient de arcsin(3/8) : tu as pris 8 m pour l'hypoténuse, mais c'est la distance horizontale, le côté adjacent. La rampe elle-même est l'hypoténuse.",
+        "68° vient de arccos(3/8) : le cosinus utilise l'hypoténuse, qu'on ne connaît pas. Et une rampe à 68° serait presque un mur !",
+        "0,375 est la tangente de l'angle (3 ÷ 8), pas l'angle. Il manque arctan."
+      ],
+      "regle": "Pour calculer un angle : calcule le rapport (cos, sin ou tan) avec les deux longueurs connues, puis utilise la touche inverse de la calculatrice (arccos, arcsin ou arctan, notées aussi cos⁻¹, sin⁻¹, tan⁻¹), en mode degrés.",
+      "application": "On connaît l'opposé (3 m) et l'adjacent (8 m) : tan x = 3/8, donc x = arctan(3/8) ≈ 21°."
+    },
+    {
+      "id": "trigo-024",
+      "notion": "trigo-angle",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Le triangle EFG est rectangle en G, avec EG = 5 cm et FG = 7 cm. J'ai calculé l'angle GEF. Où est mon erreur ?",
+      "lignes": [
+        "Pour l'angle en E, [FG] est opposé et [EG] adjacent, donc tan(GEF) = FG ÷ EG.",
+        "tan(GEF) = 7 ÷ 5 = 1,4",
+        "GEF = tan(1,4) ≈ 0,02°",
+        "L'angle GEF est donc presque nul."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : la tangente relie l'opposé et l'adjacent.",
+        "Cette ligne est juste : 7 ÷ 5 = 1,4.",
+        "C'est bien là ! Pour retrouver un angle à partir de sa tangente, on utilise la touche arctan (tan⁻¹), pas tan. GEF = arctan(1,4) ≈ 54,5°, soit environ 54°.",
+        "Cette conclusion découle de l'erreur précédente. Elle est d'ailleurs absurde : avec un côté opposé plus long que l'adjacent, l'angle dépasse 45°."
+      ],
+      "regle": "Pour calculer un angle : calcule le rapport (cos, sin ou tan) avec les deux longueurs connues, puis utilise la touche inverse de la calculatrice (arccos, arcsin ou arctan, notées aussi cos⁻¹, sin⁻¹, tan⁻¹), en mode degrés.",
+      "application": "tan(GEF) = 1,4, donc GEF = arctan(1,4) ≈ 54°."
+    },
+    {
+      "id": "trigo-025",
+      "notion": "trigo-angle",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Le triangle KLM est rectangle en L, avec KL = 6 cm et KM = 10 cm. Remets dans l'ordre le calcul de l'angle LKM (arrondi au degré).",
+      "elements": [
+        "Le triangle KLM est rectangle en L.",
+        "Pour l'angle en K, [KL] est adjacent et [KM] est l'hypoténuse.",
+        "cos(LKM) = KL ÷ KM",
+        "cos(LKM) = 6 ÷ 10 = 0,6",
+        "LKM = arccos(0,6) ≈ 53°"
+      ],
+      "explication": "On justifie le triangle rectangle, on repère les côtés, on écrit le rapport, on calcule sa valeur, puis on utilise arccos pour obtenir l'angle.",
+      "regle": "Pour calculer un angle : calcule le rapport (cos, sin ou tan) avec les deux longueurs connues, puis utilise la touche inverse de la calculatrice (arccos, arcsin ou arctan, notées aussi cos⁻¹, sin⁻¹, tan⁻¹), en mode degrés.",
+      "application": "cos(LKM) = 6 ÷ 10 = 0,6, donc LKM = arccos(0,6) ≈ 53,1° soit 53°."
+    },
+    {
+      "id": "trigo-026",
+      "notion": "trigo-angle",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? (angles aigus, calculatrice en mode degrés)",
+      "affirmations": [
+        {
+          "texte": "Si cos x = 0,5, alors x = 60°.",
+          "vrai": true,
+          "explication": "Vrai : arccos(0,5) = 60°."
+        },
+        {
+          "texte": "Si cos x = 0,5, alors x = 30°.",
+          "vrai": false,
+          "explication": "Faux : c'est sin 30° qui vaut 0,5. arccos(0,5) = 60°."
+        },
+        {
+          "texte": "Si tan x = 1, alors x = 45°.",
+          "vrai": true,
+          "explication": "Vrai : arctan(1) = 45°."
+        },
+        {
+          "texte": "Pour trouver x quand on connaît cos x, on utilise arccos.",
+          "vrai": true,
+          "explication": "Vrai : arccos (ou cos⁻¹) donne l'angle dont le cosinus est connu."
+        },
+        {
+          "texte": "Il existe un angle aigu x tel que cos x = 1,5.",
+          "vrai": false,
+          "explication": "Faux : le cosinus d'un angle aigu est toujours entre 0 et 1."
+        },
+        {
+          "texte": "Les deux angles aigus d'un triangle rectangle mesurent 90° à eux deux.",
+          "vrai": true,
+          "explication": "Vrai : la somme des angles vaut 180°, l'angle droit en prend 90°."
+        },
+        {
+          "texte": "Si un angle aigu d'un triangle rectangle mesure 35°, l'autre mesure 65°.",
+          "vrai": false,
+          "explication": "Faux : 90° − 35° = 55°."
+        },
+        {
+          "texte": "Si sin x = 0,5, alors x = 30°.",
+          "vrai": true,
+          "explication": "Vrai : arcsin(0,5) = 30°."
+        },
+        {
+          "texte": "Une calculatrice en mode radians donne les angles en degrés.",
+          "vrai": false,
+          "explication": "Faux : il faut la régler en mode degrés, sinon les résultats sont faux."
+        }
+      ],
+      "regle": "Pour calculer un angle : calcule le rapport (cos, sin ou tan) avec les deux longueurs connues, puis utilise la touche inverse de la calculatrice (arccos, arcsin ou arctan, notées aussi cos⁻¹, sin⁻¹, tan⁻¹), en mode degrés."
+    },
+    {
+      "id": "trigo-027",
+      "notion": "trigo-angle",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une corde de 15 m relie le sommet d'un mât vertical de 9 m au sol horizontal. Quel angle fait la corde avec le sol, arrondi au degré ?",
+      "choix": [
+        "53°",
+        "37°",
+        "31°",
+        "0,6°"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "53° vient de arccos(0,6) : c'est l'angle entre la corde et le mât, en haut. Pour l'angle au sol, le mât (9 m) est le côté opposé.",
+        "Oui : le mât (9 m) est opposé à l'angle au sol et la corde (15 m) est l'hypoténuse. sin x = 9/15 = 0,6, donc x = arcsin(0,6) ≈ 36,9° soit 37°.",
+        "31° vient de arctan(9/15) : la tangente utilise le côté adjacent, mais 15 m est la corde, c'est-à-dire l'hypoténuse.",
+        "0,6 est le sinus de l'angle, pas l'angle lui-même. Il manque arcsin."
+      ],
+      "regle": "Pour calculer un angle : calcule le rapport (cos, sin ou tan) avec les deux longueurs connues, puis utilise la touche inverse de la calculatrice (arccos, arcsin ou arctan, notées aussi cos⁻¹, sin⁻¹, tan⁻¹), en mode degrés.",
+      "application": "sin x = 9 ÷ 15 = 0,6, donc x = arcsin(0,6) ≈ 37°."
+    },
+    {
+      "id": "trigo-028",
+      "notion": "trigo-angle",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla a gravé cinq énigmes sur les marches de la tour. Chacune désigne un angle aigu. Range ces angles du plus petit au plus grand (calculatrice autorisée, mode degrés).",
+      "elements": [
+        "L'angle a tel que sin a = 0,1",
+        "L'angle b tel que sin b = 0,5",
+        "L'angle c tel que tan c = 1",
+        "L'angle d tel que cos d = 0,5",
+        "L'angle e tel que cos e = 0,1"
+      ],
+      "explication": "a = arcsin(0,1) ≈ 5,7° ; b = arcsin(0,5) = 30° ; c = arctan(1) = 45° ; d = arccos(0,5) = 60° ; e = arccos(0,1) ≈ 84,3°.",
+      "regle": "Pour calculer un angle : calcule le rapport (cos, sin ou tan) avec les deux longueurs connues, puis utilise la touche inverse de la calculatrice (arccos, arcsin ou arctan, notées aussi cos⁻¹, sin⁻¹, tan⁻¹), en mode degrés.",
+      "application": "On calcule chaque angle avec la touche inverse : environ 5,7°, 30°, 45°, 60° et 84,3°, puis on les range."
+    }
+  ]
+}

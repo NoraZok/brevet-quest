@@ -1,0 +1,42 @@
+{
+  "zone": "maths-angles",
+  "titre": "Angles, triangles et parallélisme",
+  "regles": [
+    {
+      "titre": "Somme des angles d'un triangle",
+      "texte": "Dans tout triangle, la **somme des trois angles vaut 180°**. Dans un triangle rectangle, les deux angles aigus ont donc une somme de 90°."
+    },
+    {
+      "titre": "Angles et droites parallèles",
+      "texte": "Deux droites coupées par une sécante forment des angles **alternes-internes** (de part et d'autre de la sécante, entre les droites) et des angles **correspondants** (du même côté, placés de la même façon). Si les droites sont **parallèles**, ces angles sont **égaux**. Réciproquement, si deux angles alternes-internes (ou correspondants) sont égaux, les droites sont parallèles."
+    },
+    {
+      "titre": "Inégalité triangulaire",
+      "texte": "Pour trois points A, B, C : **AC ≤ AB + BC**. L'égalité AC = AB + BC veut dire que B est sur le segment [AC]. On peut construire un triangle si **le plus long côté est plus petit que la somme des deux autres**."
+    },
+    {
+      "titre": "Triangles particuliers",
+      "texte": "**Isocèle** : deux côtés égaux, et les deux **angles à la base** égaux. **Équilatéral** : trois côtés égaux, trois angles de **60°**. **Rectangle** : un angle droit."
+    },
+    {
+      "titre": "Médiatrice et hauteur",
+      "texte": "La **médiatrice** de [AB] est la droite perpendiculaire à [AB] en son milieu : ses points sont à **égale distance de A et de B**. Les trois médiatrices d'un triangle se coupent au centre du cercle qui passe par les trois sommets. La **hauteur** issue d'un sommet passe par ce sommet et est **perpendiculaire au côté opposé**."
+    }
+  ],
+  "methode": [
+    "Lis l'énoncé et code la figure : angles connus, côtés égaux, angles droits, droites parallèles.",
+    "Repère la configuration : triangle (somme 180°), triangle isocèle (angles à la base égaux), droites coupées par une sécante (alternes-internes, correspondants).",
+    "Écris la propriété utilisée : « Or, dans un triangle… », « Or, si deux droites parallèles… ».",
+    "Fais le calcul, puis conclus par une phrase avec « Donc ».",
+    "Contrôle : un angle de triangle mesure entre 0° et 180°, et les trois angles font 180°."
+  ],
+  "exemple": {
+    "enonce": "Le triangle ABC est isocèle en A et l'angle BAC mesure 50°. Calcule les angles ABC et ACB.",
+    "solution": [
+      "ABC est isocèle en A, donc ses angles à la base sont égaux : ABC = ACB.",
+      "Or la somme des angles d'un triangle vaut 180°, donc ABC + ACB = 180° − 50° = 130°.",
+      "Donc ABC = ACB = 130° ÷ 2 = 65°."
+    ]
+  },
+  "piege": "Dans un triangle isocèle en A, les angles égaux sont en B et en C (à la base), pas en A. Autre piège : croire que des angles alternes-internes sont toujours égaux. Ils ne le sont que si les droites sont parallèles."
+}

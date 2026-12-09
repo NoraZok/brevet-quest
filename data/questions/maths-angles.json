@@ -1,0 +1,747 @@
+{
+  "zone": "maths-angles",
+  "questions": [
+    {
+      "id": "angles-001",
+      "notion": "ang-somme",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, l'angle BAC mesure 50° et l'angle ABC mesure 70°. Combien mesure l'angle ACB ?",
+      "choix": [
+        "120°",
+        "60°",
+        "130°",
+        "240°"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "120° = 50° + 70° : c'est la somme des deux angles connus. Il faut encore la retirer de 180°.",
+        "Oui : 180° − 50° − 70° = 60°.",
+        "130° = 180° − 50° : tu as oublié de retirer l'angle de 70°.",
+        "240° = 360° − 120° : la somme des angles d'un triangle vaut 180°, pas 360°."
+      ],
+      "regle": "La **somme des angles d'un triangle vaut 180°**.",
+      "application": "ACB = 180° − (50° + 70°) = 180° − 120° = 60°."
+    },
+    {
+      "id": "angles-002",
+      "notion": "ang-somme",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le pignon du toit de la tour forme un triangle isocèle. L'angle au sommet (en haut) mesure 40°. Combien mesure chacun des deux angles à la base ?",
+      "choix": [
+        "140°",
+        "40°",
+        "70°",
+        "50°"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "140° = 180° − 40° : c'est la somme des **deux** angles à la base. Il faut la partager en deux.",
+        "Dans un triangle isocèle, ce sont les deux angles à la base qui sont égaux entre eux, pas l'angle au sommet.",
+        "Oui : les deux angles à la base sont égaux, et ensemble ils mesurent 180° − 40° = 140°. Chacun mesure 140° ÷ 2 = 70°.",
+        "50° = 90° − 40° : ce calcul vaudrait pour un triangle rectangle. Ici, on part de 180°."
+      ],
+      "regle": "Somme des angles d'un triangle : 180°. Dans un triangle isocèle, les deux angles à la base sont égaux.",
+      "application": "Angles à la base : (180° − 40°) ÷ 2 = 140° ÷ 2 = 70° chacun."
+    },
+    {
+      "id": "angles-003",
+      "notion": "ang-somme",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram : « Sur le blason du Carrefour, le triangle RST a un angle en R de 35°, et l'angle en S mesure le double. J'ai calculé l'angle en T. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "L'angle en S mesure 2 × 35° = 70°.",
+        "La somme des angles d'un triangle vaut 360°.",
+        "L'angle en T mesure 360° − 35° − 70° = 255°.",
+        "Donc l'angle en T mesure 255°."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : le double de 35°, c'est 70°.",
+        "C'est bien là ! La somme des angles d'un **triangle** vaut **180°**. (360°, c'est la somme des angles d'un quadrilatère.)",
+        "Cette ligne découle de l'erreur. Le bon calcul est 180° − 35° − 70° = 75°.",
+        "Cette ligne découle de l'erreur. D'ailleurs, un angle de triangle mesure toujours moins de 180°. La bonne réponse est 75°."
+      ],
+      "regle": "La somme des angles d'un triangle vaut 180°.",
+      "application": "Angle en T = 180° − 35° − 70° = 75°."
+    },
+    {
+      "id": "angles-004",
+      "notion": "ang-somme",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "La somme des angles d'un triangle vaut 180°.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Un triangle peut avoir deux angles droits.",
+          "vrai": false,
+          "explication": "Faux : 90° + 90° = 180°, il ne resterait rien pour le troisième angle."
+        },
+        {
+          "texte": "Un triangle peut avoir deux angles obtus.",
+          "vrai": false,
+          "explication": "Faux : deux angles obtus dépassent déjà 180° à eux deux."
+        },
+        {
+          "texte": "Dans un triangle rectangle, les deux angles aigus ont une somme de 90°.",
+          "vrai": true,
+          "explication": "Vrai : 180° − 90° = 90°."
+        },
+        {
+          "texte": "Un triangle peut avoir trois angles de 60°.",
+          "vrai": true,
+          "explication": "Vrai : 3 × 60° = 180°. C'est un triangle équilatéral."
+        },
+        {
+          "texte": "Il existe un triangle dont les angles mesurent 50°, 60° et 80°.",
+          "vrai": false,
+          "explication": "Faux : 50 + 60 + 80 = 190, pas 180."
+        },
+        {
+          "texte": "Un triangle peut avoir un angle obtus.",
+          "vrai": true,
+          "explication": "Vrai : par exemple 120°, 30° et 30°."
+        },
+        {
+          "texte": "Si deux angles d'un triangle mesurent 45°, le troisième mesure 90°.",
+          "vrai": true,
+          "explication": "Vrai : 180° − 45° − 45° = 90°."
+        },
+        {
+          "texte": "Un angle de 100° est aigu.",
+          "vrai": false,
+          "explication": "Faux : il est obtus (entre 90° et 180°). Un angle aigu mesure moins de 90°."
+        },
+        {
+          "texte": "Il existe un triangle dont les angles mesurent 30°, 30° et 120°.",
+          "vrai": true,
+          "explication": "Vrai : 30 + 30 + 120 = 180."
+        }
+      ],
+      "regle": "La somme des trois angles d'un triangle vaut toujours 180°."
+    },
+    {
+      "id": "angles-005",
+      "notion": "ang-somme",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La rampe du pont-levis forme avec le sol et le mur un triangle ABC rectangle en A. L'angle ABC mesure 37°. Combien mesure l'angle ACB ?",
+      "choix": [
+        "143°",
+        "53°",
+        "37°"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "143° = 180° − 37° : tu as oublié de retirer l'angle droit de 90°.",
+        "Oui : 180° − 90° − 37° = 53°. Dans un triangle rectangle, les deux angles aigus ont une somme de 90°.",
+        "Les deux angles aigus ne sont égaux que si le triangle est aussi isocèle. Ici, rien ne le dit."
+      ],
+      "regle": "La somme des angles d'un triangle vaut 180°. Dans un triangle rectangle, les deux angles aigus sont **complémentaires** (somme 90°).",
+      "application": "ACB = 180° − 90° − 37° = 53° (ou 90° − 37° = 53°)."
+    },
+    {
+      "id": "angles-006",
+      "notion": "ang-somme",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, l'angle en A mesure 40° et l'angle en B mesure 75°. Range ces mesures de la plus petite à la plus grande.",
+      "elements": [
+        "L'angle en A",
+        "L'angle en C",
+        "L'angle en B",
+        "Un angle droit",
+        "La somme des angles en A et en B"
+      ],
+      "explication": "L'angle en C vaut 180° − 40° − 75° = 65°. On range : A (40°), C (65°), B (75°), angle droit (90°), A + B (115°).",
+      "regle": "La somme des angles d'un triangle vaut 180°, donc le troisième angle = 180° − somme des deux autres.",
+      "application": "C = 180° − 40° − 75° = 65°, et A + B = 115° : 40° < 65° < 75° < 90° < 115°."
+    },
+    {
+      "id": "angles-007",
+      "notion": "ang-paralleles",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Deux droites parallèles sont coupées par une sécante. L'un des angles alternes-internes mesure 65°. Combien mesure l'autre ?",
+      "choix": [
+        "115°",
+        "25°",
+        "65°"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "115° = 180° − 65° : des angles alternes-internes formés par des parallèles ne sont pas supplémentaires, ils sont égaux.",
+        "25° = 90° − 65° : rien ici ne parle d'angle droit. Les angles alternes-internes sont égaux.",
+        "Oui : les droites sont parallèles, donc les angles alternes-internes ont la même mesure : 65°."
+      ],
+      "regle": "Si deux droites **parallèles** sont coupées par une sécante, alors les angles **alternes-internes** ont la même mesure (et les angles **correspondants** aussi).",
+      "application": "Les droites sont parallèles : l'autre angle alterne-interne mesure aussi 65°."
+    },
+    {
+      "id": "angles-008",
+      "notion": "ang-paralleles",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold affirme que deux poutres de son échoppe, (AB) et (CD), sont parallèles. Une troisième poutre les traverse. Tu mesures deux angles correspondants : 72° et 74°. Que peux-tu conclure ?",
+      "choix": [
+        "(AB) et (CD) sont parallèles.",
+        "(AB) et (CD) ne sont pas parallèles.",
+        "(AB) et (CD) sont perpendiculaires.",
+        "On ne peut rien conclure sur ces poutres."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Pour être parallèles, il faudrait que les angles correspondants soient **égaux**. 72° et 74°, ce n'est pas égal.",
+        "Oui : si les poutres étaient parallèles, les angles correspondants seraient égaux. Ils ne le sont pas, donc les poutres ne sont pas parallèles. Grimbold se trompe.",
+        "Rien n'indique un angle droit entre (AB) et (CD). On sait seulement que les angles correspondants sont différents.",
+        "Si, on peut conclure : des droites parallèles donnent toujours des angles correspondants égaux. Ici ils sont différents, donc les droites ne sont pas parallèles."
+      ],
+      "regle": "Si deux droites coupées par une sécante sont parallèles, alors leurs angles correspondants sont égaux. Donc, si ces angles sont **différents**, les droites **ne sont pas parallèles**.",
+      "application": "72° ≠ 74° : les angles correspondants ne sont pas égaux, donc (AB) et (CD) ne sont pas parallèles."
+    },
+    {
+      "id": "angles-009",
+      "notion": "ang-paralleles",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram : « Les droites (d) et (d') sont parallèles et coupées par une sécante. Un angle mesure 110°, et x est l'angle alterne-interne avec lui. J'ai calculé x. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Les droites (d) et (d') sont parallèles.",
+        "L'angle de 110° et l'angle x sont alternes-internes.",
+        "Des angles alternes-internes formés par deux parallèles sont supplémentaires.",
+        "Donc x = 180° − 110° = 70°."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est une donnée de l'énoncé.",
+        "Cette ligne est juste : c'est aussi une donnée.",
+        "C'est bien là ! Des angles alternes-internes formés par deux parallèles ont la **même mesure** : ils ne sont pas supplémentaires.",
+        "Cette ligne découle de l'erreur. En fait, x = 110°."
+      ],
+      "regle": "Si deux droites parallèles sont coupées par une sécante, alors les angles alternes-internes ont la même mesure.",
+      "application": "(d) // (d'), donc x = 110°."
+    },
+    {
+      "id": "angles-010",
+      "notion": "ang-paralleles",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Deux droites sont coupées par une sécante. Comment appelle-t-on deux angles situés de part et d'autre de la sécante, et tous les deux entre les deux droites ?",
+      "choix": [
+        "Des angles correspondants",
+        "Des angles opposés par le sommet",
+        "Des angles alternes-internes",
+        "Des angles adjacents"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Des angles correspondants sont du **même côté** de la sécante, l'un entre les droites et l'autre à l'extérieur.",
+        "Des angles opposés par le sommet ont le même sommet : ils sont formés par deux droites seulement, au même point.",
+        "Oui : « alternes » = de part et d'autre de la sécante ; « internes » = entre les deux droites.",
+        "Des angles adjacents ont le même sommet et un côté commun. Ici, les deux angles n'ont pas le même sommet."
+      ],
+      "regle": "Angles **alternes-internes** : de part et d'autre de la sécante, entre les deux droites. Angles **correspondants** : du même côté de la sécante, l'un entre les droites, l'autre à l'extérieur, placés « de la même façon ».",
+      "application": "De part et d'autre de la sécante (alternes) et entre les deux droites (internes) : ce sont des angles alternes-internes."
+    },
+    {
+      "id": "angles-011",
+      "notion": "ang-paralleles",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Deux angles alternes-internes sont de part et d'autre de la sécante.",
+          "vrai": true,
+          "explication": "Vrai : c'est le sens de « alternes »."
+        },
+        {
+          "texte": "Deux angles correspondants sont du même côté de la sécante.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Si deux droites parallèles sont coupées par une sécante, les angles alternes-internes sont égaux.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Deux angles alternes-internes sont toujours égaux, même si les droites ne sont pas parallèles.",
+          "vrai": false,
+          "explication": "Faux : ils ne sont égaux que si les droites sont parallèles."
+        },
+        {
+          "texte": "Si deux angles correspondants sont égaux, alors les droites sont parallèles.",
+          "vrai": true,
+          "explication": "Vrai : c'est la propriété qui permet de prouver un parallélisme."
+        },
+        {
+          "texte": "Deux angles opposés par le sommet ont la même mesure.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Deux angles alternes-internes sont à l'extérieur des deux droites.",
+          "vrai": false,
+          "explication": "Faux : « internes » veut dire entre les deux droites."
+        },
+        {
+          "texte": "Deux angles supplémentaires ont une somme de 90°.",
+          "vrai": false,
+          "explication": "Faux : leur somme est 180°. Une somme de 90°, ce sont des angles complémentaires."
+        },
+        {
+          "texte": "Si deux angles correspondants mesurent 40° et 140°, les droites sont parallèles.",
+          "vrai": false,
+          "explication": "Faux : 40° ≠ 140°, donc les droites ne sont pas parallèles."
+        }
+      ],
+      "regle": "Droites parallèles ⟺ angles alternes-internes égaux ⟺ angles correspondants égaux."
+    },
+    {
+      "id": "angles-012",
+      "notion": "ang-paralleles",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla veut prouver que deux étagères de sa bibliothèque, (d) et (d'), sont parallèles. Un montant (s) les coupe, et elle a mesuré deux angles alternes-internes x et y : 52° chacun. Remets son raisonnement dans l'ordre.",
+      "elements": [
+        "Les droites (d) et (d') sont coupées par la sécante (s).",
+        "Les angles x et y, formés par ces droites et cette sécante, sont alternes-internes.",
+        "De plus, ces deux angles mesurent tous les deux 52°.",
+        "Or, si deux droites coupées par une sécante forment des angles alternes-internes de même mesure, alors ces droites sont parallèles.",
+        "Donc les droites (d) et (d') sont parallèles."
+      ],
+      "explication": "Une démonstration suit l'ordre : les données de la figure, puis la propriété (« Or… »), puis la conclusion (« Donc… »).",
+      "regle": "Si deux droites coupées par une sécante forment deux angles alternes-internes de même mesure, alors elles sont parallèles.",
+      "application": "x et y sont alternes-internes et mesurent tous deux 52° : (d) et (d') sont parallèles."
+    },
+    {
+      "id": "angles-013",
+      "notion": "ang-inegalite",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Avec lequel de ces trios de longueurs peut-on construire un triangle ?",
+      "choix": [
+        "3 cm, 4 cm et 8 cm",
+        "2 cm, 5 cm et 6 cm",
+        "1 cm, 2 cm et 4 cm",
+        "3 cm, 3 cm et 7 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "3 + 4 = 7 et 7 < 8 : le plus long côté est trop long, les deux autres ne peuvent pas se rejoindre.",
+        "Oui : le plus long côté mesure 6 cm, et 6 < 2 + 5 = 7. Le triangle est constructible.",
+        "1 + 2 = 3 et 3 < 4 : le plus long côté est trop long.",
+        "3 + 3 = 6 et 6 < 7 : le plus long côté est trop long."
+      ],
+      "regle": "**Inégalité triangulaire** : on peut construire un triangle si le plus long côté est **strictement plus petit** que la somme des deux autres.",
+      "application": "Pour 2 cm, 5 cm et 6 cm : 6 < 2 + 5 = 7, donc le triangle est constructible."
+    },
+    {
+      "id": "angles-014",
+      "notion": "ang-inegalite",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Trois tours de guet A, B et C sont reliées par des murailles : AB = 5 km, BC = 3 km et AC = 8 km. Que peux-tu dire de ces trois tours ?",
+      "choix": [
+        "Elles forment un triangle rectangle.",
+        "Elles sont alignées, et B est entre A et C.",
+        "Elles forment un triangle isocèle.",
+        "Cette situation est impossible."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Pour former un triangle, il faudrait AC < AB + BC. Or ici AC = AB + BC.",
+        "Oui : AB + BC = 5 + 3 = 8 = AC. Le chemin par B est aussi court que le chemin direct : B est sur le segment [AC].",
+        "Aucune des trois distances n'est égale à une autre, et de toute façon les points ne forment pas un vrai triangle.",
+        "C'est possible : quand AC = AB + BC, les points sont simplement alignés."
+      ],
+      "regle": "Si AB + BC = AC, alors le point B appartient au segment [AC] : les trois points sont alignés.",
+      "application": "5 + 3 = 8, donc AB + BC = AC : B est sur [AC], les tours sont alignées."
+    },
+    {
+      "id": "angles-015",
+      "notion": "ang-inegalite",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram : « Je veux savoir si on peut construire un triangle dont les côtés mesurent 4 cm, 6 cm et 11 cm. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Le plus long côté mesure 11 cm.",
+        "Je calcule la somme des deux autres : 4 + 6 = 10.",
+        "Comme 10 < 11, le triangle est constructible.",
+        "Je trace un segment de 11 cm, puis des arcs de rayons 4 cm et 6 cm à ses extrémités."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 11 cm est la plus grande longueur.",
+        "Cette ligne est juste : 4 + 6 = 10.",
+        "C'est bien là ! Le plus long côté (11) doit être **plus petit** que la somme des deux autres (10). Ici 11 > 10 : le triangle n'est **pas** constructible.",
+        "Cette ligne découle de l'erreur : les deux arcs ne se couperont pas, car 4 + 6 est trop court pour atteindre 11."
+      ],
+      "regle": "Un triangle est constructible si le plus long côté est strictement plus petit que la somme des deux autres.",
+      "application": "11 > 4 + 6 = 10 : on ne peut pas construire ce triangle."
+    },
+    {
+      "id": "angles-016",
+      "notion": "ang-inegalite",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Dans un triangle, chaque côté est plus court que la somme des deux autres.",
+          "vrai": true,
+          "explication": "Vrai : c'est l'inégalité triangulaire."
+        },
+        {
+          "texte": "On peut construire un triangle de côtés 2 cm, 3 cm et 6 cm.",
+          "vrai": false,
+          "explication": "Faux : 2 + 3 = 5 et 5 < 6."
+        },
+        {
+          "texte": "On peut construire un triangle de côtés 5 cm, 5 cm et 9 cm.",
+          "vrai": true,
+          "explication": "Vrai : 9 < 5 + 5 = 10."
+        },
+        {
+          "texte": "Si AB + BC = AC, alors le point B est sur le segment [AC].",
+          "vrai": true,
+          "explication": "Vrai : les points A, B et C sont alignés."
+        },
+        {
+          "texte": "Pour vérifier, il suffit de comparer le plus long côté à la somme des deux autres.",
+          "vrai": true,
+          "explication": "Vrai : si le plus long côté passe le test, les deux autres aussi."
+        },
+        {
+          "texte": "On peut construire un triangle de côtés 7 cm, 3 cm et 3 cm.",
+          "vrai": false,
+          "explication": "Faux : 3 + 3 = 6 et 6 < 7."
+        },
+        {
+          "texte": "La ligne droite est le plus court chemin entre deux points.",
+          "vrai": true,
+          "explication": "Vrai : c'est l'idée de l'inégalité triangulaire."
+        },
+        {
+          "texte": "On peut construire un triangle de côtés 4 cm, 5 cm et 10 cm.",
+          "vrai": false,
+          "explication": "Faux : 4 + 5 = 9 et 9 < 10."
+        },
+        {
+          "texte": "On peut construire un triangle de côtés 6 cm, 8 cm et 10 cm.",
+          "vrai": true,
+          "explication": "Vrai : 10 < 6 + 8 = 14."
+        },
+        {
+          "texte": "Si AB = 3 cm et BC = 4 cm, alors AC mesure forcément 7 cm.",
+          "vrai": false,
+          "explication": "Faux : AC = 7 cm seulement si B est sur [AC]. En général, AC < 7 cm."
+        }
+      ],
+      "regle": "Inégalité triangulaire : pour tous points A, B, C, AC ≤ AB + BC, avec égalité seulement si B est sur [AC]."
+    },
+    {
+      "id": "angles-017",
+      "notion": "ang-inegalite",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Pour tracer le plan d'un jardin du château, tu dois construire le triangle ABC avec AB = 6 cm, AC = 4 cm et BC = 5 cm. Remets les étapes dans l'ordre.",
+      "elements": [
+        "Vérifier que 6 < 4 + 5 : le triangle est constructible.",
+        "Tracer le segment [AB] de 6 cm.",
+        "Tracer un arc de cercle de centre A et de rayon 4 cm, puis un arc de centre B et de rayon 5 cm.",
+        "Placer le point C à l'intersection des deux arcs.",
+        "Tracer les segments [AC] et [BC]."
+      ],
+      "explication": "On vérifie d'abord que le triangle existe, on trace un côté, on reporte les deux autres longueurs au compas, on place C, puis on termine le triangle.",
+      "regle": "On peut construire un triangle à partir de trois longueurs si la plus grande est inférieure à la somme des deux autres. Le compas sert à reporter les longueurs.",
+      "application": "6 < 4 + 5 = 9, donc ABC est constructible : C est à 4 cm de A et à 5 cm de B, à l'intersection des deux arcs."
+    },
+    {
+      "id": "angles-018",
+      "notion": "ang-inegalite",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un dragon vole de la grotte A jusqu'au pic B (12 km), puis du pic B jusqu'au lac C (7 km). Laquelle de ces distances entre la grotte A et le lac C est impossible ?",
+      "choix": [
+        "5 km",
+        "10 km",
+        "19 km",
+        "20 km"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "5 km est possible : c'est le cas où C est sur le segment [AB], car 5 + 7 = 12.",
+        "10 km est possible : 10 < 12 + 7, et A, B, C forment alors un vrai triangle.",
+        "19 km est possible : c'est le cas où B est sur le segment [AC], car 12 + 7 = 19.",
+        "Oui : AC ≤ AB + BC = 12 + 7 = 19 km. Une distance de 20 km est impossible."
+      ],
+      "regle": "Inégalité triangulaire : **AC ≤ AB + BC**. La distance directe ne dépasse jamais la longueur d'un trajet avec un détour.",
+      "application": "AC ≤ 12 + 7 = 19 km, donc AC = 20 km est impossible."
+    },
+    {
+      "id": "angles-019",
+      "notion": "ang-triangles",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un triangle a deux angles de 45°. Quelle est sa nature ?",
+      "choix": [
+        "Équilatéral",
+        "Isocèle, sans angle droit",
+        "Rectangle, sans être isocèle",
+        "Rectangle et isocèle"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Un triangle équilatéral a trois angles de 60°.",
+        "Le troisième angle mesure 180° − 45° − 45° = 90° : il y a bien un angle droit.",
+        "Les deux angles de 45° sont égaux : le triangle est aussi isocèle.",
+        "Oui : le troisième angle mesure 180° − 2 × 45° = 90°, donc le triangle est rectangle. Et ses deux angles égaux le rendent isocèle."
+      ],
+      "regle": "Un triangle qui a deux angles égaux est **isocèle**. Un triangle qui a un angle droit est **rectangle**.",
+      "application": "Troisième angle : 180° − 45° − 45° = 90°. Deux angles égaux et un angle droit : rectangle isocèle."
+    },
+    {
+      "id": "angles-020",
+      "notion": "ang-triangles",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram : « Le blason de la guilde est un triangle KLM isocèle en K, et l'angle en K mesure 30°. J'ai calculé les autres angles. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "KLM est isocèle en K, donc KL = KM.",
+        "Donc l'angle en L est égal à l'angle en K : il mesure 30°.",
+        "L'angle en M mesure 180° − 30° − 30° = 120°."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : « isocèle en K » veut dire que les deux côtés issus de K sont égaux.",
+        "C'est bien là ! Dans un triangle isocèle en K, les angles égaux sont les angles **à la base**, en L et en M. L'angle en K est l'angle au sommet.",
+        "Cette ligne découle de l'erreur. En réalité, L et M mesurent chacun (180° − 30°) ÷ 2 = 75°."
+      ],
+      "regle": "Dans un triangle isocèle, les deux **angles à la base** sont égaux. Le sommet principal est le point commun aux deux côtés égaux.",
+      "application": "Isocèle en K : angles en L et en M égaux, chacun (180° − 30°) ÷ 2 = 75°."
+    },
+    {
+      "id": "angles-021",
+      "notion": "ang-triangles",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le toit d'une échoppe est un triangle isocèle. Un angle à la base mesure 50°. Combien mesure l'angle au sommet ?",
+      "choix": [
+        "50°",
+        "130°",
+        "80°",
+        "65°"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "50° est l'angle à la base. L'angle au sommet n'est pas forcément égal aux angles à la base.",
+        "130° = 180° − 50° : tu as oublié le deuxième angle à la base, qui mesure aussi 50°.",
+        "Oui : les deux angles à la base mesurent 50°, donc l'angle au sommet mesure 180° − 50° − 50° = 80°.",
+        "65° = (180° − 50°) ÷ 2 : ce calcul serait juste si 50° était l'angle au sommet. Ici, c'est un angle à la base."
+      ],
+      "regle": "Dans un triangle isocèle, les deux angles à la base sont égaux. Avec la somme des angles (180°), on trouve l'angle au sommet.",
+      "application": "Angle au sommet = 180° − 2 × 50° = 80°."
+    },
+    {
+      "id": "angles-022",
+      "notion": "ang-triangles",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Un triangle équilatéral a trois angles de 60°.",
+          "vrai": true,
+          "explication": "Vrai : 180° ÷ 3 = 60°."
+        },
+        {
+          "texte": "Un triangle isocèle a deux côtés de même longueur.",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition."
+        },
+        {
+          "texte": "Dans un triangle isocèle, les deux angles à la base sont égaux.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Un triangle rectangle peut être équilatéral.",
+          "vrai": false,
+          "explication": "Faux : un triangle équilatéral a trois angles de 60°, aucun n'est droit."
+        },
+        {
+          "texte": "Un triangle équilatéral est aussi isocèle.",
+          "vrai": true,
+          "explication": "Vrai : il a même trois côtés égaux, donc au moins deux."
+        },
+        {
+          "texte": "Un triangle rectangle peut être isocèle.",
+          "vrai": true,
+          "explication": "Vrai : avec deux angles de 45°."
+        },
+        {
+          "texte": "Un triangle avec deux angles de 70° est équilatéral.",
+          "vrai": false,
+          "explication": "Faux : le troisième mesure 40°. Il est isocèle, pas équilatéral."
+        },
+        {
+          "texte": "Un triangle qui a trois angles égaux est équilatéral.",
+          "vrai": true,
+          "explication": "Vrai : chaque angle mesure 60° et les trois côtés sont égaux."
+        },
+        {
+          "texte": "Dans un triangle isocèle en A, les angles égaux sont en A et en B.",
+          "vrai": false,
+          "explication": "Faux : ce sont les angles à la base, en B et en C."
+        },
+        {
+          "texte": "Un triangle isocèle peut avoir deux angles obtus.",
+          "vrai": false,
+          "explication": "Faux : deux angles obtus dépassent 180° à eux deux."
+        }
+      ],
+      "regle": "Isocèle : deux côtés égaux et deux angles à la base égaux. Équilatéral : trois côtés égaux et trois angles de 60°. Rectangle : un angle droit."
+    },
+    {
+      "id": "angles-023",
+      "notion": "ang-triangles",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "L'emblème de la guilde des cartographes est un triangle ABC isocèle en A, avec un angle ABC de 72°. Combien mesure l'angle BAC ?",
+      "choix": [
+        "72°",
+        "36°",
+        "108°",
+        "54°"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "72° est l'angle en B. Comme le triangle est isocèle en A, c'est l'angle en C qui lui est égal, pas l'angle en A.",
+        "Oui : isocèle en A, donc l'angle en C mesure aussi 72°. BAC = 180° − 72° − 72° = 36°.",
+        "108° = 180° − 72° : tu as oublié l'angle en C, qui mesure aussi 72°.",
+        "54° = (180° − 72°) ÷ 2 : ce calcul traite 72° comme l'angle au sommet. Or le sommet principal est A."
+      ],
+      "regle": "Dans un triangle isocèle en A, les angles à la base (en B et en C) sont égaux.",
+      "application": "ABC = ACB = 72°, donc BAC = 180° − 144° = 36°."
+    },
+    {
+      "id": "angles-024",
+      "notion": "ang-droites",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la définition de la médiatrice d'un segment [AB] ?",
+      "choix": [
+        "La droite qui passe par le milieu de [AB]",
+        "La droite perpendiculaire à [AB] qui passe par son milieu",
+        "La droite perpendiculaire à [AB] qui passe par A",
+        "La droite parallèle à [AB] qui passe par son milieu"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une infinité de droites passent par le milieu de [AB]. La médiatrice est en plus perpendiculaire à [AB].",
+        "Oui : la médiatrice de [AB] est perpendiculaire à [AB] et passe par son milieu.",
+        "Elle doit passer par le **milieu** de [AB], pas par l'extrémité A.",
+        "Elle doit être **perpendiculaire** à [AB], pas parallèle."
+      ],
+      "regle": "La **médiatrice** d'un segment est la droite **perpendiculaire** à ce segment qui passe par son **milieu**. Tout point de la médiatrice est à égale distance des deux extrémités.",
+      "application": "La médiatrice de [AB] coupe [AB] en son milieu, à angle droit."
+    },
+    {
+      "id": "angles-025",
+      "notion": "ang-droites",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans le triangle ABC, qu'est-ce que la hauteur issue de A ?",
+      "choix": [
+        "La droite qui passe par A et par le milieu de [BC]",
+        "La droite perpendiculaire à [BC] qui passe par le milieu de [BC]",
+        "La droite qui passe par A et qui est perpendiculaire à (BC)",
+        "La droite qui passe par A et qui est parallèle à (BC)"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette droite passe bien par A, mais elle n'est pas forcément perpendiculaire à (BC). Ce n'est pas la hauteur.",
+        "C'est la définition de la médiatrice de [BC]. Elle ne passe pas forcément par A.",
+        "Oui : la hauteur issue de A passe par A et est perpendiculaire au côté opposé, (BC).",
+        "Une hauteur est perpendiculaire au côté opposé, pas parallèle."
+      ],
+      "regle": "Dans un triangle, la **hauteur issue d'un sommet** est la droite qui passe par ce sommet et qui est **perpendiculaire au côté opposé**.",
+      "application": "La hauteur issue de A passe par A et coupe (BC) à angle droit."
+    },
+    {
+      "id": "angles-026",
+      "notion": "ang-droites",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla veut construire un phare à égale distance de trois tours A, B et C, qui ne sont pas alignées. Où doit-elle le placer ?",
+      "choix": [
+        "Au point d'intersection des hauteurs du triangle ABC",
+        "Au milieu du segment [AB]",
+        "Au point d'intersection des médiatrices du triangle ABC",
+        "Sur la tour B"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Une hauteur passe par un sommet et est perpendiculaire au côté opposé : elle ne dit rien des distances aux sommets. Le point commun des hauteurs n'est pas, en général, à égale distance de A, B et C.",
+        "Le milieu de [AB] est à égale distance de A et de B, mais en général pas de C.",
+        "Oui : la médiatrice de [AB] contient les points à égale distance de A et B ; celle de [BC], ceux à égale distance de B et C. Leur point commun est à égale distance des trois tours.",
+        "Sur la tour B, la distance à B serait nulle, alors que les distances à A et à C ne le sont pas."
+      ],
+      "regle": "Tout point de la médiatrice de [AB] est à égale distance de A et de B. Les trois médiatrices d'un triangle se coupent en un même point, **à égale distance des trois sommets** : le centre du cercle qui passe par A, B et C.",
+      "application": "Le phare doit être sur les médiatrices de [AB], [BC] et [AC] : à leur point d'intersection."
+    },
+    {
+      "id": "angles-027",
+      "notion": "ang-droites",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Bram : « AB = 6 cm. J'ai construit la médiatrice de [AB] au compas. » Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Je pique le compas en A et je trace un arc de rayon 4 cm de chaque côté de [AB].",
+        "Je pique le compas en B et je trace un arc de rayon 2 cm de chaque côté de [AB].",
+        "Les arcs se coupent en deux points E et F, un de chaque côté de [AB].",
+        "La droite (EF) est la médiatrice de [AB]."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : 4 cm est plus grand que la moitié de AB (3 cm), les arcs pourront se couper.",
+        "C'est bien là ! Il faut garder **le même rayon** (4 cm) en B qu'en A : les points obtenus seront à égale distance de A et de B. Avec 2 cm, les arcs ne se coupent pas comme prévu (4 + 2 = 6 : ils se touchent seulement en un point de [AB]).",
+        "Cette ligne découle de l'erreur : avec des rayons de 4 cm et 2 cm, les arcs ne se coupent pas en deux points E et F.",
+        "Cette ligne découle de l'erreur. Avec le même rayon en A et en B, la droite (EF) serait bien la médiatrice."
+      ],
+      "regle": "Pour construire la médiatrice de [AB] au compas, on trace deux arcs de **même rayon** (plus grand que la moitié de AB), centrés en A et en B. La droite qui joint leurs deux points d'intersection est la médiatrice.",
+      "application": "En gardant 4 cm en A et en B, on obtient deux points à 4 cm de A et de B : ils sont sur la médiatrice."
+    },
+    {
+      "id": "angles-028",
+      "notion": "ang-droites",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une sentinelle M se tient sur la médiatrice du segment [AB] qui relie deux tours A et B. Elle est à 350 m de la tour A. À quelle distance est-elle de la tour B ?",
+      "choix": [
+        "175 m",
+        "700 m",
+        "350 m",
+        "On ne peut pas le savoir."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "175 m = 350 ÷ 2 : la médiatrice passe par le milieu de [AB], mais M n'est pas forcément ce milieu.",
+        "700 m = 2 × 350 : rien ne permet de doubler la distance.",
+        "Oui : tout point de la médiatrice de [AB] est à égale distance de A et de B. Donc MB = MA = 350 m.",
+        "Si, on peut le savoir : M est sur la médiatrice, donc il est à la même distance de A et de B."
+      ],
+      "regle": "Si un point est sur la médiatrice de [AB], alors il est **à égale distance** de A et de B.",
+      "application": "M est sur la médiatrice de [AB], donc MB = MA = 350 m."
+    }
+  ]
+}

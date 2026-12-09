@@ -2,11 +2,12 @@
 
 import { esc, riche } from '../lib/dom.js';
 import { typoArbre } from '../lib/typo.js';
-import { confirmer, portraitOrla, portraitBram, ouvrirGrimoire } from '../lib/ui.js';
-import { trouverZone, chargerQuestions } from '../lib/donnees.js';
+import { confirmer, portraitOrla, portraitBram, ouvrirGrimoire, htmlPastilles } from '../lib/ui.js';
+import { trouverZone, chargerQuestions, chargerRoyaumesOuverts } from '../lib/donnees.js';
 import {
-  construireSession, noterReponse, terminerQuestion, enregistrerSession, ECLAIR_SECONDES,
+  construireSession, noterReponse, terminerQuestion, enregistrerSession, ECLAIR_SECONDES, MODES,
 } from '../lib/session.js';
+import { etatZone, maitrise, notionsFragiles, jauges, SEUIL_REUSSITE } from '../lib/progression.js';
 
 export const TITRE = 'Session';
 export const PLEIN_ECRAN = true;
@@ -22,6 +23,7 @@ function formaterDuree(secondes) {
 
 export function afficher(ecran, ctx, params) {
   const zoneId = params[0];
+  const mode = MODES[params[1]] ? params[1] : 'standard';
   const minuteurs = new Set();
   let actif = true;
   const nettoyer = () => {
@@ -39,7 +41,7 @@ export function afficher(ecran, ctx, params) {
     })
     .then(([trouve, questions]) => {
       if (!actif) return;   // le joueur a déjà quitté l'écran
-      lancer(ecran, ctx, trouve, questions, minuteurs, nettoyer);
+      lancer(ecran, ctx, trouve, questions, mode, minuteurs, nettoyer);
     })
     .catch((e) => {
       console.warn(e);
@@ -53,9 +55,36 @@ export function afficher(ecran, ctx, params) {
   return nettoyer;
 }
 
-function lancer(ecran, ctx, { royaume, zone }, questions, minuteurs, nettoyer) {
-  const session = construireSession(zone, questions);
+/** Options de tirage selon le mode et la maîtrise actuelle. */
+function optionsSession(s, zone, mode) {
+  const priorite = [...zone.notions]
+    .sort((a, b) => maitrise(s, a.id) - maitrise(s, b.id))
+    .map((n) => n.id);
+  const options = { mode, priorite };
+  if (mode === 'points-faibles') {
+    const fragiles = new Set(notionsFragiles(s, zone).map((n) => n.id));
+    options.filtre = (q) => fragiles.has(q.notion);
+    options.fragiles = fragiles.size;
+  } else if (mode === 'revanche') {
+    const ratees = new Set(s.revanche.filter((r) => r.zone === zone.id).map((r) => r.q));
+    options.filtre = (q) => ratees.has(q.id);
+  }
+  return options;
+}
+
+function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, nettoyer) {
+  const etatAvant = etatZone(ctx.sauvegarde, zone);
+  const session = construireSession(zone, questions, optionsSession(ctx.sauvegarde, zone, mode));
   const total = session.questions.length;
+  if (!total) {
+    nettoyer();
+    ecran.innerHTML = `
+      <div class="carte"><h1>Rien à revoir</h1>
+      <p>Il n'y a plus de question dans ce mode pour cette zone. Bravo !</p>
+      <a class="bouton bouton--or" href="#/zone/${esc(zone.id)}">Retour à la zone</a></div>`;
+    typoArbre(ecran);
+    return;
+  }
 
   ecran.innerHTML = `
     <div class="session">
@@ -68,6 +97,7 @@ function lancer(ecran, ctx, { royaume, zone }, questions, minuteurs, nettoyer) {
         </div>
         <span class="session__chrono" aria-label="Temps écoulé">0:00</span>
       </header>
+      <p class="session__mode">${esc(zone.nom)} · ${esc(MODES[mode].nom)}</p>
       <p class="session__infos"><span id="session-compteur"></span><span id="session-combo" class="session__combo" aria-live="polite"></span></p>
       <section id="zone-question" aria-live="polite"></section>
     </div>`;
@@ -85,7 +115,7 @@ function lancer(ecran, ctx, { royaume, zone }, questions, minuteurs, nettoyer) {
       ok: 'Quitter',
       annuler: 'Continuer',
     });
-    if (ok) ctx.naviguer('carte');
+    if (ok) ctx.naviguer(`zone/${zone.id}`);
   });
 
   const zoneQ = ecran.querySelector('#zone-question');
@@ -103,7 +133,7 @@ function lancer(ecran, ctx, { royaume, zone }, questions, minuteurs, nettoyer) {
     session.index += 1;
     if (session.index >= total) {
       nettoyer();
-      terminer(ecran, ctx, session, zone);
+      terminer(ecran, ctx, session, zone, etatAvant);
       return;
     }
     afficherQuestion();
@@ -375,30 +405,63 @@ function rendreOrdre(conteneur, q, outils) {
 
 // ---------- Bilan ----------
 
-async function terminer(ecran, ctx, session, zone) {
-  ecran.querySelector('#zone-question').innerHTML = '<p class="chargement">Calcul du bilan…</p>';
-  let b;
-  await ctx.modifier((s) => { b = enregistrerSession(s, session); });
+const EVENEMENTS = {
+  conquete: { titre: 'Zone conquise !', texte: 'Le gardien est vaincu : la zone est à toi. Pense à la défendre quand elle sera menacée.', classe: 'or' },
+  'gardien-rate': { titre: 'Le gardien résiste', texte: `Il faut ${Math.round(SEUIL_REUSSITE * 10)} bonnes réponses sur 10. Revois les points ratés et retente ta chance.`, classe: 'braise' },
+  defendue: { titre: 'Zone défendue !', texte: 'Elle est protégée plus longtemps avant la prochaine révision.', classe: 'turquoise' },
+  'defense-ratee': { titre: 'Défense fragile', texte: 'La zone reste menacée et sa protection raccourcit. Revois le Grimoire puis retente.', classe: 'braise' },
+};
 
-  let message;
-  if (b.taux === 100) message = 'Sans faute ! Tes réponses sont solides comme les remparts.';
-  else if (b.taux >= 70) message = 'Belle session ! Revois les quelques points ratés et ce sera parfait.';
-  else if (b.taux >= 40) message = 'Tu progresses. Relis le Grimoire puis retente la zone : ça va rentrer.';
-  else message = 'Pas de panique : commence par le Grimoire, puis reviens. Chaque erreur t\'apprend quelque chose.';
+function messageOrla(b) {
+  if (b.taux === 100) return 'Sans faute ! Tes réponses sont solides comme les remparts.';
+  if (b.taux >= 70) return 'Belle session ! Revois les quelques points ratés et ce sera parfait.';
+  if (b.taux >= 40) return 'Tu progresses. Relis le Grimoire puis retente la zone : ça va rentrer.';
+  return 'Pas de panique : commence par le Grimoire, puis reviens. Chaque erreur t\'apprend quelque chose.';
+}
+
+async function terminer(ecran, ctx, session, zone, etatAvant) {
+  ecran.querySelector('#zone-question').innerHTML = '<p class="chargement">Calcul du bilan…</p>';
+  const royaumes = await chargerRoyaumesOuverts().catch(() => []);
+  const avant = jauges(ctx.sauvegarde, royaumes);
+  let b;
+  await ctx.modifier((s) => { b = enregistrerSession(s, session, { etatAvant }); });
+  const apres = jauges(ctx.sauvegarde, royaumes);
+  const s = ctx.sauvegarde;
+  const nomNotion = (id) => zone.notions.find((n) => n.id === id)?.nom || id;
+  const evt = b.evenement && EVENEMENTS[b.evenement];
+
+  const lignesNotions = [
+    ...b.notions.gagnees.map((id) => `<li class="notion"><span class="notion__nom">+1 · ${esc(nomNotion(id))}</span>${htmlPastilles(maitrise(s, id))}</li>`),
+    ...b.notions.perdues.map((id) => `<li class="notion notion--perte"><span class="notion__nom">−1 · ${esc(nomNotion(id))}</span>${htmlPastilles(maitrise(s, id))}</li>`),
+  ];
 
   ecran.innerHTML = `
     <div class="bilan">
       <h1>Session terminée</h1>
-      <p class="texte-2">${esc(zone.nom)} · ${esc(zone.chapitre)}</p>
+      <p class="texte-2">${esc(zone.nom)} · ${esc(MODES[session.mode].nom)}</p>
+      ${evt ? `
+        <section class="carte evenement evenement--${evt.classe}">
+          <h2>${esc(evt.titre)}</h2>
+          <p>${esc(evt.texte)}</p>
+        </section>` : ''}
       <div class="carte bulle">
         ${portraitOrla()}
-        <p class="bulle__texte"><span class="bulle__nom">Orla</span>${esc(message)}</p>
+        <p class="bulle__texte"><span class="bulle__nom">Orla</span>${esc(messageOrla(b))}</p>
       </div>
       <div class="stats carte">
         <div class="stat"><span class="stat__valeur">${b.justes}/${b.total}</span><span class="stat__nom">réponses justes</span></div>
         <div class="stat"><span class="stat__valeur">×${b.comboMax}</span><span class="stat__nom">meilleur combo</span></div>
         <div class="stat"><span class="stat__valeur">${formaterDuree(b.duree)}</span><span class="stat__nom">durée</span></div>
       </div>
+      <section class="carte">
+        <h2>Progression</h2>
+        ${lignesNotions.length
+          ? `<ul class="notions">${lignesNotions.join('')}</ul>`
+          : '<p class="texte-2 petit">Pas de nouvelle pastille cette fois. Une pastille se gagne au plus une fois par jour et par notion : au moins 2 bonnes réponses et au plus 1 erreur.</p>'}
+        <p class="petit">Jauge À jour : ${avant.aJour} % → <strong>${apres.aJour} %</strong>
+          · Prêt pour le brevet : ${avant.pret} % → <strong>${apres.pret} %</strong></p>
+        ${b.quetes.length ? `<p class="petit texte-turquoise">✓ Quête accomplie : ${b.quetes.length > 1 ? `${b.quetes.length} quêtes` : 'bravo !'}</p>` : ''}
+      </section>
       ${b.ratees.length ? `
         <section class="carte">
           <h2>À revoir</h2>
@@ -411,16 +474,11 @@ async function terminer(ecran, ctx, session, zone) {
             </details>`).join('')}
         </section>` : ''}
       <div class="pile">
-        <a class="bouton bouton--or bouton--plein" href="#/session/${esc(zone.id)}" id="bouton-rejouer">Rejouer la zone</a>
+        <a class="bouton bouton--or bouton--plein" href="#/zone/${esc(zone.id)}">Retour à la zone</a>
         <a class="bouton bouton--plein" href="#/grimoire/${esc(zone.id)}">Ouvrir le Grimoire</a>
-        <a class="bouton bouton--discret bouton--plein" href="#/carte">Retour à la carte</a>
+        <a class="bouton bouton--discret bouton--plein" href="#/qg">Retour au QG</a>
       </div>
     </div>`;
   typoArbre(ecran);
-  // Même adresse : on force le réaffichage pour rejouer.
-  ecran.querySelector('#bouton-rejouer').addEventListener('click', (ev) => {
-    ev.preventDefault();
-    ctx.naviguer(`session/${zone.id}`);
-  });
   window.scrollTo(0, 0);
 }

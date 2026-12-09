@@ -1,0 +1,540 @@
+{
+  "zone": "francais-figures",
+  "questions": [
+    {
+      "id": "figures-001",
+      "notion": "fig-analogie",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Ses yeux brillaient comme deux étoiles. » Quelle figure de style reconnais-tu ?",
+      "choix": ["Une métaphore", "Une comparaison", "Une personnification", "Une hyperbole"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une métaphore rapproche deux éléments **sans** outil de comparaison. Ici, il y a « comme » : ce n'est donc pas une métaphore.",
+        "Oui : les yeux (le comparé) sont rapprochés des étoiles (le comparant) grâce à l'outil « comme ».",
+        "Une personnification prête des traits humains à une chose ou à un animal. Ici, on parle des yeux d'une personne : rien n'est personnifié.",
+        "Une hyperbole exagère. Ici, la phrase crée surtout une image en rapprochant deux éléments avec « comme »."
+      ],
+      "regle": "La comparaison rapproche deux éléments (le comparé et le comparant) à l'aide d'un outil de comparaison : comme, tel, pareil à, ainsi que, ressembler à, sembler…",
+      "application": "Comparé : « ses yeux ». Comparant : « deux étoiles ». Outil : « comme ». Point commun : ils brillent. C'est une comparaison."
+    },
+    {
+      "id": "figures-002",
+      "notion": "fig-analogie",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces phrases contient une métaphore ?",
+      "choix": [
+        "La lune ressemble à une pièce d'argent.",
+        "La lune, telle une lanterne, éclaire le chemin.",
+        "La lune brille dans le ciel.",
+        "La lune est une pièce d'argent posée sur la nuit."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Ressembler à » est un outil de comparaison : c'est une comparaison, pas une métaphore.",
+        "« Telle » est un outil de comparaison : c'est une comparaison, pas une métaphore.",
+        "Cette phrase décrit simplement la lune, sans la rapprocher d'autre chose : il n'y a pas d'image.",
+        "Oui : la lune est directement assimilée à une pièce d'argent, sans aucun outil de comparaison. C'est une métaphore."
+      ],
+      "regle": "La métaphore rapproche deux éléments **sans outil de comparaison** : le comparé est directement assimilé au comparant.",
+      "application": "Dans « La lune est une pièce d'argent », il n'y a ni « comme », ni « tel », ni « ressembler à » : la lune devient une pièce. C'est une métaphore."
+    },
+    {
+      "id": "figures-003",
+      "notion": "fig-analogie",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la porte de la tour, Orla déchiffre une inscription : « Le vent hurlait sa colère contre les remparts. » Quelle figure de style y reconnais-tu ?",
+      "choix": ["Une comparaison", "Un euphémisme", "Une personnification", "Une anaphore"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Il n'y a aucun outil de comparaison (comme, tel, pareil à…) : ce n'est pas une comparaison.",
+        "Un euphémisme adoucit une réalité pénible. Ici, au contraire, le vent est rendu violent et menaçant.",
+        "Oui : le vent « hurle » et éprouve de la « colère », comme un être humain. C'est une personnification.",
+        "Une anaphore répète un mot en début de phrases. Ici, rien n'est répété."
+      ],
+      "regle": "La personnification attribue des caractéristiques humaines (gestes, paroles, sentiments) à une chose, un animal ou une idée.",
+      "application": "Hurler sa colère est un comportement humain. En le prêtant au vent, l'inscription le rend vivant et menaçant : c'est une personnification."
+    },
+    {
+      "id": "figures-004",
+      "notion": "fig-analogie",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold vante sa marchandise : « Cette épée est tranchante comme un rasoir. » Quels sont l'outil de comparaison et le comparant ?",
+      "choix": [
+        "Outil : « comme » ; comparant : « un rasoir »",
+        "Outil : « comme » ; comparant : « cette épée »",
+        "Outil : « tranchante » ; comparant : « un rasoir »",
+        "Il n'y a pas d'outil : c'est une métaphore"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : « comme » relie les deux éléments, et l'épée est rapprochée d'un rasoir. Le rasoir est le comparant.",
+        "« Cette épée » est ce dont on parle : c'est le **comparé**. Le comparant est l'élément auquel on la rapproche, le rasoir.",
+        "« Tranchante » n'est pas un outil : c'est le **point commun** entre l'épée et le rasoir.",
+        "Il y a bien un outil, « comme » : c'est donc une comparaison, pas une métaphore."
+      ],
+      "regle": "Une comparaison a quatre éléments : le comparé (ce dont on parle), le comparant (ce à quoi on le rapproche), l'outil de comparaison et, souvent, le point commun.",
+      "application": "Comparé : « cette épée ». Comparant : « un rasoir ». Outil : « comme ». Point commun : « tranchante »."
+    },
+    {
+      "id": "figures-005",
+      "notion": "fig-analogie",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Pour analyser la phrase « La mer est un miroir », remets les étapes du raisonnement dans l'ordre.",
+      "elements": [
+        "Je repère les deux éléments rapprochés : la mer et un miroir.",
+        "Je cherche un outil qui relie la mer et le miroir : il n'y en a pas.",
+        "J'en déduis que c'est une métaphore.",
+        "J'interprète l'image : la mer est si calme qu'elle reflète le ciel."
+      ],
+      "explication": "On repère d'abord ce qui est rapproché, puis on cherche un outil de comparaison : son absence permet de nommer la figure (une métaphore). On finit toujours par l'effet produit, car nommer une figure ne suffit pas.",
+      "regle": "Pour analyser une figure : repère les éléments, observe comment ils sont liés, nomme la figure, puis explique l'effet qu'elle produit.",
+      "application": "La mer et le miroir sont rapprochés sans outil : c'est une métaphore, qui suggère une mer parfaitement calme et lisse."
+    },
+    {
+      "id": "figures-006",
+      "notion": "fig-analogie",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Les images du grimoire défilent : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Il est fort comme un bœuf » est une comparaison.", "vrai": true, "explication": "Vrai : l'outil « comme » rapproche l'homme d'un bœuf." },
+        { "texte": "Une métaphore utilise toujours « comme ».", "vrai": false, "explication": "Faux : c'est justement l'absence d'outil de comparaison qui caractérise la métaphore." },
+        { "texte": "« La forêt dormait sous la neige » est une personnification.", "vrai": true, "explication": "Vrai : dormir est prêté à la forêt, comme à un être vivant." },
+        { "texte": "« Ma chambre est un champ de bataille » est une comparaison.", "vrai": false, "explication": "Faux : il n'y a pas d'outil de comparaison, c'est une métaphore." },
+        { "texte": "« Pareil à » est un outil de comparaison.", "vrai": true, "explication": "Vrai : comme « comme », « tel » ou « ressembler à »." },
+        { "texte": "Dans « rapide comme l'éclair », le comparé est « l'éclair ».", "vrai": false, "explication": "Faux : l'éclair est le comparant. Le comparé est ce dont on parle (la personne ou l'objet rapide)." },
+        { "texte": "Une personnification donne des traits humains à une chose, un animal ou une idée.", "vrai": true, "explication": "Vrai : c'est la définition de la personnification." },
+        { "texte": "« Les arbres tendaient leurs bras vers le ciel » ne contient aucune figure.", "vrai": false, "explication": "Faux : les branches deviennent des « bras » que les arbres « tendent » : c'est une personnification." },
+        { "texte": "« Ses cheveux ressemblent à de la paille » est une métaphore.", "vrai": false, "explication": "Faux : « ressembler à » est un outil de comparaison, c'est une comparaison." },
+        { "texte": "Une métaphore rapproche le comparé et le comparant sans outil.", "vrai": true, "explication": "Vrai : c'est la définition de la métaphore." }
+      ],
+      "regle": "Comparaison : rapprochement avec un outil (comme, tel, pareil à, ressembler à…). Métaphore : rapprochement sans outil. Personnification : traits humains prêtés à ce qui n'est pas humain."
+    },
+    {
+      "id": "figures-007",
+      "notion": "fig-analogie",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai classé les images du grimoire de la tour. Il y a une erreur dans mon tableau, tu la trouves ?",
+      "lignes": [
+        "« Ton regard est froid comme la glace » : comparaison.",
+        "« La vieille porte gémissait » : personnification.",
+        "« La mer est un miroir » : métaphore.",
+        "« Le brouillard avançait tel un fantôme » : métaphore."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : l'outil « comme » rapproche le regard de la glace.",
+        "Cette ligne est juste : gémir est un comportement humain prêté à une porte.",
+        "Cette ligne est juste : la mer est assimilée à un miroir sans outil de comparaison.",
+        "C'est là ! « Tel » est un outil de comparaison : « tel un fantôme » forme une **comparaison**, pas une métaphore."
+      ],
+      "regle": "Pour distinguer comparaison et métaphore, cherche l'outil de comparaison : s'il y en a un (comme, tel, pareil à, ressembler à…), c'est une comparaison.",
+      "application": "Dans « Le brouillard avançait tel un fantôme », l'outil est « tel » : c'est une comparaison entre le brouillard et un fantôme."
+    },
+    {
+      "id": "figures-008",
+      "notion": "fig-exageration",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Je te l'ai répété mille fois ! » Quelle figure de style reconnais-tu ?",
+      "choix": ["Une hyperbole", "Une litote", "Un euphémisme", "Un oxymore"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : on ne l'a pas vraiment dit mille fois. Le chiffre exagère pour marquer l'agacement : c'est une hyperbole.",
+        "La litote dit **moins** pour suggérer plus. Ici, on dit beaucoup plus que la réalité.",
+        "L'euphémisme adoucit une réalité pénible. Ici, au contraire, on grossit les choses.",
+        "Un oxymore réunit deux mots de sens contraire. Il n'y en a pas ici."
+      ],
+      "regle": "L'hyperbole est une exagération : elle grossit la réalité pour frapper, insister ou amuser.",
+      "application": "« Mille fois » exagère le nombre de répétitions pour montrer l'agacement de celui qui parle : c'est une hyperbole."
+    },
+    {
+      "id": "figures-009",
+      "notion": "fig-exageration",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Après avoir goûté un plat délicieux, quelqu'un dit : « Ce n'est pas mauvais du tout. » Quelle figure de style emploie-t-il ?",
+      "choix": ["Une hyperbole", "Une litote", "Un euphémisme", "Une antithèse"],
+      "bonne_reponse": 1,
+      "explications": [
+        "L'hyperbole exagère. Ici, celui qui parle reste en dessous de ce qu'il pense.",
+        "Oui : il dit moins (« pas mauvais ») pour faire entendre plus (« c'est délicieux »). C'est une litote, souvent construite avec une négation.",
+        "L'euphémisme sert à adoucir une réalité désagréable. Or ici, la réalité est agréable : il s'agit de suggérer un compliment.",
+        "Une antithèse oppose deux idées dans la phrase. Ici, il n'y a qu'une idée, exprimée de façon atténuée."
+      ],
+      "regle": "La litote consiste à dire moins pour faire entendre plus. Elle utilise souvent une négation : « ce n'est pas mal » pour « c'est bien ».",
+      "application": "« Pas mauvais du tout » est une formule modeste qui signifie en réalité « c'est très bon » : c'est une litote."
+    },
+    {
+      "id": "figures-010",
+      "notion": "fig-exageration",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans la chronique du royaume, on lit : « Le vieux roi nous a quittés cette nuit, entouré des siens. » Quelle figure de style est employée pour dire qu'il est mort ?",
+      "choix": ["Une hyperbole", "Une litote", "Un euphémisme", "Une personnification"],
+      "bonne_reponse": 2,
+      "explications": [
+        "L'hyperbole exagère. Ici, au contraire, l'expression adoucit une réalité douloureuse.",
+        "La litote dit moins pour faire entendre **plus**, pour renforcer une idée. Ici, le but est d'atténuer une réalité pénible, pas de la renforcer.",
+        "Oui : « nous a quittés » remplace le mot « mort », jugé trop brutal. C'est un euphémisme.",
+        "Le roi est déjà un être humain : on ne lui prête aucun trait humain. Ce n'est pas une personnification."
+      ],
+      "regle": "L'euphémisme atténue une réalité pénible ou choquante (la mort, la maladie, un échec…) en employant une expression plus douce.",
+      "application": "« Nous a quittés » évite le mot « mort » et adoucit la nouvelle par respect : c'est un euphémisme."
+    },
+    {
+      "id": "figures-011",
+      "notion": "fig-exageration",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces phrases contient une litote ?",
+      "choix": [
+        "Je suis mort de fatigue.",
+        "Il est parti pour un monde meilleur.",
+        "Ma note est une victoire.",
+        "Je ne suis pas mécontent de ma note (pour dire : je suis ravi)."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "On n'est pas réellement mort : on exagère la fatigue. C'est une hyperbole.",
+        "Cette expression adoucit l'idée de la mort : c'est un euphémisme.",
+        "La note est directement assimilée à une victoire, sans outil de comparaison : c'est une métaphore.",
+        "Oui : « pas mécontent » dit moins pour faire entendre « ravi ». C'est une litote."
+      ],
+      "regle": "Ne confonds pas litote et euphémisme : la litote dit moins pour **renforcer** une idée ; l'euphémisme **adoucit** une réalité pénible.",
+      "application": "« Je ne suis pas mécontent » est une formule modeste, avec une négation, qui suggère une grande satisfaction : c'est une litote."
+    },
+    {
+      "id": "figures-012",
+      "notion": "fig-exageration",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold hurle sur la place du marché : « Mes potions sont les meilleures du monde entier, elles guérissent tout en une seconde ! » Quelle figure emploie-t-il, et dans quel but ?",
+      "choix": [
+        "Une litote, pour rester modeste",
+        "Une hyperbole, pour impressionner les clients",
+        "Un euphémisme, pour adoucir la vérité",
+        "Une antithèse, pour opposer deux idées"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Grimbold n'a rien de modeste : il en dit beaucoup plus que la réalité, pas moins.",
+        "Oui : « les meilleures du monde entier » et « tout en une seconde » sont des exagérations destinées à attirer les clients. Ce sont des hyperboles.",
+        "Grimbold n'adoucit aucune réalité pénible : il gonfle les qualités de ses potions.",
+        "Il n'y a pas deux idées opposées dans sa phrase : tout va dans le même sens, celui de l'exagération."
+      ],
+      "regle": "L'hyperbole grossit la réalité. On la trouve souvent dans la publicité, la colère, l'enthousiasme ou l'humour, pour frapper l'esprit.",
+      "application": "Aucune potion ne guérit tout en une seconde : Grimbold exagère volontairement pour vendre. Ce sont des hyperboles."
+    },
+    {
+      "id": "figures-013",
+      "notion": "fig-exageration",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Exagérer ou atténuer : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« J'ai attendu des siècles » est une hyperbole.", "vrai": true, "explication": "Vrai : personne n'attend des siècles, l'attente est exagérée." },
+        { "texte": "La litote dit moins pour faire entendre plus.", "vrai": true, "explication": "Vrai : c'est la définition de la litote." },
+        { "texte": "L'euphémisme exagère une réalité.", "vrai": false, "explication": "Faux : l'euphémisme atténue une réalité pénible. C'est l'hyperbole qui exagère." },
+        { "texte": "« Ce n'est pas idiot », pour dire « c'est une très bonne idée », est une litote.", "vrai": true, "explication": "Vrai : on dit moins pour faire entendre plus." },
+        { "texte": "« Je meurs de faim » est un euphémisme.", "vrai": false, "explication": "Faux : c'est une hyperbole, on exagère sa faim." },
+        { "texte": "« Les non-voyants » est un euphémisme pour « les aveugles ».", "vrai": true, "explication": "Vrai : l'expression est choisie pour être plus douce." },
+        { "texte": "L'hyperbole sert à atténuer une idée.", "vrai": false, "explication": "Faux : l'hyperbole grossit, elle n'atténue pas." },
+        { "texte": "« Va, je ne te hais point » (Corneille, Le Cid) est une hyperbole.", "vrai": false, "explication": "Faux : c'est une litote célèbre. Chimène dit « je ne te hais point » pour faire comprendre qu'elle aime Rodrigue." },
+        { "texte": "« Il s'est éteint », pour « il est mort », est un euphémisme.", "vrai": true, "explication": "Vrai : l'expression adoucit l'annonce de la mort." },
+        { "texte": "« Il pleut des cordes » est une litote.", "vrai": false, "explication": "Faux : l'expression grossit la pluie, elle ne l'atténue pas." }
+      ],
+      "regle": "Hyperbole : exagérer. Litote : dire moins pour faire entendre plus. Euphémisme : adoucir une réalité pénible."
+    },
+    {
+      "id": "figures-014",
+      "notion": "fig-exageration",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Au coin du feu, j'ai noté les figures que j'ai entendues ce soir. Une de mes étiquettes est fausse : laquelle ?",
+      "lignes": [
+        "« J'ai un million de choses à faire » : hyperbole.",
+        "« Je suis mort de rire » : euphémisme.",
+        "« Ce n'est pas désagréable, ce feu de camp » (pour dire : c'est très agréable) : litote.",
+        "« Il nous a quittés » (pour dire : il est mort) : euphémisme."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : personne n'a un million de choses à faire, c'est une exagération.",
+        "C'est là ! On n'est pas réellement mort : on **exagère** le fou rire. C'est une hyperbole, pas un euphémisme (qui, lui, adoucit).",
+        "Cette ligne est juste : on dit moins (« pas désagréable ») pour faire entendre plus (« très agréable »).",
+        "Cette ligne est juste : l'expression adoucit l'annonce de la mort."
+      ],
+      "regle": "L'hyperbole exagère pour frapper ou amuser ; l'euphémisme adoucit une réalité pénible. Ce sont deux mouvements contraires.",
+      "application": "« Mort de rire » grossit l'effet du rire : c'est une hyperbole. Un euphémisme, au contraire, rendrait une réalité moins brutale."
+    },
+    {
+      "id": "figures-015",
+      "notion": "fig-opposition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans Le Cid, Corneille écrit : « Cette obscure clarté qui tombe des étoiles ». Quelle figure de style l'expression « obscure clarté » contient-elle ?",
+      "choix": ["Une antithèse", "Un oxymore", "Une comparaison", "Une gradation"],
+      "bonne_reponse": 1,
+      "explications": [
+        "L'antithèse oppose deux idées dans la phrase ou le texte. Ici, les deux mots contraires sont réunis dans un **même groupe nominal**, collés l'un à l'autre : c'est plus précisément un oxymore.",
+        "Oui : « obscure » et « clarté » ont des sens contraires et sont réunis dans le même groupe de mots. C'est un oxymore.",
+        "Il n'y a pas d'outil de comparaison : rien n'est comparé.",
+        "Une gradation range des termes par intensité croissante ou décroissante. Ici, il n'y a que deux mots, opposés."
+      ],
+      "regle": "L'oxymore réunit dans un même groupe de mots deux termes de sens contraire.",
+      "application": "« Obscure » (sombre) qualifie directement « clarté » (lumière) : les deux contraires sont collés. C'est un oxymore, qui évoque la faible lumière des étoiles."
+    },
+    {
+      "id": "figures-016",
+      "notion": "fig-opposition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "« Le jour, le désert brûle ; la nuit, il glace. » Quelle figure de style structure cette phrase ?",
+      "choix": ["Une antithèse", "Un oxymore", "Une litote", "Une anaphore"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la phrase oppose le jour et la nuit, la brûlure et le froid, dans deux parties symétriques. C'est une antithèse.",
+        "Dans un oxymore, deux contraires sont collés dans le même groupe de mots (« un soleil glacé »). Ici, ils sont répartis dans deux parties de la phrase.",
+        "La litote dit moins pour faire entendre plus. Rien n'est atténué ici.",
+        "L'anaphore répète un mot en début de phrases ou de vers. Ici, aucun mot n'est répété en tête."
+      ],
+      "regle": "L'antithèse oppose fortement deux mots ou deux idées dans une phrase ou un passage, souvent dans une construction symétrique.",
+      "application": "« Le jour / la nuit » et « brûle / glace » s'opposent dans deux moitiés de phrase construites de la même façon : c'est une antithèse."
+    },
+    {
+      "id": "figures-017",
+      "notion": "fig-opposition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans le journal de la tour, Orla a souligné quatre expressions. Laquelle est un oxymore ?",
+      "choix": [
+        "un silence total",
+        "le silence, puis le vacarme",
+        "un silence lourd comme une pierre",
+        "un silence assourdissant"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Total » renforce l'idée de silence au lieu de la contredire : il n'y a pas d'opposition.",
+        "Silence et vacarme s'opposent, mais dans deux groupes différents : c'est une antithèse, pas un oxymore.",
+        "L'outil « comme » rapproche le silence d'une pierre : c'est une comparaison.",
+        "Oui : « assourdissant » (qui fait un bruit énorme) contredit « silence », dans le même groupe nominal. C'est un oxymore."
+      ],
+      "regle": "L'oxymore associe directement deux termes contradictoires, souvent un nom et un adjectif : « un silence assourdissant », « une douce violence ».",
+      "application": "« Assourdissant » qualifie « silence » alors qu'il exprime le contraire : le silence est si pesant qu'il en devient presque bruyant. C'est un oxymore."
+    },
+    {
+      "id": "figures-018",
+      "notion": "fig-opposition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la différence entre une antithèse et un oxymore ?",
+      "choix": [
+        "L'antithèse utilise un outil de comparaison, l'oxymore non.",
+        "L'oxymore exagère, l'antithèse atténue.",
+        "L'oxymore réunit deux termes contraires dans un même groupe de mots ; l'antithèse oppose deux mots ou deux idées plus largement dans la phrase.",
+        "L'antithèse répète un mot au début de chaque phrase, l'oxymore à la fin."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Ni l'une ni l'autre n'utilise d'outil de comparaison : ce sont des figures d'**opposition**, pas d'analogie.",
+        "Exagérer et atténuer, c'est le rôle de l'hyperbole et de la litote ou de l'euphémisme, pas de l'antithèse ni de l'oxymore.",
+        "Oui : les deux figures opposent des contraires. Dans l'oxymore, ils sont collés (« obscure clarté ») ; dans l'antithèse, ils sont répartis dans la phrase (« Le jour il brûle, la nuit il glace »).",
+        "Répéter un mot en début de phrase, c'est l'anaphore. Aucune de ces deux figures ne repose sur une répétition."
+      ],
+      "regle": "Antithèse et oxymore opposent des contraires. Oxymore : dans un même groupe de mots. Antithèse : dans la phrase ou le passage.",
+      "application": "Pose-toi la question : les deux contraires sont-ils dans le même groupe (nom + adjectif, par exemple) ? Si oui, oxymore ; sinon, antithèse."
+    },
+    {
+      "id": "figures-019",
+      "notion": "fig-opposition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur l'enseigne de l'échoppe, Grimbold a fait peindre : « Petits prix, grands trésors ! » Quelle figure reconnais-tu, et quel est son effet ?",
+      "choix": [
+        "Un oxymore : les deux mots contraires qualifient le même nom",
+        "Une hyperbole : elle atténue le prix",
+        "Une personnification : les trésors deviennent humains",
+        "Une antithèse : elle met en relief le contraste entre le prix et la valeur"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Petits » qualifie « prix » et « grands » qualifie « trésors » : ils ne portent pas sur le même nom. Ce n'est donc pas un oxymore.",
+        "L'hyperbole exagère, elle n'atténue pas. Et la force de l'enseigne vient surtout de l'opposition petits / grands.",
+        "Les trésors ne reçoivent aucun trait humain : il n'y a pas de personnification.",
+        "Oui : « petits » et « grands » s'opposent dans deux groupes symétriques. Cette antithèse souligne qu'on paie peu pour obtenir beaucoup."
+      ],
+      "regle": "L'antithèse rapproche deux contraires pour mettre en relief un contraste. Elle est fréquente dans les slogans, car elle est frappante et facile à retenir.",
+      "application": "« Petits prix » et « grands trésors » forment deux groupes construits pareil, avec des adjectifs contraires : c'est une antithèse qui vante une bonne affaire."
+    },
+    {
+      "id": "figures-020",
+      "notion": "fig-opposition",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Antithèse ou oxymore : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "« Un silence assourdissant » est un oxymore.", "vrai": true, "explication": "Vrai : deux termes contraires dans le même groupe nominal." },
+        { "texte": "« Une nuit étoilée » est un oxymore.", "vrai": false, "explication": "Faux : la nuit et les étoiles ne s'opposent pas." },
+        { "texte": "Un oxymore rapproche deux mots de sens opposés.", "vrai": true, "explication": "Vrai : c'est sa définition." },
+        { "texte": "« Je ris et je pleure » est un oxymore.", "vrai": false, "explication": "Faux : les deux verbes opposés sont répartis dans la phrase, c'est une antithèse." },
+        { "texte": "Une antithèse doit toujours tenir en deux mots côte à côte.", "vrai": false, "explication": "Faux : l'antithèse oppose des idées dans la phrase ou le passage. Deux contraires côte à côte, c'est l'oxymore." },
+        { "texte": "« Les riches et les pauvres, les forts et les faibles » contient une antithèse.", "vrai": true, "explication": "Vrai : riches / pauvres et forts / faibles s'opposent." },
+        { "texte": "L'oxymore utilise le mot « comme ».", "vrai": false, "explication": "Faux : « comme » sert à la comparaison, pas à l'oxymore." },
+        { "texte": "« Une glace brûlante » est une comparaison.", "vrai": false, "explication": "Faux : il n'y a pas d'outil de comparaison. « Glace » et « brûlante » s'opposent : c'est un oxymore." },
+        { "texte": "L'antithèse sert à faire ressortir un contraste.", "vrai": true, "explication": "Vrai : opposer deux idées les met en relief." },
+        { "texte": "« Un petit géant » est un oxymore.", "vrai": true, "explication": "Vrai : « petit » contredit « géant », dans le même groupe nominal." }
+      ],
+      "regle": "Oxymore : deux contraires réunis dans le même groupe de mots. Antithèse : deux contraires opposés dans la phrase ou le passage."
+    },
+    {
+      "id": "figures-021",
+      "notion": "fig-opposition",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai analysé la phrase « Dans cette ville immense, je me sentais minuscule. » Mon raisonnement déraille quelque part : où ?",
+      "lignes": [
+        "Je repère deux mots de sens opposé : « immense » et « minuscule ».",
+        "Ces deux mots ne qualifient pas le même élément : l'un qualifie la ville, l'autre le personnage.",
+        "Ils sont donc réunis dans un même groupe de mots : c'est un oxymore.",
+        "L'effet de cet oxymore : il souligne le décalage entre la ville et le personnage."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : « immense » et « minuscule » sont bien des contraires.",
+        "Cette ligne est juste : « immense » qualifie « ville » et « minuscule » se rapporte à « je ».",
+        "C'est là ! Bram vient de dire que les deux mots sont dans des groupes différents : ce n'est donc **pas** un oxymore, mais une **antithèse**.",
+        "Cette ligne découle de l'erreur : l'effet est bien vu, mais c'est celui d'une antithèse, pas d'un oxymore."
+      ],
+      "regle": "Si les deux contraires appartiennent à des groupes de mots différents, c'est une antithèse ; s'ils sont réunis dans le même groupe, c'est un oxymore.",
+      "application": "« Cette ville immense » et « je me sentais minuscule » sont deux groupes distincts : c'est une antithèse, qui montre combien le personnage se sent écrasé par la ville."
+    },
+    {
+      "id": "figures-022",
+      "notion": "fig-repetition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces phrases contient une anaphore ?",
+      "choix": [
+        "Il acheta du pain, du fromage, des pommes et du miel.",
+        "Il parlait, parlait, parlait sans fin.",
+        "Je veux voyager. Je veux apprendre. Je veux vivre.",
+        "Il était fatigué, épuisé, à bout de forces."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "C'est une liste d'aliments : une énumération. Aucun mot n'est répété en début de phrase.",
+        "Le verbe est bien répété, mais à la suite, dans la même phrase, et pas au début de phrases successives : ce n'est pas une anaphore.",
+        "Oui : « Je veux » est repris au début de chaque phrase. C'est une anaphore, qui donne du rythme et de la force au désir exprimé.",
+        "Les adjectifs vont du plus faible au plus fort : c'est une gradation, pas une anaphore."
+      ],
+      "regle": "L'anaphore est la répétition d'un même mot ou groupe de mots **au début** de plusieurs phrases, vers ou membres de phrase successifs.",
+      "application": "« Je veux » ouvre chacune des trois phrases : c'est une anaphore, qui martèle la volonté du personnage."
+    },
+    {
+      "id": "figures-023",
+      "notion": "fig-repetition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold déballe sa charrette : « J'ai des dagues, des boucliers, des cartes, des lanternes et des potions ! » Quelle figure de style emploie-t-il ?",
+      "choix": ["Une gradation", "Une énumération", "Une anaphore", "Un oxymore"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une gradation range les termes du plus faible au plus fort (ou l'inverse). Ici, les objets ne sont pas classés par intensité.",
+        "Oui : Grimbold aligne une liste d'objets. C'est une énumération, qui donne l'impression d'une marchandise abondante.",
+        "Il n'y a pas de mot répété en tête de plusieurs phrases : ce n'est pas une anaphore.",
+        "Aucun mot n'en contredit un autre : il n'y a pas d'oxymore."
+      ],
+      "regle": "L'énumération est une liste de mots ou de groupes de mots de même nature. Elle crée un effet d'abondance ou d'accumulation.",
+      "application": "Dagues, boucliers, cartes, lanternes, potions : cinq noms à la suite, sans ordre d'intensité. C'est une énumération."
+    },
+    {
+      "id": "figures-024",
+      "notion": "fig-repetition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans Cyrano de Bergerac, Edmond Rostand fait dire à son héros, à propos de son propre nez : « C'est un roc !… c'est un pic !… c'est un cap ! / Que dis-je, c'est un cap ?… C'est une péninsule ! » Quelle figure fait grossir le nez de plus en plus ?",
+      "choix": ["Une litote", "Un oxymore", "Une comparaison", "Une gradation"],
+      "bonne_reponse": 3,
+      "explications": [
+        "La litote dit moins pour faire entendre plus. Cyrano, lui, en rajoute à chaque mot.",
+        "Aucun terme n'en contredit un autre : roc, pic, cap et péninsule vont tous dans le même sens.",
+        "Il n'y a pas d'outil de comparaison : le nez est directement appelé « roc », « cap »… Ce sont des métaphores, organisées en une autre figure.",
+        "Oui : du roc à la péninsule, chaque terme est plus grand que le précédent. C'est une gradation croissante, très comique."
+      ],
+      "regle": "La gradation est une suite de termes rangés par ordre d'intensité croissante (ou décroissante).",
+      "application": "Roc, pic, cap, péninsule : le nez devient de plus en plus énorme. Cette gradation, qui finit par une exagération, fait rire le public."
+    },
+    {
+      "id": "figures-025",
+      "notion": "fig-repetition",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Répéter, énumérer, graduer : vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Une anaphore répète un mot en début de phrases ou de vers.", "vrai": true, "explication": "Vrai : c'est la définition de l'anaphore." },
+        { "texte": "Toute énumération est une gradation.", "vrai": false, "explication": "Faux : une énumération n'est une gradation que si ses termes sont rangés par intensité." },
+        { "texte": "« Une minute, une heure, une journée » est une gradation croissante.", "vrai": true, "explication": "Vrai : les durées augmentent." },
+        { "texte": "Dans une anaphore, le mot répété se trouve à la fin des phrases.", "vrai": false, "explication": "Faux : il se trouve au début." },
+        { "texte": "« Va, cours, vole » (Corneille, Le Cid) est une gradation.", "vrai": true, "explication": "Vrai : la vitesse demandée augmente à chaque verbe." },
+        { "texte": "« Un océan, une mer, un lac, une flaque » est une gradation croissante.", "vrai": false, "explication": "Faux : les étendues d'eau diminuent, c'est une gradation décroissante." },
+        { "texte": "L'anaphore sert souvent à insister et à donner du rythme.", "vrai": true, "explication": "Vrai : la répétition martèle l'idée." },
+        { "texte": "Une énumération doit contenir au moins dix éléments.", "vrai": false, "explication": "Faux : trois ou quatre éléments suffisent à former une énumération." },
+        { "texte": "Une gradation peut aller du plus fort au plus faible.", "vrai": true, "explication": "Vrai : on parle alors de gradation décroissante." },
+        { "texte": "« Des épées, des haches, des arcs » est un oxymore.", "vrai": false, "explication": "Faux : c'est une énumération, aucun mot ne contredit les autres." }
+      ],
+      "regle": "Anaphore : un mot répété en tête de phrases. Énumération : une liste. Gradation : une liste rangée par intensité, croissante ou décroissante."
+    },
+    {
+      "id": "figures-026",
+      "notion": "fig-repetition",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla trace sur la carte le voyage d'une goutte d'eau. Range ces étendues d'eau pour former une gradation croissante (de la plus petite à la plus grande).",
+      "elements": ["un ruisseau", "une rivière", "un fleuve", "un océan"],
+      "explication": "Le ruisseau est un tout petit cours d'eau, la rivière est plus grande, le fleuve est un grand cours d'eau qui se jette dans la mer, et l'océan est la plus vaste étendue d'eau. Chaque terme est plus grand que le précédent : c'est une gradation croissante.",
+      "regle": "Dans une gradation croissante, chaque terme est plus fort (plus grand, plus intense) que le précédent.",
+      "application": "Du ruisseau à l'océan, l'eau gagne en ampleur à chaque étape : la gradation donne une impression d'élargissement progressif."
+    },
+    {
+      "id": "figures-027",
+      "notion": "fig-repetition",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Bram doit prévenir le château qu'un dragon approche, et sa voix monte peu à peu. Range ces mots pour former une gradation croissante.",
+      "elements": ["un chuchotement", "une parole", "un cri", "un hurlement"],
+      "explication": "Le chuchotement est presque inaudible, la parole est d'un volume normal, le cri est fort et le hurlement est le plus fort et le plus violent. L'intensité du son augmente à chaque mot.",
+      "regle": "La gradation range des termes de même nature selon leur intensité. Elle traduit une montée (ou une baisse) de l'émotion ou de la force.",
+      "application": "Chuchotement, parole, cri, hurlement : le volume de la voix de Bram augmente à chaque étape, comme sa panique."
+    },
+    {
+      "id": "figures-028",
+      "notion": "fig-repetition",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai analysé le discours du capitaine : « Nous défendrons cette porte. Nous défendrons cette ville. Nous défendrons tout le royaume. » Je me suis trompé à un endroit : lequel ?",
+      "lignes": [
+        "Le groupe « Nous défendrons » est répété au début de chaque phrase.",
+        "C'est donc une anaphore.",
+        "Les lieux défendus sont de plus en plus vastes (porte, ville, royaume) : c'est une gradation croissante.",
+        "L'anaphore et la gradation donnent ici une impression d'hésitation et de faiblesse."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : chaque phrase commence par « Nous défendrons ».",
+        "Cette ligne est juste : une répétition en début de phrases successives est une anaphore.",
+        "Cette ligne est juste : une porte, puis une ville, puis un royaume entier, c'est une montée en puissance.",
+        "C'est là ! Bram a bien nommé les figures, mais il se trompe sur l'effet : la répétition et la montée en puissance expriment la **détermination** du capitaine, pas l'hésitation."
+      ],
+      "regle": "Nommer une figure ne suffit pas : il faut expliquer son effet. L'anaphore insiste et donne du rythme ; la gradation crée une montée en intensité.",
+      "application": "« Nous défendrons » martelé trois fois, avec des lieux de plus en plus grands : le discours exprime une volonté de plus en plus forte."
+    }
+  ]
+}

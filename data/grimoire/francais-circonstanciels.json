@@ -1,0 +1,43 @@
+{
+  "zone": "francais-circonstanciels",
+  "titre": "Les compléments circonstanciels",
+  "regles": [
+    {
+      "titre": "Reconnaître un complément circonstanciel",
+      "texte": "Il précise les **circonstances** de l'action : quand, où, pourquoi, comment… En général, on peut le **déplacer** et le **supprimer**. Une phrase peut en contenir plusieurs. Il peut être un groupe nominal (**chaque soir**), un groupe nominal prépositionnel (**dans la forêt**), un adverbe (**hier**), un groupe infinitif (**pour gagner**) ou une proposition subordonnée (**quand il pleut**). Certains manuels parlent aussi de « complément de phrase »."
+    },
+    {
+      "titre": "Temps et lieu",
+      "texte": "Le CC de **temps** répond à « quand ? » ou « combien de temps ? » (à l'aube, pendant trois jours, dès que la tempête cessera). Le CC de **lieu** répond à « où ? », « d'où ? », « par où ? » (sous le pont, sur la place)."
+    },
+    {
+      "titre": "Cause et conséquence",
+      "texte": "La **cause** est ce qui provoque l'action (pourquoi ?) : parce que, puisque, comme, à cause de, faute de, par (par peur). La **conséquence** est ce qui en **résulte** : si bien que, à tel point que, au point de."
+    },
+    {
+      "titre": "Le but",
+      "texte": "Le **but** est l'**objectif visé**, l'intention (dans quel but ?) : **pour, afin de** + infinitif ; **pour que, afin que** + **subjonctif** (« pour qu'il vienne »)."
+    },
+    {
+      "titre": "Moyen et manière",
+      "texte": "Le **moyen** est l'instrument utilisé (avec quoi ? par quel moyen ?) : avec une clé, à l'aide d'un levier, en barque. La **manière** est la façon d'agir (comment ?) : avec prudence, sans bruit, à voix basse."
+    }
+  ],
+  "methode": [
+    "Repère le verbe, son sujet et ses compléments d'objet (COD, COI) pour les mettre de côté.",
+    "Teste les autres groupes : peux-tu les déplacer et les supprimer ? Si oui, ce sont probablement des compléments circonstanciels.",
+    "Pose la question qui convient : quand ? où ? pourquoi ? dans quel but ? avec quoi ? comment ?",
+    "Observe le mot qui introduit le complément (préposition, conjonction) : il t'aide souvent.",
+    "Vérifie le sens : cause (ce qui provoque), conséquence (ce qui en résulte), but (ce qu'on cherche à obtenir)."
+  ],
+  "exemple": {
+    "enonce": "Analyse « Chaque soir, pour éviter les loups, le berger rentre son troupeau à l'aide de son chien. »",
+    "solution": [
+      "Verbe : « rentre » ; sujet : « le berger » ; COD : « son troupeau ».",
+      "« Chaque soir » : CC de temps (quand ?), un groupe nominal sans préposition.",
+      "« pour éviter les loups » : CC de but (dans quel but ?), un groupe infinitif introduit par « pour ».",
+      "« à l'aide de son chien » : CC de moyen (par quel moyen ?)."
+    ]
+  },
+  "piege": "Ne confonds pas but et conséquence. Le but est une **intention** (« Il crie pour qu'on l'entende », avec le subjonctif). La conséquence est un **résultat réel** (« Il crie, si bien qu'on l'entend », avec l'indicatif). Autre piège : un groupe nominal sans préposition peut être un CC : dans « Il dort la nuit », « la nuit » n'est pas un COD."
+}

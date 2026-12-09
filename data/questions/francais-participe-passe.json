@@ -82,7 +82,8 @@
         { "texte": "« Elles sont arrivé » est correctement écrit.", "vrai": false, "explication": "Faux : avec être, on accorde avec le sujet. On écrit « elles sont arrivées »." },
         { "texte": "« Les pommes que j'ai cueillies » est correctement écrit.", "vrai": true, "explication": "Vrai : le COD « que » (= les pommes) est placé avant, donc on accorde." },
         { "texte": "« Nous avons mangés » est correctement écrit.", "vrai": false, "explication": "Faux : avec avoir, pas d'accord avec le sujet « nous ». On écrit « nous avons mangé »." },
-        { "texte": "Dans « Ces dragons, je les ai vus », le participe s'accorde avec « les ».", "vrai": true, "explication": "Vrai : « les » est le COD, il reprend « ces dragons » et il est placé avant le verbe." }
+        { "texte": "Dans « Ces dragons, je les ai vus », le participe s'accorde avec « les ».", "vrai": true, "explication": "Vrai : « les » est le COD, il reprend « ces dragons » et il est placé avant le verbe." },
+        { "texte": "Dans « Elle a ouvert la porte », « ouvert » s'accorde avec « elle ».", "vrai": false, "explication": "Faux : avec avoir, jamais d'accord avec le sujet. Le COD « la porte » est placé après : « ouvert » reste invariable." }
       ],
       "regle": "Avec être, le participe passé s'accorde avec le sujet. Avec avoir, il ne s'accorde jamais avec le sujet, mais avec le COD quand celui-ci est placé avant le verbe."
     },
@@ -192,6 +193,319 @@
       ],
       "regle": "Pour trouver la terminaison d'un participe passé, mets-le au féminin : « enfouie » ne fait pas entendre de t, donc pas de t au masculin. Avec être, accorde ensuite avec le sujet.",
       "application": "« Le trésor », masculin singulier, avec « est » : enfoui."
+    },
+    {
+      "id": "pp-012",
+      "notion": "pp-etre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Mes cousines sont ___ hier soir. » (venir)",
+      "choix": ["venu", "venues", "venus", "venue"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Avec « être », le participe s'accorde avec le sujet. « Mes cousines » est féminin pluriel : il faut -es.",
+        "Oui : avec « être », on accorde avec le sujet « mes cousines », féminin pluriel.",
+        "« Venus » est au masculin pluriel. Or « mes cousines » est féminin.",
+        "« Venue » est au singulier. Or le sujet « mes cousines » est au pluriel."
+      ],
+      "regle": "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet.",
+      "application": "Qui est-ce qui est venu ? « Mes cousines », féminin pluriel : venues."
+    },
+    {
+      "id": "pp-013",
+      "notion": "pp-etre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne orthographe : « Cette nuit-là, les portes de la citadelle ont été ___ par le vent. » (ouvrir)",
+      "choix": ["ouvert", "ouverts", "ouvertes", "ouverte"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Attention : « ont » sert ici à conjuguer « être » (ont été). Le participe « ouvert » est employé avec « été », une forme d'être : il s'accorde avec le sujet « les portes ».",
+        "« Les portes » est féminin : il faut -es, pas -s.",
+        "Oui : la phrase est à la voix passive. Le participe employé avec « été » s'accorde avec le sujet « les portes », féminin pluriel. « Été », lui, est toujours invariable.",
+        "Le sujet « les portes » est au pluriel : il faut un -s."
+      ],
+      "regle": "À la voix passive (être + participe passé), le participe passé s'accorde avec le sujet. « Été » reste toujours invariable.",
+      "application": "Qu'est-ce qui a été ouvert ? « Les portes », féminin pluriel : « ont été ouvertes »."
+    },
+    {
+      "id": "pp-014",
+      "notion": "pp-etre",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai écrit la chronique du royaume. Il y a une faute d'accord : laquelle ?",
+      "lignes": [
+        "La princesse est née dans la tour de l'Est.",
+        "Ses deux frères sont devenus chevaliers.",
+        "Un soir, la tempête est arrivé sur le royaume.",
+        "Heureusement, les remparts sont restés debout."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : avec « être », « née » s'accorde avec le sujet « la princesse » (féminin singulier).",
+        "Cette ligne est juste : « devenus » s'accorde avec le sujet « ses deux frères » (masculin pluriel).",
+        "C'est bien là ! Avec « être », le participe s'accorde avec le sujet « la tempête », féminin singulier : il faut écrire « est arrivée ».",
+        "Cette ligne est juste : « restés » s'accorde avec le sujet « les remparts » (masculin pluriel)."
+      ],
+      "regle": "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet.",
+      "application": "Qui est-ce qui est arrivé ? « La tempête », féminin singulier : « la tempête est arrivée »."
+    },
+    {
+      "id": "pp-015",
+      "notion": "pp-etre",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« À l'aube, les sorcières sont (revenir) de la forêt. » Remets dans l'ordre la méthode pour écrire le participe passé.",
+      "elements": [
+        "Je repère l'auxiliaire : c'est « être ».",
+        "Avec être, je cherche le sujet : « qui est-ce qui est revenu ? »",
+        "Le sujet est « les sorcières », féminin pluriel.",
+        "J'accorde le participe avec le sujet : j'écris « revenues »."
+      ],
+      "explication": "L'auxiliaire décide de la règle. Avec être, on cherche le sujet, on trouve son genre et son nombre, puis on accorde.",
+      "regle": "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet.",
+      "application": "« Les sorcières » est féminin pluriel : « les sorcières sont revenues »."
+    },
+    {
+      "id": "pp-016",
+      "notion": "pp-avoir-regle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Les randonneuses ont ___ toute la journée. » (marcher)",
+      "choix": ["marchées", "marché", "marchés", "marcher"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Avec « avoir », le participe ne s'accorde jamais avec le sujet « les randonneuses ».",
+        "Oui : avec « avoir », pas d'accord avec le sujet, et il n'y a pas de COD placé avant. « Toute la journée » indique la durée, ce n'est pas un COD.",
+        "Avec « avoir », pas d'accord avec le sujet. Et « les randonneuses » est de toute façon féminin.",
+        "Après l'auxiliaire « ont », il faut un participe passé. Astuce : « elles ont vendu », pas « elles ont vendre »."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet. Sans COD placé avant, il reste invariable.",
+      "application": "« Les randonneuses ont marché » : auxiliaire avoir, pas de COD placé avant, donc pas d'accord."
+    },
+    {
+      "id": "pp-017",
+      "notion": "pp-avoir-regle",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai raconté mon week-end. Il y a une faute d'accord : où ?",
+      "lignes": [
+        "Samedi, nous avons fini nos devoirs avant le dîner.",
+        "Ensuite, mes sœurs ont regardées un film.",
+        "Elles sont allées se coucher très tard.",
+        "Dimanche, nous avons dormi jusqu'à midi."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : le COD « nos devoirs » est placé après le verbe, donc « fini » reste invariable.",
+        "C'est bien là ! Avec « avoir », on n'accorde jamais avec le sujet « mes sœurs ». Le COD « un film » est placé après : il faut écrire « ont regardé ».",
+        "Cette ligne est juste : avec « être », « allées » s'accorde avec le sujet « elles » (féminin pluriel).",
+        "Cette ligne est juste : avec « avoir » et sans COD, « dormi » reste invariable."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet. Si le COD est placé après le verbe, il reste invariable.",
+      "application": "Mes sœurs ont regardé quoi ? « un film », placé après : « mes sœurs ont regardé un film »."
+    },
+    {
+      "id": "pp-018",
+      "notion": "pp-avoir-regle",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne orthographe : « Lina et Emma ont ___ les clés du coffre aux gemmes. » (perdre)",
+      "choix": ["perdues", "perdus", "perdue", "perdu"],
+      "bonne_reponse": 3,
+      "explications": [
+        "« Perdues » s'accorderait avec « les clés ». Mais ce COD est placé après le verbe : pas d'accord.",
+        "Avec « avoir », pas d'accord avec le sujet « Lina et Emma ». Et le COD « les clés » est placé après.",
+        "Avec « avoir », on n'accorde pas avec le sujet. Le COD « les clés » est placé après : pas d'accord non plus.",
+        "Oui : avec « avoir », pas d'accord avec le sujet, et le COD « les clés du coffre » est placé après le verbe."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet. Il reste invariable si le COD est placé après le verbe.",
+      "application": "Elles ont perdu quoi ? « les clés du coffre », placé après : perdu, sans accord."
+    },
+    {
+      "id": "pp-019",
+      "notion": "pp-avoir-cod-pronom",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Ces romans, je les ai ___ en une semaine. » (lire)",
+      "choix": ["lu", "lues", "lus", "lue"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Le COD « les » est placé avant le verbe : il faut accorder.",
+        "« Les » reprend « ces romans », qui est masculin : pas de -e.",
+        "Oui : le COD « les » reprend « ces romans » (masculin pluriel) et il est placé avant le verbe.",
+        "« Les » reprend « ces romans », masculin pluriel : ni -e, ni singulier."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD placé avant le verbe, par exemple un pronom (le, la, l', les).",
+      "application": "J'ai lu quoi ? « les », qui reprend « ces romans » (masculin pluriel), placé avant : lus."
+    },
+    {
+      "id": "pp-020",
+      "notion": "pp-avoir-cod-pronom",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla a égaré sa plume d'archiviste. Choisis la bonne orthographe : « Grimbold l'a ___ sous son comptoir. » (retrouver)",
+      "choix": ["retrouvée", "retrouvé", "retrouvées", "retrouver"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le COD « l' » reprend « sa plume » (féminin singulier) et il est placé avant le verbe.",
+        "Le COD « l' » est placé avant le verbe : il faut accorder avec ce qu'il reprend, « sa plume », féminin.",
+        "« L' » reprend une seule plume : féminin singulier, donc pas de -s.",
+        "Après l'auxiliaire « a », il faut un participe passé. Astuce : « Grimbold l'a vendue », pas « l'a vendre »."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD placé avant le verbe. Pour accorder avec « l' », cherche le nom qu'il remplace.",
+      "application": "Grimbold a retrouvé quoi ? « l' », qui reprend « sa plume » (féminin singulier), placé avant : retrouvée."
+    },
+    {
+      "id": "pp-021",
+      "notion": "pp-avoir-cod-pronom",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "L'accord est-il correct ? Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Cette lettre, je l'ai écrite hier.", "vrai": true, "explication": "Vrai : le COD « l' » (= cette lettre, féminin singulier) est placé avant." },
+        { "texte": "Tes amies ? Je les ai vu au marché.", "vrai": false, "explication": "Faux : « les » reprend « tes amies » et il est placé avant. On écrit « je les ai vues »." },
+        { "texte": "Ces gâteaux, ils les ont mangés.", "vrai": true, "explication": "Vrai : « les » reprend « ces gâteaux » (masculin pluriel), placé avant." },
+        { "texte": "La porte ? Le garde l'a fermé.", "vrai": false, "explication": "Faux : « l' » reprend « la porte », féminin singulier. On écrit « l'a fermée »." },
+        { "texte": "Mes clés, je les ai cherchées partout.", "vrai": true, "explication": "Vrai : « les » reprend « mes clés » (féminin pluriel), placé avant." },
+        { "texte": "Ces chansons, nous les avons chanté.", "vrai": false, "explication": "Faux : « les » reprend « ces chansons », placé avant. On écrit « chantées »." },
+        { "texte": "Ton frère ? Je l'ai croisé ce matin.", "vrai": true, "explication": "Vrai : « l' » reprend « ton frère », masculin singulier : croisé." },
+        { "texte": "Les dragons ? Le mage les a endormi.", "vrai": false, "explication": "Faux : « les » reprend « les dragons », masculin pluriel. On écrit « endormis »." }
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD pronom (le, la, l', les) placé avant le verbe, en genre et en nombre avec le nom qu'il remplace."
+    },
+    {
+      "id": "pp-022",
+      "notion": "pp-avoir-cod-pronom",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai tenu le registre de l'échoppe de Grimbold. Il y a une faute d'accord : où ?",
+      "lignes": [
+        "Ce matin, j'ai acheté trois boucliers au forgeron.",
+        "Je les ai payés en écus d'or.",
+        "Une cliente a remarqué la plus belle épée de la boutique.",
+        "Elle l'a acheté aussitôt.",
+        "Grimbold a compté la recette en souriant."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : le COD « trois boucliers » est placé après le verbe, donc « acheté » reste invariable.",
+        "Cette ligne est juste : le COD « les » reprend « trois boucliers » (masculin pluriel) et il est placé avant, d'où « payés ».",
+        "Cette ligne est juste : le COD « la plus belle épée » est placé après le verbe, donc « remarqué » reste invariable.",
+        "C'est bien là ! Le COD « l' » reprend « la plus belle épée » (féminin singulier) et il est placé avant : il faut écrire « elle l'a achetée ».",
+        "Cette ligne est juste : le COD « la recette » est placé après le verbe, donc « compté » reste invariable."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD placé avant le verbe, par exemple le pronom « l' ».",
+      "application": "Elle a acheté quoi ? « l' », qui reprend « la plus belle épée » (féminin singulier), placé avant : achetée."
+    },
+    {
+      "id": "pp-023",
+      "notion": "pp-avoir-cod-pronom",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Ces cartes, l'explorateur les a (dessiner) à la lueur d'une lanterne. » Remets dans l'ordre la méthode pour écrire le participe passé.",
+      "elements": [
+        "Je repère l'auxiliaire : c'est « avoir ».",
+        "Je cherche le COD : « l'explorateur a dessiné quoi ? »",
+        "Le COD est « les », qui reprend « ces cartes ».",
+        "Ce COD est placé avant le verbe : j'accorde avec lui.",
+        "« Ces cartes » est féminin pluriel : j'écris « dessinées »."
+      ],
+      "explication": "L'auxiliaire décide de la règle. Avec avoir, on cherche le COD et sa place. Le pronom « les » est avant le verbe : on accorde avec le nom qu'il remplace.",
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD placé avant le verbe, par exemple le pronom « les ».",
+      "application": "« les » reprend « ces cartes » (féminin pluriel), placé avant : « l'explorateur les a dessinées »."
+    },
+    {
+      "id": "pp-024",
+      "notion": "pp-avoir-que",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Les fleurs que tu m'as ___ sont magnifiques. » (offrir)",
+      "choix": ["offert", "offerts", "offerte", "offertes"],
+      "bonne_reponse": 3,
+      "explications": [
+        "Le COD « que » (= les fleurs) est placé avant le verbe : il faut accorder.",
+        "« Que » reprend « les fleurs », qui est féminin : il faut -es.",
+        "« Que » reprend « les fleurs », au pluriel : il faut un -s.",
+        "Oui : tu as offert quoi ? « que », qui reprend « les fleurs » (féminin pluriel), placé avant. « M' » veut dire « à moi » : ce n'est pas le COD."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD placé avant le verbe, souvent le pronom relatif « que ». Pour le trouver, pose la question « … quoi ? ».",
+      "application": "Tu as offert quoi (à moi) ? « que » = les fleurs, féminin pluriel, placé avant : offertes."
+    },
+    {
+      "id": "pp-025",
+      "notion": "pp-avoir-que",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne orthographe : « Les gardes que le capitaine a ___ ce matin surveillent le pont. » (choisir)",
+      "choix": ["choisi", "choisis", "choisies", "choisit"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le COD « que » (= les gardes) est placé avant le verbe : il faut accorder au pluriel.",
+        "Oui : le capitaine a choisi qui ? « que », qui reprend « les gardes » (masculin pluriel), placé avant.",
+        "« Les gardes » est ici masculin : pas de -e.",
+        "« Choisit » est le verbe au présent ou au passé simple (« il choisit »). Après l'auxiliaire « a », il faut le participe passé."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD « que » placé avant le verbe. « Que » prend le genre et le nombre du nom qu'il reprend.",
+      "application": "Le capitaine a choisi qui ? « que » = les gardes, masculin pluriel, placé avant : choisis."
+    },
+    {
+      "id": "pp-026",
+      "notion": "pp-terminaison",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Le participe passé est-il bien écrit ? Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Le participe passé de « prendre » est « pris ».", "vrai": true, "explication": "Vrai : au féminin, on dit « prise », donc -s au masculin." },
+        { "texte": "Le participe passé de « finir » est « finit ».", "vrai": false, "explication": "Faux : c'est « fini » (féminin « finie », sans t). « Il finit » est le présent." },
+        { "texte": "Le participe passé de « faire » est « fait ».", "vrai": true, "explication": "Vrai : au féminin, on dit « faite », donc -t au masculin." },
+        { "texte": "Le participe passé de « mettre » est « mit ».", "vrai": false, "explication": "Faux : c'est « mis » (féminin « mise »). « Il mit » est le passé simple." },
+        { "texte": "Le participe passé de « dire » est « dit ».", "vrai": true, "explication": "Vrai : au féminin, on dit « dite »." },
+        { "texte": "Le participe passé de « croire » est « crut ».", "vrai": false, "explication": "Faux : c'est « cru ». « Il crut » est le passé simple." },
+        { "texte": "Le participe passé de « peindre » est « peint ».", "vrai": true, "explication": "Vrai : au féminin, on dit « peinte »." },
+        { "texte": "Le participe passé de « sortir » est « sortit ».", "vrai": false, "explication": "Faux : c'est « sorti » (féminin « sortie »). « Il sortit » est le passé simple." },
+        { "texte": "Le participe passé de « conquérir » est « conquis ».", "vrai": true, "explication": "Vrai : au féminin, on dit « conquise »." }
+      ],
+      "regle": "Pour trouver la lettre finale d'un participe passé, mets-le au féminin : « prise » → pris, « faite » → fait, « finie » → fini."
+    },
+    {
+      "id": "pp-027",
+      "notion": "pp-terminaison",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne orthographe : « Demain, le dragon va ___ la vallée. » (survoler)",
+      "choix": ["survolé", "survoler", "survolés", "survolait"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Remplace par « vendre » ou « vendu » : on dit « il va vendre », pas « il va vendu ». Il faut donc l'infinitif en -er.",
+        "Oui : après « va », on emploie l'infinitif. Test : « le dragon va vendre la vallée » fonctionne, « va vendu » non.",
+        "Ce n'est pas un participe passé : après « va », il faut un infinitif. Et il n'y a rien à accorder.",
+        "« Va » est déjà le verbe conjugué. Le second verbe se met à l'infinitif : « va survoler »."
+      ],
+      "regle": "Pour choisir entre -é et -er, remplace par « vendu » ou « vendre ». Si « vendre » convient, c'est un infinitif en -er (souvent après aller, devoir, pouvoir, vouloir ou une préposition).",
+      "application": "« Le dragon va vendre la vallée » : on écrit l'infinitif « survoler »."
+    },
+    {
+      "id": "pp-028",
+      "notion": "pp-terminaison",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai raconté ma journée au collège. Il y a une faute sur la terminaison d'un participe passé : où ?",
+      "lignes": [
+        "Ce matin, j'ai mit mon manteau neuf.",
+        "J'ai pris le bus avec mon frère.",
+        "Nous avons atteint le collège à huit heures.",
+        "La professeure nous a permis de sortir plus tôt."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "C'est bien là ! « Mit » est le passé simple (« il mit »). Le participe passé de « mettre » est « mis » : au féminin, on dit « mise ». Il faut écrire « j'ai mis ».",
+        "Cette ligne est juste : « pris », car au féminin on dit « prise ».",
+        "Cette ligne est juste : « atteint », car au féminin on dit « atteinte ».",
+        "Cette ligne est juste : « permis », car au féminin on dit « permise »."
+      ],
+      "regle": "Pour trouver la lettre finale d'un participe passé, mets-le au féminin : « mise » fait entendre le s, donc on écrit « mis ».",
+      "application": "Féminin « mise » → masculin « mis » : « j'ai mis mon manteau »."
     }
   ]
 }

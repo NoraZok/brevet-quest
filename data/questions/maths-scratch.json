@@ -1,0 +1,740 @@
+{
+  "zone": "maths-scratch",
+  "questions": [
+    {
+      "id": "scratch-001",
+      "notion": "algo-sequence",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Voici un script :\nquand le drapeau vert est cliqué\naller à x: 0 y: 0\ns'orienter à 90\navancer de 100 pas\ntourner ↺ de 90 degrés\navancer de 50 pas\nOù se trouve le lutin à la fin ?",
+      "choix": [
+        "x = 100 et y = 50",
+        "x = 100 et y = −50",
+        "x = 50 et y = 100",
+        "x = 150 et y = 0"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le lutin part du centre vers la droite (x = 100), tourne d'un quart de tour vers la gauche et regarde vers le haut, puis monte de 50 (y = 50).",
+        "Tu as tourné dans le sens des aiguilles d'une montre. « tourner ↺ » tourne dans le sens inverse : le lutin regarde vers le haut, donc y augmente.",
+        "Tu as échangé x et y : le premier déplacement se fait vers la droite (orientation 90), donc sur x.",
+        "Tu as oublié le virage : après « tourner ↺ de 90 degrés », le lutin ne va plus vers la droite."
+      ],
+      "regle": "Scratch exécute les blocs un par un, de haut en bas. Sur la scène, x augmente vers la droite et y vers le haut ; orientation 90 = vers la droite, 0 = vers le haut, 180 = vers le bas, −90 = vers la gauche. « tourner ↻ » tourne dans le sens des aiguilles d'une montre, « tourner ↺ » dans l'autre sens.",
+      "application": "Départ (0 ; 0) vers la droite → (100 ; 0) ; virage ↺ : le lutin regarde vers le haut → (100 ; 50)."
+    },
+    {
+      "id": "scratch-002",
+      "notion": "algo-sequence",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le Golem de Scratch obéit à ce script :\ndonner la valeur 20 à x\najouter 30 à x\ndonner la valeur −10 à y\najouter 50 à y\nQuelle est sa position finale ?",
+      "choix": [
+        "x = 30 et y = 50",
+        "x = 20 et y = −10",
+        "x = 50 et y = 40",
+        "x = 50 et y = 60"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu n'as gardé que les nombres des blocs « ajouter » : « ajouter 30 à x » augmente x de 30, il ne le remplace pas.",
+        "Ce sont les valeurs données par les blocs « donner la valeur » : il faut encore effectuer les ajouts.",
+        "Oui : x = 20 + 30 = 50 et y = −10 + 50 = 40.",
+        "Pour y : −10 + 50 = 40, pas 60. Attention au signe moins."
+      ],
+      "regle": "Scratch exécute les blocs un par un, de haut en bas. Sur la scène, x augmente vers la droite et y vers le haut ; orientation 90 = vers la droite, 0 = vers le haut, 180 = vers le bas, −90 = vers la gauche. « tourner ↻ » tourne dans le sens des aiguilles d'une montre, « tourner ↺ » dans l'autre sens.",
+      "application": "« donner la valeur 20 à x » puis « ajouter 30 à x » : x = 50. « donner la valeur −10 à y » puis « ajouter 50 à y » : y = 40."
+    },
+    {
+      "id": "scratch-003",
+      "notion": "algo-sequence",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets ces blocs dans l'ordre pour obtenir un programme qui demande un nombre et annonce son double.",
+      "elements": [
+        "quand le drapeau vert est cliqué",
+        "demander Choisis un nombre et attendre",
+        "mettre nombre à réponse",
+        "mettre nombre à (nombre * 2)",
+        "dire nombre pendant 2 secondes"
+      ],
+      "explication": "Le programme démarre au drapeau vert, pose la question, range la réponse dans la variable, la double, puis annonce le résultat.",
+      "regle": "Scratch exécute les blocs un par un, de haut en bas. Sur la scène, x augmente vers la droite et y vers le haut ; orientation 90 = vers la droite, 0 = vers le haut, 180 = vers le bas, −90 = vers la gauche. « tourner ↻ » tourne dans le sens des aiguilles d'une montre, « tourner ↺ » dans l'autre sens.",
+      "application": "Chaque bloc a besoin du précédent : on ne peut pas doubler le nombre avant de l'avoir demandé, ni l'annoncer avant de l'avoir calculé. (Dans Scratch, * signifie ×.)"
+    },
+    {
+      "id": "scratch-004",
+      "notion": "algo-sequence",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Dans Scratch, après le bloc « s'orienter à 0 », dans quelle direction regarde le lutin ?",
+      "choix": [
+        "Vers la droite",
+        "Vers le haut",
+        "Vers le bas",
+        "Vers la gauche"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Vers la droite, c'est l'orientation 90 (celle du lutin au départ).",
+        "Oui : dans Scratch, l'orientation 0 correspond au haut de la scène.",
+        "Vers le bas, c'est l'orientation 180.",
+        "Vers la gauche, c'est l'orientation −90."
+      ],
+      "regle": "Scratch exécute les blocs un par un, de haut en bas. Sur la scène, x augmente vers la droite et y vers le haut ; orientation 90 = vers la droite, 0 = vers le haut, 180 = vers le bas, −90 = vers la gauche. « tourner ↻ » tourne dans le sens des aiguilles d'une montre, « tourner ↺ » dans l'autre sens.",
+      "application": "Orientation 0 : le lutin regarde vers le haut."
+    },
+    {
+      "id": "scratch-005",
+      "notion": "algo-sequence",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Le Golem exécute ce script :\naller à x: 0 y: 0\ns'orienter à 90\navancer de 40 pas\ntourner ↻ de 90 degrés\navancer de 30 pas\nJ'ai suivi ses pas. Où est mon erreur ?",
+      "lignes": [
+        "Départ en (0 ; 0), le Golem regarde vers la droite.",
+        "Après « avancer de 40 pas », il est en (40 ; 0).",
+        "Après « tourner ↻ de 90 degrés », il regarde vers le haut.",
+        "Après « avancer de 30 pas », il est en (40 ; 30)."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : orientation 90 = vers la droite.",
+        "Cette ligne est juste : il avance de 40 vers la droite.",
+        "C'est bien là ! ↻ tourne dans le sens des aiguilles d'une montre : en regardant à droite, un quart de tour dans ce sens le fait regarder vers le bas (orientation 180).",
+        "Cette ligne découle de l'erreur précédente : le Golem descend, il arrive en (40 ; −30)."
+      ],
+      "regle": "Scratch exécute les blocs un par un, de haut en bas. Sur la scène, x augmente vers la droite et y vers le haut ; orientation 90 = vers la droite, 0 = vers le haut, 180 = vers le bas, −90 = vers la gauche. « tourner ↻ » tourne dans le sens des aiguilles d'une montre, « tourner ↺ » dans l'autre sens.",
+      "application": "Vers la droite, puis ↻ de 90° : le Golem regarde vers le bas. Il finit en (40 ; −30)."
+    },
+    {
+      "id": "scratch-006",
+      "notion": "algo-sequence",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? (dans Scratch)",
+      "affirmations": [
+        {
+          "texte": "Après « s'orienter à 90 », le lutin regarde vers la droite.",
+          "vrai": true,
+          "explication": "Vrai : 90 = droite."
+        },
+        {
+          "texte": "Après « s'orienter à 180 », le lutin regarde vers le bas.",
+          "vrai": true,
+          "explication": "Vrai : 180 = bas."
+        },
+        {
+          "texte": "« tourner ↻ » tourne dans le sens des aiguilles d'une montre.",
+          "vrai": true,
+          "explication": "Vrai : ↺ tourne dans l'autre sens."
+        },
+        {
+          "texte": "Sur la scène, y augmente quand on descend.",
+          "vrai": false,
+          "explication": "Faux : y augmente quand on monte."
+        },
+        {
+          "texte": "« aller à x: 0 y: 0 » place le lutin au centre de la scène.",
+          "vrai": true,
+          "explication": "Vrai : le point (0 ; 0) est le centre."
+        },
+        {
+          "texte": "Les blocs d'un script s'exécutent de bas en haut.",
+          "vrai": false,
+          "explication": "Faux : de haut en bas, dans l'ordre où ils sont empilés."
+        },
+        {
+          "texte": "« ajouter 10 à x » déplace le lutin vers la gauche.",
+          "vrai": false,
+          "explication": "Faux : x augmente, le lutin va vers la droite."
+        },
+        {
+          "texte": "« donner la valeur 50 à y » ne change pas l'abscisse du lutin.",
+          "vrai": true,
+          "explication": "Vrai : seule l'ordonnée change."
+        },
+        {
+          "texte": "En regardant vers la droite, « tourner ↺ de 90 degrés » fait regarder le lutin vers le bas.",
+          "vrai": false,
+          "explication": "Faux : il regarde vers le haut (orientation 0)."
+        }
+      ],
+      "regle": "Scratch exécute les blocs un par un, de haut en bas. Sur la scène, x augmente vers la droite et y vers le haut ; orientation 90 = vers la droite, 0 = vers le haut, 180 = vers le bas, −90 = vers la gauche. « tourner ↻ » tourne dans le sens des aiguilles d'une montre, « tourner ↺ » dans l'autre sens."
+    },
+    {
+      "id": "scratch-007",
+      "notion": "algo-boucle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Voici un script :\nmettre compteur à 0\nrépéter 5 fois\n│ ajouter 3 à compteur\ndire compteur\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nQue dit le lutin ?",
+      "choix": [
+        "3",
+        "8",
+        "15",
+        "18"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "3, c'est la valeur après un seul tour : la boucle en fait 5.",
+        "8, c'est 5 + 3 : il faut ajouter 3 cinq fois, pas ajouter 5 et 3.",
+        "Oui : on ajoute 3 à chacun des 5 tours : 0 + 3 × 5 = 15.",
+        "18 correspondrait à 6 tours : la boucle n'en fait que 5."
+      ],
+      "regle": "« répéter n fois » exécute n fois les blocs qu'il contient, puis passe à la suite. « répéter jusqu'à ce que » recommence tant que la condition est fausse et s'arrête dès qu'elle devient vraie.",
+      "application": "compteur passe par 3, 6, 9, 12, 15 : le lutin dit 15."
+    },
+    {
+      "id": "scratch-008",
+      "notion": "algo-boucle",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le Golem garde la porte du royaume. Combien de fois le gong résonne-t-il ?\nrépéter 3 fois\n│ répéter 4 fois\n│ │ jouer le son Gong jusqu'au bout\n│ attendre 1 secondes\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)",
+      "choix": [
+        "3 fois",
+        "4 fois",
+        "7 fois",
+        "12 fois"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "3 est le nombre de tours de la grande boucle, mais à chaque tour le gong résonne plusieurs fois.",
+        "4 fois, c'est seulement un tour de la grande boucle.",
+        "7, c'est 3 + 4 : les boucles imbriquées se multiplient, elles ne s'additionnent pas.",
+        "Oui : la petite boucle fait 4 gongs, et elle est elle-même répétée 3 fois : 3 × 4 = 12."
+      ],
+      "regle": "« répéter n fois » exécute n fois les blocs qu'il contient, puis passe à la suite. « répéter jusqu'à ce que » recommence tant que la condition est fausse et s'arrête dès qu'elle devient vraie. Quand une boucle est dans une autre, les nombres de tours se multiplient.",
+      "application": "3 tours de la grande boucle × 4 gongs par tour = 12 gongs."
+    },
+    {
+      "id": "scratch-009",
+      "notion": "algo-boucle",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Voici un script :\nmettre total à 1\nrépéter 4 fois\n│ mettre total à (total * 2)\ndire total\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nJ'ai cherché ce que dit le lutin. Où est mon erreur ?",
+      "lignes": [
+        "Au départ, total vaut 1.",
+        "Après le 1er tour, total vaut 2.",
+        "Après le 2e tour, total vaut 4.",
+        "Après le 3e tour, total vaut 6.",
+        "Après le 4e tour, total vaut 8 : le lutin dit 8."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : 1 × 2 = 2.",
+        "Cette ligne est juste : 2 × 2 = 4.",
+        "C'est bien là ! Bram a ajouté 2 au lieu de multiplier par 2 (* signifie ×) : 4 × 2 = 8.",
+        "Cette ligne découle de l'erreur précédente : au 4e tour, 8 × 2 = 16. Le lutin dit 16."
+      ],
+      "regle": "« répéter n fois » exécute n fois les blocs qu'il contient, puis passe à la suite. « répéter jusqu'à ce que » recommence tant que la condition est fausse et s'arrête dès qu'elle devient vraie.",
+      "application": "total double à chaque tour : 1, 2, 4, 8, 16. Le lutin dit 16."
+    },
+    {
+      "id": "scratch-010",
+      "notion": "algo-boucle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Voici un script :\nmettre n à 1\nrépéter jusqu'à ce que n > 20\n│ mettre n à (n * 3)\ndire n\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nQue dit le lutin ?",
+      "choix": [
+        "9",
+        "20",
+        "27",
+        "81"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Après 9, la condition n > 20 est encore fausse : la boucle continue.",
+        "n ne prend jamais la valeur 20 : il passe de 9 à 27.",
+        "Oui : n vaut 1, puis 3, 9, 27. Comme 27 > 20, la boucle s'arrête et le lutin dit 27.",
+        "La boucle s'arrête dès que n dépasse 20 : on ne fait pas un tour de plus."
+      ],
+      "regle": "« répéter n fois » exécute n fois les blocs qu'il contient, puis passe à la suite. « répéter jusqu'à ce que » recommence tant que la condition est fausse et s'arrête dès qu'elle devient vraie.",
+      "application": "1 → 3 → 9 → 27 ; la condition n > 20 devient vraie à 27, donc la boucle s'arrête : le lutin dit 27."
+    },
+    {
+      "id": "scratch-011",
+      "notion": "algo-boucle",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? (dans Scratch)",
+      "affirmations": [
+        {
+          "texte": "« répéter 4 fois » contenant « avancer de 10 pas » fait avancer le lutin de 40 pas.",
+          "vrai": true,
+          "explication": "Vrai : 4 × 10 = 40."
+        },
+        {
+          "texte": "Une boucle « répéter 3 fois » contenant 2 blocs exécute 6 blocs.",
+          "vrai": true,
+          "explication": "Vrai : 3 × 2 = 6."
+        },
+        {
+          "texte": "« répéter jusqu'à ce que » s'arrête dès que la condition devient vraie.",
+          "vrai": true,
+          "explication": "Vrai : tant qu'elle est fausse, la boucle recommence."
+        },
+        {
+          "texte": "« répéter indéfiniment » s'arrête tout seul après 10 tours.",
+          "vrai": false,
+          "explication": "Faux : elle ne s'arrête jamais d'elle-même."
+        },
+        {
+          "texte": "Avec score à 0, « répéter 3 fois » contenant « ajouter 2 à score » donne score = 5.",
+          "vrai": false,
+          "explication": "Faux : 3 × 2 = 6."
+        },
+        {
+          "texte": "On peut placer une boucle à l'intérieur d'une autre boucle.",
+          "vrai": true,
+          "explication": "Vrai : ce sont des boucles imbriquées."
+        },
+        {
+          "texte": "Les blocs placés après une boucle sont exécutés à chaque tour.",
+          "vrai": false,
+          "explication": "Faux : ils sont exécutés une seule fois, quand la boucle est terminée."
+        },
+        {
+          "texte": "« répéter 10 fois » contenant « tourner ↻ de 36 degrés » fait faire un tour complet au lutin.",
+          "vrai": true,
+          "explication": "Vrai : 10 × 36 = 360°."
+        },
+        {
+          "texte": "Le contenu de « répéter 2 fois » est exécuté 3 fois.",
+          "vrai": false,
+          "explication": "Faux : il est exécuté exactement 2 fois."
+        }
+      ],
+      "regle": "« répéter n fois » exécute n fois les blocs qu'il contient, puis passe à la suite. « répéter jusqu'à ce que » recommence tant que la condition est fausse et s'arrête dès qu'elle devient vraie."
+    },
+    {
+      "id": "scratch-012",
+      "notion": "algo-boucle",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le Golem traverse le pont :\naller à x: −100 y: 0\ns'orienter à 90\nrépéter 8 fois\n│ avancer de 25 pas\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nOù arrive-t-il ?",
+      "choix": [
+        "x = −75 et y = 0",
+        "x = 25 et y = 0",
+        "x = 100 et y = 0",
+        "x = 200 et y = 0"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "−75, c'est après un seul pas de 25 : la boucle en fait 8.",
+        "25 est la longueur d'un pas, pas la position finale.",
+        "Oui : il avance de 8 × 25 = 200 vers la droite, depuis x = −100 : −100 + 200 = 100.",
+        "200 est la distance parcourue ; il faut l'ajouter à la position de départ, x = −100."
+      ],
+      "regle": "« répéter n fois » exécute n fois les blocs qu'il contient, puis passe à la suite. « répéter jusqu'à ce que » recommence tant que la condition est fausse et s'arrête dès qu'elle devient vraie.",
+      "application": "8 × 25 = 200 pas vers la droite, depuis x = −100 : x = 100."
+    },
+    {
+      "id": "scratch-013",
+      "notion": "algo-condition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Voici un script :\ndemander Donne un nombre et attendre\nsi réponse > 10 alors\n│ dire Grand\nsinon\n│ dire Petit\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nOn tape 10. Que dit le lutin ?",
+      "choix": [
+        "Grand",
+        "Petit",
+        "Rien du tout",
+        "Grand, puis Petit"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "10 > 10 est faux : 10 n'est pas strictement plus grand que 10.",
+        "Oui : la condition 10 > 10 est fausse, donc Scratch exécute le « sinon ».",
+        "Avec « si … alors … sinon », un des deux blocs est toujours exécuté.",
+        "Un seul des deux blocs est exécuté, jamais les deux."
+      ],
+      "regle": "« si … alors … sinon » teste une condition : si elle est vraie, Scratch exécute les blocs du « alors » ; sinon, ceux du « sinon ». Un seul des deux groupes est exécuté. « et » demande que les deux conditions soient vraies, « ou » qu'au moins une le soit.",
+      "application": "10 > 10 est faux (c'est une inégalité stricte) : le lutin dit Petit."
+    },
+    {
+      "id": "scratch-014",
+      "notion": "algo-condition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La bourse de Grimbold suit ce script :\nmettre or à 35\nsi or > 50 alors\n│ dire Achat !\nsinon\n│ ajouter 20 à or\ndire or\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nQue dit Grimbold à la fin ?",
+      "choix": [
+        "35",
+        "55",
+        "Achat !",
+        "15"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "35 est la valeur de départ : comme la condition est fausse, le « sinon » ajoute 20.",
+        "Oui : 35 > 50 est faux, donc on ajoute 20 : or vaut 55, et le dernier bloc (hors du « si ») annonce 55.",
+        "« Achat ! » n'est dit que si or > 50 ; or 35 n'est pas plus grand que 50.",
+        "15, c'est 35 − 20 : le bloc ajoute 20, il ne l'enlève pas."
+      ],
+      "regle": "« si … alors … sinon » teste une condition : si elle est vraie, Scratch exécute les blocs du « alors » ; sinon, ceux du « sinon ». Un seul des deux groupes est exécuté. « et » demande que les deux conditions soient vraies, « ou » qu'au moins une le soit.",
+      "application": "35 > 50 est faux → sinon : or = 35 + 20 = 55. Puis « dire or » : 55."
+    },
+    {
+      "id": "scratch-015",
+      "notion": "algo-condition",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Voici un script :\ndemander Donne un nombre et attendre\nmettre nombre à réponse\nsi nombre < 0 alors\n│ mettre nombre à (0 − nombre)\ndire nombre\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nJ'ai testé avec −7. Où est mon erreur ?",
+      "lignes": [
+        "Je tape −7 : nombre vaut −7.",
+        "La condition nombre < 0 est vraie.",
+        "Donc nombre devient 0 − (−7) = −7.",
+        "Le lutin dit −7."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : −7 est inférieur à 0.",
+        "C'est bien là ! Soustraire un nombre négatif revient à ajouter son opposé : 0 − (−7) = 0 + 7 = 7.",
+        "Cette ligne découle de l'erreur précédente : le lutin dit 7. Ce programme donne la distance à zéro du nombre."
+      ],
+      "regle": "« si … alors … sinon » teste une condition : si elle est vraie, Scratch exécute les blocs du « alors » ; sinon, ceux du « sinon ». Un seul des deux groupes est exécuté. « et » demande que les deux conditions soient vraies, « ou » qu'au moins une le soit.",
+      "application": "nombre < 0 est vrai, donc nombre devient 0 − (−7) = 7 : le lutin dit 7."
+    },
+    {
+      "id": "scratch-016",
+      "notion": "algo-condition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Voici un extrait de script :\nsi (note > 10) et (note < 15) alors\n│ dire Bien\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nPour quelle valeur de note le lutin dit-il « Bien » ?",
+      "choix": [
+        "10",
+        "12",
+        "15",
+        "20"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "10 > 10 est faux : la première condition n'est pas vérifiée.",
+        "Oui : 12 > 10 et 12 < 15 sont vraies toutes les deux.",
+        "15 < 15 est faux : la seconde condition n'est pas vérifiée.",
+        "20 < 15 est faux : avec « et », il faut que les deux conditions soient vraies."
+      ],
+      "regle": "« si … alors … sinon » teste une condition : si elle est vraie, Scratch exécute les blocs du « alors » ; sinon, ceux du « sinon ». Un seul des deux groupes est exécuté. « et » demande que les deux conditions soient vraies, « ou » qu'au moins une le soit.",
+      "application": "Avec « et », les deux conditions doivent être vraies : seule la note 12 vérifie 10 < note < 15."
+    },
+    {
+      "id": "scratch-017",
+      "notion": "algo-condition",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? On suppose que x vaut 5.",
+      "affirmations": [
+        {
+          "texte": "La condition x > 5 est vraie.",
+          "vrai": false,
+          "explication": "Faux : 5 n'est pas strictement plus grand que 5."
+        },
+        {
+          "texte": "La condition x < 6 est vraie.",
+          "vrai": true,
+          "explication": "Vrai : 5 < 6."
+        },
+        {
+          "texte": "La condition (x > 2) et (x < 4) est vraie.",
+          "vrai": false,
+          "explication": "Faux : x < 4 est fausse, et « et » exige les deux."
+        },
+        {
+          "texte": "La condition (x > 2) ou (x < 4) est vraie.",
+          "vrai": true,
+          "explication": "Vrai : x > 2 est vraie, et « ou » n'en exige qu'une."
+        },
+        {
+          "texte": "La condition x = 5 est vraie.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "La condition non (x = 5) est vraie.",
+          "vrai": false,
+          "explication": "Faux : x = 5 est vraie, donc sa négation est fausse."
+        },
+        {
+          "texte": "Avec « si … alors … sinon », un seul des deux groupes de blocs est exécuté.",
+          "vrai": true,
+          "explication": "Vrai : soit celui du « alors », soit celui du « sinon »."
+        },
+        {
+          "texte": "Avec « si … alors » sans « sinon », si la condition est fausse, le programme s'arrête.",
+          "vrai": false,
+          "explication": "Faux : le bloc « si » est simplement sauté et le programme continue."
+        },
+        {
+          "texte": "La condition x > 0 est vraie.",
+          "vrai": true,
+          "explication": "Vrai : 5 > 0."
+        }
+      ],
+      "regle": "« si … alors … sinon » teste une condition : si elle est vraie, Scratch exécute les blocs du « alors » ; sinon, ceux du « sinon ». Un seul des deux groupes est exécuté. « et » demande que les deux conditions soient vraies, « ou » qu'au moins une le soit."
+    },
+    {
+      "id": "scratch-018",
+      "notion": "algo-condition",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Orla veut un sortilège qui dit « Positif » pour un nombre strictement positif, et « Négatif ou nul » sinon. Remets les blocs dans l'ordre (│ indique un bloc placé à l'intérieur du « si »).",
+      "elements": [
+        "demander Donne un nombre et attendre",
+        "si réponse > 0 alors",
+        "│ dire Positif",
+        "sinon",
+        "│ dire Négatif ou nul"
+      ],
+      "explication": "On demande d'abord le nombre, puis on teste la condition : le bloc juste après « alors » est exécuté quand elle est vraie, celui après « sinon » quand elle est fausse.",
+      "regle": "« si … alors … sinon » teste une condition : si elle est vraie, Scratch exécute les blocs du « alors » ; sinon, ceux du « sinon ». Un seul des deux groupes est exécuté. « et » demande que les deux conditions soient vraies, « ou » qu'au moins une le soit.",
+      "application": "La condition réponse > 0 est vraie pour un nombre strictement positif : « dire Positif » va dans le « alors », « dire Négatif ou nul » dans le « sinon »."
+    },
+    {
+      "id": "scratch-019",
+      "notion": "algo-variable",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Voici un programme de calcul :\nmettre nombre à 4\nmettre résultat à (nombre + 3)\nmettre résultat à (résultat * résultat)\ndire résultat\nQue dit le lutin ? (* signifie ×)",
+      "choix": [
+        "7",
+        "14",
+        "19",
+        "49"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "7, c'est le résultat après la deuxième ligne : il reste à le multiplier par lui-même.",
+        "14, c'est 7 × 2 : « résultat * résultat » est un carré, pas un double.",
+        "19, c'est 4 × 4 + 3 : tu as fait les opérations dans le mauvais ordre. On ajoute 3 d'abord.",
+        "Oui : 4 + 3 = 7, puis 7 × 7 = 49."
+      ],
+      "regle": "Une variable est une case qui porte un nom et contient une valeur. « mettre … à » remplace la valeur ; « ajouter … à » augmente la valeur (ou la diminue si on ajoute un nombre négatif).",
+      "application": "résultat = 4 + 3 = 7, puis résultat = 7 × 7 = 49."
+    },
+    {
+      "id": "scratch-020",
+      "notion": "algo-variable",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram compte les écus de Grimbold avec ce script :\nmettre écus à 100\najouter −30 à écus\nmettre écus à 50\najouter 15 à écus\nOù est son erreur ?",
+      "lignes": [
+        "Au départ, écus vaut 100.",
+        "Après « ajouter −30 à écus », écus vaut 70.",
+        "Après « mettre écus à 50 », écus vaut 70 + 50 = 120.",
+        "Après « ajouter 15 à écus », écus vaut 135."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : ajouter −30, c'est enlever 30.",
+        "C'est bien là ! « mettre … à » remplace l'ancienne valeur : écus vaut 50, quoi qu'il y ait eu avant.",
+        "Cette ligne découle de l'erreur précédente : 50 + 15 = 65."
+      ],
+      "regle": "Une variable est une case qui porte un nom et contient une valeur. « mettre … à » remplace la valeur ; « ajouter … à » augmente la valeur (ou la diminue si on ajoute un nombre négatif).",
+      "application": "100 → 70 → 50 (« mettre » remplace) → 65."
+    },
+    {
+      "id": "scratch-021",
+      "notion": "algo-variable",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Voici un script :\nmettre a à 3\nmettre b à 8\nmettre a à b\nmettre b à a\nQue valent a et b à la fin ?",
+      "choix": [
+        "a = 8 et b = 3",
+        "a = 8 et b = 8",
+        "a = 3 et b = 3",
+        "a = 3 et b = 8"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Les valeurs ne sont pas échangées : quand on exécute « mettre b à a », a vaut déjà 8, l'ancienne valeur 3 est perdue.",
+        "Oui : « mettre a à b » donne a = 8 ; puis « mettre b à a » donne b = 8.",
+        "« mettre a à b » donne à a la valeur de b, c'est-à-dire 8, pas l'inverse.",
+        "Ce sont les valeurs du début : les deux derniers blocs les modifient."
+      ],
+      "regle": "Une variable est une case qui porte un nom et contient une valeur. « mettre … à » remplace la valeur ; « ajouter … à » augmente la valeur (ou la diminue si on ajoute un nombre négatif). Les blocs s'exécutent dans l'ordre : chaque « mettre » utilise la valeur actuelle des variables.",
+      "application": "a prend la valeur de b (8), puis b prend la valeur actuelle de a (8) : a = 8 et b = 8."
+    },
+    {
+      "id": "scratch-022",
+      "notion": "algo-variable",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? (dans Scratch)",
+      "affirmations": [
+        {
+          "texte": "Une variable a un nom et une valeur.",
+          "vrai": true,
+          "explication": "Vrai : par exemple, la variable score peut valoir 12."
+        },
+        {
+          "texte": "« mettre score à 0 » ajoute 0 à score.",
+          "vrai": false,
+          "explication": "Faux : il remplace la valeur de score par 0."
+        },
+        {
+          "texte": "« ajouter 1 à score » augmente score de 1.",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "« ajouter −2 à score » diminue score de 2.",
+          "vrai": true,
+          "explication": "Vrai : ajouter un nombre négatif revient à soustraire."
+        },
+        {
+          "texte": "Après « mettre score à 5 » puis « mettre score à 7 », score vaut 12.",
+          "vrai": false,
+          "explication": "Faux : la deuxième instruction remplace la valeur : score vaut 7."
+        },
+        {
+          "texte": "Le bloc « réponse » contient ce que l'utilisateur a tapé après « demander ».",
+          "vrai": true,
+          "explication": "Vrai."
+        },
+        {
+          "texte": "Une variable ne peut contenir que des nombres positifs.",
+          "vrai": false,
+          "explication": "Faux : elle peut contenir un nombre négatif, ou même du texte."
+        },
+        {
+          "texte": "« mettre score à (score * 2) » double la valeur de score.",
+          "vrai": true,
+          "explication": "Vrai : * signifie ×."
+        },
+        {
+          "texte": "Le nom d'une variable change chaque fois qu'on modifie sa valeur.",
+          "vrai": false,
+          "explication": "Faux : le nom reste le même, seule la valeur change."
+        }
+      ],
+      "regle": "Une variable est une case qui porte un nom et contient une valeur. « mettre … à » remplace la valeur ; « ajouter … à » augmente la valeur (ou la diminue si on ajoute un nombre négatif)."
+    },
+    {
+      "id": "scratch-023",
+      "notion": "algo-variable",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le forgeron applique ce programme au nombre de lingots :\nmettre nombre à 7\nmettre résultat à ((nombre − 2) * 5)\ndire résultat\nQue dit-il ? (* signifie ×)",
+      "choix": [
+        "−3",
+        "5",
+        "25",
+        "33"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "−3, c'est 7 − 2 × 5 : tu as oublié les parenthèses, qui imposent de soustraire d'abord.",
+        "5, c'est 7 − 2 : il reste à multiplier par 5.",
+        "Oui : 7 − 2 = 5, puis 5 × 5 = 25.",
+        "33, c'est 7 × 5 − 2 : les opérations ont été faites dans le mauvais ordre."
+      ],
+      "regle": "Une variable est une case qui porte un nom et contient une valeur. « mettre … à » remplace la valeur ; « ajouter … à » augmente la valeur (ou la diminue si on ajoute un nombre négatif). Dans un bloc, les parenthèses (les blocs emboîtés) indiquent ce qu'on calcule en premier.",
+      "application": "(7 − 2) × 5 = 5 × 5 = 25."
+    },
+    {
+      "id": "scratch-024",
+      "notion": "algo-dessin",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le stylo est en position d'écriture. Quelle figure ce script trace-t-il ?\nrépéter 4 fois\n│ avancer de 50 pas\n│ tourner ↻ de 90 degrés\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)",
+      "choix": [
+        "Un carré de côté 50 pas",
+        "Un rectangle de 50 pas sur 90 pas",
+        "Un carré de côté 200 pas",
+        "Un triangle"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 4 côtés égaux de 50 pas et 4 virages de 90° : c'est un carré.",
+        "90 est un angle en degrés, pas une longueur : tous les côtés mesurent 50 pas.",
+        "200 pas, c'est le périmètre (4 × 50), pas la longueur d'un côté.",
+        "La boucle trace 4 côtés, pas 3."
+      ],
+      "regle": "Pour tracer un polygone régulier à n côtés : « répéter n fois » { avancer de la longueur du côté ; tourner de 360° ÷ n }. Le lutin tourne de l'angle extérieur, pas de l'angle intérieur de la figure.",
+      "application": "n = 4 côtés de 50 pas, virages de 360° ÷ 4 = 90° : c'est un carré de côté 50 pas."
+    },
+    {
+      "id": "scratch-025",
+      "notion": "algo-dessin",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "On veut tracer un triangle équilatéral de côté 80 pas :\nrépéter 3 fois\n│ avancer de 80 pas\n│ tourner ↻ de ? degrés\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nQuel nombre faut-il mettre à la place de « ? » ?",
+      "choix": [
+        "60",
+        "90",
+        "120",
+        "180"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "60° est l'angle intérieur du triangle équilatéral. Le lutin, lui, doit tourner de l'angle extérieur : 180° − 60° = 120°.",
+        "90° trace des angles droits : le lutin ne revient pas à son point de départ en 3 côtés.",
+        "Oui : en 3 virages, le lutin doit faire un tour complet : 360° ÷ 3 = 120°.",
+        "Avec 180°, le lutin fait demi-tour et repasse sur le même segment."
+      ],
+      "regle": "Pour tracer un polygone régulier à n côtés : « répéter n fois » { avancer de la longueur du côté ; tourner de 360° ÷ n }. Le lutin tourne de l'angle extérieur, pas de l'angle intérieur de la figure.",
+      "application": "Polygone régulier à 3 côtés : le lutin tourne de 360° ÷ 3 = 120° à chaque sommet."
+    },
+    {
+      "id": "scratch-026",
+      "notion": "algo-dessin",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Je veux que le Golem trace un hexagone régulier de côté 40 pas pour le sceau du royaume. Voici mon raisonnement. Où est mon erreur ?",
+      "lignes": [
+        "Un hexagone a 6 côtés : j'utilise « répéter 6 fois ».",
+        "Dans la boucle, je mets « avancer de 40 pas ».",
+        "Chaque angle d'un hexagone régulier mesure 120°.",
+        "Donc je mets « tourner ↻ de 120 degrés »."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : c'est la longueur d'un côté.",
+        "Cette ligne est juste : c'est l'angle intérieur de l'hexagone régulier.",
+        "C'est bien là ! Le lutin tourne de l'angle extérieur, pas de l'angle intérieur : 360° ÷ 6 = 60°. Avec 120°, il tracerait un triangle équilatéral, parcouru deux fois."
+      ],
+      "regle": "Pour tracer un polygone régulier à n côtés : « répéter n fois » { avancer de la longueur du côté ; tourner de 360° ÷ n }. Le lutin tourne de l'angle extérieur, pas de l'angle intérieur de la figure.",
+      "application": "répéter 6 fois { avancer de 40 pas ; tourner ↻ de 60 degrés }, car 360° ÷ 6 = 60°."
+    },
+    {
+      "id": "scratch-027",
+      "notion": "algo-dessin",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le Golem doit tracer un carré dont un sommet est au centre de la scène, sans laisser de trait parasite en s'y rendant. Remets les blocs dans l'ordre.",
+      "elements": [
+        "quand le drapeau vert est cliqué",
+        "relever le stylo",
+        "aller à x: 0 y: 0",
+        "stylo en position d'écriture",
+        "répéter 4 fois : avancer de 60 pas, puis tourner ↻ de 90 degrés"
+      ],
+      "explication": "On lève le stylo avant de se déplacer jusqu'au centre, pour ne rien tracer en chemin ; on ne le pose qu'une fois arrivé, juste avant de dessiner.",
+      "regle": "Pour tracer un polygone régulier à n côtés : « répéter n fois » { avancer de la longueur du côté ; tourner de 360° ÷ n }. Le lutin tourne de l'angle extérieur, pas de l'angle intérieur de la figure.",
+      "application": "Stylo levé pendant le déplacement, stylo posé au centre, puis la boucle trace le carré."
+    },
+    {
+      "id": "scratch-028",
+      "notion": "algo-dessin",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le Golem grave un sceau avec ce script (stylo en position d'écriture) :\nrépéter 5 fois\n│ avancer de 40 pas\n│ tourner ↻ de 72 degrés\n(Les blocs précédés de │ sont à l'intérieur de la boucle ou du « si ».)\nQuelle figure obtient-il ?",
+      "choix": [
+        "Un pentagone régulier de périmètre 200 pas",
+        "Un pentagone régulier de périmètre 40 pas",
+        "Un hexagone régulier",
+        "Une étoile à 5 branches"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 5 côtés de 40 pas et des virages de 72° = 360° ÷ 5. Périmètre : 5 × 40 = 200 pas.",
+        "40 pas est la longueur d'un seul côté : le périmètre compte les 5 côtés.",
+        "Un hexagone demande 6 côtés et des virages de 60°.",
+        "Pour une étoile à 5 branches, il faudrait tourner de 144° (deux fois 72°) : le lutin ferait alors deux tours."
+      ],
+      "regle": "Pour tracer un polygone régulier à n côtés : « répéter n fois » { avancer de la longueur du côté ; tourner de 360° ÷ n }. Le lutin tourne de l'angle extérieur, pas de l'angle intérieur de la figure.",
+      "application": "5 côtés, virages de 360° ÷ 5 = 72° : pentagone régulier de côté 40 pas, de périmètre 200 pas."
+    }
+  ]
+}

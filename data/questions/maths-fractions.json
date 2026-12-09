@@ -1,0 +1,707 @@
+{
+  "zone": "maths-fractions",
+  "questions": [
+    {
+      "id": "fractions-001",
+      "notion": "frac-egales",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle fraction est égale à 3/4 ?",
+      "choix": [
+        "5/6",
+        "15/20",
+        "4/3",
+        "6/12"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "5/6 vient de 3/4 en ajoutant 2 en haut et en bas. Ajouter le même nombre ne donne pas une fraction égale.",
+        "Oui : 15/20 = (3 × 5)/(4 × 5) = 3/4.",
+        "4/3 est l'inverse de 3/4 : elle est plus grande que 1, alors que 3/4 est plus petite que 1.",
+        "6/12 = 1/2 : le numérateur a été multiplié par 2, mais le dénominateur par 3. Il faut multiplier les deux par le même nombre."
+      ],
+      "regle": "On obtient une fraction égale en multipliant (ou en divisant) le numérateur et le dénominateur par un même nombre non nul. Ajouter ou soustraire un même nombre ne conserve pas l'égalité.",
+      "application": "3/4 = (3 × 5)/(4 × 5) = 15/20."
+    },
+    {
+      "id": "fractions-002",
+      "notion": "frac-egales",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la fraction simplifiée au maximum égale à 36/48 ?",
+      "choix": [
+        "6/8",
+        "4/3",
+        "3/4"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "6/8 est bien égale à 36/48 (on a divisé par 6), mais on peut encore simplifier par 2 : 6/8 = 3/4.",
+        "4/3 est l'inverse : 36/48 est plus petite que 1, et 4/3 est plus grande que 1.",
+        "Oui : 36 = 12 × 3 et 48 = 12 × 4, donc 36/48 = 3/4. On ne peut plus simplifier."
+      ],
+      "regle": "On obtient une fraction égale en multipliant (ou en divisant) le numérateur et le dénominateur par un même nombre non nul. Ajouter ou soustraire un même nombre ne conserve pas l'égalité.",
+      "application": "On divise le numérateur et le dénominateur par 12 : 36/48 = (36 ÷ 12)/(48 ÷ 12) = 3/4."
+    },
+    {
+      "id": "fractions-003",
+      "notion": "frac-egales",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "À la taverne, Grimbold a coupé une tourte en 12 parts égales. Tu en as mangé 8. Quelle fraction simplifiée de la tourte as-tu mangée ?",
+      "choix": [
+        "2/3",
+        "1/3",
+        "3/2"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 8/12 = (4 × 2)/(4 × 3) = 2/3.",
+        "1/3 = 4/12, c'est la part qui reste, pas celle que tu as mangée.",
+        "3/2 est plus grand que 1 : tu aurais mangé plus d'une tourte entière ! Tu as inversé numérateur et dénominateur."
+      ],
+      "regle": "On obtient une fraction égale en multipliant (ou en divisant) le numérateur et le dénominateur par un même nombre non nul. Ajouter ou soustraire un même nombre ne conserve pas l'égalité.",
+      "application": "Tu as mangé 8/12 de la tourte, et 8/12 = (8 ÷ 4)/(12 ÷ 4) = 2/3."
+    },
+    {
+      "id": "fractions-004",
+      "notion": "frac-egales",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur l'ardoise de la taverne, Orla a effacé un nombre : 5/7 = ?/42. Quel nombre manque-t-il ?",
+      "choix": [
+        "30",
+        "40",
+        "35",
+        "6"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 7 × 6 = 42, donc on multiplie aussi 5 par 6 : 5 × 6 = 30.",
+        "40, c'est 5 + 35 : tu as ajouté 35 en haut comme en bas (7 + 35 = 42). Ajouter ne conserve pas l'égalité.",
+        "35, c'est 5 × 7. Il fallait multiplier 5 par le même nombre que 7, c'est-à-dire 6.",
+        "6 est le nombre par lequel on multiplie le dénominateur. Il faut encore multiplier le numérateur 5 par 6."
+      ],
+      "regle": "On obtient une fraction égale en multipliant (ou en divisant) le numérateur et le dénominateur par un même nombre non nul. Ajouter ou soustraire un même nombre ne conserve pas l'égalité.",
+      "application": "42 = 7 × 6, donc 5/7 = (5 × 6)/(7 × 6) = 30/42."
+    },
+    {
+      "id": "fractions-005",
+      "notion": "frac-egales",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "2/5 = 4/10",
+          "vrai": true,
+          "explication": "Vrai : on multiplie 2 et 5 par 2."
+        },
+        {
+          "texte": "3/7 = 4/8",
+          "vrai": false,
+          "explication": "Faux : on a ajouté 1 en haut et en bas. 3/7 ≈ 0,43 et 4/8 = 0,5."
+        },
+        {
+          "texte": "12/16 = 3/4",
+          "vrai": true,
+          "explication": "Vrai : on divise 12 et 16 par 4."
+        },
+        {
+          "texte": "10/4 = 5/2",
+          "vrai": true,
+          "explication": "Vrai : on divise 10 et 4 par 2."
+        },
+        {
+          "texte": "6/9 = 9/6",
+          "vrai": false,
+          "explication": "Faux : 6/9 est plus petit que 1, 9/6 est plus grand que 1."
+        },
+        {
+          "texte": "1/3 = 0,3",
+          "vrai": false,
+          "explication": "Faux : 1/3 = 0,333… ; 0,3 = 3/10."
+        },
+        {
+          "texte": "7/7 = 1",
+          "vrai": true,
+          "explication": "Vrai : 7 ÷ 7 = 1."
+        },
+        {
+          "texte": "20/30 = 2/3",
+          "vrai": true,
+          "explication": "Vrai : on divise 20 et 30 par 10."
+        },
+        {
+          "texte": "5/8 = 10/24",
+          "vrai": false,
+          "explication": "Faux : 5 a été multiplié par 2 et 8 par 3. 5/8 = 10/16."
+        }
+      ],
+      "regle": "On obtient une fraction égale en multipliant (ou en divisant) le numérateur et le dénominateur par un même nombre non nul. Ajouter ou soustraire un même nombre ne conserve pas l'égalité."
+    },
+    {
+      "id": "fractions-006",
+      "notion": "frac-egales",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai voulu savoir si les fioles marquées 12/18 et 18/24 contiennent la même quantité. Où est mon erreur ?",
+      "lignes": [
+        "12/18 = (6 × 2)/(6 × 3) = 2/3",
+        "18/24 = (18 − 6)/(24 − 6) = 12/18",
+        "Donc 18/24 = 12/18 = 2/3.",
+        "Les deux fioles contiennent la même quantité."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : on simplifie par 6.",
+        "C'est là ! Soustraire 6 en haut et en bas ne donne pas une fraction égale. Il faut diviser : 18/24 = (6 × 3)/(6 × 4) = 3/4.",
+        "Cette ligne découle de l'erreur précédente : en fait 18/24 = 3/4, qui n'est pas égal à 2/3.",
+        "Cette conclusion découle de l'erreur : 2/3 = 8/12 et 3/4 = 9/12, donc la fiole 18/24 contient un peu plus."
+      ],
+      "regle": "On obtient une fraction égale en multipliant (ou en divisant) le numérateur et le dénominateur par un même nombre non nul. Ajouter ou soustraire un même nombre ne conserve pas l'égalité.",
+      "application": "12/18 = 2/3 et 18/24 = 3/4. Or 2/3 ≠ 3/4 : les fioles ne contiennent pas la même quantité."
+    },
+    {
+      "id": "fractions-007",
+      "notion": "frac-comparer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Compare 5/8 et 7/12.",
+      "choix": [
+        "5/8 > 7/12",
+        "5/8 < 7/12",
+        "5/8 = 7/12"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : avec le dénominateur 24, 5/8 = 15/24 et 7/12 = 14/24. Or 15 > 14.",
+        "Tu as comparé les numérateurs 5 et 7 sans tenir compte des dénominateurs. Il faut d'abord un dénominateur commun : 15/24 et 14/24.",
+        "Ces fractions ne sont pas égales : 5/8 = 15/24 et 7/12 = 14/24."
+      ],
+      "regle": "Pour comparer des fractions, on les écrit avec le même dénominateur (positif) : la plus grande est celle qui a le plus grand numérateur.",
+      "application": "24 est un multiple de 8 et de 12 : 5/8 = 15/24 et 7/12 = 14/24. Comme 15 > 14, 5/8 > 7/12."
+    },
+    {
+      "id": "fractions-008",
+      "notion": "frac-comparer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Trois fioles de potion sont remplies : la fiole A aux 2/3, la fiole B aux 3/5 et la fiole C aux 7/10. Laquelle est la plus remplie ?",
+      "choix": [
+        "La fiole A",
+        "La fiole B",
+        "La fiole C"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "2/3 = 20/30, alors que 7/10 = 21/30 : la fiole C est un peu plus remplie.",
+        "3/5 = 18/30 : c'est la moins remplie des trois.",
+        "Oui : avec le dénominateur 30, A = 20/30, B = 18/30 et C = 21/30. C l'emporte."
+      ],
+      "regle": "Pour comparer des fractions, on les écrit avec le même dénominateur (positif) : la plus grande est celle qui a le plus grand numérateur.",
+      "application": "2/3 = 20/30, 3/5 = 18/30 et 7/10 = 21/30. Le plus grand numérateur est 21 : la fiole C est la plus remplie."
+    },
+    {
+      "id": "fractions-009",
+      "notion": "frac-comparer",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle fraction est comprise entre 1/2 et 3/4 ?",
+      "choix": [
+        "3/8",
+        "5/8",
+        "7/8",
+        "4/5"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "3/8 est plus petit que 1/2 = 4/8.",
+        "Oui : 1/2 = 4/8 et 3/4 = 6/8, et 4/8 < 5/8 < 6/8.",
+        "7/8 est plus grand que 3/4 = 6/8.",
+        "4/5 = 0,8, plus grand que 3/4 = 0,75."
+      ],
+      "regle": "Pour comparer des fractions, on les écrit avec le même dénominateur (positif) : la plus grande est celle qui a le plus grand numérateur.",
+      "application": "Avec le dénominateur 8 : 1/2 = 4/8 et 3/4 = 6/8. 5/8 est entre les deux."
+    },
+    {
+      "id": "fractions-010",
+      "notion": "frac-comparer",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold propose trois parchemins, marqués 9/8, 8/9 et 7/7. Lequel représente un nombre strictement supérieur à 1 ?",
+      "choix": [
+        "9/8",
+        "8/9",
+        "7/7"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le numérateur 9 est plus grand que le dénominateur 8, donc 9/8 > 1.",
+        "Le numérateur 8 est plus petit que le dénominateur 9 : 8/9 < 1.",
+        "7/7 = 1 exactement : il n'est pas strictement supérieur à 1."
+      ],
+      "regle": "Une fraction à numérateur et dénominateur positifs est supérieure à 1 quand le numérateur est plus grand que le dénominateur, égale à 1 quand ils sont égaux, inférieure à 1 sinon.",
+      "application": "9 > 8, donc 9/8 > 1 ; 8 < 9, donc 8/9 < 1 ; 7/7 = 1."
+    },
+    {
+      "id": "fractions-011",
+      "notion": "frac-comparer",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Range ces fioles de la moins remplie à la plus remplie : 1/2, 2/3, 1/3, 3/4, 5/12.",
+      "elements": [
+        "1/3",
+        "5/12",
+        "1/2",
+        "2/3",
+        "3/4"
+      ],
+      "explication": "Avec le dénominateur 12 : 1/3 = 4/12, 5/12, 1/2 = 6/12, 2/3 = 8/12 et 3/4 = 9/12. On range les numérateurs : 4 < 5 < 6 < 8 < 9.",
+      "regle": "Pour comparer des fractions, on les écrit avec le même dénominateur (positif) : la plus grande est celle qui a le plus grand numérateur.",
+      "application": "4/12 < 5/12 < 6/12 < 8/12 < 9/12, donc 1/3 < 5/12 < 1/2 < 2/3 < 3/4."
+    },
+    {
+      "id": "fractions-012",
+      "notion": "frac-comparer",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "3/7 < 5/7",
+          "vrai": true,
+          "explication": "Vrai : même dénominateur, 3 < 5."
+        },
+        {
+          "texte": "1/5 > 1/3",
+          "vrai": false,
+          "explication": "Faux : un tiers est une part plus grande qu'un cinquième. 1/5 < 1/3."
+        },
+        {
+          "texte": "2/3 > 3/5",
+          "vrai": true,
+          "explication": "Vrai : 2/3 = 10/15 et 3/5 = 9/15."
+        },
+        {
+          "texte": "5/4 < 1",
+          "vrai": false,
+          "explication": "Faux : 5 > 4, donc 5/4 > 1."
+        },
+        {
+          "texte": "3/10 = 0,3",
+          "vrai": true,
+          "explication": "Vrai : trois dixièmes."
+        },
+        {
+          "texte": "7/8 < 3/4",
+          "vrai": false,
+          "explication": "Faux : 3/4 = 6/8, et 7/8 > 6/8."
+        },
+        {
+          "texte": "1/2 > 0,45",
+          "vrai": true,
+          "explication": "Vrai : 1/2 = 0,5 et 0,5 > 0,45."
+        },
+        {
+          "texte": "4/9 > 1/2",
+          "vrai": false,
+          "explication": "Faux : 4/9 = 8/18 et 1/2 = 9/18, donc 4/9 < 1/2."
+        }
+      ],
+      "regle": "Pour comparer des fractions, on les écrit avec le même dénominateur (positif) : la plus grande est celle qui a le plus grand numérateur."
+    },
+    {
+      "id": "fractions-013",
+      "notion": "frac-addition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule 2/3 + 1/6.",
+      "choix": [
+        "3/9",
+        "3/6",
+        "5/6"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "3/9, c'est (2 + 1)/(3 + 6) : on n'additionne jamais les dénominateurs.",
+        "Tu as gardé le dénominateur 6 sans transformer 2/3. Or 2/3 = 4/6.",
+        "Oui : 2/3 = 4/6, donc 4/6 + 1/6 = 5/6."
+      ],
+      "regle": "Pour additionner ou soustraire des fractions, on les écrit avec un même dénominateur, puis on additionne (ou soustrait) les numérateurs en gardant ce dénominateur.",
+      "application": "6 est un multiple de 3 : 2/3 = 4/6, puis 4/6 + 1/6 = 5/6."
+    },
+    {
+      "id": "fractions-014",
+      "notion": "frac-addition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule 3/4 − 5/6.",
+      "choix": [
+        "1/12",
+        "−1/12",
+        "1"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le calcul 10 − 9 est dans le mauvais sens : on fait 9/12 − 10/12, et 9 − 10 = −1.",
+        "Oui : 3/4 = 9/12 et 5/6 = 10/12, donc 9/12 − 10/12 = −1/12.",
+        "1 vient de (3 − 5)/(4 − 6) = (−2)/(−2) : on ne soustrait jamais les dénominateurs."
+      ],
+      "regle": "Pour additionner ou soustraire des fractions, on les écrit avec un même dénominateur, puis on additionne (ou soustrait) les numérateurs en gardant ce dénominateur.",
+      "application": "Dénominateur commun 12 : 3/4 − 5/6 = 9/12 − 10/12 = −1/12."
+    },
+    {
+      "id": "fractions-015",
+      "notion": "frac-addition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold a vendu 1/4 de son stock de potions le matin et 2/5 l'après-midi. Quelle fraction du stock lui reste-t-il ?",
+      "choix": [
+        "7/20",
+        "13/20",
+        "2/3"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 1/4 + 2/5 = 5/20 + 8/20 = 13/20 vendus, et 1 − 13/20 = 20/20 − 13/20 = 7/20.",
+        "13/20, c'est la fraction vendue. La question porte sur ce qui reste.",
+        "2/3 vient de 1/4 + 2/5 calculé en 3/9 (en additionnant numérateurs et dénominateurs), puis 1 − 3/9 = 6/9 = 2/3. L'addition de départ est fausse."
+      ],
+      "regle": "Pour additionner ou soustraire des fractions, on les écrit avec un même dénominateur, puis on additionne (ou soustrait) les numérateurs en gardant ce dénominateur.",
+      "application": "Vendu : 1/4 + 2/5 = 5/20 + 8/20 = 13/20. Reste : 1 − 13/20 = 7/20."
+    },
+    {
+      "id": "fractions-016",
+      "notion": "frac-addition",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'avais 2 gourdes pleines et j'ai bu les 3/5 d'une gourde. Pour savoir combien de gourdes il me reste, j'ai calculé 2 − 3/5. Où est mon erreur ?",
+      "lignes": [
+        "2 − 3/5 = 2/1 − 3/5",
+        "= (2 − 3)/(1 − 5)",
+        "= (−1)/(−4) = 1/4",
+        "Résultat : 2 − 3/5 = 1/4"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : 2 = 2/1.",
+        "C'est là ! On ne soustrait pas les dénominateurs. Il faut un dénominateur commun : 2/1 = 10/5, donc 10/5 − 3/5 = 7/5.",
+        "Le calcul est juste en lui-même, mais il découle de l'erreur précédente.",
+        "Ce résultat découle de l'erreur : le bon résultat est 7/5. D'ailleurs, 2 − 3/5 est plus grand que 1, alors que 1/4 est plus petit que 1."
+      ],
+      "regle": "Pour additionner ou soustraire des fractions, on les écrit avec un même dénominateur, puis on additionne (ou soustrait) les numérateurs en gardant ce dénominateur.",
+      "application": "2 − 3/5 = 10/5 − 3/5 = 7/5."
+    },
+    {
+      "id": "fractions-017",
+      "notion": "frac-addition",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Orla vérifie les recettes du grimoire. Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "1/7 + 3/7 = 4/7",
+          "vrai": true,
+          "explication": "Vrai : même dénominateur, on additionne les numérateurs."
+        },
+        {
+          "texte": "1/2 + 1/3 = 2/5",
+          "vrai": false,
+          "explication": "Faux : 1/2 + 1/3 = 3/6 + 2/6 = 5/6."
+        },
+        {
+          "texte": "3/4 − 1/4 = 1/2",
+          "vrai": true,
+          "explication": "Vrai : 2/4 = 1/2."
+        },
+        {
+          "texte": "1 + 1/5 = 6/5",
+          "vrai": true,
+          "explication": "Vrai : 1 = 5/5, et 5/5 + 1/5 = 6/5."
+        },
+        {
+          "texte": "5/6 − 1/3 = 4/3",
+          "vrai": false,
+          "explication": "Faux : 5/6 − 2/6 = 3/6 = 1/2."
+        },
+        {
+          "texte": "2/9 + 2/9 = 4/18",
+          "vrai": false,
+          "explication": "Faux : on garde le dénominateur, 2/9 + 2/9 = 4/9."
+        },
+        {
+          "texte": "1/4 + 1/8 = 3/8",
+          "vrai": true,
+          "explication": "Vrai : 2/8 + 1/8 = 3/8."
+        },
+        {
+          "texte": "1 − 2/3 = 1/3",
+          "vrai": true,
+          "explication": "Vrai : 3/3 − 2/3 = 1/3."
+        },
+        {
+          "texte": "3/10 + 1/5 = 4/15",
+          "vrai": false,
+          "explication": "Faux : 3/10 + 2/10 = 5/10 = 1/2."
+        }
+      ],
+      "regle": "Pour additionner ou soustraire des fractions, on les écrit avec un même dénominateur, puis on additionne (ou soustrait) les numérateurs en gardant ce dénominateur."
+    },
+    {
+      "id": "fractions-018",
+      "notion": "frac-addition",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes du calcul de 5/6 − 3/4.",
+      "elements": [
+        "Je cherche un dénominateur commun : 12 est un multiple de 6 et de 4.",
+        "5/6 = 10/12 et 3/4 = 9/12.",
+        "5/6 − 3/4 = 10/12 − 9/12",
+        "= 1/12"
+      ],
+      "explication": "On choisit d'abord le dénominateur commun, on transforme chaque fraction, puis on soustrait les numérateurs.",
+      "regle": "Pour additionner ou soustraire des fractions, on les écrit avec un même dénominateur, puis on additionne (ou soustrait) les numérateurs en gardant ce dénominateur.",
+      "application": "5/6 − 3/4 = 10/12 − 9/12 = 1/12."
+    },
+    {
+      "id": "fractions-019",
+      "notion": "frac-multiplication",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule 2/3 × 9/4 et simplifie.",
+      "choix": [
+        "3/2",
+        "11/7",
+        "8/27"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : (2 × 9)/(3 × 4) = 18/12 = 3/2.",
+        "11/7, c'est (2 + 9)/(3 + 4) : pour multiplier, on multiplie les numérateurs et les dénominateurs.",
+        "8/27 = 2/3 × 4/9 : tu as inversé la deuxième fraction, comme pour une division. Ici, on multiplie directement."
+      ],
+      "regle": "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Prendre une fraction d'une quantité, c'est multiplier cette quantité par la fraction.",
+      "application": "2/3 × 9/4 = 18/12 = 3/2."
+    },
+    {
+      "id": "fractions-020",
+      "notion": "frac-multiplication",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold a 120 écus. Il donne les 3/5 de sa fortune à la guilde des marchands. Combien d'écus donne-t-il ?",
+      "choix": [
+        "48 écus",
+        "72 écus",
+        "200 écus"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "48 écus, c'est ce qui lui reste (les 2/5), pas ce qu'il donne.",
+        "Oui : 3/5 × 120 = (120 ÷ 5) × 3 = 24 × 3 = 72 écus.",
+        "200, c'est 120 ÷ 3 × 5 : tu as divisé par le numérateur et multiplié par le dénominateur, à l'envers."
+      ],
+      "regle": "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Prendre une fraction d'une quantité, c'est multiplier cette quantité par la fraction.",
+      "application": "Les 3/5 de 120 : 3/5 × 120 = 360/5 = 72 écus."
+    },
+    {
+      "id": "fractions-021",
+      "notion": "frac-multiplication",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule 5 × 3/7.",
+      "choix": [
+        "15/35",
+        "15/7",
+        "8/7"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "15/35 = 3/7 : tu as multiplié le numérateur et le dénominateur par 5, ce qui donne une fraction égale, pas le produit.",
+        "Oui : 5 × 3/7 = (5 × 3)/7 = 15/7.",
+        "8/7 vient de (5 + 3)/7 : tu as additionné au lieu de multiplier."
+      ],
+      "regle": "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Prendre une fraction d'une quantité, c'est multiplier cette quantité par la fraction.",
+      "application": "5 × 3/7 = (5 × 3)/7 = 15/7."
+    },
+    {
+      "id": "fractions-022",
+      "notion": "frac-multiplication",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Dans la taverne, 2/3 des clients sont des aventuriers, et 3/4 de ces aventuriers sont des mages. J'ai calculé la fraction des clients qui sont des mages. Où est mon erreur ?",
+      "lignes": [
+        "Je cherche les 3/4 des 2/3 des clients.",
+        "Prendre une fraction d'une quantité, c'est multiplier : 3/4 × 2/3.",
+        "3/4 × 2/3 = (3 + 2)/(4 + 3) = 5/7",
+        "Donc 5/7 des clients sont des mages."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : les mages sont une partie des aventuriers.",
+        "Cette ligne est juste : « les 3/4 de » se traduit par une multiplication.",
+        "C'est là ! Pour multiplier, on multiplie les numérateurs et les dénominateurs : (3 × 2)/(4 × 3) = 6/12 = 1/2.",
+        "Cette conclusion découle de l'erreur : la moitié des clients sont des mages."
+      ],
+      "regle": "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Prendre une fraction d'une quantité, c'est multiplier cette quantité par la fraction.",
+      "application": "3/4 × 2/3 = 6/12 = 1/2 : la moitié des clients sont des mages."
+    },
+    {
+      "id": "fractions-023",
+      "notion": "frac-multiplication",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes du calcul de 4/15 × 25/8 en simplifiant avant de multiplier.",
+      "elements": [
+        "4/15 × 25/8",
+        "= (4 × 25)/(15 × 8)",
+        "= (4 × 5 × 5)/(3 × 5 × 4 × 2)",
+        "= 5/(3 × 2)",
+        "= 5/6"
+      ],
+      "explication": "On écrit une seule fraction, on décompose pour faire apparaître les facteurs communs (4 et 5), on les simplifie, puis on termine le calcul.",
+      "regle": "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Prendre une fraction d'une quantité, c'est multiplier cette quantité par la fraction.",
+      "application": "4/15 × 25/8 = (4 × 5 × 5)/(3 × 5 × 4 × 2) = 5/6."
+    },
+    {
+      "id": "fractions-024",
+      "notion": "frac-division",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel est l'inverse de 3/7 ?",
+      "choix": [
+        "7/3",
+        "−3/7",
+        "−7/3"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 3/7 × 7/3 = 21/21 = 1.",
+        "−3/7 est l'opposé de 3/7 : leur somme vaut 0, pas leur produit 1.",
+        "On inverse numérateur et dénominateur sans changer le signe : 3/7 × (−7/3) = −1, pas 1."
+      ],
+      "regle": "L'inverse de a/b (a et b non nuls) est b/a : leur produit vaut 1. Diviser par une fraction non nulle, c'est multiplier par son inverse.",
+      "application": "L'inverse de 3/7 est 7/3, car 3/7 × 7/3 = 1."
+    },
+    {
+      "id": "fractions-025",
+      "notion": "frac-division",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Calcule 5/6 ÷ 2/3 et simplifie.",
+      "choix": [
+        "5/9",
+        "4/5",
+        "5/4"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "5/9, c'est 5/6 × 2/3 = 10/18 : tu as multiplié sans inverser la deuxième fraction.",
+        "4/5, c'est 6/5 × 2/3 : tu as inversé la première fraction au lieu de la seconde.",
+        "Oui : 5/6 × 3/2 = 15/12 = 5/4."
+      ],
+      "regle": "L'inverse de a/b (a et b non nuls) est b/a : leur produit vaut 1. Diviser par une fraction non nulle, c'est multiplier par son inverse.",
+      "application": "5/6 ÷ 2/3 = 5/6 × 3/2 = 15/12 = 5/4."
+    },
+    {
+      "id": "fractions-026",
+      "notion": "frac-division",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une fiole contient 3/4 de litre de potion de soin. Une dose fait 1/8 de litre. Combien de doses peux-tu verser ?",
+      "choix": [
+        "6",
+        "3/32",
+        "32/3"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 3/4 ÷ 1/8 = 3/4 × 8 = 24/4 = 6 doses.",
+        "3/32, c'est 3/4 × 1/8 : tu as multiplié au lieu de diviser. On cherche combien de fois 1/8 tient dans 3/4.",
+        "32/3, c'est 4/3 × 8 : tu as inversé 3/4 en plus de 1/8. On n'inverse que le diviseur."
+      ],
+      "regle": "L'inverse de a/b (a et b non nuls) est b/a : leur produit vaut 1. Diviser par une fraction non nulle, c'est multiplier par son inverse.",
+      "application": "Nombre de doses = 3/4 ÷ 1/8 = 3/4 × 8/1 = 24/4 = 6."
+    },
+    {
+      "id": "fractions-027",
+      "notion": "frac-division",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai calculé 2/9 ÷ 4. Où est mon erreur ?",
+      "lignes": [
+        "Diviser par 4, c'est multiplier par l'inverse de 4.",
+        "L'inverse de 4 est −4.",
+        "2/9 ÷ 4 = 2/9 × (−4) = −8/9"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : diviser par un nombre non nul, c'est multiplier par son inverse.",
+        "C'est là ! −4 est l'opposé de 4. L'inverse de 4 est 1/4, car 4 × 1/4 = 1.",
+        "Cette ligne découle de l'erreur : le bon calcul est 2/9 × 1/4 = 2/36 = 1/18."
+      ],
+      "regle": "L'inverse de a/b (a et b non nuls) est b/a : leur produit vaut 1. Diviser par une fraction non nulle, c'est multiplier par son inverse.",
+      "application": "2/9 ÷ 4 = 2/9 × 1/4 = 2/36 = 1/18."
+    },
+    {
+      "id": "fractions-028",
+      "notion": "frac-division",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Grimbold teste tes connaissances avant de te vendre un sort. Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "L'inverse de 5 est 1/5.",
+          "vrai": true,
+          "explication": "Vrai : 5 × 1/5 = 1."
+        },
+        {
+          "texte": "L'inverse de 2/9 est 9/2.",
+          "vrai": true,
+          "explication": "Vrai : 2/9 × 9/2 = 1."
+        },
+        {
+          "texte": "L'inverse de 1/3 est −1/3.",
+          "vrai": false,
+          "explication": "Faux : −1/3 est l'opposé. L'inverse de 1/3 est 3."
+        },
+        {
+          "texte": "0 n'a pas d'inverse.",
+          "vrai": true,
+          "explication": "Vrai : aucun nombre multiplié par 0 ne donne 1."
+        },
+        {
+          "texte": "1/2 ÷ 1/4 = 2",
+          "vrai": true,
+          "explication": "Vrai : 1/2 × 4 = 2."
+        },
+        {
+          "texte": "3 ÷ 1/2 = 3/2",
+          "vrai": false,
+          "explication": "Faux : 3 ÷ 1/2 = 3 × 2 = 6."
+        },
+        {
+          "texte": "2/5 ÷ 2/5 = 1",
+          "vrai": true,
+          "explication": "Vrai : un nombre non nul divisé par lui-même donne 1."
+        },
+        {
+          "texte": "1/3 ÷ 2 = 2/3",
+          "vrai": false,
+          "explication": "Faux : 1/3 × 1/2 = 1/6."
+        },
+        {
+          "texte": "Diviser par 1/10, c'est multiplier par 10.",
+          "vrai": true,
+          "explication": "Vrai : l'inverse de 1/10 est 10."
+        },
+        {
+          "texte": "4/7 ÷ 2 = 8/7",
+          "vrai": false,
+          "explication": "Faux : 4/7 × 1/2 = 4/14 = 2/7."
+        }
+      ],
+      "regle": "L'inverse de a/b (a et b non nuls) est b/a : leur produit vaut 1. Diviser par une fraction non nulle, c'est multiplier par son inverse."
+    }
+  ]
+}

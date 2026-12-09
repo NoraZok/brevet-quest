@@ -1,0 +1,700 @@
+{
+  "zone": "maths-arithmetique",
+  "questions": [
+    {
+      "id": "arithmetique-001",
+      "notion": "arith-multiples",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces nombres est divisible par 3 ?",
+      "choix": [
+        "1 024",
+        "1 245",
+        "2 222",
+        "3 001"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "1 + 0 + 2 + 4 = 7, qui n'est pas divisible par 3.",
+        "Oui : 1 + 2 + 4 + 5 = 12, et 12 est divisible par 3. D'ailleurs 1 245 = 3 × 415.",
+        "2 + 2 + 2 + 2 = 8, qui n'est pas divisible par 3.",
+        "3 + 0 + 0 + 1 = 4 : ce n'est pas parce qu'il commence par 3 qu'il est divisible par 3."
+      ],
+      "regle": "a est un multiple de b (et b un diviseur de a) quand a = b × k avec k entier. Critères : divisible par 2 si le chiffre des unités est pair ; par 5 s'il se termine par 0 ou 5 ; par 10 s'il se termine par 0 ; par 3 (ou par 9) si la somme de ses chiffres est divisible par 3 (ou par 9).",
+      "application": "La somme des chiffres de 1 245 est 12, divisible par 3 : 1 245 est divisible par 3."
+    },
+    {
+      "id": "arithmetique-002",
+      "notion": "arith-multiples",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces nombres est un diviseur de 84 ?",
+      "choix": [
+        "8",
+        "9",
+        "12",
+        "16"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "84 = 8 × 10 + 4 : il reste 4, donc 8 ne divise pas 84.",
+        "8 + 4 = 12 n'est pas divisible par 9, donc 84 n'est pas divisible par 9.",
+        "Oui : 84 = 12 × 7.",
+        "84 = 16 × 5 + 4 : il reste 4, donc 16 ne divise pas 84."
+      ],
+      "regle": "a est un multiple de b (et b un diviseur de a) quand a = b × k avec k entier. Critères : divisible par 2 si le chiffre des unités est pair ; par 5 s'il se termine par 0 ou 5 ; par 10 s'il se termine par 0 ; par 3 (ou par 9) si la somme de ses chiffres est divisible par 3 (ou par 9).",
+      "application": "84 ÷ 12 = 7 sans reste, donc 12 est un diviseur de 84."
+    },
+    {
+      "id": "arithmetique-003",
+      "notion": "arith-multiples",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold reçoit 7 965 écus. Il veut les répartir exactement en piles égales. Parmi 2, 3, 5, 9 et 10, quels nombres de piles sont possibles ?",
+      "choix": [
+        "3, 5 et 9",
+        "2, 3 et 5",
+        "5 seulement",
+        "3 et 9 seulement"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 7 965 se termine par 5 (divisible par 5), et 7 + 9 + 6 + 5 = 27, divisible par 3 et par 9.",
+        "7 965 est impair : il n'est pas divisible par 2.",
+        "Il manque 3 et 9 : la somme des chiffres, 27, est divisible par 3 et par 9.",
+        "Il manque 5 : 7 965 se termine par 5."
+      ],
+      "regle": "a est un multiple de b (et b un diviseur de a) quand a = b × k avec k entier. Critères : divisible par 2 si le chiffre des unités est pair ; par 5 s'il se termine par 0 ou 5 ; par 10 s'il se termine par 0 ; par 3 (ou par 9) si la somme de ses chiffres est divisible par 3 (ou par 9).",
+      "application": "Terminé par 5 : divisible par 5, pas par 2 ni par 10. Somme des chiffres 27 : divisible par 3 et par 9."
+    },
+    {
+      "id": "arithmetique-004",
+      "notion": "arith-multiples",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "35 est un multiple de 7.",
+          "vrai": true,
+          "explication": "Vrai : 35 = 7 × 5."
+        },
+        {
+          "texte": "6 est un diviseur de 3.",
+          "vrai": false,
+          "explication": "Faux : c'est l'inverse, 3 est un diviseur de 6."
+        },
+        {
+          "texte": "1 245 est divisible par 5.",
+          "vrai": true,
+          "explication": "Vrai : il se termine par 5."
+        },
+        {
+          "texte": "Tout nombre pair est divisible par 4.",
+          "vrai": false,
+          "explication": "Faux : 6 est pair, mais 6 n'est pas divisible par 4."
+        },
+        {
+          "texte": "321 est divisible par 3.",
+          "vrai": true,
+          "explication": "Vrai : 3 + 2 + 1 = 6, divisible par 3."
+        },
+        {
+          "texte": "4 012 est divisible par 9.",
+          "vrai": false,
+          "explication": "Faux : 4 + 0 + 1 + 2 = 7, pas divisible par 9."
+        },
+        {
+          "texte": "1 est un diviseur de tous les entiers.",
+          "vrai": true,
+          "explication": "Vrai : n = 1 × n."
+        },
+        {
+          "texte": "730 est divisible par 10.",
+          "vrai": true,
+          "explication": "Vrai : il se termine par 0."
+        },
+        {
+          "texte": "15 est un diviseur de 50.",
+          "vrai": false,
+          "explication": "Faux : 50 = 15 × 3 + 5, il reste 5."
+        }
+      ],
+      "regle": "a est un multiple de b (et b un diviseur de a) quand a = b × k avec k entier. Critères : divisible par 2 si le chiffre des unités est pair ; par 5 s'il se termine par 0 ou 5 ; par 10 s'il se termine par 0 ; par 3 (ou par 9) si la somme de ses chiffres est divisible par 3 (ou par 9)."
+    },
+    {
+      "id": "arithmetique-005",
+      "notion": "arith-multiples",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le code du coffre de la mine est un multiple de 7 compris entre 100 et 110. Quel est-il ?",
+      "choix": [
+        "102",
+        "105",
+        "107",
+        "108"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "102 = 7 × 14 + 4 : il reste 4.",
+        "Oui : 105 = 7 × 15.",
+        "107 = 7 × 15 + 2 : il reste 2.",
+        "108 = 7 × 15 + 3 : il reste 3."
+      ],
+      "regle": "a est un multiple de b (et b un diviseur de a) quand a = b × k avec k entier. Critères : divisible par 2 si le chiffre des unités est pair ; par 5 s'il se termine par 0 ou 5 ; par 10 s'il se termine par 0 ; par 3 (ou par 9) si la somme de ses chiffres est divisible par 3 (ou par 9).",
+      "application": "7 × 14 = 98 et 7 × 15 = 105 : le seul multiple de 7 entre 100 et 110 est 105."
+    },
+    {
+      "id": "arithmetique-006",
+      "notion": "arith-multiples",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai vérifié si 2 538 pépites peuvent se partager en 2, en 5 ou en 9 sacs égaux. Où est mon erreur ?",
+      "lignes": [
+        "2 538 se termine par 8, donc il est divisible par 2.",
+        "Il ne se termine ni par 0 ni par 5, donc il n'est pas divisible par 5.",
+        "La somme de ses chiffres est 2 + 5 + 3 + 8 = 18.",
+        "18 n'est pas divisible par 9, donc 2 538 n'est pas divisible par 9."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : 8 est pair.",
+        "Cette ligne est juste : c'est le critère de divisibilité par 5.",
+        "Cette ligne est juste : 2 + 5 + 3 + 8 = 18.",
+        "C'est là ! 18 = 9 × 2 est divisible par 9, donc 2 538 est divisible par 9 : 2 538 = 9 × 282."
+      ],
+      "regle": "a est un multiple de b (et b un diviseur de a) quand a = b × k avec k entier. Critères : divisible par 2 si le chiffre des unités est pair ; par 5 s'il se termine par 0 ou 5 ; par 10 s'il se termine par 0 ; par 3 (ou par 9) si la somme de ses chiffres est divisible par 3 (ou par 9).",
+      "application": "La somme des chiffres vaut 18, divisible par 9 : on peut faire 9 sacs de 282 pépites."
+    },
+    {
+      "id": "arithmetique-007",
+      "notion": "arith-premiers",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Lequel de ces nombres est premier ?",
+      "choix": [
+        "37",
+        "39",
+        "51",
+        "57"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 37 n'est divisible ni par 2, ni par 3, ni par 5 ; et 7² = 49 dépasse 37, donc inutile d'aller plus loin. Ses seuls diviseurs sont 1 et 37.",
+        "39 = 3 × 13 : il n'est pas premier.",
+        "51 = 3 × 17 : il n'est pas premier (5 + 1 = 6, divisible par 3).",
+        "57 = 3 × 19 : il n'est pas premier (5 + 7 = 12, divisible par 3)."
+      ],
+      "regle": "Un nombre premier est un entier qui a exactement deux diviseurs : 1 et lui-même. 1 n'est pas premier. Les nombres premiers inférieurs à 30 sont 2, 3, 5, 7, 11, 13, 17, 19, 23 et 29.",
+      "application": "37 n'a que deux diviseurs, 1 et 37 : il est premier."
+    },
+    {
+      "id": "arithmetique-008",
+      "notion": "arith-premiers",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien y a-t-il de nombres premiers inférieurs à 20 ?",
+      "choix": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as sans doute oublié 2 : c'est le seul nombre premier pair.",
+        "Oui : 2, 3, 5, 7, 11, 13, 17 et 19.",
+        "Tu as dû compter 1, qui n'est pas premier : il n'a qu'un seul diviseur.",
+        "10, c'est le nombre d'impairs de 1 à 19. Mais 1, 9 et 15 ne sont pas premiers, et 2 l'est."
+      ],
+      "regle": "Un nombre premier est un entier qui a exactement deux diviseurs : 1 et lui-même. 1 n'est pas premier. Les nombres premiers inférieurs à 30 sont 2, 3, 5, 7, 11, 13, 17, 19, 23 et 29.",
+      "application": "Les nombres premiers inférieurs à 20 sont 2, 3, 5, 7, 11, 13, 17 et 19 : il y en a 8."
+    },
+    {
+      "id": "arithmetique-009",
+      "notion": "arith-premiers",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Quatre portes ferment la galerie. Seule celle qui porte un nombre premier s'ouvre : 87, 89, 91 ou 93. Laquelle choisis-tu ?",
+      "choix": [
+        "87",
+        "89",
+        "91",
+        "93"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "87 = 3 × 29 (8 + 7 = 15, divisible par 3).",
+        "Oui : 89 n'est divisible ni par 2, ni par 3, ni par 5, ni par 7 ; et 11² = 121 dépasse 89. Il est premier.",
+        "91 = 7 × 13 : piège classique, il a l'air premier mais ne l'est pas.",
+        "93 = 3 × 31 (9 + 3 = 12, divisible par 3)."
+      ],
+      "regle": "Un nombre premier est un entier qui a exactement deux diviseurs : 1 et lui-même. 1 n'est pas premier. Les nombres premiers inférieurs à 30 sont 2, 3, 5, 7, 11, 13, 17, 19, 23 et 29.",
+      "application": "89 n'a que deux diviseurs, 1 et 89 : c'est la bonne porte."
+    },
+    {
+      "id": "arithmetique-010",
+      "notion": "arith-premiers",
+      "format": "eclair",
+      "habillage": true,
+      "enonce": "Les mineurs gravent des nombres sur les parois. Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "2 est un nombre premier.",
+          "vrai": true,
+          "explication": "Vrai : ses seuls diviseurs sont 1 et 2. C'est le seul premier pair."
+        },
+        {
+          "texte": "1 est un nombre premier.",
+          "vrai": false,
+          "explication": "Faux : 1 n'a qu'un seul diviseur."
+        },
+        {
+          "texte": "9 est un nombre premier.",
+          "vrai": false,
+          "explication": "Faux : 9 = 3 × 3."
+        },
+        {
+          "texte": "Tout nombre premier est impair.",
+          "vrai": false,
+          "explication": "Faux : 2 est premier et pair."
+        },
+        {
+          "texte": "23 est un nombre premier.",
+          "vrai": true,
+          "explication": "Vrai : ses seuls diviseurs sont 1 et 23."
+        },
+        {
+          "texte": "51 est un nombre premier.",
+          "vrai": false,
+          "explication": "Faux : 51 = 3 × 17."
+        },
+        {
+          "texte": "Un nombre premier a exactement deux diviseurs.",
+          "vrai": true,
+          "explication": "Vrai : 1 et lui-même."
+        },
+        {
+          "texte": "97 est un nombre premier.",
+          "vrai": true,
+          "explication": "Vrai : il n'est divisible ni par 2, ni par 3, ni par 5, ni par 7."
+        },
+        {
+          "texte": "27 est un nombre premier.",
+          "vrai": false,
+          "explication": "Faux : 27 = 3 × 9."
+        }
+      ],
+      "regle": "Un nombre premier est un entier qui a exactement deux diviseurs : 1 et lui-même. 1 n'est pas premier. Les nombres premiers inférieurs à 30 sont 2, 3, 5, 7, 11, 13, 17, 19, 23 et 29."
+    },
+    {
+      "id": "arithmetique-011",
+      "notion": "arith-premiers",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "J'ai testé si 119 est un nombre premier. Où est mon erreur ?",
+      "lignes": [
+        "119 est impair, donc il n'est pas divisible par 2.",
+        "1 + 1 + 9 = 11, qui n'est pas divisible par 3, donc 119 n'est pas divisible par 3.",
+        "119 ne se termine ni par 0 ni par 5, donc il n'est pas divisible par 5.",
+        "Il n'est divisible par aucun nombre, donc 119 est premier."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste.",
+        "Cette ligne est juste : c'est le critère de divisibilité par 3.",
+        "Cette ligne est juste : c'est le critère de divisibilité par 5.",
+        "C'est là ! Bram a oublié de tester 7 : 119 = 7 × 17. Il n'est donc pas premier."
+      ],
+      "regle": "Un nombre premier est un entier qui a exactement deux diviseurs : 1 et lui-même. 1 n'est pas premier. Les nombres premiers inférieurs à 30 sont 2, 3, 5, 7, 11, 13, 17, 19, 23 et 29.",
+      "application": "On teste les nombres premiers 2, 3, 5, 7… : 119 = 7 × 17, donc 119 n'est pas premier."
+    },
+    {
+      "id": "arithmetique-012",
+      "notion": "arith-decomposition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la décomposition de 60 en produit de facteurs premiers ?",
+      "choix": [
+        "4 × 3 × 5",
+        "2² × 3 × 5",
+        "2 × 3 × 10",
+        "2 × 30"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "4 × 3 × 5 = 60, mais 4 n'est pas premier : 4 = 2².",
+        "Oui : 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5, et 2, 3 et 5 sont premiers.",
+        "2 × 3 × 10 = 60, mais 10 n'est pas premier : 10 = 2 × 5.",
+        "2 × 30 = 60, mais 30 n'est pas premier : 30 = 2 × 3 × 5."
+      ],
+      "regle": "Tout entier supérieur ou égal à 2 se décompose en produit de facteurs premiers, et cette décomposition est unique (à l'ordre des facteurs près). On divise successivement par 2, 3, 5, 7… tant que c'est possible.",
+      "application": "60 = 2 × 30 = 2 × 2 × 15 = 2 × 2 × 3 × 5 = 2² × 3 × 5."
+    },
+    {
+      "id": "arithmetique-013",
+      "notion": "arith-decomposition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quel nombre a pour décomposition 2³ × 3² × 5 ?",
+      "choix": [
+        "180",
+        "120",
+        "360"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "180 vient de 6 × 6 × 5 : tu as calculé 2³ comme 2 × 3 et 3² comme 3 × 2.",
+        "120 = 2³ × 3 × 5 : tu as oublié l'exposant 2 sur le 3.",
+        "Oui : 2³ × 3² × 5 = 8 × 9 × 5 = 360."
+      ],
+      "regle": "Tout entier supérieur ou égal à 2 se décompose en produit de facteurs premiers, et cette décomposition est unique (à l'ordre des facteurs près). On divise successivement par 2, 3, 5, 7… tant que c'est possible.",
+      "application": "2³ = 8 et 3² = 9, donc 2³ × 3² × 5 = 8 × 9 × 5 = 360."
+    },
+    {
+      "id": "arithmetique-014",
+      "notion": "arith-decomposition",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes de la décomposition de 252 en produit de facteurs premiers.",
+      "elements": [
+        "252 = 2 × 126",
+        "252 = 2 × 2 × 63",
+        "252 = 2 × 2 × 3 × 21",
+        "252 = 2 × 2 × 3 × 3 × 7",
+        "252 = 2² × 3² × 7"
+      ],
+      "explication": "On divise par 2 tant que c'est possible (252, puis 126), puis par 3 (63, puis 21), et il reste 7, qui est premier. On regroupe enfin avec des puissances.",
+      "regle": "Tout entier supérieur ou égal à 2 se décompose en produit de facteurs premiers, et cette décomposition est unique (à l'ordre des facteurs près). On divise successivement par 2, 3, 5, 7… tant que c'est possible.",
+      "application": "252 = 2² × 3² × 7."
+    },
+    {
+      "id": "arithmetique-015",
+      "notion": "arith-decomposition",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "J'ai décomposé 150 pour ranger les gemmes en rangées. Où est mon erreur ?",
+      "lignes": [
+        "150 = 2 × 75",
+        "75 = 5 × 15",
+        "Donc 150 = 2 × 5 × 15, et la décomposition est terminée.",
+        "En produit de facteurs premiers : 150 = 2 × 5 × 15."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 150 est pair.",
+        "Cette ligne est juste : 5 × 15 = 75.",
+        "C'est là ! 15 n'est pas premier : 15 = 3 × 5. Il faut continuer : 150 = 2 × 3 × 5 × 5.",
+        "Cette ligne découle de l'erreur : la bonne décomposition est 150 = 2 × 3 × 5²."
+      ],
+      "regle": "Tout entier supérieur ou égal à 2 se décompose en produit de facteurs premiers, et cette décomposition est unique (à l'ordre des facteurs près). On divise successivement par 2, 3, 5, 7… tant que c'est possible.",
+      "application": "150 = 2 × 75 = 2 × 3 × 25 = 2 × 3 × 5²."
+    },
+    {
+      "id": "arithmetique-016",
+      "notion": "arith-decomposition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur le seuil de la mine est gravé le nombre 1 001. Quelle est sa décomposition en produit de facteurs premiers ?",
+      "choix": [
+        "11 × 91",
+        "7 × 143",
+        "7 × 11 × 13"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "11 × 91 = 1 001, mais 91 n'est pas premier : 91 = 7 × 13.",
+        "7 × 143 = 1 001, mais 143 n'est pas premier : 143 = 11 × 13.",
+        "Oui : 7, 11 et 13 sont premiers, et 7 × 11 × 13 = 77 × 13 = 1 001."
+      ],
+      "regle": "Tout entier supérieur ou égal à 2 se décompose en produit de facteurs premiers, et cette décomposition est unique (à l'ordre des facteurs près). On divise successivement par 2, 3, 5, 7… tant que c'est possible.",
+      "application": "1 001 = 7 × 143 = 7 × 11 × 13, avec trois facteurs premiers."
+    },
+    {
+      "id": "arithmetique-017",
+      "notion": "arith-decomposition",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "La décomposition de 12 en facteurs premiers est 2² × 3.",
+          "vrai": true,
+          "explication": "Vrai : 12 = 2 × 2 × 3."
+        },
+        {
+          "texte": "La décomposition de 18 en facteurs premiers est 2 × 9.",
+          "vrai": false,
+          "explication": "Faux : 9 n'est pas premier. 18 = 2 × 3²."
+        },
+        {
+          "texte": "2³ × 5 = 40",
+          "vrai": true,
+          "explication": "Vrai : 8 × 5 = 40."
+        },
+        {
+          "texte": "La décomposition de 100 en facteurs premiers est 2² × 5².",
+          "vrai": true,
+          "explication": "Vrai : 4 × 25 = 100."
+        },
+        {
+          "texte": "La décomposition de 45 en facteurs premiers est 3 × 15.",
+          "vrai": false,
+          "explication": "Faux : 15 n'est pas premier. 45 = 3² × 5."
+        },
+        {
+          "texte": "2 × 3 × 7 = 42",
+          "vrai": true,
+          "explication": "Vrai : 6 × 7 = 42."
+        },
+        {
+          "texte": "Un nombre peut avoir deux décompositions en facteurs premiers différentes.",
+          "vrai": false,
+          "explication": "Faux : la décomposition est unique, à l'ordre des facteurs près."
+        },
+        {
+          "texte": "La décomposition de 49 en facteurs premiers est 7².",
+          "vrai": true,
+          "explication": "Vrai : 49 = 7 × 7."
+        },
+        {
+          "texte": "3² × 2 = 36",
+          "vrai": false,
+          "explication": "Faux : 9 × 2 = 18."
+        }
+      ],
+      "regle": "Tout entier supérieur ou égal à 2 se décompose en produit de facteurs premiers, et cette décomposition est unique (à l'ordre des facteurs près). On divise successivement par 2, 3, 5, 7… tant que c'est possible."
+    },
+    {
+      "id": "arithmetique-018",
+      "notion": "arith-irreductible",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle est la forme irréductible de 84/126 ?",
+      "choix": [
+        "14/21",
+        "2/3",
+        "42/63",
+        "4/6"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "14/21 est égale à 84/126, mais 14 et 21 ont encore le diviseur commun 7.",
+        "Oui : 84 = 2² × 3 × 7 et 126 = 2 × 3² × 7. On simplifie par 2 × 3 × 7 = 42 : 84/126 = 2/3.",
+        "42/63 est égale à 84/126, mais 42 et 63 ont encore le diviseur commun 21.",
+        "4/6 est égale à 84/126, mais 4 et 6 sont tous deux pairs : on peut encore simplifier par 2."
+      ],
+      "regle": "Une fraction est irréductible quand son numérateur et son dénominateur n'ont pas d'autre diviseur commun que 1. Pour la rendre irréductible, on décompose les deux nombres en facteurs premiers et on simplifie par tous les facteurs communs.",
+      "application": "84/126 = (2 × 42)/(3 × 42) = 2/3, et 2 et 3 n'ont que 1 comme diviseur commun."
+    },
+    {
+      "id": "arithmetique-019",
+      "notion": "arith-irreductible",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Laquelle de ces fractions est irréductible ?",
+      "choix": [
+        "39/91",
+        "35/48",
+        "51/85",
+        "22/121"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "39 = 3 × 13 et 91 = 7 × 13 : on peut simplifier par 13.",
+        "Oui : 35 = 5 × 7 et 48 = 2⁴ × 3 n'ont aucun facteur premier commun.",
+        "51 = 3 × 17 et 85 = 5 × 17 : on peut simplifier par 17.",
+        "22 = 2 × 11 et 121 = 11² : on peut simplifier par 11."
+      ],
+      "regle": "Une fraction est irréductible quand son numérateur et son dénominateur n'ont pas d'autre diviseur commun que 1. Pour la rendre irréductible, on décompose les deux nombres en facteurs premiers et on simplifie par tous les facteurs communs.",
+      "application": "35 = 5 × 7 et 48 = 2⁴ × 3 : aucun facteur commun, donc 35/48 est irréductible."
+    },
+    {
+      "id": "arithmetique-020",
+      "notion": "arith-irreductible",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Pour le registre de la mine, j'ai voulu rendre la fraction 90/84 irréductible. Où est mon erreur ?",
+      "lignes": [
+        "90 = 2 × 3² × 5",
+        "84 = 2² × 3 × 7",
+        "Les deux nombres ont un seul facteur premier commun : 3.",
+        "90/84 = (3 × 30)/(3 × 28) = 30/28"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : 2 × 9 × 5 = 90.",
+        "Cette ligne est juste : 4 × 3 × 7 = 84.",
+        "C'est là ! 2 est aussi un facteur commun : il apparaît dans les deux décompositions. On peut simplifier par 2 × 3 = 6.",
+        "Le calcul est juste, mais 30/28 n'est pas irréductible (30 et 28 sont pairs) : cela découle de l'oubli du facteur 2. La forme irréductible est 15/14."
+      ],
+      "regle": "Une fraction est irréductible quand son numérateur et son dénominateur n'ont pas d'autre diviseur commun que 1. Pour la rendre irréductible, on décompose les deux nombres en facteurs premiers et on simplifie par tous les facteurs communs.",
+      "application": "Facteurs communs : 2 et 3. 90/84 = (6 × 15)/(6 × 14) = 15/14."
+    },
+    {
+      "id": "arithmetique-021",
+      "notion": "arith-irreductible",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla a compté 120 cristaux, dont 45 bleus. Quelle fraction irréductible des cristaux est bleue ?",
+      "choix": [
+        "9/24",
+        "3/8",
+        "15/40",
+        "8/3"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "9/24 = 45/120 (on a divisé par 5), mais 9 et 24 ont encore le diviseur commun 3.",
+        "Oui : 45 = 3² × 5 et 120 = 2³ × 3 × 5. On simplifie par 3 × 5 = 15 : 45/120 = 3/8.",
+        "15/40 = 45/120 (on a divisé par 3), mais 15 et 40 ont encore le diviseur commun 5.",
+        "8/3 est l'inverse : il ne peut pas y avoir plus de cristaux bleus que de cristaux en tout."
+      ],
+      "regle": "Une fraction est irréductible quand son numérateur et son dénominateur n'ont pas d'autre diviseur commun que 1. Pour la rendre irréductible, on décompose les deux nombres en facteurs premiers et on simplifie par tous les facteurs communs.",
+      "application": "45/120 = (15 × 3)/(15 × 8) = 3/8."
+    },
+    {
+      "id": "arithmetique-022",
+      "notion": "arith-irreductible",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes pour rendre 220/308 irréductible.",
+      "elements": [
+        "Je décompose : 220 = 2² × 5 × 11 et 308 = 2² × 7 × 11.",
+        "J'écris 220/308 = (2² × 11 × 5)/(2² × 11 × 7).",
+        "Je simplifie par les facteurs communs 2² × 11 = 44.",
+        "220/308 = 5/7, et 5 et 7 n'ont pas de diviseur commun autre que 1."
+      ],
+      "explication": "On décompose d'abord, on fait apparaître les facteurs communs, on simplifie, puis on vérifie que le résultat est irréductible.",
+      "regle": "Une fraction est irréductible quand son numérateur et son dénominateur n'ont pas d'autre diviseur commun que 1. Pour la rendre irréductible, on décompose les deux nombres en facteurs premiers et on simplifie par tous les facteurs communs.",
+      "application": "220/308 = (44 × 5)/(44 × 7) = 5/7."
+    },
+    {
+      "id": "arithmetique-023",
+      "notion": "arith-problemes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold a 84 potions rouges et 60 potions bleues. Il veut composer des lots identiques (même nombre de rouges et même nombre de bleues dans chaque lot) en utilisant toutes les potions. Combien de lots peut-il faire au maximum ?",
+      "choix": [
+        "6",
+        "12",
+        "24",
+        "420"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "6 divise bien 84 et 60, mais ce n'est pas le plus grand diviseur commun : on peut faire plus de lots.",
+        "Oui : 84 = 2² × 3 × 7 et 60 = 2² × 3 × 5. Le plus grand diviseur commun est 2² × 3 = 12.",
+        "24 ne divise pas 84 (84 = 24 × 3 + 12) : il resterait des potions rouges.",
+        "420 est un multiple commun de 84 et 60, pas un diviseur : on ne peut pas faire plus de lots qu'il n'y a de potions."
+      ],
+      "regle": "Quand on partage plusieurs quantités en lots identiques sans reste, le nombre de lots est un diviseur commun de ces quantités. Le plus grand nombre de lots possible est leur plus grand diviseur commun. Quand deux événements se répètent, ils coïncident à nouveau après un multiple commun de leurs périodes.",
+      "application": "Le nombre de lots divise 84 et 60. Le plus grand diviseur commun est 12 : 12 lots au maximum."
+    },
+    {
+      "id": "arithmetique-024",
+      "notion": "arith-problemes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un forgeron a 132 rubis et 84 saphirs. Il les répartit tous dans le plus grand nombre possible de coffrets identiques. Que contient chaque coffret ?",
+      "choix": [
+        "11 rubis et 7 saphirs",
+        "22 rubis et 14 saphirs",
+        "12 rubis et 12 saphirs"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le plus grand diviseur commun de 132 et 84 est 12, donc 12 coffrets de 132 ÷ 12 = 11 rubis et 84 ÷ 12 = 7 saphirs.",
+        "C'est le contenu pour 6 coffrets. Or on peut en faire 12, car 12 divise 132 et 84.",
+        "12 est le nombre de coffrets, pas leur contenu : chaque coffret contient 132 ÷ 12 rubis et 84 ÷ 12 saphirs."
+      ],
+      "regle": "Quand on partage plusieurs quantités en lots identiques sans reste, le nombre de lots est un diviseur commun de ces quantités. Le plus grand nombre de lots possible est leur plus grand diviseur commun. Quand deux événements se répètent, ils coïncident à nouveau après un multiple commun de leurs périodes.",
+      "application": "132 = 2² × 3 × 11 et 84 = 2² × 3 × 7 : le plus grand diviseur commun est 12. Chaque coffret contient 11 rubis et 7 saphirs."
+    },
+    {
+      "id": "arithmetique-025",
+      "notion": "arith-problemes",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "On veut paver sans découpe une salle rectangulaire de 360 cm sur 240 cm avec des dalles carrées identiques, les plus grandes possibles (côté entier en cm). Voici ma solution. Où est mon erreur ?",
+      "lignes": [
+        "Le côté de la dalle doit diviser 360 et 240.",
+        "On cherche donc le plus grand diviseur commun de 360 et 240.",
+        "360 = 2³ × 3² × 5 et 240 = 2⁴ × 3 × 5.",
+        "Le plus grand diviseur commun est 2⁴ × 3² × 5 = 720.",
+        "Les dalles mesurent 720 cm de côté."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : il faut un nombre entier de dalles dans chaque sens.",
+        "Cette ligne est juste : on veut les dalles les plus grandes.",
+        "Cette ligne est juste : 8 × 9 × 5 = 360 et 16 × 3 × 5 = 240.",
+        "C'est là ! Bram a pris les plus grands exposants. Pour un diviseur commun, on prend chaque facteur avec le plus petit exposant : 2³ × 3 × 5 = 120. D'ailleurs 720 est plus grand que 360 : il ne peut pas le diviser.",
+        "Cette ligne découle de l'erreur : les dalles mesurent 120 cm de côté."
+      ],
+      "regle": "Quand on partage plusieurs quantités en lots identiques sans reste, le nombre de lots est un diviseur commun de ces quantités. Le plus grand nombre de lots possible est leur plus grand diviseur commun. Quand deux événements se répètent, ils coïncident à nouveau après un multiple commun de leurs périodes.",
+      "application": "Plus grand diviseur commun : 2³ × 3 × 5 = 120. Dalles de 120 cm : 3 dans la longueur, 2 dans la largeur."
+    },
+    {
+      "id": "arithmetique-026",
+      "notion": "arith-problemes",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quels sont tous les diviseurs communs à 18 et à 24 ?",
+      "choix": [
+        "2 et 3",
+        "1, 2, 3 et 6",
+        "1, 2, 3, 4 et 6",
+        "6 seulement"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Il manque 1, qui divise tous les entiers, et 6, qui divise 18 et 24.",
+        "Oui : diviseurs de 18 : 1, 2, 3, 6, 9, 18 ; diviseurs de 24 : 1, 2, 3, 4, 6, 8, 12, 24. En commun : 1, 2, 3 et 6.",
+        "4 divise 24, mais pas 18 (18 = 4 × 4 + 2).",
+        "6 est le plus grand diviseur commun, mais 1, 2 et 3 sont aussi des diviseurs communs."
+      ],
+      "regle": "Quand on partage plusieurs quantités en lots identiques sans reste, le nombre de lots est un diviseur commun de ces quantités. Le plus grand nombre de lots possible est leur plus grand diviseur commun. Quand deux événements se répètent, ils coïncident à nouveau après un multiple commun de leurs périodes.",
+      "application": "On liste les diviseurs de chaque nombre et on garde ceux qui sont dans les deux listes : 1, 2, 3 et 6."
+    },
+    {
+      "id": "arithmetique-027",
+      "notion": "arith-problemes",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur les remparts, un brasero s'allume toutes les 6 secondes et un autre toutes les 8 secondes. Ils viennent de s'allumer en même temps. Dans combien de secondes s'allumeront-ils de nouveau ensemble, pour la première fois ?",
+      "choix": [
+        "14 s",
+        "24 s",
+        "48 s",
+        "2 s"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "14, c'est 6 + 8 : ce n'est un multiple ni de 6 ni de 8.",
+        "Oui : multiples de 6 : 6, 12, 18, 24… ; multiples de 8 : 8, 16, 24… Le premier multiple commun est 24.",
+        "48 = 6 × 8 est bien un multiple commun, mais ce n'est pas le premier : 24 vient avant.",
+        "2 est le plus grand diviseur commun de 6 et 8 : ici on cherche un multiple commun, pas un diviseur."
+      ],
+      "regle": "Quand on partage plusieurs quantités en lots identiques sans reste, le nombre de lots est un diviseur commun de ces quantités. Le plus grand nombre de lots possible est leur plus grand diviseur commun. Quand deux événements se répètent, ils coïncident à nouveau après un multiple commun de leurs périodes.",
+      "application": "Le premier multiple commun (non nul) de 6 et 8 est 24 : ils s'allumeront ensemble dans 24 secondes."
+    },
+    {
+      "id": "arithmetique-028",
+      "notion": "arith-problemes",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Grimbold veut répartir 105 flèches et 75 dagues dans des lots identiques, sans reste, avec le plus de lots possible. Remets dans l'ordre les étapes de la résolution.",
+      "elements": [
+        "Le nombre de lots doit diviser 105 et 75.",
+        "105 = 3 × 5 × 7 et 75 = 3 × 5².",
+        "Le plus grand diviseur commun de 105 et 75 est 3 × 5 = 15.",
+        "Grimbold peut faire au maximum 15 lots.",
+        "Chaque lot contient 105 ÷ 15 = 7 flèches et 75 ÷ 15 = 5 dagues."
+      ],
+      "explication": "On traduit d'abord le problème (diviseur commun), on décompose, on trouve le plus grand diviseur commun, on conclut sur le nombre de lots, puis sur leur contenu.",
+      "regle": "Quand on partage plusieurs quantités en lots identiques sans reste, le nombre de lots est un diviseur commun de ces quantités. Le plus grand nombre de lots possible est leur plus grand diviseur commun. Quand deux événements se répètent, ils coïncident à nouveau après un multiple commun de leurs périodes.",
+      "application": "15 lots de 7 flèches et 5 dagues."
+    }
+  ]
+}

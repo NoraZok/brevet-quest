@@ -1,17 +1,18 @@
-// Carte des royaumes. Version « étape 2 » : zones d'essai jouables.
-// États des zones, « Vu en classe » et maîtrise arrivent à l'étape 3.
+// Carte des royaumes : onglets par matière, zones avec leur état.
 
 import { esc } from '../lib/dom.js';
 import { typoArbre } from '../lib/typo.js';
 import { chargerRoyaume } from '../lib/donnees.js';
+import { htmlEtoiles, htmlEtat } from '../lib/ui.js';
+import { ETATS, etatZone, etoiles, maitriseZone } from '../lib/progression.js';
 
 export const TITRE = 'Carte';
 
 const ROYAUMES = [
   { id: 'maths', nom: 'Royaume des Nombres', matiere: 'Mathématiques', attribut: 'Arcane', etat: 'ouvert', embleme: 'nombres' },
   { id: 'francais', nom: 'Forêt des Mots', matiere: 'Français', attribut: 'Éloquence', etat: 'ouvert', embleme: 'mots' },
-  { nom: 'Terres des Chroniques', matiere: 'Histoire-géo-EMC', attribut: 'Sagesse', etat: 'scelle', embleme: 'chroniques' },
-  { nom: 'Tour des Alchimistes', matiere: 'Sciences', attribut: 'Alchimie', etat: 'scelle', embleme: 'alchimistes' },
+  { id: 'histoire', nom: 'Terres des Chroniques', matiere: 'Histoire-géo-EMC', attribut: 'Sagesse', etat: 'scelle', embleme: 'chroniques' },
+  { id: 'sciences', nom: 'Tour des Alchimistes', matiere: 'Sciences', attribut: 'Alchimie', etat: 'scelle', embleme: 'alchimistes' },
 ];
 
 const EMBLEMES = {
@@ -54,40 +55,90 @@ const EMBLEMES = {
     </svg>`,
 };
 
-function htmlZones(royaume) {
-  return royaume.zones.map((z) => `
-    <div class="zone">
-      <p class="zone__nom">${esc(z.nom)}</p>
-      <p class="texte-2 petit">${esc(z.chapitre)} · ${esc(z.niveau)}</p>
-      <div class="zone__actions">
-        <a class="bouton bouton--or" href="#/session/${esc(z.id)}">Session d'essai</a>
-        <a class="bouton" href="#/grimoire/${esc(z.id)}">Grimoire</a>
-      </div>
-    </div>`).join('');
+const NIVEAUX = ['5e', '4e', '3e'];
+
+function htmlZone(s, zone) {
+  const etat = etatZone(s, zone);
+  const nbEtoiles = etoiles(s, zone);
+  const pct = Math.round(maitriseZone(s, zone) * 100);
+  return `
+    <li class="zone zone--${etat}">
+      <a class="zone__lien" href="#/zone/${esc(zone.id)}">
+        <span class="zone__ligne">
+          <span class="zone__nom">${esc(zone.nom)}</span>
+          ${nbEtoiles ? htmlEtoiles(nbEtoiles) : ''}
+        </span>
+        <span class="zone__chapitre">${esc(zone.chapitre)}</span>
+        <span class="zone__ligne">
+          ${htmlEtat(etat, ETATS[etat].nom)}
+          <span class="zone__maitrise" role="img" aria-label="Maîtrise ${pct} %"><span style="width:${pct}%"></span></span>
+        </span>
+      </a>
+      ${etat === 'brouillard' ? `<button type="button" class="bouton bouton--petit" data-vu="${esc(zone.id)}">Vu en classe</button>` : ''}
+    </li>`;
 }
 
-export function afficher(ecran) {
+function htmlRoyaume(s, royaume) {
+  const conquises = royaume.zones.filter((z) => ['conquise', 'menacee'].includes(etatZone(s, z))).length;
+  const menacees = royaume.zones.filter((z) => etatZone(s, z) === 'menacee').length;
+  return `
+    <p class="texte-2 petit">${conquises} zone${conquises > 1 ? 's' : ''} conquise${conquises > 1 ? 's' : ''} sur ${royaume.zones.length}${menacees ? ` · <strong class="texte-braise">${menacees} menacée${menacees > 1 ? 's' : ''}</strong>` : ''}.
+    Les zones de 5e et de 4e sont ouvertes ; marque celles de 3e « Vu en classe » au fil de l'année.</p>
+    ${NIVEAUX.map((niv) => {
+      const zones = royaume.zones.filter((z) => z.niveau === niv);
+      if (!zones.length) return '';
+      return `
+        <h2 class="carte-niveau">Programme de ${niv}</h2>
+        <ul class="zones">${zones.map((z) => htmlZone(s, z)).join('')}</ul>`;
+    }).join('')}`;
+}
+
+export function afficher(ecran, ctx, params) {
+  const choisi = ROYAUMES.find((r) => r.id === params[0]) || ROYAUMES[0];
   ecran.innerHTML = `
     <h1>Carte des royaumes</h1>
-    <p class="texte-2">Chaque matière est un royaume, chaque chapitre une zone à conquérir.</p>
-    ${ROYAUMES.map((r) => `
-      <article class="carte ${r.etat === 'scelle' ? 'royaume--scelle' : ''}">
-        <div class="royaume">
-          ${EMBLEMES[r.embleme]}
-          <div>
-            <h2 style="margin-bottom:2px">${r.nom}</h2>
-            <p class="texte-2 petit" style="margin-bottom:6px">${r.matiere} · attribut ${r.attribut}</p>
-            ${r.etat === 'scelle'
-              ? '<span class="etiquette etiquette--scelle">Scellé</span>'
-              : '<span class="etiquette etiquette--bientot">Zone d\'essai ouverte</span>'}
-          </div>
+    <nav class="onglets" aria-label="Royaumes">
+      ${ROYAUMES.map((r) => `
+        <a class="onglet ${r.etat === 'scelle' ? 'onglet--scelle' : ''}" href="#/carte/${r.id}"
+           ${r === choisi ? 'aria-current="page"' : ''}>
+          ${EMBLEMES[r.embleme]}<span>${esc(r.matiere)}</span>
+        </a>`).join('')}
+    </nav>
+    <article class="carte ${choisi.etat === 'scelle' ? 'royaume--scelle' : ''}">
+      <div class="royaume">
+        ${EMBLEMES[choisi.embleme]}
+        <div>
+          <h2 style="margin-bottom:2px">${choisi.nom}</h2>
+          <p class="texte-2 petit" style="margin-bottom:6px">${choisi.matiere} · attribut ${choisi.attribut}</p>
+          ${choisi.etat === 'scelle' ? '<span class="etiquette etiquette--scelle">Scellé</span>' : ''}
         </div>
-        ${r.etat === 'ouvert' ? `<div class="royaume__zones" data-royaume="${r.id}"></div>` : ''}
-      </article>`).join('')}`;
+      </div>
+    </article>
+    <div id="royaume-zones">${choisi.etat === 'scelle'
+      ? '<p class="texte-2">Ce royaume est encore scellé. Il s\'ouvrira dans une prochaine version.</p>'
+      : '<p class="chargement" style="margin-top:20px">Chargement des zones…</p>'}</div>`;
 
-  for (const el of ecran.querySelectorAll('[data-royaume]')) {
-    chargerRoyaume(el.dataset.royaume)
-      .then((royaume) => { el.innerHTML = htmlZones(royaume); typoArbre(el); })
-      .catch(() => { el.innerHTML = '<p class="texte-2 petit">Zones indisponibles.</p>'; });
-  }
+  if (choisi.etat === 'scelle') return undefined;
+  let actif = true;
+  const conteneur = ecran.querySelector('#royaume-zones');
+  chargerRoyaume(choisi.id)
+    .then((royaume) => {
+      if (!actif) return;
+      conteneur.innerHTML = htmlRoyaume(ctx.sauvegarde, royaume);
+      typoArbre(conteneur);
+      conteneur.addEventListener('click', async (ev) => {
+        const b = ev.target.closest('[data-vu]');
+        if (!b) return;
+        await ctx.modifier((s) => {
+          (s.zones[b.dataset.vu] || (s.zones[b.dataset.vu] = {})).vu = true;
+        });
+        ctx.toast('Zone marquée « Vu en classe ».');
+        ctx.rafraichir();
+      });
+    })
+    .catch((e) => {
+      console.warn(e);
+      if (actif) conteneur.innerHTML = '<p class="texte-2">Zones indisponibles.</p>';
+    });
+  return () => { actif = false; };
 }

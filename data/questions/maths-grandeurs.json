@@ -1,0 +1,661 @@
+{
+  "zone": "maths-grandeurs",
+  "questions": [
+    {
+      "id": "grandeurs-001",
+      "notion": "gr-durees",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien font 2,5 h en heures et minutes ?",
+      "choix": ["2 h 50 min", "2 h 30 min", "2 h 05 min"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as lu « ,5 » comme 50 minutes. Mais 0,5 h, c'est une demi-heure : 0,5 × 60 = 30 min.",
+        "Oui : 0,5 h = 0,5 × 60 min = 30 min, donc 2,5 h = 2 h 30 min.",
+        "0,5 h n'est pas 5 minutes : une heure compte 60 minutes, donc 0,5 h = 30 min."
+      ],
+      "regle": "Une heure compte 60 minutes, pas 100. Pour convertir la partie décimale d'une durée en minutes, on la multiplie par 60.",
+      "application": "2,5 h = 2 h + 0,5 × 60 min = 2 h 30 min."
+    },
+    {
+      "id": "grandeurs-002",
+      "notion": "gr-durees",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La caravane quitte le Comptoir à 9 h 45 et arrive aux Écluses à 13 h 20. Combien de temps a duré le voyage ?",
+      "choix": ["4 h 25 min", "3,75 h", "3 h 35 min"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as fait 13 − 9 = 4 et 45 − 20 = 25 : les minutes ont été soustraites à l'envers. De 9 h 45 à 13 h 45, il y a 4 h ; mais on arrive 25 min plus tôt.",
+        "3,75 vient de 13,20 − 9,45 : on ne peut pas traiter les heures comme des nombres décimaux, car 1 h = 60 min.",
+        "Oui : de 9 h 45 à 10 h, il y a 15 min ; de 10 h à 13 h, 3 h ; de 13 h à 13 h 20, 20 min. Total : 3 h 35 min."
+      ],
+      "regle": "Pour calculer une durée entre deux horaires, on peut avancer par étapes jusqu'à des heures « rondes », puis additionner les morceaux.",
+      "application": "9 h 45 → 10 h : 15 min ; 10 h → 13 h : 3 h ; 13 h → 13 h 20 : 20 min. Durée : 3 h 35 min."
+    },
+    {
+      "id": "grandeurs-003",
+      "notion": "gr-durees",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien de minutes y a-t-il dans 0,75 h ?",
+      "choix": ["75 min", "7,5 min", "45 min"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Une heure ne compte pas 100 minutes : 0,75 h n'est pas 75 min.",
+        "7,5 min, c'est 0,75 × 10. Il faut multiplier par 60.",
+        "Oui : 0,75 × 60 = 45 min. C'est trois quarts d'heure."
+      ],
+      "regle": "Pour convertir des heures décimales en minutes, on multiplie par 60.",
+      "application": "0,75 h = 0,75 × 60 min = 45 min."
+    },
+    {
+      "id": "grandeurs-004",
+      "notion": "gr-durees",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "« Mon sortilège de veille commence à 22 h 35 et dure 1 h 50 min. J'ai calculé l'heure où il se termine. Où est mon erreur ? »",
+      "lignes": [
+        "Je pars de 22 h 35 et j'ajoute 1 h 50 min.",
+        "Heures : 22 + 1 = 23 ; minutes : 35 + 50 = 85.",
+        "85 min = 1 h 45 min.",
+        "23 h + 1 h 45 min = 24 h 45, soit 0 h 45."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est bien le calcul à faire.",
+        "Cette ligne est juste : on peut additionner les heures et les minutes séparément, puis convertir.",
+        "C'est bien là ! 85 min = 60 min + 25 min = 1 h 25 min. Bram a raisonné comme si une heure comptait 40 minutes.",
+        "Ce résultat découle de l'erreur de la ligne 3."
+      ],
+      "regle": "Quand les minutes dépassent 60, on retire 60 minutes et on ajoute 1 heure.",
+      "application": "85 min = 1 h 25 min, donc 23 h + 1 h 25 min = 24 h 25, soit 0 h 25 (minuit vingt-cinq)."
+    },
+    {
+      "id": "grandeurs-005",
+      "notion": "gr-durees",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Durées : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "1 h = 100 min",
+          "vrai": false,
+          "explication": "Faux : 1 h = 60 min."
+        },
+        {
+          "texte": "0,5 h = 30 min",
+          "vrai": true,
+          "explication": "Vrai : 0,5 × 60 = 30."
+        },
+        {
+          "texte": "1,2 h = 1 h 20 min",
+          "vrai": false,
+          "explication": "Faux : 0,2 × 60 = 12, donc 1,2 h = 1 h 12 min."
+        },
+        {
+          "texte": "90 min = 1,5 h",
+          "vrai": true,
+          "explication": "Vrai : 90 ÷ 60 = 1,5."
+        },
+        {
+          "texte": "0,1 h = 6 min",
+          "vrai": true,
+          "explication": "Vrai : 0,1 × 60 = 6."
+        },
+        {
+          "texte": "3 h 15 min = 3,15 h",
+          "vrai": false,
+          "explication": "Faux : 15 min = un quart d'heure = 0,25 h, donc 3,25 h."
+        },
+        {
+          "texte": "1 jour = 1 440 min",
+          "vrai": true,
+          "explication": "Vrai : 24 × 60 = 1 440."
+        },
+        {
+          "texte": "45 min = 0,45 h",
+          "vrai": false,
+          "explication": "Faux : 45 ÷ 60 = 0,75 h."
+        },
+        {
+          "texte": "20 min = 1/3 h",
+          "vrai": true,
+          "explication": "Vrai : 60 ÷ 3 = 20."
+        },
+        {
+          "texte": "2 h 40 min = 160 min",
+          "vrai": true,
+          "explication": "Vrai : 2 × 60 + 40 = 160."
+        }
+      ],
+      "regle": "1 h = 60 min. Pour passer des heures décimales aux minutes, on multiplie par 60 ; des minutes aux heures, on divise par 60."
+    },
+    {
+      "id": "grandeurs-006",
+      "notion": "gr-durees",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Remets dans l'ordre les étapes pour convertir 3,4 h en heures et minutes.",
+      "elements": [
+        "3,4 h = 3 h + 0,4 h.",
+        "0,4 h = 0,4 × 60 min.",
+        "0,4 × 60 = 24.",
+        "3,4 h = 3 h 24 min."
+      ],
+      "explication": "On sépare la partie entière (les heures) de la partie décimale, on convertit la partie décimale en minutes en multipliant par 60, puis on regroupe.",
+      "regle": "Pour convertir des heures décimales en heures et minutes, on garde la partie entière et on multiplie la partie décimale par 60.",
+      "application": "0,4 × 60 = 24, donc 3,4 h = 3 h 24 min (et non 3 h 40 min)."
+    },
+    {
+      "id": "grandeurs-007",
+      "notion": "gr-durees",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le portail des Écluses s'ouvre toutes les 40 minutes. Il s'ouvre pour la première fois à 18 h 10. À quelle heure s'ouvre-t-il pour la 4e fois ?",
+      "choix": ["20 h 50", "19 h 30", "20 h 10"],
+      "bonne_reponse": 2,
+      "explications": [
+        "Tu as ajouté 4 × 40 min. Mais entre la 1re et la 4e ouverture, il n'y a que 3 intervalles.",
+        "19 h 30, c'est la 3e ouverture : 18 h 10, 18 h 50, 19 h 30.",
+        "Oui : entre la 1re et la 4e ouverture, il y a 3 intervalles de 40 min, soit 120 min = 2 h. 18 h 10 + 2 h = 20 h 10."
+      ],
+      "regle": "Entre la 1re et la n-ième occurrence d'un événement régulier, il y a n − 1 intervalles.",
+      "application": "3 × 40 min = 120 min = 2 h, donc 18 h 10 + 2 h = 20 h 10."
+    },
+    {
+      "id": "grandeurs-008",
+      "notion": "gr-vitesse",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une voiture parcourt 210 km en 2 h 30 min. Quelle est sa vitesse moyenne ?",
+      "choix": ["105 km/h", "84 km/h", "Environ 91,3 km/h", "525 km/h"],
+      "bonne_reponse": 1,
+      "explications": [
+        "105 = 210 ÷ 2 : tu as oublié les 30 minutes.",
+        "Oui : 2 h 30 min = 2,5 h, et 210 ÷ 2,5 = 84 km/h.",
+        "91,3 vient de 210 ÷ 2,3 : 2 h 30 min ne s'écrit pas 2,3 h, mais 2,5 h.",
+        "525 = 210 × 2,5 : on divise la distance par la durée, on ne multiplie pas."
+      ],
+      "regle": "Vitesse moyenne = distance ÷ durée (v = d ÷ t). La durée doit être convertie en heures décimales pour obtenir des km/h.",
+      "application": "t = 2 h 30 min = 2,5 h, donc v = 210 ÷ 2,5 = 84 km/h."
+    },
+    {
+      "id": "grandeurs-009",
+      "notion": "gr-vitesse",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un griffon vole à la vitesse constante de 72 km/h pendant 45 minutes. Quelle distance parcourt-il ?",
+      "choix": ["3 240 km", "54 km", "32,4 km", "96 km"],
+      "bonne_reponse": 1,
+      "explications": [
+        "3 240 = 72 × 45 : on ne peut pas multiplier des km/h par des minutes. Il faut convertir 45 min en heures.",
+        "Oui : 45 min = 0,75 h, et 72 × 0,75 = 54 km.",
+        "32,4 = 72 × 0,45 : 45 min ne s'écrit pas 0,45 h, mais 0,75 h (45 ÷ 60).",
+        "96 = 72 ÷ 0,75 : pour une distance, on multiplie la vitesse par la durée, on ne divise pas."
+      ],
+      "regle": "Distance = vitesse × durée (d = v × t), avec des unités cohérentes : km/h et heures.",
+      "application": "t = 45 min = 0,75 h, donc d = 72 × 0,75 = 54 km."
+    },
+    {
+      "id": "grandeurs-010",
+      "notion": "gr-vitesse",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un messager à cheval doit parcourir 27 km à la vitesse moyenne de 12 km/h. Combien de temps va durer son trajet ?",
+      "choix": ["2 h 25 min", "2 h 15 min", "324 h", "2 h 50 min"],
+      "bonne_reponse": 1,
+      "explications": [
+        "27 ÷ 12 = 2,25 h, mais 0,25 h ne vaut pas 25 min : 0,25 × 60 = 15 min.",
+        "Oui : t = 27 ÷ 12 = 2,25 h, et 0,25 h = 15 min. Le trajet dure 2 h 15 min.",
+        "324 = 27 × 12 : pour une durée, on divise la distance par la vitesse.",
+        "2 h 50 min ne correspond pas : 2,25 h = 2 h + 0,25 × 60 min = 2 h 15 min."
+      ],
+      "regle": "Durée = distance ÷ vitesse (t = d ÷ v). Le résultat est en heures décimales : on convertit la partie décimale en minutes (× 60).",
+      "application": "t = 27 ÷ 12 = 2,25 h = 2 h 15 min."
+    },
+    {
+      "id": "grandeurs-011",
+      "notion": "gr-vitesse",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "« J'ai converti 15 m/s en km/h. Où est mon erreur ? »",
+      "lignes": [
+        "En 1 s, on parcourt 15 m.",
+        "En 1 h = 3 600 s, on parcourt 15 × 3 600 = 54 000 m.",
+        "54 000 m = 540 km.",
+        "Donc 15 m/s = 540 km/h."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est le sens de 15 m/s.",
+        "Cette ligne est juste : 1 h = 3 600 s et 15 × 3 600 = 54 000.",
+        "C'est bien là ! 1 km = 1 000 m, donc 54 000 m = 54 km, pas 540 km.",
+        "Cette conclusion découle de l'erreur de conversion. Le bon résultat est 54 km/h."
+      ],
+      "regle": "Pour passer des m/s aux km/h : on calcule la distance parcourue en 1 h (3 600 s), puis on convertit les mètres en kilomètres (1 km = 1 000 m). Raccourci : on multiplie par 3,6.",
+      "application": "15 × 3 600 = 54 000 m = 54 km en 1 h, donc 15 m/s = 54 km/h (et 15 × 3,6 = 54)."
+    },
+    {
+      "id": "grandeurs-012",
+      "notion": "gr-vitesse",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vitesses : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "v = d ÷ t",
+          "vrai": true,
+          "explication": "Vrai : la vitesse moyenne est la distance divisée par la durée."
+        },
+        {
+          "texte": "t = v ÷ d",
+          "vrai": false,
+          "explication": "Faux : t = d ÷ v."
+        },
+        {
+          "texte": "60 km/h, c'est 1 km par minute.",
+          "vrai": true,
+          "explication": "Vrai : 60 km en 60 minutes."
+        },
+        {
+          "texte": "À 50 km/h, on parcourt 100 km en 2 h.",
+          "vrai": true,
+          "explication": "Vrai : 50 × 2 = 100."
+        },
+        {
+          "texte": "À 80 km/h, on parcourt 40 km en 30 min.",
+          "vrai": true,
+          "explication": "Vrai : 30 min = 0,5 h et 80 × 0,5 = 40."
+        },
+        {
+          "texte": "À 90 km/h, on parcourt 45 km en 20 min.",
+          "vrai": false,
+          "explication": "Faux : 20 min = 1/3 h, et 90 ÷ 3 = 30 km."
+        },
+        {
+          "texte": "1 m/s = 1 km/h",
+          "vrai": false,
+          "explication": "Faux : 1 m/s = 3 600 m/h = 3,6 km/h."
+        },
+        {
+          "texte": "36 km/h = 10 m/s",
+          "vrai": true,
+          "explication": "Vrai : 36 ÷ 3,6 = 10."
+        },
+        {
+          "texte": "100 km en 1 h 30 min : vitesse = 100 ÷ 1,3 km/h.",
+          "vrai": false,
+          "explication": "Faux : 1 h 30 min = 1,5 h, donc 100 ÷ 1,5."
+        },
+        {
+          "texte": "d = v × t",
+          "vrai": true,
+          "explication": "Vrai : distance = vitesse × durée."
+        }
+      ],
+      "regle": "v = d ÷ t ; d = v × t ; t = d ÷ v. Les durées se convertissent en heures décimales (30 min = 0,5 h ; 20 min = 1/3 h)."
+    },
+    {
+      "id": "grandeurs-013",
+      "notion": "gr-vitesse",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "La caravane de Grimbold parcourt 150 km en 2 h 30 min. Remets dans l'ordre les étapes pour calculer sa vitesse moyenne.",
+      "elements": [
+        "Données : d = 150 km et t = 2 h 30 min.",
+        "Conversion de la durée en heures : 2 h 30 min = 2,5 h.",
+        "Formule : v = d ÷ t = 150 ÷ 2,5.",
+        "Calcul : 150 ÷ 2,5 = 60.",
+        "Réponse : la vitesse moyenne est de 60 km/h."
+      ],
+      "explication": "On relève les données, on convertit la durée en heures décimales, on applique la formule v = d ÷ t, on calcule et on conclut avec l'unité.",
+      "regle": "Vitesse moyenne = distance ÷ durée, avec la durée en heures décimales pour obtenir des km/h.",
+      "application": "v = 150 ÷ 2,5 = 60 km/h."
+    },
+    {
+      "id": "grandeurs-014",
+      "notion": "gr-vitesse",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une coureuse parcourt 21 km en 1 h 30 min. Quelle est sa vitesse moyenne ?",
+      "choix": ["Environ 16,2 km/h", "31,5 km/h", "14 km/h", "Environ 0,07 km/h"],
+      "bonne_reponse": 2,
+      "explications": [
+        "16,2 vient de 21 ÷ 1,3 : 1 h 30 min ne s'écrit pas 1,3 h, mais 1,5 h.",
+        "31,5 = 21 × 1,5 : on divise la distance par la durée, on ne multiplie pas.",
+        "Oui : 1 h 30 min = 1,5 h, et 21 ÷ 1,5 = 14 km/h.",
+        "0,07 vient de 1,5 ÷ 21 : la division est inversée. v = d ÷ t."
+      ],
+      "regle": "Vitesse moyenne = distance ÷ durée, avec la durée en heures décimales.",
+      "application": "t = 1 h 30 min = 1,5 h, donc v = 21 ÷ 1,5 = 14 km/h."
+    },
+    {
+      "id": "grandeurs-015",
+      "notion": "gr-quotients",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une fontaine enchantée remplit un chaudron de 120 L en 8 minutes, à débit constant. Quel est son débit ?",
+      "choix": ["960 L/min", "15 L/min", "Environ 0,067 L/min", "112 L/min"],
+      "bonne_reponse": 1,
+      "explications": [
+        "960 = 120 × 8 : un débit est un volume divisé par une durée, pas multiplié.",
+        "Oui : débit = volume ÷ durée = 120 ÷ 8 = 15 L/min.",
+        "0,067 vient de 8 ÷ 120 : c'est le nombre de minutes par litre. Le débit est en litres par minute : 120 ÷ 8.",
+        "112 = 120 − 8 : on ne soustrait pas des minutes à des litres."
+      ],
+      "regle": "Débit = volume ÷ durée. Son unité se lit dans le calcul : des litres divisés par des minutes donnent des L/min.",
+      "application": "120 L ÷ 8 min = 15 L/min."
+    },
+    {
+      "id": "grandeurs-016",
+      "notion": "gr-quotients",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le forgeron pèse un bloc de métal de 2 dm³ : il fait 5,4 kg. Quelle est la masse volumique de ce métal ?",
+      "choix": ["10,8 kg/dm³", "Environ 0,37 kg/dm³", "3,4 kg/dm³", "2,7 kg/dm³"],
+      "bonne_reponse": 3,
+      "explications": [
+        "10,8 = 5,4 × 2 : la masse volumique est une masse divisée par un volume.",
+        "0,37 vient de 2 ÷ 5,4 : la division est inversée. On divise la masse par le volume.",
+        "3,4 = 5,4 − 2 : on ne soustrait pas un volume à une masse.",
+        "Oui : 5,4 ÷ 2 = 2,7 kg/dm³. (C'est la masse volumique de l'aluminium.)"
+      ],
+      "regle": "Masse volumique = masse ÷ volume. C'est la masse d'une unité de volume (par exemple d'un dm³).",
+      "application": "ρ = 5,4 kg ÷ 2 dm³ = 2,7 kg/dm³."
+    },
+    {
+      "id": "grandeurs-017",
+      "notion": "gr-quotients",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le robinet de la citerne du rempart a un débit de 12 L/min. Combien de temps faut-il pour remplir une cuve de 300 L ?",
+      "choix": ["25 min", "3 600 min", "0,04 min", "288 min"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : durée = volume ÷ débit = 300 ÷ 12 = 25 min.",
+        "3 600 = 300 × 12 : on divise le volume par le débit pour trouver la durée.",
+        "0,04 vient de 12 ÷ 300 : la division est inversée.",
+        "288 = 300 − 12 : on ne soustrait pas un débit à un volume."
+      ],
+      "regle": "Débit = volume ÷ durée, donc durée = volume ÷ débit.",
+      "application": "300 L ÷ 12 L/min = 25 min."
+    },
+    {
+      "id": "grandeurs-018",
+      "notion": "gr-quotients",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "« Grimbold vend un lingot d'or de 50 cm³. La masse volumique de l'or est d'environ 19,3 g/cm³. J'ai calculé la masse du lingot. Où est mon erreur ? »",
+      "lignes": [
+        "Masse volumique = masse ÷ volume.",
+        "Donc masse = masse volumique ÷ volume.",
+        "Masse = 19,3 ÷ 50 = 0,386 g.",
+        "Le lingot pèse environ 0,386 g."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : c'est la définition de la masse volumique.",
+        "C'est bien là ! Si ρ = m ÷ V, alors m = ρ × V : on multiplie la masse volumique par le volume.",
+        "Le calcul découle de la formule fausse de la ligne 2.",
+        "Cette conclusion découle de l'erreur. Un lingot de 50 cm³ pesant moins d'un gramme, ce serait de l'or bien léger !"
+      ],
+      "regle": "Masse volumique ρ = m ÷ V. On en déduit m = ρ × V et V = m ÷ ρ.",
+      "application": "m = 19,3 × 50 = 965 g. Le lingot pèse environ 965 g."
+    },
+    {
+      "id": "grandeurs-019",
+      "notion": "gr-quotients",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Grandeurs composées : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Une vitesse en km/h est une grandeur quotient.",
+          "vrai": true,
+          "explication": "Vrai : des km divisés par des heures."
+        },
+        {
+          "texte": "Une énergie en kWh est une grandeur quotient.",
+          "vrai": false,
+          "explication": "Faux : kW × h, c'est une grandeur produit."
+        },
+        {
+          "texte": "Une masse volumique de 1 kg/L signifie que 1 L pèse 1 kg.",
+          "vrai": true,
+          "explication": "Vrai : c'est la masse d'une unité de volume."
+        },
+        {
+          "texte": "À 5 L/min, un robinet remplit 40 L en 8 min.",
+          "vrai": true,
+          "explication": "Vrai : 5 × 8 = 40."
+        },
+        {
+          "texte": "Si 3 L d'huile pèsent 2,7 kg, sa masse volumique est 0,9 kg/L.",
+          "vrai": true,
+          "explication": "Vrai : 2,7 ÷ 3 = 0,9."
+        },
+        {
+          "texte": "50 000 habitants sur 25 km², c'est 200 habitants par km².",
+          "vrai": false,
+          "explication": "Faux : 50 000 ÷ 25 = 2 000 hab/km²."
+        },
+        {
+          "texte": "Un débit de 2 L/s, c'est 12 L/min.",
+          "vrai": false,
+          "explication": "Faux : 2 × 60 = 120 L/min."
+        },
+        {
+          "texte": "Si 4 kg de pommes coûtent 10 €, le prix au kilo est 0,40 €.",
+          "vrai": false,
+          "explication": "Faux : 10 ÷ 4 = 2,50 €/kg."
+        },
+        {
+          "texte": "À 6 L aux 100 km, une voiture consomme 12 L pour 200 km.",
+          "vrai": true,
+          "explication": "Vrai : 200 km, c'est 2 fois 100 km."
+        },
+        {
+          "texte": "Un débit en L/min indique un volume écoulé par minute.",
+          "vrai": true,
+          "explication": "Vrai : litres divisés par minutes."
+        }
+      ],
+      "regle": "Une grandeur quotient est le quotient de deux grandeurs (vitesse en km/h, débit en L/min, masse volumique en kg/L). Une grandeur produit est leur produit (énergie en kWh)."
+    },
+    {
+      "id": "grandeurs-020",
+      "notion": "gr-quotients",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "La grande lampe de la tour d'Orla a une puissance de 2 000 W. Elle reste allumée 3 h. Quelle énergie consomme-t-elle ?",
+      "choix": ["6 000 kWh", "6 kWh", "Environ 0,67 kWh", "5 kWh"],
+      "bonne_reponse": 1,
+      "explications": [
+        "2 000 × 3 = 6 000, mais l'unité obtenue est le Wh. 6 000 Wh = 6 kWh, pas 6 000 kWh.",
+        "Oui : 2 000 W = 2 kW, et 2 kW × 3 h = 6 kWh.",
+        "0,67 vient de 2 ÷ 3 : l'énergie est une grandeur produit, on multiplie la puissance par la durée.",
+        "5 = 2 + 3 : on n'additionne pas une puissance et une durée."
+      ],
+      "regle": "Énergie = puissance × durée. Avec une puissance en kW et une durée en h, on obtient des kWh (1 kW = 1 000 W).",
+      "application": "E = 2 kW × 3 h = 6 kWh."
+    },
+    {
+      "id": "grandeurs-021",
+      "notion": "gr-quotients",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le village de Brumeval compte 3 600 habitants sur une superficie de 12 km². Quelle est sa densité de population ?",
+      "choix": ["43 200 hab/km²", "3 588 hab/km²", "300 hab/km²"],
+      "bonne_reponse": 2,
+      "explications": [
+        "43 200 = 3 600 × 12 : une densité est un nombre d'habitants divisé par une aire.",
+        "3 588 = 3 600 − 12 : on ne soustrait pas des km² à des habitants.",
+        "Oui : 3 600 ÷ 12 = 300 habitants par km²."
+      ],
+      "regle": "Densité de population = nombre d'habitants ÷ superficie. Elle s'exprime en habitants par km² (hab/km²).",
+      "application": "3 600 ÷ 12 = 300 hab/km²."
+    },
+    {
+      "id": "grandeurs-022",
+      "notion": "gr-conversions",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien de cm² y a-t-il dans 1 m² ?",
+      "choix": ["100 cm²", "1 000 cm²", "10 000 cm²", "1 000 000 cm²"],
+      "bonne_reponse": 2,
+      "explications": [
+        "1 m = 100 cm, mais pour une aire, on multiplie deux longueurs : 1 m² = 100 cm × 100 cm.",
+        "Ce n'est ni le facteur des longueurs (100) ni celui des aires : 1 m² = 100 × 100 cm².",
+        "Oui : 1 m² = 100 cm × 100 cm = 10 000 cm².",
+        "1 000 000, c'est le nombre de cm³ dans 1 m³. Pour une aire, c'est 100 × 100 = 10 000."
+      ],
+      "regle": "Si 1 m = 100 cm, alors 1 m² = (100 cm)² = 10 000 cm² et 1 m³ = (100 cm)³ = 1 000 000 cm³.",
+      "application": "1 m² = 100 cm × 100 cm = 10 000 cm²."
+    },
+    {
+      "id": "grandeurs-023",
+      "notion": "gr-conversions",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Combien de litres y a-t-il dans 3,5 m³ ?",
+      "choix": ["350 L", "3 500 L", "35 L", "3 500 000 L"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as multiplié par 100, comme pour des mètres en centimètres. Mais 1 m³ = 1 000 dm³ = 1 000 L.",
+        "Oui : 1 m³ = 1 000 dm³ = 1 000 L, donc 3,5 m³ = 3 500 L.",
+        "Tu as multiplié par 10, comme pour des longueurs. Pour des volumes, on passe d'une unité à la suivante en multipliant par 1 000.",
+        "3 500 000, c'est le nombre de cm³ (ou de mL) dans 3,5 m³, pas de litres."
+      ],
+      "regle": "1 dm³ = 1 L et 1 m³ = 1 000 dm³ = 1 000 L. Entre deux unités de volume consécutives, le facteur est 1 000.",
+      "application": "3,5 m³ = 3,5 × 1 000 dm³ = 3 500 dm³ = 3 500 L."
+    },
+    {
+      "id": "grandeurs-024",
+      "notion": "gr-conversions",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le chaudron d'Orla contient 45 dm³ de potion. Combien de fioles de 25 cL peut-on remplir ?",
+      "choix": ["18 fioles", "180 fioles", "1,8 fiole", "1 800 fioles"],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as compté 45 L = 450 cL. Mais 1 L = 100 cL, donc 45 L = 4 500 cL.",
+        "Oui : 45 dm³ = 45 L = 4 500 cL, et 4 500 ÷ 25 = 180 fioles.",
+        "Il faut d'abord exprimer les deux volumes dans la même unité : 45 L = 4 500 cL.",
+        "1 800 viendrait de 45 000 cL. Mais 45 L = 4 500 cL (1 L = 100 cL)."
+      ],
+      "regle": "1 dm³ = 1 L = 100 cL = 1 000 mL. Avant de diviser deux volumes, on les exprime dans la même unité.",
+      "application": "45 dm³ = 45 L = 4 500 cL ; 4 500 ÷ 25 = 180 fioles."
+    },
+    {
+      "id": "grandeurs-025",
+      "notion": "gr-conversions",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "« Une salle rectangulaire mesure 6 m sur 4,5 m. J'ai exprimé son aire en cm². Où est mon erreur ? »",
+      "lignes": [
+        "Aire = 6 × 4,5 = 27 m².",
+        "1 m = 100 cm, donc 1 m² = 100 cm².",
+        "27 m² = 27 × 100 = 2 700 cm².",
+        "L'aire de la salle est 2 700 cm²."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : aire du rectangle = longueur × largeur = 27 m².",
+        "C'est bien là ! 1 m² = 100 cm × 100 cm = 10 000 cm². Pour les aires, le facteur est mis au carré.",
+        "Ce calcul découle de l'erreur de la ligne 2.",
+        "Cette conclusion découle de l'erreur. 2 700 cm², c'est à peine la taille d'une table !"
+      ],
+      "regle": "1 m = 100 cm, donc 1 m² = (100 cm)² = 10 000 cm².",
+      "application": "27 m² = 27 × 10 000 cm² = 270 000 cm²."
+    },
+    {
+      "id": "grandeurs-026",
+      "notion": "gr-conversions",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Conversions : vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "1 dm³ = 1 L",
+          "vrai": true,
+          "explication": "Vrai : c'est la correspondance de base."
+        },
+        {
+          "texte": "1 cm³ = 1 mL",
+          "vrai": true,
+          "explication": "Vrai : 1 L = 1 000 cm³ = 1 000 mL."
+        },
+        {
+          "texte": "1 m³ = 100 dm³",
+          "vrai": false,
+          "explication": "Faux : 1 m³ = 10 × 10 × 10 dm³ = 1 000 dm³."
+        },
+        {
+          "texte": "1 km² = 1 000 m²",
+          "vrai": false,
+          "explication": "Faux : 1 km² = 1 000 × 1 000 m² = 1 000 000 m²."
+        },
+        {
+          "texte": "250 mL = 25 cL",
+          "vrai": true,
+          "explication": "Vrai : 1 cL = 10 mL."
+        },
+        {
+          "texte": "5 000 cm³ = 5 L",
+          "vrai": true,
+          "explication": "Vrai : 1 L = 1 000 cm³."
+        },
+        {
+          "texte": "0,5 m² = 50 dm²",
+          "vrai": true,
+          "explication": "Vrai : 1 m² = 100 dm²."
+        },
+        {
+          "texte": "3 cm² = 30 mm²",
+          "vrai": false,
+          "explication": "Faux : 1 cm² = 100 mm², donc 300 mm²."
+        },
+        {
+          "texte": "1 m² = 100 dm²",
+          "vrai": true,
+          "explication": "Vrai : 10 dm × 10 dm = 100 dm²."
+        },
+        {
+          "texte": "2 L = 20 cm³",
+          "vrai": false,
+          "explication": "Faux : 2 L = 2 dm³ = 2 000 cm³."
+        }
+      ],
+      "regle": "Aires : facteur 100 entre unités voisines. Volumes : facteur 1 000. 1 dm³ = 1 L et 1 cm³ = 1 mL."
+    },
+    {
+      "id": "grandeurs-027",
+      "notion": "gr-conversions",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Range ces volumes du plus petit au plus grand.",
+      "elements": ["3 dm³", "9 000 mL", "25 000 cm³", "150 L", "0,2 m³"],
+      "explication": "En litres : 3 dm³ = 3 L ; 9 000 mL = 9 L ; 25 000 cm³ = 25 L ; 150 L ; 0,2 m³ = 200 L.",
+      "regle": "Pour comparer des volumes, on les convertit tous dans la même unité. Repères : 1 m³ = 1 000 L ; 1 dm³ = 1 L ; 1 cm³ = 1 mL.",
+      "application": "Converties en litres, les valeurs sont 3, 9, 25, 150 et 200 : c'est l'ordre croissant."
+    },
+    {
+      "id": "grandeurs-028",
+      "notion": "gr-conversions",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le bassin de la tour a la forme d'un pavé droit de 2 m de long, 1,5 m de large et 0,8 m de profondeur. Combien de litres d'eau peut-il contenir ?",
+      "choix": ["2,4 L", "240 L", "2 400 L", "24 000 L"],
+      "bonne_reponse": 2,
+      "explications": [
+        "2,4 est le volume en m³. Il reste à convertir : 1 m³ = 1 000 L.",
+        "Tu as multiplié par 100. Mais 1 m³ = 1 000 L.",
+        "Oui : V = 2 × 1,5 × 0,8 = 2,4 m³, et 2,4 m³ = 2 400 L.",
+        "Tu as multiplié par 10 000, comme pour des aires. Pour des volumes : 1 m³ = 1 000 L."
+      ],
+      "regle": "Volume d'un pavé droit = longueur × largeur × hauteur. Puis 1 m³ = 1 000 dm³ = 1 000 L.",
+      "application": "V = 2 × 1,5 × 0,8 = 2,4 m³ = 2 400 L."
+    }
+  ]
+}

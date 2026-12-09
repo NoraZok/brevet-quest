@@ -1,0 +1,43 @@
+{
+  "zone": "maths-semblables",
+  "titre": "Triangles semblables, Thalès papillon et homothéties",
+  "regles": [
+    {
+      "titre": "Triangles semblables",
+      "texte": "Deux triangles sont **semblables** si les longueurs de leurs côtés sont **proportionnelles** : on passe de l'un à l'autre en multipliant toutes les longueurs par un même nombre. Pour vérifier, range les côtés dans l'ordre et compare les **quotients**."
+    },
+    {
+      "titre": "Reconnaître par les angles",
+      "texte": "Si deux triangles ont **deux angles deux à deux de même mesure**, alors ils sont semblables. Les sommets qui se correspondent sont ceux qui ont le même angle."
+    },
+    {
+      "titre": "Thalès en papillon",
+      "texte": "Si (BD) et (CE) se coupent en A et si **(BC) // (DE)**, alors **AB/AD = AC/AE = BC/DE**. Réciproque : si B, A, D et C, A, E sont **alignés dans le même ordre** et si AB/AD = AC/AE, alors (BC) // (DE)."
+    },
+    {
+      "titre": "Homothéties",
+      "texte": "Une homothétie de centre O et de rapport k agrandit (si la valeur de k sans son signe est plus grande que 1) ou réduit (si elle est plus petite que 1). Si **k < 0**, l'image est **de l'autre côté de O**. Elle conserve les **angles**, l'alignement et le parallélisme. Le rapport −1 donne la symétrie centrale."
+    },
+    {
+      "titre": "Effet sur les longueurs, aires et volumes",
+      "texte": "Dans un agrandissement ou une réduction de rapport k : longueurs **× k**, aires **× k²**, volumes **× k³**. Exemple : avec k = 2, les aires sont multipliées par 4 et les volumes par 8."
+    }
+  ],
+  "methode": [
+    "Repère la configuration : triangles semblables, papillon (deux droites qui se croisent) ou homothétie.",
+    "Associe les sommets qui se correspondent (mêmes angles, ou même droite).",
+    "Calcule le coefficient (rapport) avec deux longueurs correspondantes connues.",
+    "Multiplie : par k pour une longueur, par k² pour une aire, par k³ pour un volume.",
+    "Vérifie la cohérence : si k > 1, les résultats sont plus grands ; si k < 1, plus petits."
+  ],
+  "exemple": {
+    "enonce": "Les droites (BD) et (CE) se coupent en A, et (BC) // (DE). AB = 3 cm, AD = 4,5 cm et BC = 4 cm. Calcule DE.",
+    "solution": [
+      "Les droites (BD) et (CE) se coupent en A et (BC) // (DE).",
+      "D'après le théorème de Thalès : AB/AD = AC/AE = BC/DE.",
+      "On remplace : 3/4,5 = 4/DE.",
+      "Produit en croix : DE = 4,5 × 4 ÷ 3 = 6 cm."
+    ]
+  },
+  "piege": "Multiplier une aire par k au lieu de k² (ou un volume par k au lieu de k³). Autre piège : croire qu'un rapport négatif donne une réduction : le signe indique seulement le côté du centre, c'est la valeur sans le signe qui indique la taille. Enfin, en papillon, bien associer B avec D et C avec E (points sur la même droite)."
+}
