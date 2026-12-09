@@ -293,7 +293,7 @@
       "notion": "val-accompli",
       "format": "ordre",
       "habillage": true,
-      "enonce": "Orla raconte sa soirée : « Ce matin, j'ai rangé les grimoires. Maintenant, je lis. Quand j'aurai fini ce chapitre, je dînerai. » Remets ses actions dans l'ordre chronologique.",
+      "enonce": "Orla raconte sa journée : « Ce matin, j'ai rangé les grimoires. Maintenant, je lis. Quand j'aurai fini ce chapitre, je dînerai. » Remets ses actions dans l'ordre chronologique.",
       "elements": [
         "ranger les grimoires (« j'ai rangé »)",
         "lire (« je lis »)",
