@@ -1,0 +1,39 @@
+{
+  "zone": "francais-participe-passe",
+  "titre": "L'accord du participe passé",
+  "regles": [
+    {
+      "titre": "Avec l'auxiliaire être",
+      "texte": "Le participe passé s'accorde en genre et en nombre avec le **sujet**, comme un adjectif. Exemple : « Les sorcières sont **parties**. »"
+    },
+    {
+      "titre": "Avec l'auxiliaire avoir : la règle de base",
+      "texte": "Le participe passé ne s'accorde **jamais avec le sujet**. Exemple : « Les sorcières ont **chanté**. »"
+    },
+    {
+      "titre": "Avec avoir : le COD placé avant",
+      "texte": "Le participe passé s'accorde avec le **COD** quand celui-ci est placé **avant** le verbe. C'est souvent un pronom (le, la, l', les) ou le pronom relatif « que ». Exemples : « Ces potions, je les ai **préparées**. » ; « Les potions que j'ai **préparées**. » Si le COD est placé après, pas d'accord : « J'ai **préparé** les potions. »"
+    },
+    {
+      "titre": "Trouver la terminaison",
+      "texte": "Mets le participe au **féminin** pour entendre la lettre finale : prise → pris, faite → fait, finie → fini. Pour choisir entre -é et -er, remplace par « vendu » ou « vendre » : « il a vendu » → participe passé en **-é**."
+    }
+  ],
+  "methode": [
+    "Repère le participe passé et son auxiliaire.",
+    "Avec être : cherche le sujet (« qui est-ce qui ? ») et accorde avec lui.",
+    "Avec avoir : cherche le COD en posant la question « … quoi ? » ou « … qui ? » après le verbe.",
+    "Si le COD est placé avant le verbe, accorde avec lui ; sinon, n'accorde pas.",
+    "Vérifie la lettre finale en mettant le participe au féminin."
+  ],
+  "exemple": {
+    "enonce": "« Les lettres que j'ai (écrire) sont parties ce matin. »",
+    "solution": [
+      "L'auxiliaire est « avoir » : on n'accorde pas avec le sujet « j' ».",
+      "J'ai écrit quoi ? « que », qui reprend « les lettres ».",
+      "Ce COD est placé avant le verbe et il est féminin pluriel.",
+      "On écrit donc : « les lettres que j'ai écrites »."
+    ]
+  },
+  "piege": "Accorder avec le sujet quand l'auxiliaire est avoir. On écrit « elles ont chanté », jamais « elles ont chantées »."
+}

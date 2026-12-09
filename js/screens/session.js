@@ -1,0 +1,426 @@
+// Écran de session : enchaîne les questions, corrige, puis affiche le bilan.
+
+import { esc, riche } from '../lib/dom.js';
+import { typoArbre } from '../lib/typo.js';
+import { confirmer, portraitOrla, portraitBram, ouvrirGrimoire } from '../lib/ui.js';
+import { trouverZone, chargerQuestions } from '../lib/donnees.js';
+import {
+  construireSession, noterReponse, terminerQuestion, enregistrerSession, ECLAIR_SECONDES,
+} from '../lib/session.js';
+
+export const TITRE = 'Session';
+export const PLEIN_ECRAN = true;
+export const ONGLET = 'carte';
+
+const LETTRES = 'ABCDEFGH';
+
+function formaterDuree(secondes) {
+  const m = Math.floor(secondes / 60);
+  const s = String(secondes % 60).padStart(2, '0');
+  return `${m}:${s}`;
+}
+
+export function afficher(ecran, ctx, params) {
+  const zoneId = params[0];
+  const minuteurs = new Set();
+  let actif = true;
+  const nettoyer = () => {
+    actif = false;
+    for (const id of minuteurs) clearInterval(id);
+    minuteurs.clear();
+  };
+
+  ecran.innerHTML = '<p class="chargement">Préparation de la session…</p>';
+
+  trouverZone(zoneId)
+    .then(async (trouve) => {
+      if (!trouve) throw new Error(`Zone inconnue : ${zoneId}`);
+      return [trouve, await chargerQuestions(zoneId)];
+    })
+    .then(([trouve, questions]) => {
+      if (!actif) return;   // le joueur a déjà quitté l'écran
+      lancer(ecran, ctx, trouve, questions, minuteurs, nettoyer);
+    })
+    .catch((e) => {
+      console.warn(e);
+      ecran.innerHTML = `
+        <div class="carte"><h1>Zone introuvable</h1>
+        <p>Cette zone n'existe pas ou n'a pas pu être chargée.</p>
+        <a class="bouton" href="#/carte">Retour à la carte</a></div>`;
+      typoArbre(ecran);
+    });
+
+  return nettoyer;
+}
+
+function lancer(ecran, ctx, { royaume, zone }, questions, minuteurs, nettoyer) {
+  const session = construireSession(zone, questions);
+  const total = session.questions.length;
+
+  ecran.innerHTML = `
+    <div class="session">
+      <header class="session__tete">
+        <button type="button" class="bouton-icone" id="bouton-quitter" aria-label="Quitter la session">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </button>
+        <div class="session__progression" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="0">
+          <div class="session__progression-barre"></div>
+        </div>
+        <span class="session__chrono" aria-label="Temps écoulé">0:00</span>
+      </header>
+      <p class="session__infos"><span id="session-compteur"></span><span id="session-combo" class="session__combo" aria-live="polite"></span></p>
+      <section id="zone-question" aria-live="polite"></section>
+    </div>`;
+
+  const elChrono = ecran.querySelector('.session__chrono');
+  const idChrono = setInterval(() => {
+    elChrono.textContent = formaterDuree(Math.round((Date.now() - session.debut) / 1000));
+  }, 1000);
+  minuteurs.add(idChrono);
+
+  ecran.querySelector('#bouton-quitter').addEventListener('click', async () => {
+    const ok = await confirmer({
+      titre: 'Quitter la session ?',
+      message: 'Les réponses de cette session ne seront pas enregistrées.',
+      ok: 'Quitter',
+      annuler: 'Continuer',
+    });
+    if (ok) ctx.naviguer('carte');
+  });
+
+  const zoneQ = ecran.querySelector('#zone-question');
+
+  const majEntete = () => {
+    const barre = ecran.querySelector('.session__progression');
+    barre.setAttribute('aria-valuenow', String(session.index));
+    barre.firstElementChild.style.width = `${(session.index / total) * 100}%`;
+    ecran.querySelector('#session-compteur').textContent = `Question ${Math.min(session.index + 1, total)} sur ${total}`;
+    ecran.querySelector('#session-combo').textContent = session.combo >= 2 ? `Combo ×${session.combo}` : '';
+  };
+
+  const suivante = () => {
+    if (session.index >= total) return;   // protection contre un double appui
+    session.index += 1;
+    if (session.index >= total) {
+      nettoyer();
+      terminer(ecran, ctx, session, zone);
+      return;
+    }
+    afficherQuestion();
+  };
+
+  const outils = { session, zone, ctx, minuteurs, majEntete, suivante, estDerniere: () => session.index === total - 1 };
+
+  function afficherQuestion() {
+    majEntete();
+    const q = session.questions[session.index];
+    zoneQ.innerHTML = '';
+    const rendu = { qcm: rendreQcm, erreur: rendreErreur, eclair: rendreEclair, ordre: rendreOrdre }[q.format];
+    rendu(zoneQ, q, outils);
+    typoArbre(zoneQ);
+    window.scrollTo(0, 0);
+  }
+
+  afficherQuestion();
+}
+
+// ---------- Correction commune ----------
+
+function afficherCorrection(conteneur, q, ok, explication, outils, complement = '') {
+  const { zone, estDerniere, suivante, majEntete } = outils;
+  majEntete();
+  const bloc = document.createElement('div');
+  bloc.className = `correction correction--${ok ? 'juste' : 'faux'}`;
+  bloc.tabIndex = -1;
+  bloc.innerHTML = `
+    <p class="correction__verdict">${ok ? '✓ Juste !' : '✗ Pas tout à fait…'}</p>
+    ${explication ? `<p>${riche(explication)}</p>` : ''}
+    ${complement}
+    <div class="regle">
+      <p class="regle__titre">La règle</p>
+      <p>${riche(q.regle)}</p>
+      ${q.application ? `<p class="regle__titre">Ici</p><p>${riche(q.application)}</p>` : ''}
+    </div>
+    <div class="correction__actions">
+      <button type="button" class="bouton" data-action="grimoire">Ouvrir le Grimoire</button>
+      <button type="button" class="bouton bouton--or" data-action="suivante">${estDerniere() ? 'Voir le bilan' : 'Question suivante'}</button>
+    </div>`;
+  conteneur.append(bloc);
+  typoArbre(bloc);
+  bloc.querySelector('[data-action="grimoire"]').addEventListener('click', () => ouvrirGrimoire(zone.id));
+  bloc.querySelector('[data-action="suivante"]').addEventListener('click', (ev) => {
+    ev.currentTarget.disabled = true;
+    suivante();
+  }, { once: true });
+  bloc.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  bloc.focus({ preventScroll: true });
+}
+
+function enonceHtml(q) {
+  return `
+    ${q.habillage ? '<p class="question__habillage">Quête</p>' : ''}
+    <p class="question__enonce">${riche(q.enonce)}</p>`;
+}
+
+// ---------- QCM ----------
+
+function rendreQcm(conteneur, q, outils) {
+  conteneur.innerHTML = `
+    <div class="question">
+      ${enonceHtml(q)}
+      <div class="choix" role="group" aria-label="Réponses possibles">
+        ${q.ordreChoix.map((i, k) => `
+          <button type="button" class="choix__bouton" data-i="${i}">
+            <span class="choix__lettre" aria-hidden="true">${LETTRES[k]}</span>
+            <span class="choix__texte">${riche(q.choix[i])}</span>
+          </button>`).join('')}
+      </div>
+    </div>`;
+  conteneur.querySelectorAll('.choix__bouton').forEach((bouton) => {
+    bouton.addEventListener('click', () => {
+      const i = Number(bouton.dataset.i);
+      const ok = i === q.bonne_reponse;
+      conteneur.querySelectorAll('.choix__bouton').forEach((b) => {
+        b.disabled = true;
+        const j = Number(b.dataset.i);
+        if (j === q.bonne_reponse) b.classList.add('choix__bouton--juste');
+        else if (j === i) b.classList.add('choix__bouton--faux');
+      });
+      bouton.classList.add('choix__bouton--choisi');
+      noterReponse(outils.session, q, ok);
+      terminerQuestion(outils.session, q, ok);
+      afficherCorrection(conteneur, q, ok, q.explications[i], outils);
+    });
+  });
+}
+
+// ---------- Trouve l'erreur ----------
+
+function rendreErreur(conteneur, q, outils) {
+  conteneur.innerHTML = `
+    <div class="question">
+      ${q.habillage ? '<p class="question__habillage">Quête</p>' : ''}
+      <div class="bulle">
+        ${portraitBram()}
+        <p class="bulle__texte"><span class="bulle__nom">Bram, l'apprenti</span>${riche(q.enonce)}</p>
+      </div>
+      <ol class="lignes" aria-label="Solution de Bram">
+        ${q.lignes.map((l, i) => `
+          <li><button type="button" class="ligne" data-i="${i}">
+            <span class="ligne__num" aria-hidden="true">${i + 1}</span>
+            <span>${riche(l)}</span>
+          </button></li>`).join('')}
+      </ol>
+    </div>`;
+  conteneur.querySelectorAll('.ligne').forEach((bouton) => {
+    bouton.addEventListener('click', () => {
+      const i = Number(bouton.dataset.i);
+      const ok = i === q.bonne_reponse;
+      conteneur.querySelectorAll('.ligne').forEach((b) => {
+        b.disabled = true;
+        const j = Number(b.dataset.i);
+        if (j === q.bonne_reponse) b.classList.add('ligne--fautive');
+        else if (j === i) b.classList.add('ligne--choisie');
+      });
+      noterReponse(outils.session, q, ok);
+      terminerQuestion(outils.session, q, ok);
+      const complement = ok ? '' : `<p><strong>La ligne fautive était la ligne ${q.bonne_reponse + 1}.</strong> ${riche(q.explications[q.bonne_reponse])}</p>`;
+      afficherCorrection(conteneur, q, ok, q.explications[i], outils, complement);
+    });
+  });
+}
+
+// ---------- Éclair ----------
+
+function rendreEclair(conteneur, q, outils) {
+  const affirmations = q.affirmationsJouees;
+  let index = 0;
+  let justes = 0;
+  let minuteur = null;
+
+  conteneur.innerHTML = `
+    <div class="question eclair">
+      <p class="question__enonce"><span class="eclair__titre">Éclair</span> ${riche(q.enonce)}</p>
+      <div id="eclair-corps"></div>
+    </div>`;
+  const corps = conteneur.querySelector('#eclair-corps');
+
+  const arreter = () => {
+    if (minuteur) { clearInterval(minuteur); outils.minuteurs.delete(minuteur); minuteur = null; }
+  };
+
+  function repondre(reponse) {
+    arreter();
+    const a = affirmations[index];
+    const ok = reponse === a.vrai;
+    if (ok) justes += 1;
+    noterReponse(outils.session, q, ok);
+    outils.majEntete();
+    corps.querySelectorAll('.eclair__bouton').forEach((b) => { b.disabled = true; });
+    const derniere = index === affirmations.length - 1;
+    const verdict = reponse === null ? '⏱ Temps écoulé' : ok ? '✓ Juste' : '✗ Faux';
+    const retour = document.createElement('div');
+    retour.className = `eclair__retour eclair__retour--${ok ? 'juste' : 'faux'}`;
+    retour.innerHTML = `
+      <p><strong>${verdict}.</strong> ${riche(a.explication)}</p>
+      <button type="button" class="bouton bouton--or bouton--plein">${derniere ? 'Voir la règle' : 'Affirmation suivante'}</button>`;
+    corps.append(retour);
+    typoArbre(retour);
+    const bouton = retour.querySelector('button');
+    bouton.focus();
+    bouton.addEventListener('click', () => {
+      if (!derniere) {
+        index += 1;
+        poser();
+        return;
+      }
+      const tout = justes === affirmations.length;
+      terminerQuestion(outils.session, q, tout);
+      corps.innerHTML = `<p class="eclair__score">Rafale terminée : ${justes} sur ${affirmations.length}.</p>`;
+      afficherCorrection(conteneur, q, tout, tout ? 'Sans faute !' : 'Relis la règle pour les affirmations manquées.', outils);
+    });
+  }
+
+  function poser() {
+    const a = affirmations[index];
+    corps.innerHTML = `
+      <p class="eclair__compteur">${index + 1} / ${affirmations.length}</p>
+      <div class="eclair__temps" role="timer" aria-label="Temps restant">
+        <div class="eclair__temps-barre"></div>
+      </div>
+      <p class="eclair__secondes"><span>${ECLAIR_SECONDES}</span> s</p>
+      <p class="eclair__affirmation">${riche(a.texte)}</p>
+      <div class="eclair__boutons">
+        <button type="button" class="bouton eclair__bouton eclair__bouton--vrai" data-r="1">Vrai</button>
+        <button type="button" class="bouton eclair__bouton eclair__bouton--faux" data-r="0">Faux</button>
+      </div>`;
+    typoArbre(corps);
+    corps.querySelectorAll('.eclair__bouton').forEach((b) => {
+      b.addEventListener('click', () => repondre(b.dataset.r === '1'));
+    });
+    const barre = corps.querySelector('.eclair__temps-barre');
+    const secondes = corps.querySelector('.eclair__secondes span');
+    const debut = Date.now();
+    const duree = ECLAIR_SECONDES * 1000;
+    minuteur = setInterval(() => {
+      const reste = Math.max(0, duree - (Date.now() - debut));
+      barre.style.width = `${(reste / duree) * 100}%`;
+      secondes.textContent = String(Math.ceil(reste / 1000));
+      if (reste <= 0) repondre(null);
+    }, 100);
+    outils.minuteurs.add(minuteur);
+  }
+
+  poser();
+}
+
+// ---------- Remise en ordre ----------
+
+function rendreOrdre(conteneur, q, outils) {
+  const choisis = [];   // indices d'éléments, dans l'ordre touché
+
+  conteneur.innerHTML = `
+    <div class="question">
+      ${enonceHtml(q)}
+      <p class="texte-2 petit">Touche les étapes dans l'ordre. Touche une étape déjà placée pour la retirer.</p>
+      <ol class="ordre__reponse" aria-label="Ton ordre"></ol>
+      <div class="ordre__reserve" role="group" aria-label="Étapes à placer"></div>
+      <div class="rangee">
+        <button type="button" class="bouton bouton--or" id="ordre-valider" disabled>Valider</button>
+      </div>
+    </div>`;
+  const elReponse = conteneur.querySelector('.ordre__reponse');
+  const elReserve = conteneur.querySelector('.ordre__reserve');
+  const valider = conteneur.querySelector('#ordre-valider');
+
+  function dessiner() {
+    elReponse.innerHTML = choisis.map((i, k) => `
+      <li><button type="button" class="ordre__element ordre__element--place" data-i="${i}">
+        <span class="ligne__num" aria-hidden="true">${k + 1}</span><span>${riche(q.elements[i])}</span>
+      </button></li>`).join('');
+    elReserve.innerHTML = q.ordreElements.filter((i) => !choisis.includes(i)).map((i) => `
+      <button type="button" class="ordre__element" data-i="${i}"><span>${riche(q.elements[i])}</span></button>`).join('');
+    valider.disabled = choisis.length !== q.elements.length;
+    typoArbre(elReponse);
+    typoArbre(elReserve);
+  }
+
+  conteneur.addEventListener('click', (ev) => {
+    const b = ev.target.closest('.ordre__element');
+    if (!b || b.disabled) return;
+    const i = Number(b.dataset.i);
+    const pos = choisis.indexOf(i);
+    if (pos === -1) choisis.push(i);
+    else choisis.splice(pos, 1);
+    dessiner();
+  });
+
+  valider.addEventListener('click', () => {
+    const ok = choisis.every((v, k) => v === k);
+    valider.disabled = true;
+    conteneur.querySelectorAll('.ordre__element').forEach((b) => { b.disabled = true; });
+    elReponse.querySelectorAll('li').forEach((li, k) => {
+      li.firstElementChild.classList.add(choisis[k] === k ? 'ordre__element--juste' : 'ordre__element--faux');
+    });
+    noterReponse(outils.session, q, ok);
+    terminerQuestion(outils.session, q, ok);
+    const complement = ok ? '' : `
+      <p class="regle__titre">Le bon ordre</p>
+      <ol class="ordre__solution">${q.elements.map((e) => `<li>${riche(e)}</li>`).join('')}</ol>`;
+    afficherCorrection(conteneur, q, ok, q.explication, outils, complement);
+  });
+
+  dessiner();
+}
+
+// ---------- Bilan ----------
+
+async function terminer(ecran, ctx, session, zone) {
+  ecran.querySelector('#zone-question').innerHTML = '<p class="chargement">Calcul du bilan…</p>';
+  let b;
+  await ctx.modifier((s) => { b = enregistrerSession(s, session); });
+
+  let message;
+  if (b.taux === 100) message = 'Sans faute ! Tes réponses sont solides comme les remparts.';
+  else if (b.taux >= 70) message = 'Belle session ! Revois les quelques points ratés et ce sera parfait.';
+  else if (b.taux >= 40) message = 'Tu progresses. Relis le Grimoire puis retente la zone : ça va rentrer.';
+  else message = 'Pas de panique : commence par le Grimoire, puis reviens. Chaque erreur t\'apprend quelque chose.';
+
+  ecran.innerHTML = `
+    <div class="bilan">
+      <h1>Session terminée</h1>
+      <p class="texte-2">${esc(zone.nom)} · ${esc(zone.chapitre)}</p>
+      <div class="carte bulle">
+        ${portraitOrla()}
+        <p class="bulle__texte"><span class="bulle__nom">Orla</span>${esc(message)}</p>
+      </div>
+      <div class="stats carte">
+        <div class="stat"><span class="stat__valeur">${b.justes}/${b.total}</span><span class="stat__nom">réponses justes</span></div>
+        <div class="stat"><span class="stat__valeur">×${b.comboMax}</span><span class="stat__nom">meilleur combo</span></div>
+        <div class="stat"><span class="stat__valeur">${formaterDuree(b.duree)}</span><span class="stat__nom">durée</span></div>
+      </div>
+      ${b.ratees.length ? `
+        <section class="carte">
+          <h2>À revoir</h2>
+          <p class="texte-2 petit">Ces questions rejoignent ta liste « Revanche ».</p>
+          ${b.ratees.map((q) => `
+            <details class="a-revoir">
+              <summary>${q.format === 'eclair' ? 'Rafale Éclair (vrai ou faux)' : riche(q.enonce)}</summary>
+              <p><strong>La règle :</strong> ${riche(q.regle)}</p>
+              ${q.application ? `<p><strong>Ici :</strong> ${riche(q.application)}</p>` : ''}
+            </details>`).join('')}
+        </section>` : ''}
+      <div class="pile">
+        <a class="bouton bouton--or bouton--plein" href="#/session/${esc(zone.id)}" id="bouton-rejouer">Rejouer la zone</a>
+        <a class="bouton bouton--plein" href="#/grimoire/${esc(zone.id)}">Ouvrir le Grimoire</a>
+        <a class="bouton bouton--discret bouton--plein" href="#/carte">Retour à la carte</a>
+      </div>
+    </div>`;
+  typoArbre(ecran);
+  // Même adresse : on force le réaffichage pour rejouer.
+  ecran.querySelector('#bouton-rejouer').addEventListener('click', (ev) => {
+    ev.preventDefault();
+    ctx.naviguer(`session/${zone.id}`);
+  });
+  window.scrollTo(0, 0);
+}

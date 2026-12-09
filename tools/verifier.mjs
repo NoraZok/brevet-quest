@@ -3,11 +3,12 @@
 // - aucun chemin absolu (« /… ») qui casserait l'hébergement dans /brevet-quest/ ;
 // - le manifeste est valide et ses icônes existent ;
 // - la version est bien formée.
-// Les vérifications du contenu pédagogique (data/) s'ajouteront à l'étape 4.
+// - le contenu pédagogique (data/) est cohérent : voir tools/verifier-contenu.mjs.
 
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { verifierContenu } from './verifier-contenu.mjs';
 
 const racine = fileURLToPath(new URL('..', import.meta.url));
 const erreurs = [];
@@ -64,8 +65,13 @@ try {
 const version = (await lireTexte('js/version.js')).match(/APP_VERSION = '([^']+)'/)?.[1];
 if (!version || !/^\d+\.\d+\.\d+$/.test(version)) erreurs.push('js/version.js : version absente ou mal formée (ex. 0.1.0).');
 
+// 5. Contenu pédagogique
+const contenu = await verifierContenu();
+erreurs.push(...contenu.erreurs);
+for (const a of contenu.avertissements) console.warn('⚠ ' + a);
+
 if (erreurs.length) {
   console.error(`✗ ${erreurs.length} problème(s) :\n- ` + erreurs.join('\n- '));
   process.exit(1);
 }
-console.log(`✓ Tout est en ordre (version ${version}, ${enCache.size} fichiers hors ligne).`);
+console.log(`✓ Tout est en ordre (version ${version}, ${enCache.size} fichiers hors ligne, ${contenu.resume}).`);

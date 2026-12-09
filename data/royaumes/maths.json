@@ -1,0 +1,21 @@
+{
+  "id": "maths",
+  "nom": "Royaume des Nombres",
+  "matiere": "Mathématiques",
+  "attribut": "Arcane",
+  "zones": [
+    {
+      "id": "maths-pythagore",
+      "nom": "Les Remparts de Pythagore",
+      "chapitre": "Théorème de Pythagore et sa réciproque",
+      "niveau": "4e",
+      "notions": [
+        { "id": "pythagore-hypotenuse", "nom": "Repérer l'hypoténuse et écrire l'égalité" },
+        { "id": "pythagore-calcul-hypotenuse", "nom": "Calculer la longueur de l'hypoténuse" },
+        { "id": "pythagore-calcul-cote", "nom": "Calculer un côté de l'angle droit" },
+        { "id": "pythagore-reciproque", "nom": "Démontrer qu'un triangle est rectangle" },
+        { "id": "pythagore-non-rectangle", "nom": "Démontrer qu'un triangle n'est pas rectangle" }
+      ]
+    }
+  ]
+}

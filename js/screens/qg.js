@@ -38,7 +38,7 @@ export function afficher(ecran, ctx) {
       ${portraitOrla()}
       <p class="bulle__texte">
         <span class="bulle__nom">Orla</span>
-        Bienvenue au QG, ${esc(joueur.prenom)}. Les fondations sont posées : les royaumes des Nombres et des Mots ouvriront avec les prochaines mises à jour.
+        Bienvenue au QG, ${esc(joueur.prenom)}. Deux zones d'essai t'attendent sur la Carte : les Remparts de Pythagore et le Gué des Accords. Les autres zones arrivent avec les prochaines mises à jour.
       </p>
     </div>
 

@@ -1,0 +1,42 @@
+{
+  "zone": "maths-pythagore",
+  "titre": "Le théorème de Pythagore",
+  "regles": [
+    {
+      "titre": "L'hypoténuse",
+      "texte": "Dans un triangle rectangle, l'**hypoténuse** est le côté opposé à l'angle droit. C'est toujours le **plus long côté**."
+    },
+    {
+      "titre": "Le théorème",
+      "texte": "Si un triangle est rectangle, alors le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés. Si ABC est rectangle en A : **BC² = AB² + AC²**."
+    },
+    {
+      "titre": "La réciproque",
+      "texte": "Si, dans un triangle, le carré du plus long côté est égal à la somme des carrés des deux autres côtés, alors ce triangle est **rectangle**. L'angle droit est au sommet opposé au plus long côté."
+    },
+    {
+      "titre": "Prouver qu'un triangle n'est pas rectangle",
+      "texte": "Si le carré du plus long côté n'est **pas égal** à la somme des carrés des deux autres côtés, alors le triangle **n'est pas rectangle** : s'il l'était, l'égalité de Pythagore serait vraie."
+    },
+    {
+      "titre": "La racine carrée",
+      "texte": "La racine carrée d'un nombre positif a, notée √a, est le nombre positif dont le carré vaut a. Exemple : √144 = 12 car 12² = 144. Connais par cœur les carrés de 1 à 12 : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144."
+    }
+  ],
+  "methode": [
+    "Repère l'angle droit, puis l'hypoténuse : le côté opposé à l'angle droit.",
+    "Écris l'égalité de Pythagore avec les lettres du triangle.",
+    "Remplace les longueurs connues par leurs valeurs.",
+    "Calcule le carré cherché : on additionne pour l'hypoténuse, on soustrait pour un côté de l'angle droit.",
+    "Prends la racine carrée, arrondis si on te le demande, et n'oublie pas l'unité."
+  ],
+  "exemple": {
+    "enonce": "ABC est rectangle en A, avec AB = 3 cm et AC = 4 cm. Calcule BC.",
+    "solution": [
+      "Le triangle ABC est rectangle en A, donc d'après le théorème de Pythagore : BC² = AB² + AC².",
+      "BC² = 3² + 4² = 9 + 16 = 25",
+      "BC = √25 = 5 cm"
+    ]
+  },
+  "piege": "Oublier la racine carrée à la fin, ou additionner alors qu'on cherche un côté de l'angle droit. Pour te contrôler : l'hypoténuse doit toujours être le plus long côté."
+}

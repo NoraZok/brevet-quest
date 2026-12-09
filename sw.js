@@ -25,12 +25,17 @@ const FICHIERS = [
   './js/lib/mises-a-jour.js',
   './js/lib/ui.js',
   './js/lib/dates.js',
+  './js/lib/donnees.js',
+  './js/lib/session.js',
+  './js/lib/grimoire.js',
   './js/screens/bienvenue.js',
   './js/screens/qg.js',
   './js/screens/carte.js',
   './js/screens/heros.js',
   './js/screens/marchand.js',
   './js/screens/parametres.js',
+  './js/screens/session.js',
+  './js/screens/grimoire.js',
   './css/fonts.css',
   './css/app.css',
   './assets/fonts/cinzel-latin-700-normal.woff2',
@@ -42,6 +47,13 @@ const FICHIERS = [
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
   './assets/icons/icon-maskable-512.png',
+  // Contenu pédagogique
+  './data/royaumes/maths.json',
+  './data/royaumes/francais.json',
+  './data/questions/maths-pythagore.json',
+  './data/questions/francais-participe-passe.json',
+  './data/grimoire/maths-pythagore.json',
+  './data/grimoire/francais-participe-passe.json',
 ];
 
 self.addEventListener('install', (event) => {

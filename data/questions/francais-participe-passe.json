@@ -1,0 +1,197 @@
+{
+  "zone": "francais-participe-passe",
+  "questions": [
+    {
+      "id": "pp-001",
+      "notion": "pp-etre",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Les gardes sont ___ à l'aube. » (partir)",
+      "choix": ["partis", "parti", "partie", "parties"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : avec « être », le participe s'accorde avec le sujet « les gardes », masculin pluriel.",
+        "Avec « être », le participe s'accorde avec le sujet. « Les gardes » est au pluriel : il faut un -s.",
+        "« Partie » est au féminin singulier. Le sujet « les gardes » est masculin pluriel.",
+        "« Parties » est au féminin pluriel. Le sujet « les gardes » est masculin."
+      ],
+      "regle": "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet, comme un adjectif.",
+      "application": "Qui est-ce qui est parti ? « Les gardes », masculin pluriel : partis."
+    },
+    {
+      "id": "pp-002",
+      "notion": "pp-avoir-que",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla déchiffre un vieux registre : « Les lettres que le messager a ___ sont scellées. » (apporter)",
+      "choix": ["apportées", "apporté", "apportés", "apporter"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le COD « que » reprend « les lettres » (féminin pluriel) et il est placé avant le verbe, donc on accorde.",
+        "Avec « avoir », on accorde quand le COD est placé avant. Ici, le COD « que » (= les lettres) est avant : il faut accorder.",
+        "« Que » reprend « les lettres », qui est féminin : il faut -ées, pas -és.",
+        "Après l'auxiliaire « a », on écrit un participe passé, pas un infinitif. Astuce : remplace par « vendre » : « que le messager a vendues », pas « a vendre »."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD quand celui-ci est placé avant le verbe. Le pronom relatif « que » est souvent ce COD placé avant.",
+      "application": "Le messager a apporté quoi ? « que », qui reprend « les lettres » (féminin pluriel), placé avant : apportées."
+    },
+    {
+      "id": "pp-003",
+      "notion": "pp-avoir-regle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « Ma sœur a ___ deux romans cet été. » (lire)",
+      "choix": ["lu", "lus", "lue", "lues"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le COD « deux romans » est placé après le verbe, donc le participe ne s'accorde pas.",
+        "On ne s'accorde pas avec « deux romans » : ce COD est placé après le verbe.",
+        "Avec « avoir », on n'accorde jamais avec le sujet « ma sœur ».",
+        "Ni avec le sujet, ni avec le COD placé après : le participe reste invariable."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet. Il reste invariable si le COD est placé après le verbe (ou s'il n'y a pas de COD).",
+      "application": "Ma sœur a lu quoi ? « deux romans », placé après le verbe : lu, sans accord."
+    },
+    {
+      "id": "pp-004",
+      "notion": "pp-avoir-cod-pronom",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Au village, on raconte : « Cette épée, le forgeron l'a ___ en une nuit. » (forger)",
+      "choix": ["forgée", "forgé", "forgées", "forger"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le COD « l' » reprend « cette épée » (féminin singulier) et il est placé avant le verbe.",
+        "Le COD « l' » (= cette épée) est placé avant le verbe : il faut accorder au féminin.",
+        "« L' » reprend une seule épée : féminin singulier, donc pas de -s.",
+        "Après l'auxiliaire « a », on écrit un participe passé. Astuce : « le forgeron l'a vendue », pas « l'a vendre »."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD placé avant le verbe, par exemple un pronom (le, la, l', les).",
+      "application": "Le forgeron a forgé quoi ? « l' », qui reprend « cette épée » (féminin singulier), placé avant : forgée."
+    },
+    {
+      "id": "pp-005",
+      "notion": "pp-avoir-regle",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet.", "vrai": true, "explication": "Vrai : « elles sont venues »." },
+        { "texte": "Avec l'auxiliaire avoir, le participe passé s'accorde toujours avec le sujet.", "vrai": false, "explication": "Faux : avec avoir, jamais avec le sujet. On écrit « elles ont chanté »." },
+        { "texte": "« Les filles ont chanté » est correctement écrit.", "vrai": true, "explication": "Vrai : avec avoir et sans COD placé avant, pas d'accord." },
+        { "texte": "« Elles sont arrivé » est correctement écrit.", "vrai": false, "explication": "Faux : avec être, on accorde avec le sujet. On écrit « elles sont arrivées »." },
+        { "texte": "« Les pommes que j'ai cueillies » est correctement écrit.", "vrai": true, "explication": "Vrai : le COD « que » (= les pommes) est placé avant, donc on accorde." },
+        { "texte": "« Nous avons mangés » est correctement écrit.", "vrai": false, "explication": "Faux : avec avoir, pas d'accord avec le sujet « nous ». On écrit « nous avons mangé »." },
+        { "texte": "Dans « Ces dragons, je les ai vus », le participe s'accorde avec « les ».", "vrai": true, "explication": "Vrai : « les » est le COD, il reprend « ces dragons » et il est placé avant le verbe." }
+      ],
+      "regle": "Avec être, le participe passé s'accorde avec le sujet. Avec avoir, il ne s'accorde jamais avec le sujet, mais avec le COD quand celui-ci est placé avant le verbe."
+    },
+    {
+      "id": "pp-006",
+      "notion": "pp-avoir-que",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram a recopié le journal de quête. Touche la ligne qui contient une faute d'accord.",
+      "lignes": [
+        "Hier, les apprentis sont allés à la bibliothèque.",
+        "Ils ont consulté de vieux grimoires.",
+        "Les cartes qu'ils ont trouvé étaient très anciennes.",
+        "Orla les a félicités pour leur patience."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : avec « être », « allés » s'accorde avec le sujet « les apprentis » (masculin pluriel).",
+        "Cette ligne est juste : le COD « de vieux grimoires » est placé après le verbe, donc « consulté » reste invariable.",
+        "C'est bien là ! Le COD « qu' » reprend « les cartes » (féminin pluriel) et il est placé avant : il faut écrire « trouvées ».",
+        "Cette ligne est juste : le COD « les » reprend « les apprentis » (masculin pluriel) et il est placé avant, d'où « félicités »."
+      ],
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD placé avant le verbe, par exemple le pronom relatif « que » (« qu' »).",
+      "application": "Ils ont trouvé quoi ? « qu' », qui reprend « les cartes » (féminin pluriel), placé avant : « qu'ils ont trouvées »."
+    },
+    {
+      "id": "pp-007",
+      "notion": "pp-avoir-que",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "« Les potions que la sorcière a (préparer)… » Remets dans l'ordre la méthode pour écrire correctement le participe passé.",
+      "elements": [
+        "Je repère l'auxiliaire : c'est « avoir ».",
+        "Je cherche le COD en posant la question : « la sorcière a préparé quoi ? »",
+        "Le COD est « que », qui reprend « les potions ».",
+        "Ce COD est placé avant le verbe : j'accorde avec lui.",
+        "« Les potions » est féminin pluriel : j'écris « préparées »."
+      ],
+      "explication": "D'abord l'auxiliaire, qui décide de la règle. Avec avoir, on cherche le COD et sa place. On accorde seulement à la fin, en genre et en nombre.",
+      "regle": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le COD placé avant le verbe.",
+      "application": "« que » reprend « les potions » et il est placé avant : « les potions que la sorcière a préparées »."
+    },
+    {
+      "id": "pp-008",
+      "notion": "pp-terminaison",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Choisis la bonne orthographe : « La décision qu'elle a ___ nous surprend. » (prendre)",
+      "choix": ["prise", "pris", "prit", "prises"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le COD « qu' » reprend « la décision » (féminin singulier) et il est placé avant : « prise ».",
+        "« Pris » serait juste sans accord. Mais le COD « qu' » (= la décision) est placé avant : il faut accorder au féminin.",
+        "« Prit » est le verbe prendre au passé simple (« elle prit »). Après l'auxiliaire « a », il faut le participe passé.",
+        "« La décision » est au singulier : pas de -s."
+      ],
+      "regle": "Pour trouver la terminaison d'un participe passé, mets-le au féminin : « prise » s'entend, donc le masculin s'écrit « pris ». Puis applique la règle d'accord.",
+      "application": "Elle a pris quoi ? « qu' » = la décision, féminin singulier, placé avant : prise."
+    },
+    {
+      "id": "pp-009",
+      "notion": "pp-terminaison",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Les chevaliers de la Forêt des Mots ont ___ le pont avant la nuit.",
+      "choix": ["traversé", "traverser", "traversés", "traversée"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : après l'auxiliaire « ont », c'est un participe passé. Le COD « le pont » est placé après : pas d'accord.",
+        "Remplace par un verbe comme « vendre » : on dit « ils ont vendu », pas « ils ont vendre ». C'est donc un participe passé en -é.",
+        "Avec « avoir », pas d'accord avec le sujet « les chevaliers ». Et le COD « le pont » est placé après.",
+        "Rien n'est féminin ici, et le COD « le pont » est placé après le verbe."
+      ],
+      "regle": "Pour choisir entre -é et -er, remplace par « vendu » ou « vendre » : si « vendu » convient, c'est un participe passé en -é.",
+      "application": "« Ils ont vendu le pont » convient : c'est le participe passé « traversé », sans accord (COD après)."
+    },
+    {
+      "id": "pp-010",
+      "notion": "pp-etre",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne orthographe : « La reine et sa garde sont ___ au château. » (rentrer)",
+      "choix": ["rentrées", "rentrés", "rentré", "rentrée"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : avec « être », on accorde avec le sujet. « La reine et sa garde » : deux noms féminins, donc féminin pluriel.",
+        "« Rentrés » conviendrait si l'un des noms était masculin. Ici, « la reine » et « sa garde » sont tous deux féminins.",
+        "Le sujet compte deux noms : il faut le pluriel, et ils sont féminins.",
+        "Le sujet compte deux noms (« la reine » et « sa garde ») : il faut le pluriel."
+      ],
+      "regle": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. Si le sujet compte plusieurs noms, le participe se met au pluriel ; au féminin seulement s'ils sont tous féminins.",
+      "application": "Qui est-ce qui est rentré ? « la reine et sa garde », deux noms féminins : rentrées."
+    },
+    {
+      "id": "pp-011",
+      "notion": "pp-terminaison",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Choisis la bonne orthographe : « Le trésor est ___ sous le vieux chêne. » (enfouir)",
+      "choix": ["enfoui", "enfouit", "enfouis", "enfouie"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : au féminin, on dirait « la clé est enfouie » : on n'entend pas de t, donc le masculin s'écrit « enfoui ». Le sujet « le trésor » est masculin singulier.",
+        "« Enfouit » est le verbe au présent (« il enfouit le trésor »). Ici, après « est », il faut le participe passé. Au féminin on dit « enfouie », sans t.",
+        "Le sujet « le trésor » est au singulier : pas de -s.",
+        "Le sujet « le trésor » est masculin : pas de -e."
+      ],
+      "regle": "Pour trouver la terminaison d'un participe passé, mets-le au féminin : « enfouie » ne fait pas entendre de t, donc pas de t au masculin. Avec être, accorde ensuite avec le sujet.",
+      "application": "« Le trésor », masculin singulier, avec « est » : enfoui."
+    }
+  ]
+}

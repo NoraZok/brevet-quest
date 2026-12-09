@@ -12,11 +12,13 @@ import * as carte from './screens/carte.js';
 import * as heros from './screens/heros.js';
 import * as marchand from './screens/marchand.js';
 import * as parametres from './screens/parametres.js';
+import * as session from './screens/session.js';
+import * as grimoire from './screens/grimoire.js';
 
-const ROUTES = { qg, carte, heros, marchand, parametres };
+const ROUTES = { qg, carte, heros, marchand, parametres, session, grimoire };
 const ROUTE_PAR_DEFAUT = 'qg';
 
-const etat = { sauvegarde: null, dejaAffiche: false };
+const etat = { sauvegarde: null, dejaAffiche: false, nettoyage: null };
 
 /** Ce que chaque écran reçoit pour lire et modifier la partie. */
 const ctx = {
@@ -40,28 +42,36 @@ const ctx = {
   toast,
 };
 
+/** « #/session/maths-pythagore » → { nom: 'session', params: ['maths-pythagore'] } */
 function routeCourante() {
-  const nom = location.hash.replace(/^#\/?/, '').split('/')[0];
-  return ROUTES[nom] ? nom : ROUTE_PAR_DEFAUT;
+  const [nom, ...params] = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  return ROUTES[nom] ? { nom, params } : { nom: ROUTE_PAR_DEFAUT, params: [] };
 }
 
 function afficher() {
   const ecran = document.getElementById('ecran');
   const premierLancement = !etat.sauvegarde.joueur.prenom;
-  const route = premierLancement ? 'bienvenue' : routeCourante();
-  const module = premierLancement ? bienvenue : ROUTES[route];
+  const { nom, params } = premierLancement ? { nom: 'bienvenue', params: [] } : routeCourante();
+  const module = premierLancement ? bienvenue : ROUTES[nom];
+  const pleinEcran = premierLancement || !!module.PLEIN_ECRAN;
 
-  document.getElementById('barre-haut').hidden = premierLancement;
-  document.getElementById('nav-bas').hidden = premierLancement;
-  ecran.className = premierLancement ? 'ecran ecran--plein' : 'ecran';
+  // L'écran précédent arrête ses chronomètres éventuels.
+  if (etat.nettoyage) etat.nettoyage();
+  etat.nettoyage = null;
+
+  document.getElementById('barre-haut').hidden = pleinEcran;
+  document.getElementById('nav-bas').hidden = pleinEcran;
+  ecran.className = pleinEcran ? 'ecran ecran--plein' : 'ecran';
 
   ecran.innerHTML = '';
-  module.afficher(ecran, ctx);
+  const nettoyage = module.afficher(ecran, ctx, params);
+  if (typeof nettoyage === 'function') etat.nettoyage = nettoyage;
   typoArbre(ecran);
 
+  const onglet = module.ONGLET || nom;
   for (const lien of document.querySelectorAll('#nav-bas a, #lien-parametres')) {
     const cible = lien.getAttribute('href').slice(2);
-    if (cible === route) lien.setAttribute('aria-current', 'page');
+    if (cible === onglet) lien.setAttribute('aria-current', 'page');
     else lien.removeAttribute('aria-current');
   }
   document.title = module.TITRE ? `${module.TITRE} · Brevet Quest` : 'Brevet Quest';

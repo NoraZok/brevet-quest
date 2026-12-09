@@ -1,0 +1,21 @@
+{
+  "id": "francais",
+  "nom": "Forêt des Mots",
+  "matiere": "Français",
+  "attribut": "Éloquence",
+  "zones": [
+    {
+      "id": "francais-participe-passe",
+      "nom": "Le Gué des Accords",
+      "chapitre": "Accord du participe passé",
+      "niveau": "4e",
+      "notions": [
+        { "id": "pp-etre", "nom": "Avec l'auxiliaire être" },
+        { "id": "pp-avoir-regle", "nom": "Avec avoir : pas d'accord avec le sujet" },
+        { "id": "pp-avoir-cod-pronom", "nom": "Avec avoir : COD pronom placé avant (le, la, l', les)" },
+        { "id": "pp-avoir-que", "nom": "Avec avoir : COD « que » placé avant" },
+        { "id": "pp-terminaison", "nom": "Trouver la bonne terminaison (-é ou -er, -i, -is, -it…)" }
+      ]
+    }
+  ]
+}

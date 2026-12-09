@@ -1,0 +1,202 @@
+{
+  "zone": "maths-pythagore",
+  "questions": [
+    {
+      "id": "pyth-001",
+      "notion": "pythagore-hypotenuse",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur le plan du rempart, le triangle RST est rectangle en S. Quel côté est l'hypoténuse ?",
+      "choix": ["[RT]", "[RS]", "[ST]", "Il n'y a pas d'hypoténuse"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : l'angle droit est en S, et [RT] est le seul côté qui ne passe pas par S. C'est le côté opposé à l'angle droit.",
+        "[RS] passe par S, le sommet de l'angle droit : c'est un côté de l'angle droit, pas l'hypoténuse.",
+        "[ST] passe par S, le sommet de l'angle droit : c'est un côté de l'angle droit, pas l'hypoténuse.",
+        "Tout triangle rectangle a une hypoténuse : le côté opposé à l'angle droit."
+      ],
+      "regle": "Dans un triangle rectangle, l'hypoténuse est le côté opposé à l'angle droit. C'est aussi le plus long côté.",
+      "application": "L'angle droit est en S. Le côté qui ne touche pas S est [RT] : c'est l'hypoténuse."
+    },
+    {
+      "id": "pyth-002",
+      "notion": "pythagore-hypotenuse",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle ABC est rectangle en A. Quelle égalité est vraie ?",
+      "choix": ["BC² = AB² + AC²", "AB² = AC² + BC²", "AC² = AB² + BC²", "BC = AB + AC"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : l'hypoténuse est [BC], le côté opposé à l'angle droit en A. Son carré est égal à la somme des carrés des deux autres côtés.",
+        "Ici, AB est seul de son côté de l'égalité, comme si [AB] était l'hypoténuse. Mais [AB] passe par A, le sommet de l'angle droit.",
+        "Ici, AC est seul de son côté de l'égalité, comme si [AC] était l'hypoténuse. Mais [AC] passe par A, le sommet de l'angle droit.",
+        "Le théorème porte sur les carrés des longueurs, pas sur les longueurs elles-mêmes. D'ailleurs, un côté d'un triangle est toujours plus court que la somme des deux autres."
+      ],
+      "regle": "Théorème de Pythagore : si un triangle est rectangle, alors le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.",
+      "application": "ABC est rectangle en A, donc l'hypoténuse est [BC] et BC² = AB² + AC²."
+    },
+    {
+      "id": "pyth-003",
+      "notion": "pythagore-calcul-hypotenuse",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Pour escalader la tour de garde, tu poses une échelle contre le mur. Le pied de l'échelle est à 1,5 m du mur et le haut touche le mur à 3,6 m du sol. Le mur est vertical et le sol horizontal. Quelle est la longueur de l'échelle ?",
+      "choix": ["3,9 m", "5,1 m", "15,21 m", "3,3 m"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 1,5² + 3,6² = 2,25 + 12,96 = 15,21 et √15,21 = 3,9. L'échelle mesure 3,9 m.",
+        "5,1 m, c'est 1,5 + 3,6 : tu as additionné les longueurs. Il faut additionner leurs carrés, puis prendre la racine carrée.",
+        "15,21 est le carré de la longueur de l'échelle. Il manque la dernière étape : la racine carrée.",
+        "3,3 m vient d'une soustraction (12,96 − 2,25). Mais l'échelle est l'hypoténuse : on additionne les carrés des deux autres côtés."
+      ],
+      "regle": "Pour calculer l'hypoténuse : on additionne les carrés des deux côtés de l'angle droit, puis on prend la racine carrée du résultat.",
+      "application": "Le mur et le sol forment un angle droit, donc l'échelle est l'hypoténuse : longueur² = 1,5² + 3,6² = 15,21, donc longueur = √15,21 = 3,9 m."
+    },
+    {
+      "id": "pyth-004",
+      "notion": "pythagore-calcul-hypotenuse",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un triangle est rectangle. Les deux côtés de l'angle droit mesurent 5 cm et 7 cm. Quelle est la longueur de l'hypoténuse, arrondie au dixième ?",
+      "choix": ["8,6 cm", "12 cm", "74 cm", "4,9 cm"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 5² + 7² = 25 + 49 = 74 et √74 ≈ 8,602… soit 8,6 cm au dixième.",
+        "12 cm, c'est 5 + 7 : tu as additionné les longueurs au lieu de leurs carrés.",
+        "74 est le carré de l'hypoténuse. Il faut encore prendre la racine carrée.",
+        "4,9 cm vient de √(49 − 25) : la soustraction sert à calculer un côté de l'angle droit, pas l'hypoténuse. Et l'hypoténuse doit être plus longue que 7 cm."
+      ],
+      "regle": "Pour calculer l'hypoténuse : carré de l'hypoténuse = somme des carrés des deux autres côtés, puis racine carrée.",
+      "application": "Hypoténuse² = 5² + 7² = 74, donc hypoténuse = √74 ≈ 8,6 cm."
+    },
+    {
+      "id": "pyth-005",
+      "notion": "pythagore-calcul-cote",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Le triangle DEF est rectangle en E, avec DF = 13 cm et DE = 5 cm. Bram a calculé EF. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Le triangle DEF est rectangle en E, donc d'après le théorème de Pythagore : DF² = DE² + EF².",
+        "13² = 5² + EF²",
+        "EF² = 13² + 5² = 169 + 25 = 194",
+        "EF = √194 ≈ 13,9 cm"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : l'angle droit est en E, donc l'hypoténuse est [DF].",
+        "Cette ligne est juste : Bram a bien remplacé DF par 13 et DE par 5.",
+        "C'est bien là ! On cherche EF, un côté de l'angle droit : EF² = 13² − 5² = 169 − 25 = 144. Il fallait soustraire, pas additionner.",
+        "Cette ligne est fausse, mais seulement parce qu'elle utilise le résultat faux de la ligne 3. La première erreur est avant. D'ailleurs, EF ne peut pas dépasser l'hypoténuse (13 cm)."
+      ],
+      "regle": "Pour calculer un côté de l'angle droit : carré du côté cherché = carré de l'hypoténuse − carré de l'autre côté.",
+      "application": "EF² = DF² − DE² = 169 − 25 = 144, donc EF = √144 = 12 cm."
+    },
+    {
+      "id": "pyth-006",
+      "notion": "pythagore-calcul-cote",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Une corde tendue de 10 m relie le sommet d'un mât vertical au sol, à 6 m du pied du mât. Le sol est horizontal. Quelle est la hauteur du mât ?",
+      "choix": ["8 m", "11,7 m", "4 m", "64 m"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : la corde est l'hypoténuse, donc hauteur² = 10² − 6² = 100 − 36 = 64 et hauteur = √64 = 8 m.",
+        "11,7 m vient de √(100 + 36) : tu as additionné. Mais la corde de 10 m est l'hypoténuse, le plus long côté : le mât est forcément plus court.",
+        "4 m, c'est 10 − 6 : tu as soustrait les longueurs au lieu de leurs carrés.",
+        "64 est le carré de la hauteur. Il manque la racine carrée : √64 = 8."
+      ],
+      "regle": "Pour calculer un côté de l'angle droit : carré du côté cherché = carré de l'hypoténuse − carré de l'autre côté.",
+      "application": "Le mât et le sol forment un angle droit, la corde est l'hypoténuse : hauteur² = 10² − 6² = 64, donc hauteur = 8 m."
+    },
+    {
+      "id": "pyth-007",
+      "notion": "pythagore-reciproque",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "Dans le triangle KLM : KL = 6 cm, LM = 8 cm et KM = 10 cm. Remets dans l'ordre les étapes qui prouvent que KLM est rectangle.",
+      "elements": [
+        "Dans le triangle KLM, le plus long côté est [KM].",
+        "D'une part, KM² = 10² = 100.",
+        "D'autre part, KL² + LM² = 6² + 8² = 36 + 64 = 100.",
+        "On constate que KM² = KL² + LM².",
+        "D'après la réciproque du théorème de Pythagore, le triangle KLM est rectangle en L."
+      ],
+      "explication": "On repère d'abord le plus long côté, on calcule séparément son carré et la somme des carrés des deux autres, on compare, et seulement à la fin on conclut avec la réciproque.",
+      "regle": "Réciproque du théorème de Pythagore : si, dans un triangle, le carré du plus long côté est égal à la somme des carrés des deux autres côtés, alors ce triangle est rectangle.",
+      "application": "KM² = 100 et KL² + LM² = 100 : l'égalité est vraie, donc KLM est rectangle en L, le sommet opposé à [KM]."
+    },
+    {
+      "id": "pyth-008",
+      "notion": "pythagore-reciproque",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle GHI a pour côtés GH = 7,5 cm, HI = 4,5 cm et GI = 6 cm. Est-il rectangle ?",
+      "choix": ["Oui, il est rectangle en I", "Oui, il est rectangle en H", "Non, il n'est pas rectangle", "On ne peut pas savoir sans mesurer les angles"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : GH² = 56,25 et HI² + GI² = 20,25 + 36 = 56,25. L'égalité est vraie, et l'angle droit est en I, le sommet opposé au plus long côté [GH].",
+        "Le calcul montre bien que le triangle est rectangle, mais l'angle droit est opposé au plus long côté [GH] : c'est le sommet I, pas H.",
+        "Vérifie les calculs : GH² = 7,5² = 56,25 et HI² + GI² = 4,5² + 6² = 20,25 + 36 = 56,25. L'égalité est vraie.",
+        "Pas besoin de rapporteur : la réciproque du théorème de Pythagore permet de conclure avec les seules longueurs."
+      ],
+      "regle": "Réciproque du théorème de Pythagore : si le carré du plus long côté est égal à la somme des carrés des deux autres, le triangle est rectangle. L'angle droit est au sommet opposé au plus long côté.",
+      "application": "Le plus long côté est [GH] : GH² = 56,25 et HI² + GI² = 56,25, donc GHI est rectangle en I."
+    },
+    {
+      "id": "pyth-009",
+      "notion": "pythagore-non-rectangle",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle NOP a pour côtés NO = 5 cm, OP = 6 cm et NP = 8 cm. Est-il rectangle ?",
+      "choix": ["Non, car 8² n'est pas égal à 5² + 6²", "Oui, il est rectangle en O", "Oui, car 5 + 6 est plus grand que 8", "On ne peut pas conclure"],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : NP² = 64 et NO² + OP² = 25 + 36 = 61. Comme 64 ≠ 61, le triangle n'est pas rectangle.",
+        "Si NOP était rectangle, son hypoténuse serait le plus long côté [NP] et on aurait NP² = NO² + OP². Or 64 ≠ 61.",
+        "5 + 6 > 8 prouve seulement que le triangle peut être construit (inégalité triangulaire). Cela ne dit rien sur l'angle droit.",
+        "On peut conclure : si le triangle était rectangle, l'égalité de Pythagore serait vraie. Elle est fausse, donc il ne l'est pas."
+      ],
+      "regle": "Si le carré du plus long côté n'est pas égal à la somme des carrés des deux autres côtés, alors le triangle n'est pas rectangle (sinon, le théorème de Pythagore serait vérifié).",
+      "application": "NP² = 64 et NO² + OP² = 61. Comme 64 ≠ 61, le triangle NOP n'est pas rectangle."
+    },
+    {
+      "id": "pyth-010",
+      "notion": "pythagore-reciproque",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Le triangle UVW a pour côtés UV = 8 cm, VW = 15 cm et UW = 17 cm. Bram affirme qu'il n'est pas rectangle. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Je compare le carré de UV avec la somme des carrés des deux autres côtés.",
+        "UV² = 8² = 64",
+        "VW² + UW² = 15² + 17² = 225 + 289 = 514",
+        "64 ≠ 514, donc le triangle UVW n'est pas rectangle."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "C'est bien là ! Il faut comparer le carré du plus long côté, [UW], avec la somme des carrés des deux autres. Bram a choisi [UV], le plus court.",
+        "Le calcul est juste (8² = 64), mais il porte sur le mauvais côté, choisi dès la ligne 1.",
+        "Le calcul est juste (225 + 289 = 514), mais il découle du mauvais choix de la ligne 1.",
+        "Cette conclusion est fausse, mais elle découle du mauvais choix de côté fait à la ligne 1."
+      ],
+      "regle": "Pour savoir si un triangle est rectangle, on compare toujours le carré du plus long côté avec la somme des carrés des deux autres côtés.",
+      "application": "UW² = 17² = 289 et UV² + VW² = 64 + 225 = 289. L'égalité est vraie : UVW est rectangle en V."
+    },
+    {
+      "id": "pyth-011",
+      "notion": "pythagore-hypotenuse",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        { "texte": "Dans un triangle rectangle, l'hypoténuse est le plus long côté.", "vrai": true, "explication": "Vrai : c'est le côté opposé à l'angle droit, et c'est toujours le plus long." },
+        { "texte": "Le théorème de Pythagore s'applique à tous les triangles.", "vrai": false, "explication": "Faux : il ne s'applique qu'aux triangles rectangles." },
+        { "texte": "Un triangle dont les côtés mesurent 3 cm, 4 cm et 5 cm est rectangle.", "vrai": true, "explication": "Vrai : 5² = 25 et 3² + 4² = 9 + 16 = 25." },
+        { "texte": "√49 = 7", "vrai": true, "explication": "Vrai : 7 est positif et 7² = 49." },
+        { "texte": "√(9 + 16) = √9 + √16", "vrai": false, "explication": "Faux : √(9 + 16) = √25 = 5, alors que √9 + √16 = 3 + 4 = 7." },
+        { "texte": "5² = 10", "vrai": false, "explication": "Faux : 5² = 5 × 5 = 25. Le carré n'est pas le double." },
+        { "texte": "L'hypoténuse est le côté opposé à l'angle droit.", "vrai": true, "explication": "Vrai : c'est sa définition." }
+      ],
+      "regle": "L'hypoténuse est le côté opposé à l'angle droit. Le théorème de Pythagore ne vaut que pour les triangles rectangles, et il porte sur les carrés des longueurs."
+    }
+  ]
+}

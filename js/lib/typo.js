@@ -3,16 +3,16 @@
 // pose les bonnes espaces insécables pour éviter qu'un « ? » se retrouve
 // seul en début de ligne.
 
-const FINE = ' ';   // espace fine insécable : avant ? ! ;
-const INSEC = ' ';  // espace insécable : avant : et dans « »
+const FINE = '\u202F';   // espace fine insécable : avant ? ! ;
+const INSEC = '\u00A0';  // espace insécable : avant : et dans « »
 
 export function typo(texte) {
   return texte
-    .replace(/(\p{L})'(\p{L})/gu, '$1’$2')
-    .replace(/«[   ]*/g, '«' + INSEC)
-    .replace(/[   ]*»/g, INSEC + '»')
-    .replace(/[  ]+([?!;])/g, FINE + '$1')
-    .replace(/[  ]+:/g, INSEC + ':');
+    .replace(/(\p{L})'/gu, '$1’')
+    .replace(/«[ \u00A0\u202F]*/g, '«' + INSEC)
+    .replace(/[ \u00A0\u202F]*»/g, INSEC + '»')
+    .replace(/[ \u00A0]+([?!;])/g, FINE + '$1')
+    .replace(/[ \u202F]+:/g, INSEC + ':');
 }
 
 const A_IGNORER = new Set(['SCRIPT', 'STYLE', 'TEXTAREA', 'CODE', 'PRE']);
