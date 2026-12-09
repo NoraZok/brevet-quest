@@ -24,6 +24,16 @@ Ensuite, chaque fusion dans `main` met le site à jour en une à deux minutes.
 Paramètres (roue dentée) → **Exporter dans un fichier**, puis sur le nouveau téléphone :
 **Restaurer une sauvegarde** (dès l'écran d'accueil) ou Paramètres → **Restaurer depuis un fichier**.
 
+## Ajouter du contenu
+
+Tout le contenu est dans `data/`, séparé du code :
+- `data/royaumes/<matière>.json` : zones (chapitres), notions, niveau (5e, 4e, 3e) ;
+- `data/questions/<zone>.json` : questions de la zone ;
+- `data/grimoire/<zone>.json` : page de cours de la zone.
+
+Les champs de chaque format sont décrits dans CLAUDE.md (section 10). Après une modification,
+lancer `node tools/verifier.mjs` : il signale les erreurs (identifiant en double, bonne réponse absente…).
+
 ## Pour les développeurs
 
 - HTML, CSS et JavaScript (modules ES) servis tels quels : pas d'étape de build.
