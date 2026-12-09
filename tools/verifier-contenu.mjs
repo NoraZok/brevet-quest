@@ -108,7 +108,14 @@ export async function verifierContenu() {
           vues.add(q.notion);
         }
         nbQuestions += (fq.questions || []).length;
-        for (const n of notions) if (!vues.has(n)) avertissements.push(`${relQ} : aucune question pour la notion « ${n} »`);
+        const parNotion = new Map();
+        for (const q of fq.questions || []) parNotion.set(q.notion, (parNotion.get(q.notion) || 0) + 1);
+        for (const n of notions) {
+          if (!vues.has(n)) avertissements.push(`${relQ} : aucune question pour la notion « ${n} »`);
+          else if (parNotion.get(n) < 4) avertissements.push(`${relQ} : seulement ${parNotion.get(n)} question(s) pour la notion « ${n} »`);
+        }
+        const nb = (fq.questions || []).length;
+        if (nb < 25) avertissements.push(`${relQ} : ${nb} questions (25 à 30 prévues)`);
         const formats = new Set((fq.questions || []).map((q) => q.format));
         for (const fmt of FORMATS) if (!formats.has(fmt)) avertissements.push(`${relQ} : aucun exercice au format « ${fmt} »`);
       }
