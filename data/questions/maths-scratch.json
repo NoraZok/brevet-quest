@@ -28,7 +28,7 @@
       "notion": "algo-sequence",
       "format": "qcm",
       "habillage": true,
-      "enonce": "Le Golem de Scratch obéit à ce script :\nmettre x à 20\najouter 30 à x\nmettre y à −10\najouter 50 à y\nQuelle est sa position finale ?",
+      "enonce": "Le Golem de Scratch obéit à ce script :\ndonner la valeur 20 à x\najouter 30 à x\ndonner la valeur −10 à y\najouter 50 à y\nQuelle est sa position finale ?",
       "choix": [
         "x = 30 et y = 50",
         "x = 20 et y = −10",
@@ -38,12 +38,12 @@
       "bonne_reponse": 2,
       "explications": [
         "Tu n'as gardé que les nombres des blocs « ajouter » : « ajouter 30 à x » augmente x de 30, il ne le remplace pas.",
-        "Ce sont les valeurs données par les blocs « mettre » : il faut encore effectuer les ajouts.",
+        "Ce sont les valeurs données par les blocs « donner la valeur » : il faut encore effectuer les ajouts.",
         "Oui : x = 20 + 30 = 50 et y = −10 + 50 = 40.",
         "Pour y : −10 + 50 = 40, pas 60. Attention au signe moins."
       ],
       "regle": "Scratch exécute les blocs un par un, de haut en bas. Sur la scène, x augmente vers la droite et y vers le haut ; orientation 90 = vers la droite, 0 = vers le haut, 180 = vers le bas, −90 = vers la gauche. « tourner ↻ » tourne dans le sens des aiguilles d'une montre, « tourner ↺ » dans l'autre sens.",
-      "application": "« mettre x à 20 » puis « ajouter 30 à x » : x = 50. « mettre y à −10 » puis « ajouter 50 à y » : y = 40."
+      "application": "« donner la valeur 20 à x » puis « ajouter 30 à x » : x = 50. « donner la valeur −10 à y » puis « ajouter 50 à y » : y = 40."
     },
     {
       "id": "scratch-003",
@@ -149,7 +149,7 @@
           "explication": "Faux : x augmente, le lutin va vers la droite."
         },
         {
-          "texte": "« mettre y à 50 » ne change pas l'abscisse du lutin.",
+          "texte": "« donner la valeur 50 à y » ne change pas l'abscisse du lutin.",
           "vrai": true,
           "explication": "Vrai : seule l'ordonnée change."
         },

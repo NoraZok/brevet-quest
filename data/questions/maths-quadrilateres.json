@@ -529,14 +529,14 @@
       "choix": [
         "Un carré",
         "C'est impossible",
-        "Un trapèze",
+        "Un trapèze qui n'est pas un parallélogramme",
         "Un parallélogramme qui n'est ni rectangle ni losange"
       ],
       "bonne_reponse": 0,
       "explications": [
         "Oui : un quadrilatère à la fois rectangle (quatre angles droits) et losange (quatre côtés égaux) est un carré.",
         "C'est possible : le carré est justement à la fois un rectangle et un losange.",
-        "Un rectangle a ses côtés opposés parallèles deux à deux : c'est un parallélogramme, et même un carré ici.",
+        "Un rectangle a ses côtés opposés parallèles deux à deux : c'est forcément un parallélogramme (et même un carré ici).",
         "Contradiction : l'énoncé dit justement qu'il est rectangle et losange."
       ],
       "regle": "Un carré est un quadrilatère qui est à la fois un rectangle et un losange.",
@@ -566,14 +566,14 @@
       "enonce": "A' est le symétrique du point A par rapport au point O. Que peux-tu dire ?",
       "choix": [
         "O est le milieu de [AA'].",
-        "(AA') est perpendiculaire à une droite passant par O.",
+        "(OA) et (OA') sont perpendiculaires.",
         "OA' = 2 × OA.",
         "O, A et A' ne sont pas alignés."
       ],
       "bonne_reponse": 0,
       "explications": [
         "Oui : c'est la définition du symétrique d'un point par rapport à un point.",
-        "Tu confonds avec la symétrie axiale, où l'axe est la médiatrice de [AA']. Ici, le centre O est le milieu de [AA'].",
+        "Ce serait un quart de tour autour de O. La symétrie de centre O est un demi-tour : A, O et A' sont alignés et O est le milieu de [AA'].",
         "Non : OA' = OA. C'est AA' qui vaut 2 × OA.",
         "Au contraire : O est le milieu de [AA'], donc A, O et A' sont alignés."
       ],

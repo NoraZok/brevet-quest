@@ -383,7 +383,7 @@
       "enonce": "Les dégâts de 8 coups d'épée sont : 15 ; 9 ; 21 ; 12 ; 6 ; 18 ; 12 ; 24. Remets dans l'ordre les étapes de la recherche de la médiane.",
       "elements": [
         "On range les 8 valeurs dans l'ordre croissant : 6 ; 9 ; 12 ; 12 ; 15 ; 18 ; 21 ; 24.",
-        "8 est un nombre pair, donc la médiane est entre la 4e et la 5e valeur.",
+        "Cette série rangée compte 8 valeurs, un nombre pair : la médiane est entre la 4e et la 5e valeur.",
         "La 4e valeur est 12 et la 5e est 15.",
         "Médiane = (12 + 15) ÷ 2 = 13,5.",
         "Conclusion : 4 valeurs sont inférieures à 13,5 et 4 lui sont supérieures."

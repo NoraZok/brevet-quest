@@ -320,7 +320,7 @@
       "notion": "sem-papillon",
       "format": "erreur",
       "habillage": false,
-      "enonce": "Les droites (BD) et (CE) se coupent en A, et (BC) // (DE). AB = 2 cm, AD = 5 cm et AC = 3 cm. Bram a calculé CE. Touche la ligne où il s'est trompé pour la première fois.",
+      "enonce": "Les droites (BD) et (CE) se coupent en A, avec A entre B et D et entre C et E (configuration papillon), et (BC) // (DE). AB = 2 cm, AD = 5 cm et AC = 3 cm. Bram a calculé CE. Touche la ligne où il s'est trompé pour la première fois.",
       "lignes": [
         "Les droites (BD) et (CE) se coupent en A et (BC) // (DE).",
         "D'après le théorème de Thalès : AB/AD = AC/AE = BC/DE.",

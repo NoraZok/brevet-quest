@@ -691,7 +691,7 @@
       ],
       "bonne_reponse": 2,
       "explications": [
-        "Les hauteurs servent à mesurer des distances aux côtés, pas aux sommets. Leur point commun n'est pas, en général, à égale distance de A, B et C.",
+        "Une hauteur passe par un sommet et est perpendiculaire au côté opposé : elle ne dit rien des distances aux sommets. Le point commun des hauteurs n'est pas, en général, à égale distance de A, B et C.",
         "Le milieu de [AB] est à égale distance de A et de B, mais en général pas de C.",
         "Oui : la médiatrice de [AB] contient les points à égale distance de A et B ; celle de [BC], ceux à égale distance de B et C. Leur point commun est à égale distance des trois tours.",
         "Sur la tour B, la distance à B serait nulle, alors que les distances à A et à C ne le sont pas."
