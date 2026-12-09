@@ -362,13 +362,13 @@
       "choix": [
         "Environ 0,4 fois",
         "Environ 400 fois",
-        "Environ 4 millions de fois"
+        "Environ 4 000 fois"
       ],
       "bonne_reponse": 1,
       "explications": [
         "0,4 vient de 1,5 ÷ 3,8 sans tenir compte des puissances de 10. Or 10⁸ ÷ 10⁵ = 10³.",
         "Oui : 1,5 ÷ 3,8 ≈ 0,4 et 10⁸ ÷ 10⁵ = 10³, donc environ 0,4 × 1 000 = 400 fois.",
-        "Tu as multiplié les puissances au lieu de les diviser. 10⁸ ÷ 10⁵ = 100 000 000 ÷ 100 000 = 1 000."
+        "1,5 ÷ 3,8 vaut environ 0,4, pas 4 : 1,5 est plus petit que 3,8. Donc (1,5 ÷ 3,8) × 10³ ≈ 0,4 × 1 000 = 400."
       ],
       "regle": "La notation scientifique d'un nombre décimal positif est a × 10ⁿ, où a est un nombre décimal avec un seul chiffre non nul avant la virgule (1 ≤ a < 10) et n est un entier relatif.",
       "application": "(1,5 × 10⁸) ÷ (3,8 × 10⁵) = (1,5 ÷ 3,8) × 10³ ≈ 0,39 × 1 000 ≈ 400."

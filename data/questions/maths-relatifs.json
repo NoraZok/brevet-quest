@@ -196,7 +196,7 @@
       ],
       "bonne_reponse": 1,
       "explications": [
-        "2, c'est −6 + 4 ou 6 − 4 : tu n'as pas calculé l'écart. Pour aller de −6 à 0, il faut déjà 6 degrés.",
+        "2, c'est 6 − 4 : tu as soustrait les distances à zéro au lieu de calculer l'écart. Pour aller de −6 à 0, il faut déjà 6 degrés, puis encore 4 jusqu'à 4 °C.",
         "Oui : l'augmentation est 4 − (−6) = 4 + 6 = 10 °C.",
         "−10 vient de −6 − 4 : la soustraction est dans le mauvais sens. On fait température finale − température initiale.",
         "−2, c'est −6 + 4 : tu as calculé une somme, pas l'écart entre les deux températures."

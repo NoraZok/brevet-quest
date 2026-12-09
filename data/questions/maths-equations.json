@@ -446,7 +446,7 @@
       "habillage": true,
       "enonce": "Orla possède 3 fois plus de gemmes que moi. À nous deux, nous en avons 48. J'ai cherché combien j'en ai. Où est mon erreur ?",
       "lignes": [
-        "Je note x le nombre de gemmes de Bram.",
+        "Je note x mon nombre de gemmes.",
         "Orla en a 3x.",
         "À nous deux : 3x = 48.",
         "x = 48 ÷ 3 = 16"
