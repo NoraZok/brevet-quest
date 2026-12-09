@@ -1,0 +1,713 @@
+{
+  "zone": "maths-semblables",
+  "questions": [
+    {
+      "id": "semblables-001",
+      "notion": "sem-definition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un triangle a des côtés de 4 cm, 6 cm et 8 cm. Lequel de ces triangles lui est semblable ?",
+      "choix": [
+        "5 cm, 7 cm et 9 cm",
+        "6 cm, 9 cm et 12 cm",
+        "8 cm, 12 cm et 14 cm",
+        "6 cm, 8 cm et 10 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as ajouté 1 cm à chaque côté. Les longueurs doivent être multipliées par un même nombre, pas augmentées d'une même quantité : 5/4 = 1,25 mais 7/6 ≈ 1,17.",
+        "Oui : 6/4 = 9/6 = 12/8 = 1,5. Toutes les longueurs sont multipliées par 1,5.",
+        "Presque : 8/4 = 2 et 12/6 = 2, mais 14/8 = 1,75. Il faudrait 16 cm pour le troisième côté.",
+        "Tu as ajouté 2 cm à chaque côté : 6/4 = 1,5 mais 8/6 ≈ 1,33. Les rapports ne sont pas égaux."
+      ],
+      "regle": "Deux triangles sont semblables si les longueurs des côtés de l'un sont proportionnelles aux longueurs des côtés de l'autre : on passe de l'un à l'autre en multipliant toutes les longueurs par un même nombre.",
+      "application": "On range les côtés dans l'ordre et on calcule les quotients : 6/4 = 9/6 = 12/8 = 1,5. Ils sont égaux, donc les triangles sont semblables."
+    },
+    {
+      "id": "semblables-002",
+      "notion": "sem-definition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le blason ABC et sa copie géante DEF sont deux triangles semblables : [AB] correspond à [DE], [BC] à [EF] et [AC] à [DF]. AB = 4 cm, BC = 6 cm, AC = 5 cm et DE = 6 cm. Combien mesure EF ?",
+      "choix": [
+        "8 cm",
+        "4 cm",
+        "9 cm",
+        "7,5 cm"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "8 cm, c'est 6 + 2 : tu as ajouté la différence DE − AB. Les longueurs sont multipliées par un même nombre, pas augmentées d'une même quantité.",
+        "4 cm, c'est 6 ÷ 1,5 : tu as divisé au lieu de multiplier. DEF est plus grand que ABC.",
+        "Oui : le coefficient est DE/AB = 6/4 = 1,5, donc EF = 6 × 1,5 = 9 cm.",
+        "7,5 cm, c'est 5 × 1,5 : c'est la longueur DF, qui correspond à [AC], pas EF."
+      ],
+      "regle": "Deux triangles sont semblables si les longueurs des côtés de l'un sont proportionnelles aux longueurs des côtés de l'autre : on passe de l'un à l'autre en multipliant toutes les longueurs par un même nombre.",
+      "application": "Coefficient : DE/AB = 6/4 = 1,5. EF correspond à BC : EF = 6 × 1,5 = 9 cm."
+    },
+    {
+      "id": "semblables-003",
+      "notion": "sem-definition",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Deux triangles semblables ont des côtés proportionnels.",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition."
+        },
+        {
+          "texte": "Deux triangles semblables ont forcément la même taille.",
+          "vrai": false,
+          "explication": "Faux : l'un peut être un agrandissement de l'autre."
+        },
+        {
+          "texte": "Deux triangles superposables sont semblables.",
+          "vrai": true,
+          "explication": "Vrai : le coefficient vaut 1."
+        },
+        {
+          "texte": "Les triangles de côtés 3, 4, 5 cm et 6, 8, 10 cm sont semblables.",
+          "vrai": true,
+          "explication": "Vrai : toutes les longueurs sont multipliées par 2."
+        },
+        {
+          "texte": "Les triangles de côtés 3, 4, 5 cm et 4, 5, 6 cm sont semblables.",
+          "vrai": false,
+          "explication": "Faux : 4/3 ≠ 5/4. Ajouter 1 ne donne pas un triangle semblable."
+        },
+        {
+          "texte": "Deux triangles semblables ont les mêmes angles.",
+          "vrai": true,
+          "explication": "Vrai : ils ont la même forme."
+        },
+        {
+          "texte": "Deux triangles équilatéraux sont toujours semblables.",
+          "vrai": true,
+          "explication": "Vrai : leurs angles mesurent tous 60°."
+        },
+        {
+          "texte": "Deux triangles rectangles sont toujours semblables.",
+          "vrai": false,
+          "explication": "Faux : leurs autres angles peuvent être différents (30° et 60°, ou 45° et 45°)."
+        },
+        {
+          "texte": "Deux triangles isocèles sont toujours semblables.",
+          "vrai": false,
+          "explication": "Faux : leurs angles peuvent être différents."
+        },
+        {
+          "texte": "Multiplier les trois côtés d'un triangle par 2 donne un triangle semblable.",
+          "vrai": true,
+          "explication": "Vrai : c'est un agrandissement de coefficient 2."
+        }
+      ],
+      "regle": "Deux triangles sont semblables si les longueurs des côtés de l'un sont proportionnelles aux longueurs des côtés de l'autre : on passe de l'un à l'autre en multipliant toutes les longueurs par un même nombre."
+    },
+    {
+      "id": "semblables-004",
+      "notion": "sem-definition",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram compare deux boucliers triangulaires : l'un a des côtés de 5 cm, 6 cm et 8 cm, l'autre de 7,5 cm, 9 cm et 12 cm. Il conclut qu'ils ne sont pas semblables. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Je range les côtés dans l'ordre : 5 avec 7,5 ; 6 avec 9 ; 8 avec 12.",
+        "Je calcule les différences : 7,5 − 5 = 2,5 ; 9 − 6 = 3 ; 12 − 8 = 4.",
+        "Les différences ne sont pas égales.",
+        "Donc les triangles ne sont pas semblables."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cette ligne est juste : on associe le plus petit côté au plus petit, et ainsi de suite.",
+        "C'est bien là ! Pour des triangles semblables, on compare des quotients, pas des différences : 7,5/5 = 9/6 = 12/8 = 1,5.",
+        "Le calcul est exact, mais il ne sert à rien : il découle de la mauvaise méthode choisie juste avant.",
+        "Cette conclusion découle de l'erreur : les quotients sont égaux, donc les triangles sont semblables."
+      ],
+      "regle": "Deux triangles sont semblables si les longueurs des côtés de l'un sont proportionnelles aux longueurs des côtés de l'autre : on passe de l'un à l'autre en multipliant toutes les longueurs par un même nombre.",
+      "application": "7,5/5 = 9/6 = 12/8 = 1,5 : les triangles sont semblables, de coefficient 1,5."
+    },
+    {
+      "id": "semblables-005",
+      "notion": "sem-definition",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Un triangle a des côtés de 3 cm, 5 cm et 7 cm. Un triangle semblable a pour plus grand côté 14 cm. Combien mesurent ses deux autres côtés ?",
+      "choix": [
+        "10 cm et 12 cm",
+        "6 cm et 10 cm",
+        "1,5 cm et 2,5 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Tu as ajouté 7 cm à chaque côté (14 − 7). Les longueurs doivent être multipliées par un même nombre.",
+        "Oui : le coefficient est 14/7 = 2, donc les côtés mesurent 3 × 2 = 6 cm et 5 × 2 = 10 cm.",
+        "Tu as divisé par 2 au lieu de multiplier : le nouveau triangle est plus grand (14 cm > 7 cm)."
+      ],
+      "regle": "Deux triangles sont semblables si les longueurs des côtés de l'un sont proportionnelles aux longueurs des côtés de l'autre : on passe de l'un à l'autre en multipliant toutes les longueurs par un même nombre.",
+      "application": "Coefficient : 14 ÷ 7 = 2. Côtés : 3 × 2 = 6 cm et 5 × 2 = 10 cm."
+    },
+    {
+      "id": "semblables-006",
+      "notion": "sem-definition",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Orla affirme que le triangle de côtés 3 cm, 4 cm, 5 cm est semblable à celui de côtés 4 cm, 5 cm, 6 cm. A-t-elle raison ?",
+      "choix": [
+        "Oui, car chaque côté augmente de 1 cm.",
+        "Non, car 4/3 ≠ 6/5.",
+        "Oui, car les deux triangles sont rectangles."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Augmenter chaque côté de la même quantité ne donne pas un triangle semblable : il faut multiplier par un même nombre.",
+        "Oui, Orla se trompe : 4/3 ≈ 1,33 et 6/5 = 1,2. Les quotients ne sont pas égaux, donc les triangles ne sont pas semblables.",
+        "Le triangle 4, 5, 6 n'est pas rectangle : 6² = 36 alors que 4² + 5² = 41. Et deux triangles rectangles ne sont pas forcément semblables."
+      ],
+      "regle": "Deux triangles sont semblables si les longueurs des côtés de l'un sont proportionnelles aux longueurs des côtés de l'autre : on passe de l'un à l'autre en multipliant toutes les longueurs par un même nombre.",
+      "application": "4/3 ≈ 1,33 et 6/5 = 1,2 : les longueurs ne sont pas proportionnelles, les triangles ne sont pas semblables."
+    },
+    {
+      "id": "semblables-007",
+      "notion": "sem-angles",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Dans l'atelier du vitrailliste, le triangle ABC a des angles de 50° et 60°. Le triangle DEF a des angles de 70° et 50°. Ces triangles sont-ils semblables ?",
+      "choix": [
+        "Oui, car leurs angles mesurent 50°, 60° et 70°.",
+        "Non, car ils n'ont qu'un angle en commun.",
+        "On ne peut pas savoir sans les longueurs.",
+        "Oui, mais seulement s'ils ont la même taille."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : le troisième angle de ABC vaut 180° − 50° − 60° = 70°, celui de DEF vaut 180° − 70° − 50° = 60°. Mêmes angles, donc semblables.",
+        "Calcule le troisième angle : ABC a aussi un angle de 70°, et DEF un angle de 60°. Ils ont en fait les mêmes angles.",
+        "Pas besoin des longueurs : deux angles égaux deux à deux suffisent.",
+        "Des triangles semblables peuvent avoir des tailles différentes : l'un est un agrandissement de l'autre."
+      ],
+      "regle": "Si deux triangles ont deux angles deux à deux de même mesure, alors ils sont semblables. Réciproquement, deux triangles semblables ont leurs angles deux à deux de même mesure. La somme des angles d'un triangle vaut 180°.",
+      "application": "ABC : 50°, 60°, 70°. DEF : 70°, 50°, 60°. Les angles sont les mêmes, les triangles sont semblables."
+    },
+    {
+      "id": "semblables-008",
+      "notion": "sem-angles",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Le triangle KLM a des angles de 40° et 80°. Le triangle PQR a des angles de 40° et 70°. Sont-ils semblables ?",
+      "choix": [
+        "Oui, car ils ont tous les deux un angle de 40°.",
+        "Non, car leurs angles ne sont pas les mêmes.",
+        "Oui, car 80 + 60 = 70 + 70."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un seul angle commun ne suffit pas : il en faut deux.",
+        "Oui : KLM a pour angles 40°, 80° et 60° ; PQR a pour angles 40°, 70° et 70°. Les angles ne sont pas les mêmes.",
+        "C'est vrai que 80 + 60 = 70 + 70 = 140, mais c'est toujours le cas puisque 180 − 40 = 140. Il faut comparer les angles un par un."
+      ],
+      "regle": "Si deux triangles ont deux angles deux à deux de même mesure, alors ils sont semblables. Réciproquement, deux triangles semblables ont leurs angles deux à deux de même mesure.",
+      "application": "KLM : 40°, 80°, 60°. PQR : 40°, 70°, 70°. Les angles sont différents, donc les triangles ne sont pas semblables."
+    },
+    {
+      "id": "semblables-009",
+      "notion": "sem-angles",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Quelle information suffit pour affirmer que les triangles ABC et DEF sont semblables ?",
+      "choix": [
+        "AB = DE",
+        "L'angle A = l'angle D et l'angle B = l'angle E",
+        "L'angle A = l'angle D",
+        "ABC et DEF sont tous les deux isocèles"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Une seule longueur égale ne dit rien sur la forme des triangles.",
+        "Oui : deux angles égaux deux à deux suffisent (le troisième est alors égal aussi).",
+        "Un seul angle égal ne suffit pas : il en faut deux.",
+        "Deux triangles isocèles peuvent avoir des angles très différents : par exemple 30°, 75°, 75° et 100°, 40°, 40°."
+      ],
+      "regle": "Si deux triangles ont deux angles deux à deux de même mesure, alors ils sont semblables. Réciproquement, deux triangles semblables ont leurs angles deux à deux de même mesure.",
+      "application": "Avec A = D et B = E, on a aussi C = F (somme 180°) : les triangles sont semblables."
+    },
+    {
+      "id": "semblables-010",
+      "notion": "sem-angles",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Dans le grimoire, le triangle ABC a un angle droit en A et l'angle B mesure 35°. Le triangle DEF a un angle droit en D et l'angle F mesure 55°. Bram cherche quels sommets se correspondent. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Dans ABC, l'angle C mesure 180° − 90° − 35° = 55°.",
+        "Dans DEF, l'angle E mesure 180° − 90° − 55° = 35°.",
+        "Les deux triangles ont des angles de 90°, 35° et 55° : ils sont semblables.",
+        "Le sommet B correspond au sommet F.",
+        "Donc le côté [AB] correspond au côté [DF]."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : la somme des angles vaut 180°.",
+        "Cette ligne est juste : 180 − 90 − 55 = 35.",
+        "Cette ligne est juste : ils ont les mêmes angles.",
+        "C'est bien là ! Les sommets qui se correspondent ont le même angle : B (35°) correspond à E (35°), pas à F (55°).",
+        "Cette ligne découle de l'erreur : comme A correspond à D et B à E, [AB] correspond à [DE]."
+      ],
+      "regle": "Si deux triangles ont deux angles deux à deux de même mesure, alors ils sont semblables. Réciproquement, deux triangles semblables ont leurs angles deux à deux de même mesure. Les sommets qui se correspondent sont ceux qui ont le même angle.",
+      "application": "A ↔ D (90°), B ↔ E (35°), C ↔ F (55°). Donc [AB] ↔ [DE], [BC] ↔ [EF], [AC] ↔ [DF]."
+    },
+    {
+      "id": "semblables-011",
+      "notion": "sem-angles",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "ABC a des angles A = 50° et B = 60°. DEF a des angles D = 50° et E = 60°. Remets dans l'ordre la démonstration.",
+      "elements": [
+        "On sait que l'angle A = l'angle D = 50° et que l'angle B = l'angle E = 60°.",
+        "Or, si deux triangles ont deux angles deux à deux de même mesure, alors ils sont semblables.",
+        "Donc les triangles ABC et DEF sont semblables.",
+        "Leurs côtés sont donc proportionnels : AB/DE = AC/DF = BC/EF."
+      ],
+      "explication": "Données, propriété, conclusion, puis conséquence : les côtés de deux triangles semblables sont proportionnels.",
+      "regle": "Si deux triangles ont deux angles deux à deux de même mesure, alors ils sont semblables. Réciproquement, deux triangles semblables ont leurs angles deux à deux de même mesure.",
+      "application": "A ↔ D et B ↔ E : ABC et DEF sont semblables, et AB/DE = AC/DF = BC/EF."
+    },
+    {
+      "id": "semblables-012",
+      "notion": "sem-papillon",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Les droites (BD) et (CE) se coupent en A, et (BC) // (DE). Quelle égalité est vraie ?",
+      "choix": [
+        "AB/AE = AC/AD = BC/DE",
+        "AB/AD = AC/AE = BC/DE",
+        "AB/BD = AC/CE = BC/DE",
+        "AD/AB = AC/AE = BC/DE"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Les points ne sont pas associés correctement : B et D sont sur la même droite, il faut donc le rapport AB/AD, et de même AC/AE.",
+        "Oui : on compare le triangle ABC au triangle ADE. B correspond à D, C correspond à E.",
+        "[BD] et [CE] ne sont pas des côtés des triangles ABC et ADE : il faut AB/AD et AC/AE.",
+        "Le premier rapport est à l'envers : il met le triangle ADE en haut, les autres mettent ABC en haut."
+      ],
+      "regle": "Théorème de Thalès (papillon) : si les droites (BD) et (CE) se coupent en A et si (BC) // (DE), alors AB/AD = AC/AE = BC/DE.",
+      "application": "Triangle ABC en haut, triangle ADE en bas : AB/AD = AC/AE = BC/DE."
+    },
+    {
+      "id": "semblables-013",
+      "notion": "sem-papillon",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Deux cordes du pont suspendu, [BD] et [CE], se croisent en A. Les planches [BC] et [DE] sont parallèles. AB = 3 m, AD = 4,5 m et BC = 4 m. Quelle est la longueur DE ?",
+      "choix": [
+        "Environ 2,7 m",
+        "5,5 m",
+        "18 m",
+        "6 m"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Environ 2,7 m vient de 4 × 3 ÷ 4,5 : le rapport est à l'envers. Comme AD > AB, DE doit être plus grand que BC.",
+        "5,5 m, c'est 4 + 1,5 : tu as ajouté la différence AD − AB. Les longueurs sont proportionnelles, pas décalées.",
+        "18 m, c'est 4 × 4,5 : il manque la division par 3.",
+        "Oui : AB/AD = BC/DE donne 3/4,5 = 4/DE, donc DE = 4 × 4,5 ÷ 3 = 6 m."
+      ],
+      "regle": "Théorème de Thalès (papillon) : si les droites (BD) et (CE) se coupent en A et si (BC) // (DE), alors AB/AD = AC/AE = BC/DE.",
+      "application": "3/4,5 = 4/DE, donc DE = 4,5 × 4 ÷ 3 = 6 m."
+    },
+    {
+      "id": "semblables-014",
+      "notion": "sem-papillon",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Les droites (BD) et (CE) se coupent en A, et (BC) // (DE). AB = 2 cm, AD = 5 cm et AC = 3 cm. Bram a calculé CE. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Les droites (BD) et (CE) se coupent en A et (BC) // (DE).",
+        "D'après le théorème de Thalès : AB/AD = AC/AE = BC/DE.",
+        "2/5 = 3/AE",
+        "AE = 3 × 2 ÷ 5 = 1,2 cm",
+        "Donc CE = AC + AE = 3 + 1,2 = 4,2 cm."
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Cette ligne est juste : c'est bien une configuration papillon.",
+        "Cette ligne est juste : l'égalité est bien écrite.",
+        "Cette ligne est juste : AB = 2, AD = 5, AC = 3.",
+        "C'est bien là ! Le produit en croix est faux : AE = 3 × 5 ÷ 2 = 7,5 cm.",
+        "Cette ligne découle de l'erreur. L'idée CE = AC + AE est bonne (A est entre C et E), mais CE = 3 + 7,5 = 10,5 cm."
+      ],
+      "regle": "Théorème de Thalès (papillon) : si les droites (BD) et (CE) se coupent en A et si (BC) // (DE), alors AB/AD = AC/AE = BC/DE. Produit en croix : si a/b = c/x, alors x = b × c ÷ a.",
+      "application": "2/5 = 3/AE, donc AE = 5 × 3 ÷ 2 = 7,5 cm et CE = 3 + 7,5 = 10,5 cm."
+    },
+    {
+      "id": "semblables-015",
+      "notion": "sem-papillon",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Les points B, A, D sont alignés, ainsi que C, A, E, dans le même ordre. AB = 2 cm, AD = 5 cm, AC = 2,4 cm et AE = 6 cm. Les droites (BC) et (DE) sont-elles parallèles ?",
+      "choix": [
+        "Oui, car AB/AD = AC/AE = 0,4.",
+        "Non, car AB ≠ AC.",
+        "Non, car Thalès ne s'applique pas quand les droites se croisent.",
+        "On ne peut pas savoir sans mesurer BC et DE."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 2/5 = 0,4 et 2,4/6 = 0,4. Les points étant dans le même ordre, la réciproque de Thalès donne (BC) // (DE).",
+        "On ne compare pas les longueurs AB et AC, mais les rapports AB/AD et AC/AE.",
+        "Si : c'est la configuration papillon, étudiée en 3e. Le théorème et sa réciproque s'y appliquent.",
+        "Pas besoin : la réciproque utilise seulement AB/AD et AC/AE."
+      ],
+      "regle": "Réciproque (papillon) : si B, A, D et C, A, E sont alignés dans le même ordre et si AB/AD = AC/AE, alors (BC) // (DE).",
+      "application": "AB/AD = 2/5 = 0,4 et AC/AE = 2,4/6 = 0,4 : (BC) // (DE)."
+    },
+    {
+      "id": "semblables-016",
+      "notion": "sem-papillon",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Sur la carte des mines, les galeries (BD) et (CE) se croisent en A. B, A, D sont alignés, ainsi que C, A, E, dans le même ordre. AB = 3 m, AD = 5 m, AC = 4 m et AE = 6,5 m. Les galeries (BC) et (DE) sont-elles parallèles ?",
+      "choix": [
+        "Oui, car 3/5 ≈ 0,6 et 4/6,5 ≈ 0,6.",
+        "Non, car 3 × 6,5 = 19,5 et 5 × 4 = 20.",
+        "On ne peut pas conclure."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Des arrondis égaux ne prouvent pas l'égalité : 3/5 = 0,6 mais 4/6,5 ≈ 0,615.",
+        "Oui : les produits en croix sont différents, donc AB/AD ≠ AC/AE. Si (BC) et (DE) étaient parallèles, Thalès donnerait l'égalité : elles ne le sont pas.",
+        "On peut conclure : des rapports différents prouvent que les droites ne sont pas parallèles."
+      ],
+      "regle": "Si AB/AD ≠ AC/AE, alors (BC) et (DE) ne sont pas parallèles. Pour comparer deux quotients, utilise les produits en croix, pas des arrondis.",
+      "application": "3 × 6,5 = 19,5 ≠ 20 = 5 × 4 : les rapports sont différents, (BC) et (DE) ne sont pas parallèles."
+    },
+    {
+      "id": "semblables-017",
+      "notion": "sem-papillon",
+      "format": "ordre",
+      "habillage": false,
+      "enonce": "B, A, D sont alignés, ainsi que C, A, E, dans le même ordre. AB = 1,5 cm, AD = 4,5 cm, AC = 2 cm et AE = 6 cm. Remets dans l'ordre la démonstration qui prouve que (BC) // (DE).",
+      "elements": [
+        "D'une part, AB/AD = 1,5/4,5 = 1/3.",
+        "D'autre part, AC/AE = 2/6 = 1/3.",
+        "Donc AB/AD = AC/AE.",
+        "Comme B, A, D et C, A, E sont alignés dans le même ordre, d'après la réciproque du théorème de Thalès, (BC) // (DE)."
+      ],
+      "explication": "On calcule séparément les deux rapports, on constate qu'ils sont égaux, puis on conclut avec la réciproque sans oublier l'ordre des points.",
+      "regle": "Réciproque (papillon) : si B, A, D et C, A, E sont alignés dans le même ordre et si AB/AD = AC/AE, alors (BC) // (DE).",
+      "application": "AB/AD = 1/3 = AC/AE, donc (BC) // (DE)."
+    },
+    {
+      "id": "semblables-018",
+      "notion": "sem-homothetie",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Le mage agrandit un sceau avec une homothétie de rapport 3. Un segment du sceau mesure 2 cm. Combien mesure son image ?",
+      "choix": [
+        "5 cm",
+        "6 cm",
+        "18 cm",
+        "Environ 0,67 cm"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "5 cm, c'est 2 + 3 : une homothétie multiplie les longueurs, elle n'ajoute pas.",
+        "Oui : une homothétie de rapport 3 multiplie les longueurs par 3 : 2 × 3 = 6 cm.",
+        "18 cm, c'est 2 × 3² : c'est l'aire qu'on multiplie par 3² = 9, pas la longueur.",
+        "Environ 0,67 cm, c'est 2 ÷ 3 : avec un rapport 3, on agrandit, on ne réduit pas."
+      ],
+      "regle": "Une homothétie de rapport k multiplie les longueurs par k si k > 0 (par −k si k < 0). Elle conserve les angles, l'alignement et le parallélisme. Si k < 0, l'image est de l'autre côté du centre.",
+      "application": "Rapport 3 : les longueurs sont multipliées par 3, donc l'image mesure 2 × 3 = 6 cm."
+    },
+    {
+      "id": "semblables-019",
+      "notion": "sem-homothetie",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "A' est l'image du point A par l'homothétie de centre O et de rapport −2. Que peux-tu dire ?",
+      "choix": [
+        "A' est sur la droite (OA), du même côté que A, et OA' = 2 × OA.",
+        "A' est sur la droite (OA), de l'autre côté de O, et OA' = 2 × OA.",
+        "A' est sur la droite (OA), de l'autre côté de O, et OA' = OA ÷ 2.",
+        "OA' = −2 × OA"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ce serait le cas pour un rapport positif (2). Le signe moins place A' de l'autre côté de O.",
+        "Oui : le rapport est négatif, donc A' est de l'autre côté du centre, et la distance est multipliée par 2.",
+        "La distance est multipliée par 2, pas divisée : |−2| = 2 > 1, c'est un agrandissement.",
+        "Une longueur ne peut pas être négative. Le signe moins indique seulement que A' est de l'autre côté de O."
+      ],
+      "regle": "Une homothétie de rapport k multiplie les longueurs par k si k > 0 (par −k si k < 0). Elle conserve les angles, l'alignement et le parallélisme. Si k < 0, l'image est de l'autre côté du centre.",
+      "application": "Rapport −2 : A' est de l'autre côté de O sur la droite (OA), et OA' = 2 × OA."
+    },
+    {
+      "id": "semblables-020",
+      "notion": "sem-homothetie",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Un sort de réduction (homothétie de rapport 0,5) est lancé sur un bouclier triangulaire d'aire 12 cm². Quelle est l'aire du bouclier réduit ?",
+      "choix": [
+        "6 cm²",
+        "24 cm²",
+        "3 cm²",
+        "1,5 cm²"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "6 cm², c'est 12 × 0,5 : les longueurs sont multipliées par 0,5, mais les aires par 0,5².",
+        "24 cm², c'est 12 ÷ 0,5 : le bouclier est réduit, son aire doit diminuer.",
+        "Oui : l'aire est multipliée par 0,5² = 0,25, donc 12 × 0,25 = 3 cm².",
+        "1,5 cm², c'est 12 × 0,5³ : on utilise le cube pour les volumes, pas pour les aires."
+      ],
+      "regle": "Une homothétie de rapport k multiplie les longueurs par k si k > 0 (par −k si k < 0). Elle conserve les angles, l'alignement et le parallélisme. Si k < 0, l'image est de l'autre côté du centre. Les aires sont multipliées par k².",
+      "application": "0,5² = 0,25, donc l'aire devient 12 × 0,25 = 3 cm²."
+    },
+    {
+      "id": "semblables-021",
+      "notion": "sem-homothetie",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ? On parle d'homothéties.",
+      "affirmations": [
+        {
+          "texte": "Une homothétie conserve les angles.",
+          "vrai": true,
+          "explication": "Vrai : l'image a la même forme."
+        },
+        {
+          "texte": "Une homothétie de rapport −1 est une symétrie centrale.",
+          "vrai": true,
+          "explication": "Vrai : l'image est de l'autre côté du centre, à la même distance."
+        },
+        {
+          "texte": "Une homothétie de rapport 1 ne change pas la figure.",
+          "vrai": true,
+          "explication": "Vrai : tout reste en place."
+        },
+        {
+          "texte": "Une homothétie conserve toujours les longueurs.",
+          "vrai": false,
+          "explication": "Faux : elle les multiplie par le rapport (sans le signe)."
+        },
+        {
+          "texte": "Une homothétie de rapport 0,5 est un agrandissement.",
+          "vrai": false,
+          "explication": "Faux : c'est une réduction, les longueurs sont divisées par 2."
+        },
+        {
+          "texte": "Une homothétie de rapport −2 est une réduction.",
+          "vrai": false,
+          "explication": "Faux : les longueurs sont multipliées par 2, c'est un agrandissement."
+        },
+        {
+          "texte": "L'image d'une droite par une homothétie est une droite parallèle.",
+          "vrai": true,
+          "explication": "Vrai : une homothétie conserve le parallélisme."
+        },
+        {
+          "texte": "Le centre d'une homothétie est sa propre image.",
+          "vrai": true,
+          "explication": "Vrai : le centre ne bouge pas."
+        },
+        {
+          "texte": "Avec un rapport −0,5, l'image est de l'autre côté du centre.",
+          "vrai": true,
+          "explication": "Vrai : un rapport négatif fait passer de l'autre côté."
+        },
+        {
+          "texte": "Une homothétie de rapport 2 double les aires.",
+          "vrai": false,
+          "explication": "Faux : elle les multiplie par 2² = 4."
+        }
+      ],
+      "regle": "Une homothétie de rapport k multiplie les longueurs par k si k > 0 (par −k si k < 0). Elle conserve les angles, l'alignement et le parallélisme. Si k < 0, l'image est de l'autre côté du centre."
+    },
+    {
+      "id": "semblables-022",
+      "notion": "sem-homothetie",
+      "format": "erreur",
+      "habillage": true,
+      "enonce": "Bram veut agrandir une rune : il trace l'image d'un segment [AB] de 4 cm par l'homothétie de centre O et de rapport −1,5. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Une homothétie conserve les angles : l'image a la même forme.",
+        "Le rapport −1,5 est négatif : l'image est de l'autre côté du centre O.",
+        "Un rapport négatif donne toujours une réduction.",
+        "Donc A'B' = 4 ÷ 1,5 ≈ 2,7 cm."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : une homothétie conserve les angles.",
+        "Cette ligne est juste : le signe moins place l'image de l'autre côté du centre.",
+        "C'est bien là ! Le signe indique le côté, pas la taille. Ici, les longueurs sont multipliées par 1,5 > 1 : c'est un agrandissement.",
+        "Cette ligne découle de l'erreur : en réalité, A'B' = 4 × 1,5 = 6 cm."
+      ],
+      "regle": "Une homothétie de rapport k multiplie les longueurs par k si k > 0 (par −k si k < 0). Elle conserve les angles, l'alignement et le parallélisme. Si k < 0, l'image est de l'autre côté du centre.",
+      "application": "Rapport −1,5 : l'image est de l'autre côté de O et A'B' = 4 × 1,5 = 6 cm."
+    },
+    {
+      "id": "semblables-023",
+      "notion": "sem-homothetie",
+      "format": "ordre",
+      "habillage": true,
+      "enonce": "Le mage lance quatre sorts d'homothétie sur la même figure. Range-les de celui qui donne l'image la plus petite à celui qui donne l'image la plus grande.",
+      "elements": [
+        "Rapport 0,5",
+        "Rapport −1",
+        "Rapport 1,5",
+        "Rapport −3"
+      ],
+      "explication": "Seule la valeur sans le signe compte pour la taille : 0,5 < 1 < 1,5 < 3. Le signe moins indique seulement que l'image est de l'autre côté du centre.",
+      "regle": "Une homothétie de rapport k multiplie les longueurs par k si k > 0 (par −k si k < 0). Elle conserve les angles, l'alignement et le parallélisme. Si k < 0, l'image est de l'autre côté du centre.",
+      "application": "Longueurs multipliées par 0,5 ; 1 ; 1,5 ; 3 : de la plus petite image à la plus grande."
+    },
+    {
+      "id": "semblables-024",
+      "notion": "sem-rapport",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold vend une maquette du donjon à l'échelle 1/50. Sur la maquette, la tour mesure 40 cm. Quelle est sa hauteur réelle ?",
+      "choix": [
+        "20 m",
+        "2 m",
+        "0,8 cm",
+        "90 cm"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Oui : 40 × 50 = 2 000 cm, soit 20 m.",
+        "Erreur de conversion : 40 × 50 = 2 000 cm, et 2 000 cm = 20 m (100 cm = 1 m).",
+        "0,8 cm, c'est 40 ÷ 50 : la maquette est plus petite que le vrai donjon, il faut multiplier par 50.",
+        "90 cm, c'est 40 + 50 : une échelle se multiplie, elle ne s'ajoute pas."
+      ],
+      "regle": "À l'échelle 1/50, chaque longueur réelle est 50 fois plus grande que sur la maquette.",
+      "application": "Hauteur réelle = 40 × 50 = 2 000 cm = 20 m."
+    },
+    {
+      "id": "semblables-025",
+      "notion": "sem-rapport",
+      "format": "qcm",
+      "habillage": false,
+      "enonce": "Une figure d'aire 5 cm² est agrandie avec un rapport 3. Quelle est l'aire de la figure agrandie ?",
+      "choix": [
+        "15 cm²",
+        "45 cm²",
+        "135 cm²",
+        "8 cm²"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "15 cm², c'est 5 × 3 : les longueurs sont multipliées par 3, mais les aires par 3² = 9.",
+        "Oui : l'aire est multipliée par 3² = 9, donc 5 × 9 = 45 cm².",
+        "135 cm², c'est 5 × 3³ : le cube sert pour les volumes, pas pour les aires.",
+        "8 cm², c'est 5 + 3 : un agrandissement multiplie, il n'ajoute pas."
+      ],
+      "regle": "Dans un agrandissement ou une réduction de rapport k, les longueurs sont multipliées par k, les aires par k² et les volumes par k³. Les angles ne changent pas.",
+      "application": "Aire agrandie = 5 × 3² = 5 × 9 = 45 cm²."
+    },
+    {
+      "id": "semblables-026",
+      "notion": "sem-rapport",
+      "format": "eclair",
+      "habillage": false,
+      "enonce": "Vrai ou faux ?",
+      "affirmations": [
+        {
+          "texte": "Un agrandissement de rapport 2 multiplie les longueurs par 2.",
+          "vrai": true,
+          "explication": "Vrai : c'est la définition du rapport."
+        },
+        {
+          "texte": "Un agrandissement de rapport 2 multiplie les aires par 2.",
+          "vrai": false,
+          "explication": "Faux : les aires sont multipliées par 2² = 4."
+        },
+        {
+          "texte": "Une réduction de rapport 0,5 divise les aires par 4.",
+          "vrai": true,
+          "explication": "Vrai : 0,5² = 0,25, c'est-à-dire diviser par 4."
+        },
+        {
+          "texte": "Un agrandissement de rapport 3 multiplie les volumes par 27.",
+          "vrai": true,
+          "explication": "Vrai : 3³ = 27."
+        },
+        {
+          "texte": "Un rapport de 0,8 correspond à un agrandissement.",
+          "vrai": false,
+          "explication": "Faux : 0,8 < 1, c'est une réduction."
+        },
+        {
+          "texte": "Un rapport de 1,2 correspond à un agrandissement.",
+          "vrai": true,
+          "explication": "Vrai : 1,2 > 1."
+        },
+        {
+          "texte": "Une réduction conserve les angles.",
+          "vrai": true,
+          "explication": "Vrai : la forme ne change pas."
+        },
+        {
+          "texte": "Une réduction de rapport 1/10 divise les volumes par 100.",
+          "vrai": false,
+          "explication": "Faux : elle les divise par 10³ = 1 000."
+        },
+        {
+          "texte": "Sur une maquette au 1/100, 1 cm représente 1 m en vrai.",
+          "vrai": true,
+          "explication": "Vrai : 1 cm × 100 = 100 cm = 1 m."
+        },
+        {
+          "texte": "Un agrandissement de rapport 2 double les angles.",
+          "vrai": false,
+          "explication": "Faux : les angles ne changent pas."
+        }
+      ],
+      "regle": "Dans un agrandissement ou une réduction de rapport k, les longueurs sont multipliées par k, les aires par k² et les volumes par k³. Les angles ne changent pas."
+    },
+    {
+      "id": "semblables-027",
+      "notion": "sem-rapport",
+      "format": "qcm",
+      "habillage": true,
+      "enonce": "Grimbold vend la réplique miniature d'un coffre : c'est une réduction de rapport 0,5. Le vrai coffre a un volume de 80 L. Quel est le volume de la réplique ?",
+      "choix": [
+        "40 L",
+        "20 L",
+        "10 L",
+        "160 L"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "40 L, c'est 80 × 0,5 : les longueurs sont multipliées par 0,5, mais les volumes par 0,5³.",
+        "20 L, c'est 80 × 0,5² : le carré sert pour les aires, pas pour les volumes.",
+        "Oui : le volume est multiplié par 0,5³ = 0,125, donc 80 × 0,125 = 10 L.",
+        "160 L, c'est 80 ÷ 0,5 : la réplique est plus petite, son volume doit diminuer."
+      ],
+      "regle": "Dans un agrandissement ou une réduction de rapport k, les longueurs sont multipliées par k, les aires par k² et les volumes par k³. Les angles ne changent pas.",
+      "application": "0,5³ = 0,125, donc le volume de la réplique vaut 80 × 0,125 = 10 L."
+    },
+    {
+      "id": "semblables-028",
+      "notion": "sem-rapport",
+      "format": "erreur",
+      "habillage": false,
+      "enonce": "Le triangle A'B'C' est une réduction du triangle ABC. AB = 4 cm, A'B' = 3 cm et l'aire de ABC vaut 32 cm². Bram a calculé l'aire de A'B'C'. Touche la ligne où il s'est trompé pour la première fois.",
+      "lignes": [
+        "Une réduction multiplie toutes les longueurs par le même nombre.",
+        "Le rapport de réduction est k = 3/4 = 0,75.",
+        "Les aires sont multipliées par k.",
+        "Aire de A'B'C' = 32 × 0,75 = 24 cm²."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Cette ligne est juste : c'est le principe d'une réduction.",
+        "Cette ligne est juste : k = A'B'/AB = 3/4 = 0,75.",
+        "C'est bien là ! Les aires sont multipliées par k², pas par k.",
+        "Cette ligne découle de l'erreur : l'aire vaut 32 × 0,75² = 32 × 0,5625 = 18 cm²."
+      ],
+      "regle": "Dans un agrandissement ou une réduction de rapport k, les longueurs sont multipliées par k, les aires par k² et les volumes par k³. Les angles ne changent pas.",
+      "application": "k = 0,75, donc l'aire de A'B'C' = 32 × 0,75² = 32 × 0,5625 = 18 cm²."
+    }
+  ]
+}
