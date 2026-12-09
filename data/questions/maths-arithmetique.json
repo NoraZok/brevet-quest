@@ -514,7 +514,7 @@
       "notion": "arith-irreductible",
       "format": "erreur",
       "habillage": true,
-      "enonce": "Sur 84 cristaux extraits, 90… non : j'ai voulu rendre la fraction 90/84 irréductible. Où est mon erreur ?",
+      "enonce": "Pour le registre de la mine, j'ai voulu rendre la fraction 90/84 irréductible. Où est mon erreur ?",
       "lignes": [
         "90 = 2 × 3² × 5",
         "84 = 2² × 3 × 7",
