@@ -219,7 +219,7 @@ Vérifié sur les textes officiels (programme du cycle 4 de 2020, repères annue
 
 - **Matières** : maths et français. Histoire-géo-EMC (V2) et sciences (V3) apparaissent comme royaumes « scellés ».
 - **Tous les systèmes** des sections 4.2 à 4.12.
-- **Visuels** : la classe **Mage** complète (tous emplacements, raretés commun à épique, apparences niveaux 1/5/12/30). Les 3 autres classes sont jouables avec un jeu réduit d'objets, complété dans les versions suivantes. Confirmer ce choix avec le parent.
+- **Visuels** : décision du parent (décembre 2026) : **seule la classe Mage est réalisée** en V1 (tous emplacements, raretés commun à épique, apparences niveaux 1/5/12/30, familier Braise). Les 3 autres classes sont affichées « Bientôt disponible » et ne peuvent pas être choisies (`CLASSES_DISPONIBLES` dans `js/lib/rpg.js`) ; le bouton « Changer de classe » est masqué tant qu'il n'y a qu'une classe ouverte.
 - **Butin surprise** : au moins 3 à 5 objets thématiques par zone de maths et de français.
 
 ## 8. Ordre de construction
@@ -288,7 +288,7 @@ Repères pour les prochaines étapes :
 
 - **Logique** dans `js/lib/rpg.js` (classes, XP, niveaux, écus, série, bouclier, familier) ; affichage commun dans `js/lib/ui-heros.js` ; écran « Choisis ta voie » : `js/screens/voie.js` (après le prénom, et pour les anciennes sauvegardes sans classe).
 - **XP** : 10 par bonne réponse, +30 sans faute (5 questions au moins), +100 conquête, +40 défense, +150 boss héroïque, +20 exploration d'une zone en brouillard. Zone conquise avec toutes les notions à 3 : XP et écus divisés par 2 (hors défense et boss héroïque).
-- **Niveaux** : passer du niveau n à n + 1 coûte 100 + 25 × (n − 1) XP (niveau 30 ≈ 13 000 XP, une centaine de sessions).
+- **Niveaux** : passer du niveau n à n + 1 coûte 80 + 20 × (n − 1) XP (niveau 30 ≈ 10 400 XP, 70 à 80 sessions ; accéléré à la demande du parent).
 - **Bonus de classe** (XP seulement) : Assassin +5 par affirmation Éclair juste et +30 % en Rapide ; Guerrier +1 % par jour de série (30 % au plus) et +30 % en Tout revoir, écus ×2 sur conquête et boss héroïque ; Mage +3 × combo (combo ≥ 3) et +30 sans faute ; Vagabond +50 % en zone de brouillard et +40 pour une quête d'Éclaireur.
 - **Écus** : 2 par bonne réponse, +10 par quête, +30 conquête, +10 défense, +60 boss héroïque.
 - **Série** : un jour compte s'il y a au moins une session terminée. Bouclier : 1 au départ, +1 tous les 7 jours de série, 2 au plus ; chaque bouclier couvre un jour manqué (vérifié à l'ouverture du QG).
@@ -297,3 +297,14 @@ Repères pour les prochaines étapes :
 - **Boss** : gardien = 3 cœurs (3e erreur = défaite, cohérent avec 8/10) ; boss héroïque (zone conquise, non menacée) = 10 questions sans Éclair, 2 cœurs, 4 minutes, 9/10 pour la 3e étoile. La barre de vie du boss = bonnes réponses nécessaires.
 - **Changement de classe** : 30 jours après le dernier choix.
 - **Sauvegarde v4** : `heros` (classe, classeLe, xp, xpRoyaume, ecus, boucliers, serie, records), reconstitué depuis l'historique à la migration (sans bonus de classe).
+
+Étape 6, découpée en 4 morceaux (décision du parent) : 6.1 personnage et équipement, 6.2 rareté, récompenses, butin surprise et Cabinet, 6.3 échoppe de Grimbold, 6.4 contenu du butin (3 à 5 objets par zone). Décision du parent : une première pull request avec l'étape 5 et le morceau 6.1, puis une seconde après 6.2 et 6.3.
+
+Étape 6.1 (personnage et équipement) :
+
+- **Dessin** : `js/lib/personnage.js` (repère commun `viewBox 0 0 200 260`, calques dans l'ordre de la section 4.4, tenue de base selon le palier : 1 slip et brindille, 5 apprenti, 12 robe de mage, 30 forme légendaire avec aura ; familier `svgFamilierMage`). Le module ne touche pas au DOM : le vérificateur l'importe pour contrôler que chaque `calque` existe.
+- **Données** : `data/equipement/mage.json` (27 objets : 3 par type, commun / rare / épique). Champs : `id`, `nom`, `emplacement` (casque, torse, cape, ceinture, pantalon, bottes, bague, arme-1m, arme-2m), `rarete`, `calque`, `obtention` ({ type: niveau, niveau } ou { type: recompense, texte }), `description`.
+- **Obtention** : les objets communs se débloquent par niveau (2 à 6) ; les rares et épiques seront donnés par les récompenses de l'étape 6.2 (`heros.inventaire`).
+- **Logique** : `js/lib/equipement.js` (emplacements bague1/bague2, mainG/mainD, deuxMains ; un objet porté sur l'emplacement jumeau y est retiré ; choisir une arme bascule le mode d'armes).
+- **Sauvegarde v5** : `heros.inventaire`, `heros.equipement`, `heros.modeArmes`.
+- **Effets de rareté** (CSS) : rare liseré, épique halo qui pulse, légendaire lueur qui respire + éclat qui balaie ; coupés par `prefers-reduced-motion`.

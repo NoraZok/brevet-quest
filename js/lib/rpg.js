@@ -52,6 +52,9 @@ export const CLASSES = {
   },
 };
 
+/** Classes jouables dans cette version (décision du parent : Mage seul en V1). */
+export const CLASSES_DISPONIBLES = ['mage'];
+
 /** Attribut du héros associé à chaque royaume. */
 export const ATTRIBUTS = {
   maths: 'Arcane',
@@ -78,6 +81,9 @@ export function nouveauHeros() {
     boucliers: 1,
     serie: { actuelle: 0, record: 0, dernierJour: null, boucliersUtilises: 0 },
     records: { comboMax: 0, gardiens: 0, heroiques: 0 },
+    inventaire: [],         // identifiants des objets obtenus (hors objets débloqués par niveau)
+    equipement: {},         // { casque: id, ..., bague1, bague2, mainG, mainD, deuxMains }
+    modeArmes: 'deux-mains', // 'une-main' (main gauche + main droite) ou 'deux-mains'
   };
 }
 
@@ -85,7 +91,7 @@ export function nouveauHeros() {
 
 /** XP nécessaire pour passer du niveau n au niveau n + 1. */
 export function xpPourNiveau(n) {
-  return 100 + 25 * (n - 1);
+  return 80 + 20 * (n - 1);
 }
 
 /** Niveau atteint avec `xp` points, et avancement dans le niveau. */

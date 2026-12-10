@@ -1,0 +1,40 @@
+{
+  "classe": "mage",
+  "objets": [
+    { "id": "mage-capuche-novice", "nom": "Capuche de novice", "emplacement": "casque", "rarete": "commun", "calque": "capuche-novice", "obtention": { "type": "niveau", "niveau": 3 }, "description": "Garde les oreilles au chaud et les idées au frais." },
+    { "id": "mage-capuche-runique", "nom": "Capuche runique", "emplacement": "casque", "rarete": "rare", "calque": "capuche-runique", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Les runes brillent quand tu réfléchis. Elles brillent souvent." },
+    { "id": "mage-chapeau-astronome", "nom": "Chapeau d’astronome", "emplacement": "casque", "rarete": "epique", "calque": "chapeau-astronome", "obtention": { "type": "recompense", "texte": "Vaincre un gardien" }, "description": "Pointu, étoilé, et légèrement trop grand." },
+
+    { "id": "mage-tunique-lin", "nom": "Tunique de lin", "emplacement": "torse", "rarete": "commun", "calque": "tunique-lin", "obtention": { "type": "niveau", "niveau": 2 }, "description": "Enfin quelque chose sur le dos." },
+    { "id": "mage-robe-arcaniste", "nom": "Robe d’arcaniste", "emplacement": "torse", "rarete": "rare", "calque": "robe-arcaniste", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Poches intérieures pour ranger les formules." },
+    { "id": "mage-robe-astrale", "nom": "Robe des marées astrales", "emplacement": "torse", "rarete": "epique", "calque": "robe-astrale", "obtention": { "type": "recompense", "texte": "Réussir un « Tout revoir » sans faute" }, "description": "Les étoiles brodées bougent un peu. Personne ne sait pourquoi." },
+
+    { "id": "mage-cape-voyage", "nom": "Cape de voyage", "emplacement": "cape", "rarete": "commun", "calque": "cape-voyage", "obtention": { "type": "niveau", "niveau": 6 }, "description": "Idéale pour les entrées dramatiques." },
+    { "id": "mage-cape-runes", "nom": "Cape aux runes", "emplacement": "cape", "rarete": "rare", "calque": "cape-runes", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Chaque rune est un théorème. Ou une tache. Difficile à dire." },
+    { "id": "mage-cape-aurore", "nom": "Cape d’aurore", "emplacement": "cape", "rarete": "epique", "calque": "cape-aurore", "obtention": { "type": "recompense", "texte": "Vaincre un gardien" }, "description": "Tissée avec un morceau de ciel du Nord." },
+
+    { "id": "mage-ceinture-corde", "nom": "Ceinture de corde", "emplacement": "ceinture", "rarete": "commun", "calque": "ceinture-corde", "obtention": { "type": "niveau", "niveau": 4 }, "description": "Tient le pantalon. C’est déjà beaucoup." },
+    { "id": "mage-ceinture-fioles", "nom": "Ceinture à fioles", "emplacement": "ceinture", "rarete": "rare", "calque": "ceinture-fioles", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Trois fioles. Ne pas mélanger." },
+    { "id": "mage-ceinture-orbe", "nom": "Ceinture de l’orbe", "emplacement": "ceinture", "rarete": "epique", "calque": "ceinture-orbe", "obtention": { "type": "recompense", "texte": "Vaincre un gardien" }, "description": "La boucle ronronne doucement." },
+
+    { "id": "mage-braies-rapiecees", "nom": "Braies rapiécées", "emplacement": "pantalon", "rarete": "commun", "calque": "braies-rapiecees", "obtention": { "type": "niveau", "niveau": 2 }, "description": "Adieu le caleçon à cœurs. Enfin, en public." },
+    { "id": "mage-chausses-brodees", "nom": "Chausses brodées", "emplacement": "pantalon", "rarete": "rare", "calque": "chausses-brodees", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Brodées main, par une main très patiente." },
+    { "id": "mage-jambieres-etoiles", "nom": "Jambières d’étoiles", "emplacement": "pantalon", "rarete": "epique", "calque": "jambieres-etoiles", "obtention": { "type": "recompense", "texte": "Vaincre un gardien" }, "description": "Elles scintillent à chaque pas." },
+
+    { "id": "mage-sandales", "nom": "Sandales", "emplacement": "bottes", "rarete": "commun", "calque": "sandales", "obtention": { "type": "niveau", "niveau": 3 }, "description": "Les orteils respirent. Les voisins un peu moins." },
+    { "id": "mage-bottes-cuir", "nom": "Bottes de cuir", "emplacement": "bottes", "rarete": "rare", "calque": "bottes-cuir", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Solides, souples, imperméables à la boue." },
+    { "id": "mage-bottes-braise", "nom": "Bottes de braise", "emplacement": "bottes", "rarete": "epique", "calque": "bottes-braise", "obtention": { "type": "recompense", "texte": "Vaincre un gardien" }, "description": "Laissent de petites traces fumantes." },
+
+    { "id": "mage-anneau-cuivre", "nom": "Anneau de cuivre", "emplacement": "bague", "rarete": "commun", "calque": "anneau-cuivre", "obtention": { "type": "niveau", "niveau": 5 }, "description": "Il verdit un peu le doigt. C’est normal." },
+    { "id": "mage-anneau-lune", "nom": "Anneau de lune", "emplacement": "bague", "rarete": "rare", "calque": "anneau-lune", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Sa pierre pâlit et brille selon l’heure." },
+    { "id": "mage-anneau-pi", "nom": "Anneau de Pi", "emplacement": "bague", "rarete": "epique", "calque": "anneau-pi", "obtention": { "type": "recompense", "texte": "Vaincre un gardien" }, "description": "Gravé de « 3,14159… ». La suite ne rentrait pas." },
+
+    { "id": "mage-baguette-noisetier", "nom": "Baguette de noisetier", "emplacement": "arme-1m", "rarete": "commun", "calque": "baguette-noisetier", "obtention": { "type": "niveau", "niveau": 5 }, "description": "Une brindille, mais avec de l’ambition." },
+    { "id": "mage-orbe-turquoise", "nom": "Orbe de turquoise", "emplacement": "arme-1m", "rarete": "rare", "calque": "orbe-turquoise", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Flotte au-dessus de la main. Ne pas laisser tomber." },
+    { "id": "mage-grimoire-volant", "nom": "Grimoire volant", "emplacement": "arme-1m", "rarete": "epique", "calque": "grimoire-volant", "obtention": { "type": "recompense", "texte": "Vaincre un gardien" }, "description": "Il tourne ses pages tout seul, et toujours à la bonne." },
+
+    { "id": "mage-baton-noueux", "nom": "Bâton noueux", "emplacement": "arme-2m", "rarete": "commun", "calque": "baton-noueux", "obtention": { "type": "niveau", "niveau": 4 }, "description": "Plein de nœuds, mais il tient debout." },
+    { "id": "mage-baton-cristal", "nom": "Bâton à cristal", "emplacement": "arme-2m", "rarete": "rare", "calque": "baton-cristal", "obtention": { "type": "recompense", "texte": "Conquérir une zone" }, "description": "Le cristal concentre la lumière… et l’attention." },
+    { "id": "mage-baton-obsidienne", "nom": "Bâton d’obsidienne", "emplacement": "arme-2m", "rarete": "epique", "calque": "baton-obsidienne", "obtention": { "type": "recompense", "texte": "Vaincre un boss héroïque" }, "description": "Une braise dort à son sommet. Braise approuve." }
+  ]
+}

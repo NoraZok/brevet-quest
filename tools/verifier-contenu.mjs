@@ -65,6 +65,36 @@ function verifierQuestion(q, zone, notions, ids, ou, erreurs) {
   if (gras % 2) e('« ** » non refermé');
 }
 
+const EMPLACEMENTS_OBJETS = new Set(['casque', 'torse', 'cape', 'ceinture', 'pantalon', 'bottes', 'bague', 'arme-1m', 'arme-2m']);
+const RARETES = new Set(['commun', 'rare', 'epique', 'legendaire']);
+
+/** Objets portables (data/equipement/) : identifiants uniques, calque dessiné, champs requis. */
+async function verifierEquipement(erreurs) {
+  const { CALQUES } = await import('../js/lib/personnage.js');
+  const dossier = path.join(racine, 'data/equipement');
+  const ids = new Set();
+  for (const f of (await readdir(dossier)).filter((x) => x.endsWith('.json'))) {
+    const rel = `data/equipement/${f}`;
+    const fichier = await lireJson(rel, erreurs);
+    if (!fichier) continue;
+    if (!Array.isArray(fichier.objets)) { erreurs.push(`${rel} : liste « objets » manquante`); continue; }
+    for (const o of fichier.objets) {
+      const e = (m) => erreurs.push(`${rel} [${o.id ?? '?'}] : ${m}`);
+      if (!texteOk(o.id)) e('identifiant manquant');
+      else if (ids.has(o.id)) e('identifiant en double');
+      else ids.add(o.id);
+      if (!texteOk(o.nom)) e('nom manquant');
+      if (!texteOk(o.description)) e('description manquante');
+      if (!EMPLACEMENTS_OBJETS.has(o.emplacement)) e(`emplacement inconnu « ${o.emplacement} »`);
+      if (!RARETES.has(o.rarete)) e(`rareté inconnue « ${o.rarete} »`);
+      if (!CALQUES.has(o.calque)) e(`calque « ${o.calque} » non dessiné (js/lib/personnage.js)`);
+      const ob = o.obtention;
+      if (!ob || !((ob.type === 'niveau' && Number.isInteger(ob.niveau)) || (ob.type === 'recompense' && texteOk(ob.texte)))) e('« obtention » invalide');
+    }
+  }
+  return ids.size;
+}
+
 export async function verifierContenu() {
   const erreurs = [];
   const avertissements = [];
@@ -133,7 +163,8 @@ export async function verifierContenu() {
       }
     }
   }
-  return { erreurs, avertissements, resume: `${idsZones.size} zone(s), ${nbQuestions} question(s)` };
+  const nbObjets = await verifierEquipement(erreurs);
+  return { erreurs, avertissements, resume: `${idsZones.size} zone(s), ${nbQuestions} question(s), ${nbObjets} objet(s) d'équipement` };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

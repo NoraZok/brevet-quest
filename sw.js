@@ -32,6 +32,8 @@ const FICHIERS = [
   './js/lib/quetes.js',
   './js/lib/rpg.js',
   './js/lib/ui-heros.js',
+  './js/lib/personnage.js',
+  './js/lib/equipement.js',
   './js/screens/bienvenue.js',
   './js/screens/qg.js',
   './js/screens/carte.js',
@@ -56,6 +58,7 @@ const FICHIERS = [
   // Contenu pédagogique
   './data/royaumes/maths.json',
   './data/royaumes/francais.json',
+  './data/equipement/mage.json',
   './data/questions/maths-relatifs.json',
   './data/questions/maths-fractions.json',
   './data/questions/maths-puissances.json',

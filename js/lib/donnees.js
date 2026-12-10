@@ -38,3 +38,6 @@ export async function trouverZone(zoneId) {
   }
   return null;
 }
+
+/** Objets portables d'une classe (data/equipement/<classe>.json). */
+export const chargerEquipement = (classe) => chargerJson(`data/equipement/${classe}.json`).then((f) => f.objets);

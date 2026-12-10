@@ -4,7 +4,7 @@ import { esc } from '../lib/dom.js';
 import { typoArbre } from '../lib/typo.js';
 import { portraitOrla, confirmer } from '../lib/ui.js';
 import { emblemeClasse } from '../lib/ui-heros.js';
-import { CLASSES, choisirClasse, peutChangerClasse, prochainChangementClasse, DELAI_CHANGEMENT_CLASSE } from '../lib/rpg.js';
+import { CLASSES, CLASSES_DISPONIBLES, choisirClasse, peutChangerClasse, prochainChangementClasse, DELAI_CHANGEMENT_CLASSE } from '../lib/rpg.js';
 import { dateLongue } from '../lib/dates.js';
 
 export const TITRE = 'Choisis ta voie';
@@ -34,12 +34,14 @@ export function afficher(ecran, ctx) {
         <p class="bulle__texte"><span class="bulle__nom">Orla</span>
           ${premier ? `Chaque héros a sa manière de progresser, ${esc(ctx.sauvegarde.joueur.prenom)}.` : 'Une nouvelle voie t’appelle ?'}
           Ta classe change la façon de gagner de l'XP et ton butin, jamais la difficulté des questions.
-          Tu pourras en changer une fois tous les ${DELAI_CHANGEMENT_CLASSE} jours.</p>
+          Pour l'instant, seule la voie du Mage est ouverte. Les autres arriveront plus tard.</p>
       </div>
       <ul class="classes">
-        ${Object.entries(CLASSES).map(([id, c]) => `
+        ${Object.entries(CLASSES).map(([id, c]) => {
+          const ouverte = CLASSES_DISPONIBLES.includes(id);
+          return `
           <li>
-            <button type="button" class="classe classe--${c.couleur}${id === h.classe ? ' classe--actuelle' : ''}" data-classe="${id}" ${id === h.classe ? 'disabled' : ''}>
+            <button type="button" class="classe classe--${c.couleur}${id === h.classe ? ' classe--actuelle' : ''}${ouverte ? '' : ' classe--scellee'}" data-classe="${id}" ${id === h.classe || !ouverte ? 'disabled' : ''}>
               ${emblemeClasse(id, 64)}
               <span class="classe__texte">
                 <span class="classe__nom">${esc(c.nom)} <span class="classe__style">· ${esc(c.style)}</span></span>
@@ -48,9 +50,11 @@ export function afficher(ecran, ctx) {
                 <span class="classe__ligne"><strong>Familier :</strong> ${esc(c.familier[0])} → ${esc(c.familier[1])}</span>
                 <span class="classe__ligne"><strong>Titre ultime :</strong> ${esc(c.titre)}</span>
                 ${id === h.classe ? '<span class="classe__ligne texte-turquoise">Ta classe actuelle</span>' : ''}
+                ${ouverte ? '' : '<span class="classe__ligne texte-braise">Bientôt disponible</span>'}
               </span>
             </button>
-          </li>`).join('')}
+          </li>`;
+        }).join('')}
       </ul>
     </section>`;
   typoArbre(ecran);
@@ -61,7 +65,7 @@ export function afficher(ecran, ctx) {
     const id = b.dataset.classe;
     const ok = await confirmer({
       titre: `Devenir ${CLASSES[id].nom} ?`,
-      message: `Tu pourras changer à nouveau dans ${DELAI_CHANGEMENT_CLASSE} jours. Ton niveau, tes XP et tes écus sont conservés.`,
+      message: 'Ton niveau, tes XP et tes écus sont conservés.',
       ok: 'Choisir cette voie',
       annuler: 'Réfléchir encore',
     });

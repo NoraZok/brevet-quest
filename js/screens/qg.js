@@ -8,7 +8,10 @@ import { chargerRoyaumesOuverts } from '../lib/donnees.js';
 import { jauges, etatZone } from '../lib/progression.js';
 import { preparerQuetes, decrireQuete } from '../lib/quetes.js';
 import { MODES } from '../lib/session.js';
-import { verifierSerie } from '../lib/rpg.js';
+import { verifierSerie, niveau } from '../lib/rpg.js';
+import { chargerEquipement } from '../lib/donnees.js';
+import { calquesPortes } from '../lib/equipement.js';
+import { svgPersonnage } from '../lib/personnage.js';
 import { htmlStatutHeros, htmlAttributs } from '../lib/ui-heros.js';
 
 export const TITRE = 'QG';
@@ -124,6 +127,16 @@ export function afficher(ecran, ctx) {
     <div id="qg-orla"></div>
     ${compteARebours(s.parametres.dateBrevet)}
     <div id="qg-progression"><p class="chargement" style="margin-top:20px">Chargement…</p></div>`;
+
+  // Avatar : le personnage équipé, cadré sur le buste.
+  chargerEquipement('mage').then((objets) => {
+    const cadre = actif && ecran.querySelector('.statut-heros__portrait');
+    if (!cadre) return;
+    cadre.innerHTML = svgPersonnage({
+      calques: calquesPortes(s.heros, objets), modeArmes: s.heros.modeArmes,
+      niveau: niveau(s.heros.xp).niveau, prefixe: 'qg', viewBox: '52 0 96 120',
+    });
+  }).catch(() => {});
 
   chargerRoyaumesOuverts()
     .then(async (royaumes) => {

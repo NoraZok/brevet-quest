@@ -702,3 +702,69 @@ a { color: var(--turquoise); }
 .gains__classe { color: var(--turquoise); }
 .niveau-gagne h2 { animation: eclat-niveau 1.2s ease-out; }
 @keyframes eclat-niveau { from { transform: scale(.6); opacity: 0; } 60% { transform: scale(1.1); opacity: 1; } }
+
+/* ---------- Étape 6.1 : personnage, équipement, rareté ---------- */
+
+.equipement__scene { display: grid; place-items: center; margin: 4px auto 12px;
+  background: radial-gradient(ellipse at 50% 40%, #2A2358 0%, var(--fond-2) 70%); border-radius: var(--rayon); padding: 10px 0; }
+.personnage { width: min(70vw, 240px); height: auto; }
+.statut-heros__portrait { overflow: hidden; }
+.statut-heros__portrait .personnage { width: 64px; height: 64px; margin-top: 6px; }
+
+.bascule { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: var(--rayon-petit);
+  background: var(--fond-2); border: 1px solid var(--bordure); margin-bottom: 12px; }
+.bascule__choix { min-height: var(--tactile); border: 0; border-radius: 8px; background: transparent; color: var(--texte-2);
+  font: inherit; font-weight: 700; font-size: .88rem; cursor: pointer; }
+.bascule__choix[aria-pressed="true"] { background: var(--surface-2); color: var(--or); box-shadow: inset 0 0 0 1px var(--or); }
+
+.slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+.slot { display: grid; justify-items: center; gap: 2px; padding: 8px 4px; min-height: 96px; border-radius: var(--rayon-petit);
+  background: var(--fond-2); border: 1px solid var(--bordure); color: var(--texte); font: inherit; cursor: pointer; text-align: center; }
+.slot:focus-visible, .slot:hover { border-color: var(--or); }
+.slot__vignette { width: 44px; height: 44px; display: grid; place-items: center; }
+.slot__vignette .objet-apercu { width: 44px; height: 44px; }
+.slot__vide { font-size: 1.6rem; color: var(--bordure-2); }
+.slot__nom { font-size: .72rem; color: var(--texte-2); }
+.slot__objet { font-size: .78rem; font-weight: 700; line-height: 1.15; }
+
+.inventaire { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; max-height: 60dvh; overflow-y: auto; }
+.objet { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: center; width: 100%; padding: 8px; text-align: left;
+  border-radius: var(--rayon-petit); background: var(--fond-2); border: 2px solid var(--rarete-commun); color: var(--texte); font: inherit; cursor: pointer; }
+.objet__vignette { width: 64px; height: 64px; border-radius: 8px; background: var(--surface); display: grid; place-items: center; }
+.objet__vignette .objet-apercu { width: 58px; height: 58px; }
+.objet__texte { display: grid; gap: 2px; }
+.objet__nom { font-weight: 800; }
+.objet__rarete { font-size: .78rem; font-weight: 700; }
+.objet__desc { font-size: .85rem; color: var(--texte-2); }
+.objet--porte { box-shadow: 0 0 0 2px var(--or) inset; }
+.objet--verrouille { cursor: default; border-color: var(--bordure) !important; box-shadow: none !important; animation: none !important; }
+.objet--verrouille .objet__vignette { filter: grayscale(1) brightness(.45); }
+.objet--verrouille .objet__nom { color: var(--texte-2); }
+
+.rarete--commun { color: var(--rarete-commun); }
+.rarete--rare { color: var(--rarete-rare); }
+.rarete--epique { color: var(--rarete-epique); }
+.rarete--legendaire { color: var(--rarete-legendaire); }
+
+/* Effets de rareté : Commun aucun ; Rare liseré lumineux ; Épique halo qui pulse ;
+   Légendaire lueur dorée qui respire + éclat qui balaie. Coupés par prefers-reduced-motion. */
+.objet--rare, .slot--rare { border-color: var(--rarete-rare); box-shadow: 0 0 8px rgba(74, 163, 255, .45); }
+.objet--epique, .slot--epique { border-color: var(--rarete-epique); animation: halo-epique 2.4s ease-in-out infinite; }
+.objet--legendaire, .slot--legendaire { position: relative; overflow: hidden; border-color: var(--rarete-legendaire);
+  animation: respire-legendaire 3s ease-in-out infinite; }
+.objet--legendaire::after, .slot--legendaire::after { content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 240, 200, .45) 50%, transparent 65%);
+  transform: translateX(-120%); animation: eclat-balaye 3.5s ease-in-out infinite; }
+@keyframes halo-epique { 50% { box-shadow: 0 0 16px 2px rgba(181, 140, 255, .55); } }
+@keyframes respire-legendaire { 0%, 100% { box-shadow: 0 0 8px rgba(242, 184, 75, .4); } 50% { box-shadow: 0 0 22px 4px rgba(242, 184, 75, .7); } }
+@keyframes eclat-balaye { 60%, 100% { transform: translateX(120%); } }
+@media (prefers-reduced-motion: reduce) {
+  .objet--legendaire::after, .slot--legendaire::after { display: none; }
+}
+
+.familier-carte { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; }
+.familier-carte:not(:has(svg)) { grid-template-columns: 1fr; }
+.familier { width: 110px; height: auto; }
+.familier__flamme { animation: flamme 1.6s ease-in-out infinite; transform-origin: 60px 20px; }
+@keyframes flamme { 50% { transform: scale(1.25); opacity: .8; } }
+.classe--scellee { opacity: .55; cursor: default; filter: grayscale(.6); }
