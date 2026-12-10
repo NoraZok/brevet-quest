@@ -219,7 +219,7 @@ Vérifié sur les textes officiels (programme du cycle 4 de 2020, repères annue
 
 - **Matières** : maths et français. Histoire-géo-EMC (V2) et sciences (V3) apparaissent comme royaumes « scellés ».
 - **Tous les systèmes** des sections 4.2 à 4.12.
-- **Visuels** : décision du parent (décembre 2026) : **seule la classe Mage est réalisée** en V1 (tous emplacements, raretés commun à épique, apparences niveaux 1/5/12/30, familier Braise). Les 3 autres classes restent choisissables (bonus d'XP) mais n'ont ni objets ni visuels propres : elles portent l'équipement du Mage. Leurs objets viendront dans une version ultérieure.
+- **Visuels** : décision du parent (décembre 2026) : **seule la classe Mage est réalisée** en V1 (tous emplacements, raretés commun à épique, apparences niveaux 1/5/12/30, familier Braise). Les 3 autres classes sont affichées « Bientôt disponible » et ne peuvent pas être choisies (`CLASSES_DISPONIBLES` dans `js/lib/rpg.js`) ; le bouton « Changer de classe » est masqué tant qu'il n'y a qu'une classe ouverte.
 - **Butin surprise** : au moins 3 à 5 objets thématiques par zone de maths et de français.
 
 ## 8. Ordre de construction
@@ -298,7 +298,7 @@ Repères pour les prochaines étapes :
 - **Changement de classe** : 30 jours après le dernier choix.
 - **Sauvegarde v4** : `heros` (classe, classeLe, xp, xpRoyaume, ecus, boucliers, serie, records), reconstitué depuis l'historique à la migration (sans bonus de classe).
 
-Étape 6, découpée en 4 morceaux (décision du parent) : 6.1 personnage et équipement, 6.2 rareté, récompenses, butin surprise et Cabinet, 6.3 échoppe de Grimbold, 6.4 contenu du butin (3 à 5 objets par zone). La pull request 5 + 6 se fait après 6.3.
+Étape 6, découpée en 4 morceaux (décision du parent) : 6.1 personnage et équipement, 6.2 rareté, récompenses, butin surprise et Cabinet, 6.3 échoppe de Grimbold, 6.4 contenu du butin (3 à 5 objets par zone). Décision du parent : une première pull request avec l'étape 5 et le morceau 6.1, puis une seconde après 6.2 et 6.3.
 
 Étape 6.1 (personnage et équipement) :
 

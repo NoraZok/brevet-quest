@@ -767,3 +767,4 @@ a { color: var(--turquoise); }
 .familier { width: 110px; height: auto; }
 .familier__flamme { animation: flamme 1.6s ease-in-out infinite; transform-origin: 60px 20px; }
 @keyframes flamme { 50% { transform: scale(1.25); opacity: .8; } }
+.classe--scellee { opacity: .55; cursor: default; filter: grayscale(.6); }

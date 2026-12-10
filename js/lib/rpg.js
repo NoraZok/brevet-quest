@@ -52,6 +52,9 @@ export const CLASSES = {
   },
 };
 
+/** Classes jouables dans cette version (décision du parent : Mage seul en V1). */
+export const CLASSES_DISPONIBLES = ['mage'];
+
 /** Attribut du héros associé à chaque royaume. */
 export const ATTRIBUTS = {
   maths: 'Arcane',

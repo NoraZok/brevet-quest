@@ -5,7 +5,7 @@ import { typoArbre } from '../lib/typo.js';
 import { dateLongue } from '../lib/dates.js';
 import { chargerEquipement } from '../lib/donnees.js';
 import {
-  CLASSES, PALIERS, niveau, palier, familier, peutChangerClasse, prochainChangementClasse,
+  CLASSES, CLASSES_DISPONIBLES, PALIERS, niveau, palier, familier, peutChangerClasse, prochainChangementClasse,
   SERIE_FAMILIER, SERIE_BOUCLIER, BOUCLIERS_MAX,
 } from '../lib/rpg.js';
 import { EMPLACEMENTS, RARETES, estObtenu, commentObtenir, equiper, calquesPortes } from '../lib/equipement.js';
@@ -54,7 +54,9 @@ export function afficher(ecran, ctx) {
   const c = CLASSES[h.classe];
   const nv = niveau(h.xp);
   const p = palier(nv.niveau);
-  const changer = peutChangerClasse(h);
+  // Changement possible seulement vers une autre classe ouverte (aujourd'hui : Mage seul).
+  const autreClasse = CLASSES_DISPONIBLES.some((id) => id !== h.classe);
+  const changer = autreClasse && peutChangerClasse(h);
   let actif = true;
   let objets = [];
 
@@ -118,12 +120,13 @@ export function afficher(ecran, ctx) {
       </ul>
     </section>
 
+    ${autreClasse ? `
     <section class="carte">
       <h2>Ta voie</h2>
       ${changer
         ? '<a class="bouton" href="#/voie">Changer de classe</a>'
         : `<p class="texte-2 petit">Prochain changement de classe possible le ${esc(dateLongue(prochainChangementClasse(h)))}.</p>`}
-    </section>`;
+    </section>` : ''}`;
 
   const dessin = ecran.querySelector('#heros-dessin');
   const slots = ecran.querySelector('#heros-slots');
