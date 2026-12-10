@@ -85,7 +85,7 @@ export function nouveauHeros() {
 
 /** XP nécessaire pour passer du niveau n au niveau n + 1. */
 export function xpPourNiveau(n) {
-  return 100 + 25 * (n - 1);
+  return 80 + 20 * (n - 1);
 }
 
 /** Niveau atteint avec `xp` points, et avancement dans le niveau. */

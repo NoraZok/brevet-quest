@@ -288,7 +288,7 @@ Repères pour les prochaines étapes :
 
 - **Logique** dans `js/lib/rpg.js` (classes, XP, niveaux, écus, série, bouclier, familier) ; affichage commun dans `js/lib/ui-heros.js` ; écran « Choisis ta voie » : `js/screens/voie.js` (après le prénom, et pour les anciennes sauvegardes sans classe).
 - **XP** : 10 par bonne réponse, +30 sans faute (5 questions au moins), +100 conquête, +40 défense, +150 boss héroïque, +20 exploration d'une zone en brouillard. Zone conquise avec toutes les notions à 3 : XP et écus divisés par 2 (hors défense et boss héroïque).
-- **Niveaux** : passer du niveau n à n + 1 coûte 100 + 25 × (n − 1) XP (niveau 30 ≈ 13 000 XP, une centaine de sessions).
+- **Niveaux** : passer du niveau n à n + 1 coûte 80 + 20 × (n − 1) XP (niveau 30 ≈ 10 400 XP, 70 à 80 sessions ; accéléré à la demande du parent).
 - **Bonus de classe** (XP seulement) : Assassin +5 par affirmation Éclair juste et +30 % en Rapide ; Guerrier +1 % par jour de série (30 % au plus) et +30 % en Tout revoir, écus ×2 sur conquête et boss héroïque ; Mage +3 × combo (combo ≥ 3) et +30 sans faute ; Vagabond +50 % en zone de brouillard et +40 pour une quête d'Éclaireur.
 - **Écus** : 2 par bonne réponse, +10 par quête, +30 conquête, +10 défense, +60 boss héroïque.
 - **Série** : un jour compte s'il y a au moins une session terminée. Bouclier : 1 au départ, +1 tous les 7 jours de série, 2 au plus ; chaque bouclier couvre un jour manqué (vérifié à l'ouverture du QG).
