@@ -219,7 +219,7 @@ Vérifié sur les textes officiels (programme du cycle 4 de 2020, repères annue
 
 - **Matières** : maths et français. Histoire-géo-EMC (V2) et sciences (V3) apparaissent comme royaumes « scellés ».
 - **Tous les systèmes** des sections 4.2 à 4.12.
-- **Visuels** : la classe **Mage** complète (tous emplacements, raretés commun à épique, apparences niveaux 1/5/12/30). Les 3 autres classes sont jouables avec un jeu réduit d'objets, complété dans les versions suivantes. Confirmer ce choix avec le parent.
+- **Visuels** : décision du parent (décembre 2026) : **seule la classe Mage est réalisée** en V1 (tous emplacements, raretés commun à épique, apparences niveaux 1/5/12/30, familier Braise). Les 3 autres classes restent choisissables (bonus d'XP) mais n'ont ni objets ni visuels propres : elles portent l'équipement du Mage. Leurs objets viendront dans une version ultérieure.
 - **Butin surprise** : au moins 3 à 5 objets thématiques par zone de maths et de français.
 
 ## 8. Ordre de construction
@@ -297,3 +297,14 @@ Repères pour les prochaines étapes :
 - **Boss** : gardien = 3 cœurs (3e erreur = défaite, cohérent avec 8/10) ; boss héroïque (zone conquise, non menacée) = 10 questions sans Éclair, 2 cœurs, 4 minutes, 9/10 pour la 3e étoile. La barre de vie du boss = bonnes réponses nécessaires.
 - **Changement de classe** : 30 jours après le dernier choix.
 - **Sauvegarde v4** : `heros` (classe, classeLe, xp, xpRoyaume, ecus, boucliers, serie, records), reconstitué depuis l'historique à la migration (sans bonus de classe).
+
+Étape 6, découpée en 4 morceaux (décision du parent) : 6.1 personnage et équipement, 6.2 rareté, récompenses, butin surprise et Cabinet, 6.3 échoppe de Grimbold, 6.4 contenu du butin (3 à 5 objets par zone). La pull request 5 + 6 se fait après 6.3.
+
+Étape 6.1 (personnage et équipement) :
+
+- **Dessin** : `js/lib/personnage.js` (repère commun `viewBox 0 0 200 260`, calques dans l'ordre de la section 4.4, tenue de base selon le palier : 1 slip et brindille, 5 apprenti, 12 robe de mage, 30 forme légendaire avec aura ; familier `svgFamilierMage`). Le module ne touche pas au DOM : le vérificateur l'importe pour contrôler que chaque `calque` existe.
+- **Données** : `data/equipement/mage.json` (27 objets : 3 par type, commun / rare / épique). Champs : `id`, `nom`, `emplacement` (casque, torse, cape, ceinture, pantalon, bottes, bague, arme-1m, arme-2m), `rarete`, `calque`, `obtention` ({ type: niveau, niveau } ou { type: recompense, texte }), `description`.
+- **Obtention** : les objets communs se débloquent par niveau (2 à 6) ; les rares et épiques seront donnés par les récompenses de l'étape 6.2 (`heros.inventaire`).
+- **Logique** : `js/lib/equipement.js` (emplacements bague1/bague2, mainG/mainD, deuxMains ; un objet porté sur l'emplacement jumeau y est retiré ; choisir une arme bascule le mode d'armes).
+- **Sauvegarde v5** : `heros.inventaire`, `heros.equipement`, `heros.modeArmes`.
+- **Effets de rareté** (CSS) : rare liseré, épique halo qui pulse, légendaire lueur qui respire + éclat qui balaie ; coupés par `prefers-reduced-motion`.

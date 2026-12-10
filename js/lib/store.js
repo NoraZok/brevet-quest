@@ -10,7 +10,7 @@ import { versIso } from './dates.js';
 import { appliquerResultats } from './progression.js';
 import { nouveauHeros, reconstruireHeros } from './rpg.js';
 
-export const SCHEMA_VERSION = 4;
+export const SCHEMA_VERSION = 5;
 
 /**
  * MIGRATIONS[n] transforme une sauvegarde du schéma n en schéma n + 1.
@@ -43,6 +43,13 @@ const MIGRATIONS = {
   // à partir des sessions déjà jouées. La classe sera choisie au prochain lancement.
   3: (s) => {
     s.heros = reconstruireHeros(s.historique);
+    return s;
+  },
+  // v0.5.0 : équipement du héros (objets obtenus, objets portés, mode d'armes).
+  4: (s) => {
+    s.heros.inventaire = [];
+    s.heros.equipement = {};
+    s.heros.modeArmes = 'deux-mains';
     return s;
   },
 };
@@ -116,6 +123,9 @@ export function migrer(sauvegarde) {
     serie: { ...defaut.heros.serie, ...(h.serie || {}) },
     records: { ...defaut.heros.records, ...(h.records || {}) },
     xpRoyaume: { ...(h.xpRoyaume || {}) },
+    inventaire: Array.isArray(h.inventaire) ? h.inventaire : [],
+    equipement: h.equipement && typeof h.equipement === 'object' ? { ...h.equipement } : {},
+    modeArmes: h.modeArmes === 'une-main' ? 'une-main' : 'deux-mains',
   };
   return s;
 }

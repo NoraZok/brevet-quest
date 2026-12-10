@@ -78,6 +78,9 @@ export function nouveauHeros() {
     boucliers: 1,
     serie: { actuelle: 0, record: 0, dernierJour: null, boucliersUtilises: 0 },
     records: { comboMax: 0, gardiens: 0, heroiques: 0 },
+    inventaire: [],         // identifiants des objets obtenus (hors objets débloqués par niveau)
+    equipement: {},         // { casque: id, ..., bague1, bague2, mainG, mainD, deuxMains }
+    modeArmes: 'deux-mains', // 'une-main' (main gauche + main droite) ou 'deux-mains'
   };
 }
 
