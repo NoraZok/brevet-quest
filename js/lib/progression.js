@@ -8,6 +8,8 @@ export const MAITRISE_MAX = 3;
 export const MAITRISE_GARDIEN = 2;
 /** Part de bonnes réponses pour vaincre le gardien ou défendre une zone menacée. */
 export const SEUIL_REUSSITE = 0.8;
+/** Part de bonnes réponses pour vaincre le boss héroïque. */
+export const SEUIL_HEROIQUE = 0.9;
 /** Jours avant qu'une zone conquise soit menacée, selon son palier de révision. */
 export const INTERVALLES = [3, 7, 21, 60];
 
@@ -120,12 +122,19 @@ export function appliquerResultats(notions, resultats, jour) {
 /**
  * Met à jour la zone après une session terminée (conquête, défense).
  * `etatAvant` est l'état de la zone au début de la session.
- * Renvoie un événement : 'conquete', 'gardien-rate', 'defendue', 'defense-ratee' ou null.
+ * `defaite` : le joueur a perdu tous ses cœurs (ou le temps est écoulé).
+ * Renvoie un événement : 'conquete', 'gardien-rate', 'defendue', 'defense-ratee',
+ * 'heroique', 'heroique-rate' ou null.
  */
-export function appliquerZone(s, zone, { mode, taux, etatAvant, jour = aujourdhui() }) {
+export function appliquerZone(s, zone, { mode, taux, etatAvant, defaite = false, jour = aujourdhui() }) {
   const z = s.zones[zone.id] || (s.zones[zone.id] = {});
   z.jouee = true;
-  const reussi = taux >= SEUIL_REUSSITE * 100;
+  if (mode === 'heroique' && (etatAvant === 'conquise' || etatAvant === 'menacee')) {
+    if (defaite || taux < SEUIL_HEROIQUE * 100) return 'heroique-rate';
+    z.heroique = jour;
+    return 'heroique';
+  }
+  const reussi = !defaite && taux >= SEUIL_REUSSITE * 100;
   if (mode === 'gardien' && etatAvant === 'gardien') {
     if (!reussi) return 'gardien-rate';
     z.conquiseLe = jour;

@@ -631,3 +631,74 @@ a { color: var(--turquoise); }
 .outils-test summary { cursor: pointer; min-height: var(--tactile); display: flex; align-items: center; }
 .outils-test summary h2 { display: inline; margin: 0; font-size: 1rem; color: var(--texte-2); }
 .outils-test[open] summary { margin-bottom: 8px; }
+
+/* ---------- Étape 5 : RPG (héros, classes, boss, gains) ---------- */
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.texte-or { color: var(--or); }
+.icone-statut { width: 22px; height: 22px; flex: none; }
+.jauge--fine .jauge__barre { height: 8px; }
+
+.statut-heros { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: center; }
+.statut-heros__portrait { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, var(--surface-2), var(--fond-2)); border: 2px solid var(--bordure-2); }
+.statut-heros__nom { font-family: var(--police-titre); font-weight: 700; margin: 0; }
+.statut-heros__infos p { margin: 2px 0; }
+.statut-heros__compteurs { grid-column: 1 / -1; display: flex; justify-content: space-around; list-style: none; margin: 4px 0 0; padding: 8px 0 0;
+  border-top: 1px solid var(--bordure); }
+.statut-heros__compteurs li, .liste-statuts li { display: flex; align-items: center; gap: 6px; font-weight: 800; min-height: var(--tactile); }
+.liste-statuts { list-style: none; margin: 0; padding: 0; }
+.liste-statuts li { font-weight: 400; }
+
+.attributs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.attribut { display: grid; text-align: center; padding: 8px 4px; border-radius: var(--rayon-petit); background: var(--fond-2); border: 1px solid var(--bordure); }
+.attribut__nom { font-size: .78rem; color: var(--texte-2); }
+.attribut__valeur { font-family: var(--police-titre); font-weight: 900; font-size: 1.3rem; color: var(--turquoise); }
+.attribut--scelle { opacity: .5; }
+
+.voie h1 { text-align: center; }
+.classes { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.classe { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; width: 100%; text-align: left;
+  padding: 14px; border-radius: var(--rayon); background: var(--surface); color: var(--texte); border: 2px solid var(--bordure);
+  font: inherit; cursor: pointer; min-height: var(--tactile); }
+.classe:hover, .classe:focus-visible { border-color: var(--or); }
+.classe--violet { border-left: 5px solid var(--violet); }
+.classe--braise { border-left: 5px solid var(--braise); }
+.classe--turquoise { border-left: 5px solid var(--turquoise); }
+.classe--or { border-left: 5px solid var(--or); }
+.classe--actuelle { opacity: .7; cursor: default; }
+.classe__texte { display: grid; gap: 4px; }
+.classe__nom { font-family: var(--police-titre); font-weight: 700; font-size: 1.15rem; }
+.classe__style { color: var(--texte-2); font-size: .9rem; }
+.classe__ligne { font-size: .9rem; color: var(--texte-2); }
+.classe__ligne strong { color: var(--texte); }
+.embleme { filter: drop-shadow(0 0 6px rgba(242, 184, 75, .25)); }
+
+.heros-tete { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; }
+.heros-tete__classe { font-family: var(--police-titre); font-weight: 700; font-size: 1.15rem; margin: 0; }
+.paliers { list-style: none; margin: 10px 0; padding: 0; display: grid; gap: 6px; }
+.paliers li { display: flex; justify-content: space-between; padding: 8px 12px; border-radius: var(--rayon-petit);
+  background: var(--fond-2); color: var(--texte-2); }
+.paliers .palier--atteint { color: var(--or); border: 1px solid var(--or); }
+
+/* Combat de boss */
+.boss { margin: 8px 0 12px; padding: 10px 12px; border-radius: var(--rayon); background: linear-gradient(180deg, #2A1530, var(--surface));
+  border: 1px solid var(--braise); }
+.boss__ligne { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.boss__nom { font-family: var(--police-titre); font-weight: 700; color: var(--braise); }
+.boss__coeurs { display: inline-flex; gap: 4px; }
+.coeur { width: 24px; height: 24px; fill: var(--danger); filter: drop-shadow(0 0 4px rgba(255, 107, 91, .6)); transition: transform .3s; }
+.coeur--vide { fill: none; stroke: var(--danger); stroke-width: 1.6; filter: none; opacity: .6; }
+.boss__vie { height: 12px; border-radius: 6px; background: var(--fond); border: 1px solid var(--bordure-2); overflow: hidden; }
+.boss__vie-barre { height: 100%; width: 100%; background: linear-gradient(90deg, var(--danger), var(--braise)); transition: width .5s ease; }
+.session__chrono--compte { color: var(--or); font-weight: 800; }
+.session__chrono--urgent { color: var(--danger); animation: urgence 1s ease-in-out infinite; }
+@keyframes urgence { 50% { opacity: .5; } }
+
+/* Gains de fin de session */
+.gains .stats { margin-bottom: 10px; }
+.gains__details { list-style: none; margin: 0 0 12px; padding: 0; font-size: .9rem; }
+.gains__details li { display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px dashed var(--bordure); }
+.gains__classe { color: var(--turquoise); }
+.niveau-gagne h2 { animation: eclat-niveau 1.2s ease-out; }
+@keyframes eclat-niveau { from { transform: scale(.6); opacity: 0; } 60% { transform: scale(1.1); opacity: 1; } }

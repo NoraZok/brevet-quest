@@ -8,8 +8,9 @@
 
 import { versIso } from './dates.js';
 import { appliquerResultats } from './progression.js';
+import { nouveauHeros, reconstruireHeros } from './rpg.js';
 
-export const SCHEMA_VERSION = 3;
+export const SCHEMA_VERSION = 4;
 
 /**
  * MIGRATIONS[n] transforme une sauvegarde du schéma n en schéma n + 1.
@@ -36,6 +37,12 @@ const MIGRATIONS = {
       appliquerResultats(s.notions, h.resultats, h.jour);
       (s.zones[h.zone] || (s.zones[h.zone] = {})).jouee = true;
     }
+    return s;
+  },
+  // v0.4.0 : le héros (classe, XP, écus, série, bouclier, records), reconstitué
+  // à partir des sessions déjà jouées. La classe sera choisie au prochain lancement.
+  3: (s) => {
+    s.heros = reconstruireHeros(s.historique);
     return s;
   },
 };
@@ -68,6 +75,8 @@ export function nouvelleSauvegarde() {
     quetes: { jour: null, liste: [] },
     // Dernier rappel d'Orla pour marquer les chapitres « Vu en classe ».
     rappelVuLe: null,
+    // Héros : voir nouveauHeros() dans rpg.js.
+    heros: nouveauHeros(),
   };
 }
 
@@ -100,6 +109,14 @@ export function migrer(sauvegarde) {
   }
   if (!s.quetes || !Array.isArray(s.quetes.liste)) s.quetes = { jour: null, liste: [] };
   if (!Number.isInteger(s.parametres.decalageJours)) s.parametres.decalageJours = 0;
+  const h = s.heros && typeof s.heros === 'object' ? s.heros : {};
+  s.heros = {
+    ...defaut.heros,
+    ...h,
+    serie: { ...defaut.heros.serie, ...(h.serie || {}) },
+    records: { ...defaut.heros.records, ...(h.records || {}) },
+    xpRoyaume: { ...(h.xpRoyaume || {}) },
+  };
   return s;
 }
 

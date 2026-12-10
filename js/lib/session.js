@@ -2,8 +2,9 @@
 
 import { melanger } from './dom.js';
 import { aujourdhui } from './dates.js';
-import { appliquerResultats, appliquerZone } from './progression.js';
+import { appliquerResultats, appliquerZone, maitrise, MAITRISE_MAX } from './progression.js';
 import { validerQuetes } from './quetes.js';
+import { calculerGains, appliquerGains, compterJour } from './rpg.js';
 
 export const ECLAIR_NB_AFFIRMATIONS = 6;
 export const ECLAIR_SECONDES = 10;
@@ -50,6 +51,13 @@ export const MODES = {
   tout: { nom: 'Tout revoir', detail: 'Toutes les notions · 15 à 25 questions' },
   gardien: { nom: 'Épreuve du gardien', detail: '10 questions sur toutes les notions · 8 bonnes réponses pour conquérir la zone' },
   revanche: { nom: 'Revanche', detail: 'Les questions ratées de cette zone' },
+  heroique: { nom: 'Boss héroïque', detail: '10 questions · 2 cœurs · 4 minutes · 9 bonnes réponses pour la 3e étoile' },
+};
+
+/** Combats de boss : cœurs du joueur et chrono éventuel (en secondes). */
+export const BOSS = {
+  gardien: { coeurs: 3, secondes: null },
+  heroique: { coeurs: 2, secondes: 240 },
 };
 
 /** Nombre de questions d'une session selon le mode. */
@@ -58,6 +66,7 @@ export function nombreQuestions(mode, { disponibles, fragiles = 0 }) {
     rapide: 5,
     standard: 10,
     gardien: 10,
+    heroique: 10,
     'points-faibles': Math.min(12, Math.max(6, 3 * fragiles)),
     tout: Math.min(25, Math.max(15, disponibles)),
     revanche: 12,
@@ -117,7 +126,7 @@ export function construireSession(zone, questions, {
   mode = 'standard', nombre = null, hasard = Math.random, priorite = [], filtre = null, fragiles = 0,
 } = {}) {
   let pool = filtre ? questions.filter(filtre) : questions;
-  if (mode === 'gardien') pool = pool.filter((q) => q.format !== 'eclair');
+  if (BOSS[mode]) pool = pool.filter((q) => q.format !== 'eclair');
   const n = nombre ?? nombreQuestions(mode, { disponibles: pool.length, fragiles });
   const choisies = tirer(pool, n, hasard, priorite);
   return {
@@ -128,6 +137,9 @@ export function construireSession(zone, questions, {
     combo: 0,
     comboMax: 0,
     resultats: [],   // un élément par réponse : { q, n, ok }
+    formats: [],     // format de la question de chaque réponse (bonus de classe)
+    coeurs: BOSS[mode]?.coeurs ?? null,
+    defaite: false,
     ratees: new Set(),
     reussies: new Set(),
     debut: Date.now(),
@@ -137,6 +149,11 @@ export function construireSession(zone, questions, {
 /** Enregistre une réponse élémentaire (une affirmation d'Éclair compte pour une). */
 export function noterReponse(session, question, ok) {
   session.resultats.push({ q: question.id, n: question.notion, ok });
+  session.formats.push(question.format);
+  if (!ok && session.coeurs !== null) {
+    session.coeurs = Math.max(0, session.coeurs - 1);
+    if (session.coeurs === 0) session.defaite = true;
+  }
   if (ok) {
     session.combo += 1;
     session.comboMax = Math.max(session.comboMax, session.combo);
@@ -186,8 +203,41 @@ export function enregistrerSession(sauvegarde, session, { etatAvant, jour = aujo
   }
   sauvegarde.revanche = sauvegarde.revanche.filter((r) => !session.reussies.has(r.q));
 
+  const maitrisee = (etatAvant === 'conquise' || etatAvant === 'menacee')
+    && session.zone.notions.every((n) => maitrise(sauvegarde, n.id) >= MAITRISE_MAX);
   const notions = appliquerResultats(sauvegarde.notions, session.resultats, jour);
-  const evenement = appliquerZone(sauvegarde, session.zone, { mode: session.mode, taux: b.taux, etatAvant, jour });
+  const evenement = appliquerZone(sauvegarde, session.zone, {
+    mode: session.mode, taux: b.taux, etatAvant, defaite: session.defaite, jour,
+  });
   const quetes = validerQuetes(sauvegarde, session.zone.id, session.mode);
-  return { ...b, notions, evenement, quetes };
+
+  // RPG : série, XP, écus, records.
+  const heros = sauvegarde.heros;
+  const serieAvant = heros.serie.actuelle;
+  const serieAugmente = compterJour(heros, jour);
+  const gains = calculerGains({
+    classe: heros.classe,
+    mode: session.mode,
+    etatAvant,
+    evenement,
+    justes: b.justes,
+    total: b.total,
+    comboMax: b.comboMax,
+    resultats: session.resultats,
+    formats: session.formats,
+    serie: heros.serie.actuelle,
+    maitrisee,
+    quetes: quetes.length,
+    eclaireur: quetes.some((q) => q.type === 'eclaireur'),
+  });
+  const niveaux = appliquerGains(heros, gains, session.zone.id.split('-')[0]);
+  const records = [];
+  if (b.comboMax > heros.records.comboMax) {
+    if (heros.records.comboMax > 0) records.push(`Meilleur combo : ×${b.comboMax}`);
+    heros.records.comboMax = b.comboMax;
+  }
+  if (evenement === 'conquete') heros.records.gardiens += 1;
+  if (evenement === 'heroique') heros.records.heroiques += 1;
+  const serie = { avant: serieAvant, apres: heros.serie.actuelle, augmente: serieAugmente };
+  return { ...b, notions, evenement, quetes, gains, niveaux, records, serie, defaite: session.defaite };
 }

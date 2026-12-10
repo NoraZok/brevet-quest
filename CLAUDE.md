@@ -283,3 +283,17 @@ Repères pour les prochaines étapes :
 - **Outils de test** (Paramètres, repliés) : « +1 jour », « +7 jours » ; `parametres.decalageJours` décale la date de l'app.
 - **Sauvegarde v3** : `notions`, `zones`, `quetes`, `rappelVuLe`, et `jour`/`mode` dans l'historique (maîtrise reconstruite depuis l'historique à la migration).
 - **Contenu** : la liste des zones est dans `data/royaumes/` (24 en maths, 19 en français) ; consignes de rédaction des questions détaillées en section 6.
+
+Étape 5 (RPG), décembre 2026 :
+
+- **Logique** dans `js/lib/rpg.js` (classes, XP, niveaux, écus, série, bouclier, familier) ; affichage commun dans `js/lib/ui-heros.js` ; écran « Choisis ta voie » : `js/screens/voie.js` (après le prénom, et pour les anciennes sauvegardes sans classe).
+- **XP** : 10 par bonne réponse, +30 sans faute (5 questions au moins), +100 conquête, +40 défense, +150 boss héroïque, +20 exploration d'une zone en brouillard. Zone conquise avec toutes les notions à 3 : XP et écus divisés par 2 (hors défense et boss héroïque).
+- **Niveaux** : passer du niveau n à n + 1 coûte 100 + 25 × (n − 1) XP (niveau 30 ≈ 13 000 XP, une centaine de sessions).
+- **Bonus de classe** (XP seulement) : Assassin +5 par affirmation Éclair juste et +30 % en Rapide ; Guerrier +1 % par jour de série (30 % au plus) et +30 % en Tout revoir, écus ×2 sur conquête et boss héroïque ; Mage +3 × combo (combo ≥ 3) et +30 sans faute ; Vagabond +50 % en zone de brouillard et +40 pour une quête d'Éclaireur.
+- **Écus** : 2 par bonne réponse, +10 par quête, +30 conquête, +10 défense, +60 boss héroïque.
+- **Série** : un jour compte s'il y a au moins une session terminée. Bouclier : 1 au départ, +1 tous les 7 jours de série, 2 au plus ; chaque bouclier couvre un jour manqué (vérifié à l'ouverture du QG).
+- **Familier** : évolue quand le record de série atteint 30 jours. Visuel du familier et du personnage : étape 6.
+- **Attributs** : 1 + 1 point par tranche de 150 XP gagnée dans le royaume.
+- **Boss** : gardien = 3 cœurs (3e erreur = défaite, cohérent avec 8/10) ; boss héroïque (zone conquise, non menacée) = 10 questions sans Éclair, 2 cœurs, 4 minutes, 9/10 pour la 3e étoile. La barre de vie du boss = bonnes réponses nécessaires.
+- **Changement de classe** : 30 jours après le dernier choix.
+- **Sauvegarde v4** : `heros` (classe, classeLe, xp, xpRoyaume, ecus, boucliers, serie, records), reconstitué depuis l'historique à la migration (sans bonus de classe).
