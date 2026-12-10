@@ -26,7 +26,7 @@ function conseil(s, zone, etat) {
         ? `Une pastille se gagne au plus une fois par jour et par notion. Reviens demain pour renforcer : ${fragiles.map((n) => `« ${n.nom} »`).slice(0, 2).join(' et ')}${fragiles.length > 2 ? '…' : '.'}`
         : 'Encore un peu d’entraînement et le gardien se montrera.';
     case 'gardien':
-      return 'Toutes tes notions sont solides. Le gardien t’attend : 8 bonnes réponses sur 10 et la zone est à toi.';
+      return 'Toutes tes notions sont solides. Le gardien t’attend : 3 cœurs, 8 bonnes réponses sur 10 et la zone est à toi.';
     case 'conquise': {
       const j = ecartJours(aujourdhui(), z.revision);
       return `Zone conquise ! Elle restera sûre encore ${j} jour${j > 1 ? 's' : ''}. Pour gagner une étoile de plus, monte toutes les notions à ${MAITRISE_MAX} pastilles.`;
@@ -73,10 +73,16 @@ function rendre(ecran, ctx, { royaume, zone }, nbQuestions) {
         ${boutonMode(zone, 'gardien', { or: true })}
       </section>`;
   } else if (etat === 'conquise' || etat === 'menacee') {
+    const texte = z.heroique
+      ? `Vaincu le ${esc(dateLongue(z.heroique))}. Tu peux le défier à nouveau pour l'honneur.`
+      : 'Plus dur et chronométré : 2 cœurs, 4 minutes, 9 bonnes réponses sur 10. Il donne la 3e étoile.';
     encartGardien = `
-      <section class="carte">
-        <h2>Boss héroïque</h2>
-        <p class="texte-2 petit">Plus dur et chronométré, il donnera la 3e étoile. Il arrive avec une prochaine mise à jour.</p>
+      <section class="carte carte--gardien">
+        <h2>Boss héroïque${z.heroique ? ' ✓' : ''}</h2>
+        <p class="texte-2 petit">${texte}</p>
+        ${etat === 'menacee'
+          ? '<p class="texte-braise petit">Défends d’abord la zone menacée.</p>'
+          : boutonMode(zone, 'heroique', { or: !z.heroique })}
       </section>`;
   }
 

@@ -8,6 +8,8 @@ import { chargerRoyaumesOuverts } from '../lib/donnees.js';
 import { jauges, etatZone } from '../lib/progression.js';
 import { preparerQuetes, decrireQuete } from '../lib/quetes.js';
 import { MODES } from '../lib/session.js';
+import { verifierSerie } from '../lib/rpg.js';
+import { htmlStatutHeros, htmlAttributs } from '../lib/ui-heros.js';
 
 export const TITRE = 'QG';
 
@@ -105,8 +107,20 @@ function htmlQuetes(s, zones) {
 export function afficher(ecran, ctx) {
   const s = ctx.sauvegarde;
   let actif = true;
+  // Jours manqués : un bouclier protège la série, sinon elle repart de zéro.
+  const avantSerie = s.heros.serie.actuelle;
+  const verif = verifierSerie(s.heros);
+  if (verif.boucliersUtilises || verif.brisee) {
+    ctx.modifier(() => {});
+    if (verif.boucliersUtilises) {
+      ctx.toast(`Ton bouclier a protégé ta série de ${avantSerie} jour${avantSerie > 1 ? 's' : ''} !`, { duree: 5000 });
+    } else {
+      ctx.toast(`Ta série de ${avantSerie} jour${avantSerie > 1 ? 's' : ''} s’est éteinte. Une session aujourd’hui la rallume !`, { duree: 5000 });
+    }
+  }
   ecran.innerHTML = `
     <h1>QG de ${esc(s.joueur.prenom)}</h1>
+    ${htmlStatutHeros(s)}
     <div id="qg-orla"></div>
     ${compteARebours(s.parametres.dateBrevet)}
     <div id="qg-progression"><p class="chargement" style="margin-top:20px">Chargement…</p></div>`;
@@ -142,7 +156,9 @@ export function afficher(ecran, ctx) {
             <p class="bulle__texte"><span class="bulle__nom">Orla</span>${messageOrla(s, zones)}</p>
           </div>`;
       }
-      ecran.querySelector('#qg-progression').innerHTML = htmlJauges(jauges(s, royaumes)) + htmlQuetes(s, zones);
+      ecran.querySelector('#qg-progression').innerHTML = htmlJauges(jauges(s, royaumes)) + htmlQuetes(s, zones)
+        + `<div class="carte"><h2>Attributs</h2>${htmlAttributs(s.heros)}
+           <p class="texte-2 petit">Chaque royaume nourrit un attribut : +1 tous les 150 XP gagnés dans ce royaume.</p></div>`;
       typoArbre(ecran);
     })
     .catch((e) => {

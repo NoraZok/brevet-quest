@@ -5,9 +5,10 @@ import { typoArbre } from '../lib/typo.js';
 import { confirmer, portraitOrla, portraitBram, ouvrirGrimoire, htmlPastilles } from '../lib/ui.js';
 import { trouverZone, chargerQuestions, chargerRoyaumesOuverts } from '../lib/donnees.js';
 import {
-  construireSession, noterReponse, terminerQuestion, enregistrerSession, ECLAIR_SECONDES, MODES,
+  construireSession, noterReponse, terminerQuestion, enregistrerSession, ECLAIR_SECONDES, MODES, BOSS,
 } from '../lib/session.js';
-import { etatZone, maitrise, notionsFragiles, jauges, SEUIL_REUSSITE } from '../lib/progression.js';
+import { etatZone, maitrise, notionsFragiles, jauges, SEUIL_REUSSITE, SEUIL_HEROIQUE } from '../lib/progression.js';
+import { niveau, CLASSES, familier } from '../lib/rpg.js';
 
 export const TITRE = 'Session';
 export const PLEIN_ECRAN = true;
@@ -76,6 +77,9 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
   const etatAvant = etatZone(ctx.sauvegarde, zone);
   const session = construireSession(zone, questions, optionsSession(ctx.sauvegarde, zone, mode));
   const total = session.questions.length;
+  const boss = BOSS[mode] || null;
+  // Points de vie du boss : le nombre de bonnes réponses qu'il faut pour le vaincre.
+  const pvBoss = Math.ceil(total * (mode === 'heroique' ? SEUIL_HEROIQUE : SEUIL_REUSSITE));
   if (!total) {
     nettoyer();
     ecran.innerHTML = `
@@ -98,13 +102,43 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
         <span class="session__chrono" aria-label="Temps écoulé">0:00</span>
       </header>
       <p class="session__mode">${esc(zone.nom)} · ${esc(MODES[mode].nom)}</p>
+      ${boss ? `
+        <section class="boss" aria-label="Combat">
+          <div class="boss__ligne">
+            <span class="boss__nom">${esc(nomBoss(zone, mode))}</span>
+            <span class="boss__coeurs" id="boss-coeurs"></span>
+          </div>
+          <div class="boss__vie" role="meter" aria-label="Vie du boss" aria-valuemin="0" aria-valuemax="${pvBoss}" aria-valuenow="${pvBoss}">
+            <div class="boss__vie-barre"></div>
+          </div>
+        </section>` : ''}
       <p class="session__infos"><span id="session-compteur"></span><span id="session-combo" class="session__combo" aria-live="polite"></span></p>
       <section id="zone-question" aria-live="polite"></section>
     </div>`;
 
   const elChrono = ecran.querySelector('.session__chrono');
+  const limite = boss?.secondes;
+  if (limite) {
+    elChrono.setAttribute('aria-label', 'Temps restant');
+    elChrono.textContent = formaterDuree(limite);
+    elChrono.classList.add('session__chrono--compte');
+  }
   const idChrono = setInterval(() => {
-    elChrono.textContent = formaterDuree(Math.round((Date.now() - session.debut) / 1000));
+    const ecoule = Math.round((Date.now() - session.debut) / 1000);
+    if (!limite) {
+      elChrono.textContent = formaterDuree(ecoule);
+      return;
+    }
+    const reste = Math.max(0, limite - ecoule);
+    elChrono.textContent = formaterDuree(reste);
+    elChrono.classList.toggle('session__chrono--urgent', reste <= 30);
+    if (reste === 0 && session.index < total) {
+      session.defaite = true;
+      session.tempsEcoule = true;
+      session.index = total;
+      nettoyer();
+      terminer(ecran, ctx, session, zone, etatAvant);
+    }
   }, 1000);
   minuteurs.add(idChrono);
 
@@ -126,11 +160,22 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
     barre.firstElementChild.style.width = `${(session.index / total) * 100}%`;
     ecran.querySelector('#session-compteur').textContent = `Question ${Math.min(session.index + 1, total)} sur ${total}`;
     ecran.querySelector('#session-combo').textContent = session.combo >= 2 ? `Combo ×${session.combo}` : '';
+    if (boss) {
+      const coeurs = ecran.querySelector('#boss-coeurs');
+      coeurs.innerHTML = Array.from({ length: boss.coeurs }, (_, i) => htmlCoeur(i < session.coeurs)).join('');
+      coeurs.setAttribute('aria-label', `${session.coeurs} cœur${session.coeurs > 1 ? 's' : ''} sur ${boss.coeurs}`);
+      const touches = session.resultats.filter((r) => r.ok).length;
+      const pv = Math.max(0, pvBoss - touches);
+      const vie = ecran.querySelector('.boss__vie');
+      vie.setAttribute('aria-valuenow', String(pv));
+      vie.firstElementChild.style.width = `${(pv / pvBoss) * 100}%`;
+    }
   };
 
   const suivante = () => {
     if (session.index >= total) return;   // protection contre un double appui
     session.index += 1;
+    if (session.defaite) session.index = total;
     if (session.index >= total) {
       nettoyer();
       terminer(ecran, ctx, session, zone, etatAvant);
@@ -139,7 +184,7 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
     afficherQuestion();
   };
 
-  const outils = { session, zone, ctx, minuteurs, majEntete, suivante, estDerniere: () => session.index === total - 1 };
+  const outils = { session, zone, ctx, minuteurs, majEntete, suivante, estDerniere: () => session.index === total - 1 || session.defaite };
 
   function afficherQuestion() {
     majEntete();
@@ -152,6 +197,16 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
   }
 
   afficherQuestion();
+}
+
+function nomBoss(zone, mode) {
+  return mode === 'heroique' ? `Gardien héroïque · ${zone.nom}` : `Gardien · ${zone.nom}`;
+}
+
+function htmlCoeur(plein) {
+  return `<svg class="coeur${plein ? '' : ' coeur--vide'}" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 20.5s-7.5-4.6-9.2-9.3C1.6 7.8 3.7 4.5 7 4.5c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.3 0 5.4 3.3 4.2 6.7-1.7 4.7-9.2 9.3-9.2 9.3z"/>
+  </svg>`;
 }
 
 // ---------- Correction commune ----------
@@ -409,6 +464,8 @@ const EVENEMENTS = {
   conquete: { titre: 'Zone conquise !', texte: 'Le gardien est vaincu : la zone est à toi. Pense à la défendre quand elle sera menacée.', classe: 'or' },
   'gardien-rate': { titre: 'Le gardien résiste', texte: `Il faut ${Math.round(SEUIL_REUSSITE * 10)} bonnes réponses sur 10. Revois les points ratés et retente ta chance.`, classe: 'braise' },
   defendue: { titre: 'Zone défendue !', texte: 'Elle est protégée plus longtemps avant la prochaine révision.', classe: 'turquoise' },
+  heroique: { titre: 'Boss héroïque vaincu !', texte: 'La 3e étoile brille sur cette zone. Un exploit digne des légendes.', classe: 'or' },
+  'heroique-rate': { titre: 'Le gardien héroïque tient bon', texte: 'Il faut 9 bonnes réponses sur 10, avec 2 cœurs et 4 minutes. Entraîne-toi encore un peu et reviens le défier.', classe: 'braise' },
   'defense-ratee': { titre: 'Défense fragile', texte: 'La zone reste menacée et sa protection raccourcit. Revois le Grimoire puis retente.', classe: 'braise' },
 };
 
@@ -429,6 +486,10 @@ async function terminer(ecran, ctx, session, zone, etatAvant) {
   const s = ctx.sauvegarde;
   const nomNotion = (id) => zone.notions.find((n) => n.id === id)?.nom || id;
   const evt = b.evenement && EVENEMENTS[b.evenement];
+  const h = s.heros;
+  const nv = niveau(h.xp);
+  const fam = familier(h);
+  const raisonDefaite = session.tempsEcoule ? 'Le temps est écoulé.' : b.defaite ? 'Tu n’as plus de cœur.' : '';
 
   const lignesNotions = [
     ...b.notions.gagnees.map((id) => `<li class="notion"><span class="notion__nom">+1 · ${esc(nomNotion(id))}</span>${htmlPastilles(maitrise(s, id))}</li>`),
@@ -448,6 +509,29 @@ async function terminer(ecran, ctx, session, zone, etatAvant) {
         ${portraitOrla()}
         <p class="bulle__texte"><span class="bulle__nom">Orla</span>${esc(messageOrla(b))}</p>
       </div>
+      ${raisonDefaite ? `<p class="texte-braise">${esc(raisonDefaite)}</p>` : ''}
+      ${b.niveaux.niveauApres > b.niveaux.niveauAvant ? `
+        <section class="carte evenement evenement--or niveau-gagne">
+          <h2>Niveau ${b.niveaux.niveauApres} !</h2>
+          <p>Ton héros gagne en puissance.${[5, 12, 30].some((p) => b.niveaux.niveauAvant < p && b.niveaux.niveauApres >= p) ? ' Une nouvelle apparence est débloquée !' : ''}</p>
+        </section>` : ''}
+      <section class="carte gains">
+        <h2>Butin de la session</h2>
+        <div class="stats">
+          <div class="stat"><span class="stat__valeur texte-or">+${b.gains.xp}</span><span class="stat__nom">XP</span></div>
+          <div class="stat"><span class="stat__valeur texte-or">+${b.gains.ecus}</span><span class="stat__nom">écus</span></div>
+          <div class="stat"><span class="stat__valeur texte-braise">${b.serie.apres}</span><span class="stat__nom">jour${b.serie.apres > 1 ? 's' : ''} de série</span></div>
+        </div>
+        <ul class="gains__details">
+          ${b.gains.details.map((d) => `<li${d.classe ? ' class="gains__classe"' : ''}><span>${esc(d.texte)}</span>${d.xp ? `<span>${d.xp > 0 ? '+' : '−'}${Math.abs(d.xp)} XP</span>` : ''}</li>`).join('')}
+        </ul>
+        <div class="jauge jauge--or">
+          <div class="jauge__tete"><span>Niveau ${nv.niveau}</span><span>${nv.dansNiveau} / ${nv.pourSuivant} XP</span></div>
+          <div class="jauge__barre"><div class="jauge__remplissage" style="width:${Math.round((nv.dansNiveau / nv.pourSuivant) * 100)}%"></div></div>
+        </div>
+        ${b.serie.augmente ? `<p class="petit texte-braise">La flamme grandit : ${b.serie.apres} jour${b.serie.apres > 1 ? 's' : ''} d’affilée${fam && b.serie.apres === 30 ? ` · ${esc(fam.nom)} évolue !` : ''}.</p>` : ''}
+        ${b.records.map((r) => `<p class="petit texte-turquoise">Nouveau record ! ${esc(r)}</p>`).join('')}
+      </section>
       <div class="stats carte">
         <div class="stat"><span class="stat__valeur">${b.justes}/${b.total}</span><span class="stat__nom">réponses justes</span></div>
         <div class="stat"><span class="stat__valeur">×${b.comboMax}</span><span class="stat__nom">meilleur combo</span></div>

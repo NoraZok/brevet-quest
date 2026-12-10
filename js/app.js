@@ -16,8 +16,9 @@ import * as parametres from './screens/parametres.js';
 import * as session from './screens/session.js';
 import * as grimoire from './screens/grimoire.js';
 import * as zone from './screens/zone.js';
+import * as voie from './screens/voie.js';
 
-const ROUTES = { qg, carte, heros, marchand, parametres, session, grimoire, zone };
+const ROUTES = { qg, carte, heros, marchand, parametres, session, grimoire, zone, voie };
 const ROUTE_PAR_DEFAUT = 'qg';
 
 const etat = { sauvegarde: null, dejaAffiche: false, nettoyage: null };
@@ -53,7 +54,10 @@ function routeCourante() {
 function afficher() {
   const ecran = document.getElementById('ecran');
   const premierLancement = !etat.sauvegarde.joueur.prenom;
-  const { nom, params } = premierLancement ? { nom: 'bienvenue', params: [] } : routeCourante();
+  // Pas encore de classe (nouveau joueur, ou sauvegarde d'avant le RPG) : choix de la voie.
+  const sansClasse = !premierLancement && !etat.sauvegarde.heros.classe;
+  let { nom, params } = premierLancement ? { nom: 'bienvenue', params: [] } : routeCourante();
+  if (sansClasse) { nom = 'voie'; params = []; }
   const module = premierLancement ? bienvenue : ROUTES[nom];
   const pleinEcran = premierLancement || !!module.PLEIN_ECRAN;
   reglerDecalage(etat.sauvegarde.parametres.decalageJours);

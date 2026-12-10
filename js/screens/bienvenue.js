@@ -1,4 +1,4 @@
-// Premier lancement : prénom du joueur (le choix de classe viendra à l'étape 5).
+// Premier lancement : prénom du joueur (puis choix de la classe, écran « voie »).
 
 import { blason, portraitOrla } from '../lib/ui.js';
 import { demanderStockagePersistant } from '../lib/store.js';
@@ -46,7 +46,7 @@ export function afficher(ecran, ctx) {
     }
     await ctx.modifier((s) => { s.joueur.prenom = prenom; });
     demanderStockagePersistant();
-    ctx.naviguer('qg');
+    ctx.naviguer('voie');
   });
 
   const champFichier = ecran.querySelector('#fichier-restaurer');
