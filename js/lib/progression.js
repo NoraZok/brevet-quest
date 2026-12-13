@@ -153,3 +153,12 @@ export function appliquerZone(s, zone, { mode, taux, etatAvant, defaite = false,
   }
   return null;
 }
+
+/** Garde la valeur des deux jauges du jour (courbes du Registre). Une entrée par jour, 400 au plus. */
+export function noterJauges(s, j, jour = aujourdhui()) {
+  const liste = s.suiviJauges;
+  const derniere = liste.at(-1);
+  if (derniere && derniere.jour === jour) Object.assign(derniere, { aJour: j.aJour, pret: j.pret });
+  else liste.push({ jour, aJour: j.aJour, pret: j.pret });
+  if (liste.length > 400) liste.splice(0, liste.length - 400);
+}

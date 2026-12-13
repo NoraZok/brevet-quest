@@ -318,3 +318,12 @@ Repères pour les prochaines étapes :
 - **Données** : `data/butin/<royaume>.json` : `id`, `nom`, `rarete` (commun ou rare seulement), `zone_liee`, `phrase_rigolote`, `anecdote`. V1 : 1 objet par zone (43) ; 6.4 complètera à 3 à 5 par zone. Le vérificateur contrôle zone, rareté et textes, et signale les zones sans butin.
 - **Visuel des curiosités** : médaillon générique teinté par la rareté (π pour les maths, plume pour le français), `svgCuriosite` dans `js/lib/ui-heros.js`. Des dessins propres à chaque objet pourront venir plus tard.
 - **Sauvegarde v6** : `heros.curiosites` ({ id: jour }) et `heros.sansButin`.
+
+Étape 7, découpée en 3 parties : 7.1 Registre, 7.2 Sprint brevet, 7.3 finitions (accessibilité, performance).
+
+Étape 7.1 (Registre) :
+
+- **Écran** `js/screens/registre.js` (`#/registre/semaine|mois|annee`, lien depuis la fiche de héros) ; calculs dans `js/lib/stats.js`.
+- Contenu : minutes, réponses, taux de réussite, sessions ; graphique d'activité (réponses par jour, ou par mois sur l'année ; toucher une barre affiche le détail) ; courbes des deux jauges (avec tableau des valeurs) ; forces (≥ 80 %, 5 réponses au moins) et points à renforcer (< 70 %, 4 réponses au moins, lien vers une session Points faibles) ; records ; zones par royaume avec leur état ; rapport texte pour les parents (copier ou partager).
+- **Couleurs des graphiques** : À jour `#2FA597` (trait plein), Prêt `#C98A22` (pointillés), validées sur la surface `#1C1934` (contraste et daltonisme).
+- **Sauvegarde v7** : `suiviJauges` ([{ jour, aJour, pret }], une entrée par jour, notée à l'ouverture du QG et en fin de session). Les courbes commencent à la mise à jour : pas de reconstitution du passé.

@@ -11,7 +11,7 @@ import { RARETES } from '../lib/equipement.js';
 import {
   construireSession, noterReponse, terminerQuestion, enregistrerSession, ECLAIR_SECONDES, MODES, BOSS,
 } from '../lib/session.js';
-import { etatZone, maitrise, notionsFragiles, jauges, SEUIL_REUSSITE, SEUIL_HEROIQUE } from '../lib/progression.js';
+import { etatZone, maitrise, notionsFragiles, jauges, noterJauges, SEUIL_REUSSITE, SEUIL_HEROIQUE } from '../lib/progression.js';
 import { niveau, CLASSES, familier } from '../lib/rpg.js';
 
 export const TITRE = 'Session';
@@ -525,6 +525,7 @@ async function terminer(ecran, ctx, session, zone, etatAvant) {
     recompenses = attribuerRecompenses(s.heros, b, { zoneId: zone.id, mode: session.mode, equipement, butin });
   });
   const apres = jauges(ctx.sauvegarde, royaumes);
+  if (royaumes.length) await ctx.modifier((sv) => noterJauges(sv, apres));
   const s = ctx.sauvegarde;
   const nomNotion = (id) => zone.notions.find((n) => n.id === id)?.nom || id;
   const evt = b.evenement && EVENEMENTS[b.evenement];

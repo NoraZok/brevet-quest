@@ -18,8 +18,9 @@ import * as grimoire from './screens/grimoire.js';
 import * as zone from './screens/zone.js';
 import * as voie from './screens/voie.js';
 import * as cabinet from './screens/cabinet.js';
+import * as registre from './screens/registre.js';
 
-const ROUTES = { qg, carte, heros, marchand, parametres, session, grimoire, zone, voie, cabinet };
+const ROUTES = { qg, carte, heros, marchand, parametres, session, grimoire, zone, voie, cabinet, registre };
 const ROUTE_PAR_DEFAUT = 'qg';
 
 const etat = { sauvegarde: null, dejaAffiche: false, nettoyage: null };
