@@ -10,7 +10,7 @@ import { versIso } from './dates.js';
 import { appliquerResultats } from './progression.js';
 import { nouveauHeros, reconstruireHeros } from './rpg.js';
 
-export const SCHEMA_VERSION = 5;
+export const SCHEMA_VERSION = 7;
 
 /**
  * MIGRATIONS[n] transforme une sauvegarde du schéma n en schéma n + 1.
@@ -52,6 +52,17 @@ const MIGRATIONS = {
     s.heros.modeArmes = 'deux-mains';
     return s;
   },
+  // v0.6.0 : Cabinet de curiosités (objets trouvés) et compteur de la garantie de butin.
+  5: (s) => {
+    s.heros.curiosites = {};
+    s.heros.sansButin = 0;
+    return s;
+  },
+  // v0.7.0 : suivi quotidien des deux jauges (courbes du Registre).
+  6: (s) => {
+    s.suiviJauges = [];
+    return s;
+  },
 };
 
 const NOM_BASE = 'brevet-quest';
@@ -84,6 +95,8 @@ export function nouvelleSauvegarde() {
     rappelVuLe: null,
     // Héros : voir nouveauHeros() dans rpg.js.
     heros: nouveauHeros(),
+    // Valeur des deux jauges, une entrée par jour : { jour, aJour, pret }.
+    suiviJauges: [],
   };
 }
 
@@ -116,6 +129,7 @@ export function migrer(sauvegarde) {
   }
   if (!s.quetes || !Array.isArray(s.quetes.liste)) s.quetes = { jour: null, liste: [] };
   if (!Number.isInteger(s.parametres.decalageJours)) s.parametres.decalageJours = 0;
+  if (!Array.isArray(s.suiviJauges)) s.suiviJauges = [];
   const h = s.heros && typeof s.heros === 'object' ? s.heros : {};
   s.heros = {
     ...defaut.heros,
@@ -126,6 +140,8 @@ export function migrer(sauvegarde) {
     inventaire: Array.isArray(h.inventaire) ? h.inventaire : [],
     equipement: h.equipement && typeof h.equipement === 'object' ? { ...h.equipement } : {},
     modeArmes: h.modeArmes === 'une-main' ? 'une-main' : 'deux-mains',
+    curiosites: h.curiosites && typeof h.curiosites === 'object' && !Array.isArray(h.curiosites) ? { ...h.curiosites } : {},
+    sansButin: Number.isInteger(h.sansButin) ? h.sansButin : 0,
   };
   return s;
 }

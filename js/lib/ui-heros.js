@@ -94,3 +94,27 @@ export function htmlAttributs(h) {
         </li>`).join('')}
     </ul>`;
 }
+
+const COULEURS_RARETE = { commun: '#8C86B0', rare: '#4AA3FF', epique: '#B58CFF', legendaire: '#F2B84B' };
+let compteurRelique = 0;
+
+/** Relique du Cabinet : un médaillon teinté par la rareté, avec le symbole du royaume. */
+export function svgCuriosite(royaume, rarete, inconnue = false) {
+  const id = `rel${++compteurRelique}`;
+  const c = inconnue ? '#3A3470' : COULEURS_RARETE[rarete] || COULEURS_RARETE.commun;
+  const symbole = inconnue
+    ? '<text x="32" y="41" text-anchor="middle" font-size="26" font-weight="900" fill="#8C86B0" font-family="serif">?</text>'
+    : royaume === 'maths'
+      ? '<text x="32" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#F5EFE0" font-family="serif">π</text>'
+      : '<path d="M24 44 C30 30 38 22 44 18 C42 28 36 38 26 46 Z" fill="#F5EFE0"/><path d="M24 44 L20 50" stroke="#F5EFE0" stroke-width="2" stroke-linecap="round"/>';
+  return `<svg class="relique" viewBox="0 0 64 64" aria-hidden="true">
+    <defs>
+      <radialGradient id="${id}f" cx="40%" cy="35%"><stop offset="0" stop-color="${c}" stop-opacity=".95"/><stop offset="1" stop-color="#14122B"/></radialGradient>
+      <radialGradient id="${id}h"><stop offset=".55" stop-color="${c}" stop-opacity=".35"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>
+    </defs>
+    ${inconnue ? '' : `<circle cx="32" cy="32" r="31" fill="url(#${id}h)"/>`}
+    <circle cx="32" cy="32" r="22" fill="url(#${id}f)" stroke="${c}" stroke-width="2.5"/>
+    <circle cx="32" cy="32" r="17" fill="none" stroke="#F5EFE0" stroke-opacity=".2" stroke-width="1"/>
+    ${symbole}
+  </svg>`;
+}

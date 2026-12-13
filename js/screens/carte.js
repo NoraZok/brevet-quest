@@ -5,6 +5,8 @@ import { typoArbre } from '../lib/typo.js';
 import { chargerRoyaume } from '../lib/donnees.js';
 import { htmlEtoiles, htmlEtat } from '../lib/ui.js';
 import { ETATS, etatZone, etoiles, maitriseZone } from '../lib/progression.js';
+import { sprintActif, debutSprint } from '../lib/sprint.js';
+import { dateLongue } from '../lib/dates.js';
 
 export const TITRE = 'Carte';
 
@@ -93,6 +95,19 @@ function htmlRoyaume(s, royaume) {
     }).join('')}`;
 }
 
+/** Bannière du Sprint brevet : active à partir de la date réglée dans les Paramètres. */
+function htmlSprint(s, royaume) {
+  if (!sprintActif(s)) {
+    return `<p class="texte-2 petit sprint-annonce">Sprint brevet à partir du ${esc(dateLongue(debutSprint(s)))} : toute la carte se mélangera dans des épreuves au format du brevet.</p>`;
+  }
+  return `
+    <section class="carte banniere-sprint">
+      <h2>Sprint brevet</h2>
+      <p>Toute la carte se mélange : 15 questions tirées de toutes les zones vues en classe, au format du brevet.</p>
+      <a class="bouton bouton--or bouton--plein" href="#/session/sprint-${esc(royaume.id)}/sprint">Lancer une épreuve du Conseil</a>
+    </section>`;
+}
+
 export function afficher(ecran, ctx, params) {
   const choisi = ROYAUMES.find((r) => r.id === params[0]) || ROYAUMES[0];
   ecran.innerHTML = `
@@ -114,6 +129,7 @@ export function afficher(ecran, ctx, params) {
         </div>
       </div>
     </article>
+    ${choisi.etat === 'scelle' ? '' : htmlSprint(ctx.sauvegarde, choisi)}
     <div id="royaume-zones">${choisi.etat === 'scelle'
       ? '<p class="texte-2">Ce royaume est encore scellé. Il s\'ouvrira dans une prochaine version.</p>'
       : '<p class="chargement" style="margin-top:20px">Chargement des zones…</p>'}</div>`;

@@ -298,7 +298,7 @@ Repères pour les prochaines étapes :
 - **Changement de classe** : 30 jours après le dernier choix.
 - **Sauvegarde v4** : `heros` (classe, classeLe, xp, xpRoyaume, ecus, boucliers, serie, records), reconstitué depuis l'historique à la migration (sans bonus de classe).
 
-Étape 6, découpée en 4 morceaux (décision du parent) : 6.1 personnage et équipement, 6.2 rareté, récompenses, butin surprise et Cabinet, 6.3 échoppe de Grimbold, 6.4 contenu du butin (3 à 5 objets par zone). Décision du parent : une première pull request avec l'étape 5 et le morceau 6.1, puis une seconde après 6.2 et 6.3.
+Étape 6, découpée en 4 morceaux (décision du parent) : 6.1 personnage et équipement, 6.2 rareté, récompenses, butin surprise et Cabinet, 6.3 échoppe de Grimbold, 6.4 contenu du butin (3 à 5 objets par zone). Décision du parent : une première pull request avec l'étape 5 et le morceau 6.1, puis une seconde avec 6.2. **L'échoppe de Grimbold (6.3) est mise de côté** (décision du parent, décembre 2026) : l'onglet Marchand reste un écran d'attente ; les écus s'accumulent sans usage et les boucliers de série se gagnent seulement avec la série.
 
 Étape 6.1 (personnage et équipement) :
 
@@ -308,3 +308,32 @@ Repères pour les prochaines étapes :
 - **Logique** : `js/lib/equipement.js` (emplacements bague1/bague2, mainG/mainD, deuxMains ; un objet porté sur l'emplacement jumeau y est retiré ; choisir une arme bascule le mode d'armes).
 - **Sauvegarde v5** : `heros.inventaire`, `heros.equipement`, `heros.modeArmes`.
 - **Effets de rareté** (CSS) : rare liseré, épique halo qui pulse, légendaire lueur qui respire + éclat qui balaie ; coupés par `prefers-reduced-motion`.
+
+Étape 6.2 (récompenses, butin surprise, Cabinet) :
+
+- **Logique** : `js/lib/butin.js` (`attribuerRecompenses`, appelée dans le bilan de session). Écran : `js/screens/cabinet.js` (`#/cabinet`, lien depuis la fiche de héros).
+- **Récompenses méritées** : quête du jour ou d'Éclaireur accomplie → curiosité commune (coffre) ; zone conquise (gardien) → équipement rare ; boss héroïque vaincu ou « Tout revoir » sans faute (15 questions au moins) → équipement épique. Si tout est déjà obtenu dans cette rareté : écus (15 / 40 / 80).
+- **Légendaire** (série de 30 jours, royaume conquis) : pas encore d'objet légendaire dessiné ; à prévoir (le familier évolue déjà à 30 jours).
+- **Butin surprise** : session réussie = au moins 5 réponses et 70 % ; chance 20 %, +15 % sans faute, +10 % combo ≥ 5 ; garanti à la 5e session réussie sans butin (`heros.sansButin`). Curiosité de la zone en priorité, sinon du royaume ; communes 3 fois plus fréquentes que rares. Pas d'achat, pas de relance.
+- **Données** : `data/butin/<royaume>.json` : `id`, `nom`, `rarete` (commun ou rare seulement), `zone_liee`, `phrase_rigolote`, `anecdote`. V1 : 1 objet par zone (43) ; 6.4 complètera à 3 à 5 par zone. Le vérificateur contrôle zone, rareté et textes, et signale les zones sans butin.
+- **Visuel des curiosités** : médaillon générique teinté par la rareté (π pour les maths, plume pour le français), `svgCuriosite` dans `js/lib/ui-heros.js`. Des dessins propres à chaque objet pourront venir plus tard.
+- **Sauvegarde v6** : `heros.curiosites` ({ id: jour }) et `heros.sansButin`.
+
+Étape 7, découpée en 3 parties : 7.1 Registre, 7.2 Sprint brevet, 7.3 finitions (accessibilité, performance).
+
+Étape 7.1 (Registre) :
+
+- **Écran** `js/screens/registre.js` (`#/registre/semaine|mois|annee`, lien depuis la fiche de héros) ; calculs dans `js/lib/stats.js`.
+- Contenu : minutes, réponses, taux de réussite, sessions ; graphique d'activité (réponses par jour, ou par mois sur l'année ; toucher une barre affiche le détail) ; courbes des deux jauges (avec tableau des valeurs) ; forces (≥ 80 %, 5 réponses au moins) et points à renforcer (< 70 %, 4 réponses au moins, lien vers une session Points faibles) ; records ; zones par royaume avec leur état ; rapport texte pour les parents (copier ou partager).
+- **Couleurs des graphiques** : À jour `#2FA597` (trait plein), Prêt `#C98A22` (pointillés), validées sur la surface `#1C1934` (contraste et daltonisme).
+- **Sauvegarde v7** : `suiviJauges` ([{ jour, aJour, pret }], une entrée par jour, notée à l'ouverture du QG et en fin de session). Les courbes commencent à la mise à jour : pas de reconstitution du passé.
+
+Étape 7.2 (Sprint brevet) :
+
+- **Logique** : `js/lib/sprint.js`. Début = `parametres.dateSprint`, sinon le 1er avril avant le brevet. Avant cette date, la carte affiche « Sprint brevet à partir du … » ; ensuite, une bannière « Lancer une épreuve du Conseil » par royaume.
+- **Épreuve du Conseil** (`#/session/sprint-<royaume>/sprint`) : 15 questions mélangées de toutes les zones vues en classe (ou déjà jouées) du royaume, sans habillage de préférence. Les notions comptent pour la maîtrise et la Revanche (chaque question garde sa vraie zone) ; l'état des zones (conquête, défense) n'est pas modifié.
+
+Étape 7.3 (finitions) :
+
+- Contrôles automatiques (Playwright) sur tous les écrans : zones tactiles ≥ 44 px, contraste du texte (4,5:1, ou 3:1 pour les grands titres), aucune animation en boucle quand `prefers-reduced-motion` est actif. Corrigé : royaumes et attributs scellés trop pâles, « + » des emplacements vides.
+- Poids : environ 3 Mo mis en cache une seule fois. Les icônes PNG ne sont pas recompressées (bandes visibles dans le dégradé).

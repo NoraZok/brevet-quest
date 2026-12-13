@@ -41,3 +41,6 @@ export async function trouverZone(zoneId) {
 
 /** Objets portables d'une classe (data/equipement/<classe>.json). */
 export const chargerEquipement = (classe) => chargerJson(`data/equipement/${classe}.json`).then((f) => f.objets);
+
+/** Objets du butin surprise d'un royaume (data/butin/<royaume>.json). */
+export const chargerButin = (royaume) => chargerJson(`data/butin/${royaume}.json`).then((f) => f.objets);

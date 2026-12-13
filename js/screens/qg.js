@@ -5,7 +5,7 @@ import { typoArbre } from '../lib/typo.js';
 import { portraitOrla } from '../lib/ui.js';
 import { joursJusqua, dateLongue, aujourdhui, ecartJours } from '../lib/dates.js';
 import { chargerRoyaumesOuverts } from '../lib/donnees.js';
-import { jauges, etatZone } from '../lib/progression.js';
+import { jauges, etatZone, noterJauges } from '../lib/progression.js';
 import { preparerQuetes, decrireQuete } from '../lib/quetes.js';
 import { MODES } from '../lib/session.js';
 import { verifierSerie, niveau } from '../lib/rpg.js';
@@ -141,7 +141,11 @@ export function afficher(ecran, ctx) {
   chargerRoyaumesOuverts()
     .then(async (royaumes) => {
       if (!actif) return;
-      if (preparerQuetes(ctx.sauvegarde, royaumes)) await ctx.modifier(() => {});
+      const valeurs = jauges(ctx.sauvegarde, royaumes);
+      const quetesNeuves = preparerQuetes(ctx.sauvegarde, royaumes);
+      const dernier = ctx.sauvegarde.suiviJauges.at(-1);
+      const jaugesChangees = !dernier || dernier.jour !== aujourdhui() || dernier.aJour !== valeurs.aJour || dernier.pret !== valeurs.pret;
+      if (quetesNeuves || jaugesChangees) await ctx.modifier((sv) => noterJauges(sv, valeurs));
       if (!actif) return;
       const zones = royaumes.flatMap((r) => r.zones);
       const orla = ecran.querySelector('#qg-orla');

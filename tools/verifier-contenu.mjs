@@ -95,6 +95,35 @@ async function verifierEquipement(erreurs) {
   return ids.size;
 }
 
+/** Butin surprise (data/butin/) : identifiants uniques, zone existante, rareté commun ou rare, textes présents. */
+async function verifierButin(erreurs, avertissements, idsZones) {
+  const dossier = path.join(racine, 'data/butin');
+  const ids = new Set();
+  const parZone = new Map();
+  for (const f of (await readdir(dossier)).filter((x) => x.endsWith('.json'))) {
+    const rel = `data/butin/${f}`;
+    const fichier = await lireJson(rel, erreurs);
+    if (!fichier) continue;
+    if (fichier.royaume !== f.replace('.json', '')) erreurs.push(`${rel} : « royaume » doit valoir « ${f.replace('.json', '')} »`);
+    if (!Array.isArray(fichier.objets)) { erreurs.push(`${rel} : liste « objets » manquante`); continue; }
+    for (const o of fichier.objets) {
+      const e = (m) => erreurs.push(`${rel} [${o.id ?? '?'}] : ${m}`);
+      if (!texteOk(o.id)) e('identifiant manquant');
+      else if (ids.has(o.id)) e('identifiant en double');
+      else ids.add(o.id);
+      for (const champ of ['nom', 'phrase_rigolote', 'anecdote']) if (!texteOk(o[champ])) e(`« ${champ} » manquant`);
+      // Le butin surprise est commun ou rare : l'épique et le légendaire sont réservés à l'effort.
+      if (!['commun', 'rare'].includes(o.rarete)) e('rareté du butin surprise : commun ou rare');
+      if (!idsZones.has(o.zone_liee)) e(`zone inconnue « ${o.zone_liee} »`);
+      else if (!o.zone_liee.startsWith(`${fichier.royaume}-`)) e('la zone doit appartenir au royaume du fichier');
+      parZone.set(o.zone_liee, (parZone.get(o.zone_liee) || 0) + 1);
+    }
+  }
+  const sansButin = [...idsZones].filter((z) => !parZone.has(z));
+  if (sansButin.length) avertissements.push(`${sansButin.length} zone(s) sans butin surprise : ${sansButin.join(', ')}`);
+  return ids.size;
+}
+
 export async function verifierContenu() {
   const erreurs = [];
   const avertissements = [];
@@ -164,7 +193,8 @@ export async function verifierContenu() {
     }
   }
   const nbObjets = await verifierEquipement(erreurs);
-  return { erreurs, avertissements, resume: `${idsZones.size} zone(s), ${nbQuestions} question(s), ${nbObjets} objet(s) d'équipement` };
+  const nbButin = await verifierButin(erreurs, avertissements, idsZones);
+  return { erreurs, avertissements, resume: `${idsZones.size} zone(s), ${nbQuestions} question(s), ${nbObjets} objet(s) d'équipement, ${nbButin} curiosité(s)` };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
