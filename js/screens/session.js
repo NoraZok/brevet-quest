@@ -5,6 +5,7 @@ import { typoArbre } from '../lib/typo.js';
 import { confirmer, portraitOrla, portraitBram, ouvrirGrimoire, htmlPastilles } from '../lib/ui.js';
 import { trouverZone, chargerQuestions, chargerRoyaumesOuverts, chargerEquipement, chargerButin } from '../lib/donnees.js';
 import { attribuerRecompenses } from '../lib/butin.js';
+import { estZoneSprint, preparerSprint } from '../lib/sprint.js';
 import { svgObjet } from '../lib/personnage.js';
 import { svgCuriosite } from '../lib/ui-heros.js';
 import { RARETES } from '../lib/equipement.js';
@@ -28,7 +29,7 @@ function formaterDuree(secondes) {
 
 export function afficher(ecran, ctx, params) {
   const zoneId = params[0];
-  const mode = MODES[params[1]] ? params[1] : 'standard';
+  const mode = estZoneSprint(params[0]) ? 'sprint' : MODES[params[1]] ? params[1] : 'standard';
   const minuteurs = new Set();
   let actif = true;
   const nettoyer = () => {
@@ -39,11 +40,13 @@ export function afficher(ecran, ctx, params) {
 
   ecran.innerHTML = '<p class="chargement">Préparation de la session…</p>';
 
-  trouverZone(zoneId)
-    .then(async (trouve) => {
+  const chargement = estZoneSprint(zoneId)
+    ? preparerSprint(ctx.sauvegarde, zoneId.slice('sprint-'.length)).then(({ royaume, zone, questions }) => [{ royaume, zone }, questions])
+    : trouverZone(zoneId).then(async (trouve) => {
       if (!trouve) throw new Error(`Zone inconnue : ${zoneId}`);
       return [trouve, await chargerQuestions(zoneId)];
-    })
+    });
+  chargement
     .then(([trouve, questions]) => {
       if (!actif) return;   // le joueur a déjà quitté l'écran
       lancer(ecran, ctx, trouve, questions, mode, minuteurs, nettoyer);
@@ -62,7 +65,9 @@ export function afficher(ecran, ctx, params) {
 
 /** Options de tirage selon le mode et la maîtrise actuelle. */
 function optionsSession(s, zone, mode) {
-  const priorite = [...zone.notions]
+  // Sprint : on mélange d'abord, pour que les notions à égalité viennent de toute la carte.
+  const notions = zone.sprint ? [...zone.notions].sort(() => Math.random() - 0.5) : [...zone.notions];
+  const priorite = notions
     .sort((a, b) => maitrise(s, a.id) - maitrise(s, b.id))
     .map((n) => n.id);
   const options = { mode, priorite };
@@ -88,8 +93,8 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
     nettoyer();
     ecran.innerHTML = `
       <div class="carte"><h1>Rien à revoir</h1>
-      <p>Il n'y a plus de question dans ce mode pour cette zone. Bravo !</p>
-      <a class="bouton bouton--or" href="#/zone/${esc(zone.id)}">Retour à la zone</a></div>`;
+      <p>${zone.sprint ? 'Aucune zone de ce royaume n’est encore marquée « Vu en classe ».' : 'Il n\'y a plus de question dans ce mode pour cette zone. Bravo !'}</p>
+      <a class="bouton bouton--or" href="#/${zone.sprint ? `carte/${esc(zone.royaume)}` : `zone/${esc(zone.id)}`}">Retour</a></div>`;
     typoArbre(ecran);
     return;
   }
@@ -153,7 +158,7 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
       ok: 'Quitter',
       annuler: 'Continuer',
     });
-    if (ok) ctx.naviguer(`zone/${zone.id}`);
+    if (ok) ctx.naviguer(zone.sprint ? `carte/${zone.royaume}` : `zone/${zone.id}`);
   });
 
   const zoneQ = ecran.querySelector('#zone-question');
@@ -236,7 +241,7 @@ function afficherCorrection(conteneur, q, ok, explication, outils, complement = 
     </div>`;
   conteneur.append(bloc);
   typoArbre(bloc);
-  bloc.querySelector('[data-action="grimoire"]').addEventListener('click', () => ouvrirGrimoire(zone.id));
+  bloc.querySelector('[data-action="grimoire"]').addEventListener('click', () => ouvrirGrimoire(q.zone || zone.id));
   bloc.querySelector('[data-action="suivante"]').addEventListener('click', (ev) => {
     ev.currentTarget.disabled = true;
     suivante();
@@ -511,7 +516,7 @@ function messageOrla(b) {
 
 async function terminer(ecran, ctx, session, zone, etatAvant) {
   ecran.querySelector('#zone-question').innerHTML = '<p class="chargement">Calcul du bilan…</p>';
-  const royaumeId = zone.id.split('-')[0];
+  const royaumeId = zone.royaume || zone.id.split('-')[0];
   const [royaumes, equipement, butin] = await Promise.all([
     chargerRoyaumesOuverts().catch(() => []),
     chargerEquipement('mage').catch(() => []),
@@ -602,8 +607,11 @@ async function terminer(ecran, ctx, session, zone, etatAvant) {
             </details>`).join('')}
         </section>` : ''}
       <div class="pile">
+        ${zone.sprint ? `
+        <a class="bouton bouton--or bouton--plein" href="#/session/${esc(zone.id)}/sprint">Nouvelle épreuve du Conseil</a>
+        <a class="bouton bouton--plein" href="#/carte/${esc(zone.royaume)}">Retour à la carte</a>` : `
         <a class="bouton bouton--or bouton--plein" href="#/zone/${esc(zone.id)}">Retour à la zone</a>
-        <a class="bouton bouton--plein" href="#/grimoire/${esc(zone.id)}">Ouvrir le Grimoire</a>
+        <a class="bouton bouton--plein" href="#/grimoire/${esc(zone.id)}">Ouvrir le Grimoire</a>`}
         <a class="bouton bouton--discret bouton--plein" href="#/qg">Retour au QG</a>
       </div>
     </div>`;

@@ -327,3 +327,8 @@ Repères pour les prochaines étapes :
 - Contenu : minutes, réponses, taux de réussite, sessions ; graphique d'activité (réponses par jour, ou par mois sur l'année ; toucher une barre affiche le détail) ; courbes des deux jauges (avec tableau des valeurs) ; forces (≥ 80 %, 5 réponses au moins) et points à renforcer (< 70 %, 4 réponses au moins, lien vers une session Points faibles) ; records ; zones par royaume avec leur état ; rapport texte pour les parents (copier ou partager).
 - **Couleurs des graphiques** : À jour `#2FA597` (trait plein), Prêt `#C98A22` (pointillés), validées sur la surface `#1C1934` (contraste et daltonisme).
 - **Sauvegarde v7** : `suiviJauges` ([{ jour, aJour, pret }], une entrée par jour, notée à l'ouverture du QG et en fin de session). Les courbes commencent à la mise à jour : pas de reconstitution du passé.
+
+Étape 7.2 (Sprint brevet) :
+
+- **Logique** : `js/lib/sprint.js`. Début = `parametres.dateSprint`, sinon le 1er avril avant le brevet. Avant cette date, la carte affiche « Sprint brevet à partir du … » ; ensuite, une bannière « Lancer une épreuve du Conseil » par royaume.
+- **Épreuve du Conseil** (`#/session/sprint-<royaume>/sprint`) : 15 questions mélangées de toutes les zones vues en classe (ou déjà jouées) du royaume, sans habillage de préférence. Les notions comptent pour la maîtrise et la Revanche (chaque question garde sa vraie zone) ; l'état des zones (conquête, défense) n'est pas modifié.

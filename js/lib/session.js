@@ -51,6 +51,7 @@ export const MODES = {
   tout: { nom: 'Tout revoir', detail: 'Toutes les notions · 15 à 25 questions' },
   gardien: { nom: 'Épreuve du gardien', detail: '10 questions sur toutes les notions · 8 bonnes réponses pour conquérir la zone' },
   revanche: { nom: 'Revanche', detail: 'Les questions ratées de cette zone' },
+  sprint: { nom: 'Épreuve du Conseil', detail: '15 questions mélangées sur tout le royaume, au format du brevet' },
   heroique: { nom: 'Boss héroïque', detail: '10 questions · 2 cœurs · 4 minutes · 9 bonnes réponses pour la 3e étoile' },
 };
 
@@ -67,6 +68,7 @@ export function nombreQuestions(mode, { disponibles, fragiles = 0 }) {
     standard: 10,
     gardien: 10,
     heroique: 10,
+    sprint: 15,
     'points-faibles': Math.min(12, Math.max(6, 3 * fragiles)),
     tout: Math.min(25, Math.max(15, disponibles)),
     revanche: 12,
@@ -197,16 +199,18 @@ export function enregistrerSession(sauvegarde, session, { etatAvant, jour = aujo
     resultats: session.resultats,
   });
   // Revanche : on ajoute les questions ratées, on retire celles réussies.
+  // Dans un Sprint, chaque question garde sa vraie zone (q.zone).
+  const zoneDe = (id) => session.questions.find((q) => q.id === id)?.zone || session.zone.id;
   const deja = new Set(sauvegarde.revanche.map((r) => r.q));
   for (const id of session.ratees) {
-    if (!deja.has(id)) sauvegarde.revanche.push({ q: id, zone: session.zone.id, depuis: new Date().toISOString() });
+    if (!deja.has(id)) sauvegarde.revanche.push({ q: id, zone: zoneDe(id), depuis: new Date().toISOString() });
   }
   sauvegarde.revanche = sauvegarde.revanche.filter((r) => !session.reussies.has(r.q));
 
   const maitrisee = (etatAvant === 'conquise' || etatAvant === 'menacee')
     && session.zone.notions.every((n) => maitrise(sauvegarde, n.id) >= MAITRISE_MAX);
   const notions = appliquerResultats(sauvegarde.notions, session.resultats, jour);
-  const evenement = appliquerZone(sauvegarde, session.zone, {
+  const evenement = session.zone.sprint ? null : appliquerZone(sauvegarde, session.zone, {
     mode: session.mode, taux: b.taux, etatAvant, defaite: session.defaite, jour,
   });
   const quetes = validerQuetes(sauvegarde, session.zone.id, session.mode);
@@ -230,7 +234,7 @@ export function enregistrerSession(sauvegarde, session, { etatAvant, jour = aujo
     quetes: quetes.length,
     eclaireur: quetes.some((q) => q.type === 'eclaireur'),
   });
-  const niveaux = appliquerGains(heros, gains, session.zone.id.split('-')[0]);
+  const niveaux = appliquerGains(heros, gains, session.zone.royaume || session.zone.id.split('-')[0]);
   const records = [];
   if (b.comboMax > heros.records.comboMax) {
     if (heros.records.comboMax > 0) records.push(`Meilleur combo : ×${b.comboMax}`);

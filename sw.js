@@ -36,6 +36,7 @@ const FICHIERS = [
   './js/lib/equipement.js',
   './js/lib/butin.js',
   './js/lib/stats.js',
+  './js/lib/sprint.js',
   './js/screens/bienvenue.js',
   './js/screens/qg.js',
   './js/screens/carte.js',
