@@ -298,7 +298,7 @@ Repères pour les prochaines étapes :
 - **Changement de classe** : 30 jours après le dernier choix.
 - **Sauvegarde v4** : `heros` (classe, classeLe, xp, xpRoyaume, ecus, boucliers, serie, records), reconstitué depuis l'historique à la migration (sans bonus de classe).
 
-Étape 6, découpée en 4 morceaux (décision du parent) : 6.1 personnage et équipement, 6.2 rareté, récompenses, butin surprise et Cabinet, 6.3 échoppe de Grimbold, 6.4 contenu du butin (3 à 5 objets par zone). Décision du parent : une première pull request avec l'étape 5 et le morceau 6.1, puis une seconde après 6.2 et 6.3.
+Étape 6, découpée en 4 morceaux (décision du parent) : 6.1 personnage et équipement, 6.2 rareté, récompenses, butin surprise et Cabinet, 6.3 échoppe de Grimbold, 6.4 contenu du butin (3 à 5 objets par zone). Décision du parent : une première pull request avec l'étape 5 et le morceau 6.1, puis une seconde avec 6.2. **L'échoppe de Grimbold (6.3) est mise de côté** (décision du parent, décembre 2026) : l'onglet Marchand reste un écran d'attente ; les écus s'accumulent sans usage et les boucliers de série se gagnent seulement avec la série.
 
 Étape 6.1 (personnage et équipement) :
 
