@@ -84,6 +84,8 @@ export function nouveauHeros() {
     inventaire: [],         // identifiants des objets obtenus (hors objets débloqués par niveau)
     equipement: {},         // { casque: id, ..., bague1, bague2, mainG, mainD, deuxMains }
     modeArmes: 'deux-mains', // 'une-main' (main gauche + main droite) ou 'deux-mains'
+    curiosites: {},         // Cabinet de curiosités : { idObjet: jour d'obtention }
+    sansButin: 0,           // sessions réussies d'affilée sans butin (garantie à 5)
   };
 }
 

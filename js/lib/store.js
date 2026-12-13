@@ -10,7 +10,7 @@ import { versIso } from './dates.js';
 import { appliquerResultats } from './progression.js';
 import { nouveauHeros, reconstruireHeros } from './rpg.js';
 
-export const SCHEMA_VERSION = 5;
+export const SCHEMA_VERSION = 6;
 
 /**
  * MIGRATIONS[n] transforme une sauvegarde du schéma n en schéma n + 1.
@@ -50,6 +50,12 @@ const MIGRATIONS = {
     s.heros.inventaire = [];
     s.heros.equipement = {};
     s.heros.modeArmes = 'deux-mains';
+    return s;
+  },
+  // v0.6.0 : Cabinet de curiosités (objets trouvés) et compteur de la garantie de butin.
+  5: (s) => {
+    s.heros.curiosites = {};
+    s.heros.sansButin = 0;
     return s;
   },
 };
@@ -126,6 +132,8 @@ export function migrer(sauvegarde) {
     inventaire: Array.isArray(h.inventaire) ? h.inventaire : [],
     equipement: h.equipement && typeof h.equipement === 'object' ? { ...h.equipement } : {},
     modeArmes: h.modeArmes === 'une-main' ? 'une-main' : 'deux-mains',
+    curiosites: h.curiosites && typeof h.curiosites === 'object' && !Array.isArray(h.curiosites) ? { ...h.curiosites } : {},
+    sansButin: Number.isInteger(h.sansButin) ? h.sansButin : 0,
   };
   return s;
 }

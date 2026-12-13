@@ -768,3 +768,40 @@ a { color: var(--turquoise); }
 .familier__flamme { animation: flamme 1.6s ease-in-out infinite; transform-origin: 60px 20px; }
 @keyframes flamme { 50% { transform: scale(1.25); opacity: .8; } }
 .classe--scellee { opacity: .55; cursor: default; filter: grayscale(.6); }
+
+/* ---------- Étape 6.2 : récompenses, butin surprise, Cabinet ---------- */
+
+.recompense { text-align: center; border: 2px solid var(--rarete-commun); }
+.recompense--rare { border-color: var(--rarete-rare); box-shadow: 0 0 14px rgba(74, 163, 255, .4); }
+.recompense--epique { border-color: var(--rarete-epique); animation: halo-epique 2.4s ease-in-out infinite; }
+.recompense--legendaire { border-color: var(--rarete-legendaire); animation: respire-legendaire 3s ease-in-out infinite; }
+.recompense__titre { font-family: var(--police-titre); font-weight: 900; font-size: 1.25rem; color: var(--or); margin: 0 0 6px; }
+.recompense__scene { position: relative; width: 150px; height: 150px; margin: 0 auto; display: grid; place-items: center; }
+.recompense__rayons { position: absolute; inset: 0; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(242, 184, 75, .28) 0 10deg, transparent 10deg 30deg);
+  mask: radial-gradient(circle, #000 30%, transparent 70%); -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%);
+  animation: rayons 12s linear infinite; }
+.recompense--rare .recompense__rayons { background: repeating-conic-gradient(rgba(74, 163, 255, .3) 0 10deg, transparent 10deg 30deg); }
+.recompense--epique .recompense__rayons { background: repeating-conic-gradient(rgba(181, 140, 255, .35) 0 10deg, transparent 10deg 30deg); }
+.recompense__objet { position: relative; width: 96px; height: 96px; display: grid; place-items: center; animation: apparition .8s ease-out; }
+.recompense__objet svg { width: 96px; height: 96px; }
+.recompense__nom { font-family: var(--police-titre); font-weight: 700; font-size: 1.15rem; margin: 6px 0 2px; }
+.recompense__rarete { font-size: .85rem; font-weight: 700; margin: 0 0 8px; }
+.recompense__phrase { font-style: italic; }
+.recompense__anecdote { text-align: left; background: var(--fond-2); border-radius: var(--rayon-petit); padding: 10px 12px; }
+@keyframes rayons { to { transform: rotate(360deg); } }
+@keyframes apparition { from { transform: scale(.3) rotate(-20deg); opacity: 0; } 70% { transform: scale(1.12); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .recompense__rayons { animation: none; } }
+
+.lien-cabinet { display: flex; justify-content: space-between; align-items: center; color: var(--texte); text-decoration: none; min-height: var(--tactile); }
+.vitrine h2 { display: flex; justify-content: space-between; align-items: baseline; }
+.vitrine__cases { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.case { display: grid; justify-items: center; gap: 4px; width: 100%; height: 100%; min-height: 110px; padding: 8px 4px; border-radius: var(--rayon-petit);
+  background: var(--fond-2); border: 2px solid var(--rarete-commun); color: var(--texte); font: inherit; text-align: center; cursor: pointer; }
+.case--rare { border-color: var(--rarete-rare); box-shadow: 0 0 8px rgba(74, 163, 255, .4); }
+.case--inconnue { border: 1px dashed var(--bordure-2); cursor: default; }
+.case .relique { width: 52px; height: 52px; }
+.case__nom { font-size: .74rem; line-height: 1.2; }
+.case--inconnue .case__nom { color: var(--texte-2); }
+.fiche-curiosite__visuel { display: grid; place-items: center; }
+.fiche-curiosite__visuel .relique { width: 96px; height: 96px; }

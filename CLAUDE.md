@@ -308,3 +308,13 @@ Repères pour les prochaines étapes :
 - **Logique** : `js/lib/equipement.js` (emplacements bague1/bague2, mainG/mainD, deuxMains ; un objet porté sur l'emplacement jumeau y est retiré ; choisir une arme bascule le mode d'armes).
 - **Sauvegarde v5** : `heros.inventaire`, `heros.equipement`, `heros.modeArmes`.
 - **Effets de rareté** (CSS) : rare liseré, épique halo qui pulse, légendaire lueur qui respire + éclat qui balaie ; coupés par `prefers-reduced-motion`.
+
+Étape 6.2 (récompenses, butin surprise, Cabinet) :
+
+- **Logique** : `js/lib/butin.js` (`attribuerRecompenses`, appelée dans le bilan de session). Écran : `js/screens/cabinet.js` (`#/cabinet`, lien depuis la fiche de héros).
+- **Récompenses méritées** : quête du jour ou d'Éclaireur accomplie → curiosité commune (coffre) ; zone conquise (gardien) → équipement rare ; boss héroïque vaincu ou « Tout revoir » sans faute (15 questions au moins) → équipement épique. Si tout est déjà obtenu dans cette rareté : écus (15 / 40 / 80).
+- **Légendaire** (série de 30 jours, royaume conquis) : pas encore d'objet légendaire dessiné ; à prévoir (le familier évolue déjà à 30 jours).
+- **Butin surprise** : session réussie = au moins 5 réponses et 70 % ; chance 20 %, +15 % sans faute, +10 % combo ≥ 5 ; garanti à la 5e session réussie sans butin (`heros.sansButin`). Curiosité de la zone en priorité, sinon du royaume ; communes 3 fois plus fréquentes que rares. Pas d'achat, pas de relance.
+- **Données** : `data/butin/<royaume>.json` : `id`, `nom`, `rarete` (commun ou rare seulement), `zone_liee`, `phrase_rigolote`, `anecdote`. V1 : 1 objet par zone (43) ; 6.4 complètera à 3 à 5 par zone. Le vérificateur contrôle zone, rareté et textes, et signale les zones sans butin.
+- **Visuel des curiosités** : médaillon générique teinté par la rareté (π pour les maths, plume pour le français), `svgCuriosite` dans `js/lib/ui-heros.js`. Des dessins propres à chaque objet pourront venir plus tard.
+- **Sauvegarde v6** : `heros.curiosites` ({ id: jour }) et `heros.sansButin`.

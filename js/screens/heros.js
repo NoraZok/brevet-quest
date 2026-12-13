@@ -86,6 +86,11 @@ export function afficher(ecran, ctx) {
       <p class="texte-2 petit">Tout l'équipement est cosmétique : il ne change rien aux questions.</p>
     </section>
 
+    <a class="carte lien-cabinet" href="#/cabinet">
+      <span><strong>Cabinet de curiosités</strong><br><span class="texte-2 petit">${Object.keys(h.curiosites).length} objet${Object.keys(h.curiosites).length > 1 ? 's' : ''} trouvé${Object.keys(h.curiosites).length > 1 ? 's' : ''}</span></span>
+      <span aria-hidden="true">→</span>
+    </a>
+
     ${htmlFamilier(h)}
 
     <section class="carte">

@@ -3,7 +3,11 @@
 import { esc, riche } from '../lib/dom.js';
 import { typoArbre } from '../lib/typo.js';
 import { confirmer, portraitOrla, portraitBram, ouvrirGrimoire, htmlPastilles } from '../lib/ui.js';
-import { trouverZone, chargerQuestions, chargerRoyaumesOuverts } from '../lib/donnees.js';
+import { trouverZone, chargerQuestions, chargerRoyaumesOuverts, chargerEquipement, chargerButin } from '../lib/donnees.js';
+import { attribuerRecompenses } from '../lib/butin.js';
+import { svgObjet } from '../lib/personnage.js';
+import { svgCuriosite } from '../lib/ui-heros.js';
+import { RARETES } from '../lib/equipement.js';
 import {
   construireSession, noterReponse, terminerQuestion, enregistrerSession, ECLAIR_SECONDES, MODES, BOSS,
 } from '../lib/session.js';
@@ -469,6 +473,35 @@ const EVENEMENTS = {
   'defense-ratee': { titre: 'Défense fragile', texte: 'La zone reste menacée et sa protection raccourcit. Revois le Grimoire puis retente.', classe: 'braise' },
 };
 
+/** Carte d'une récompense : rayons et lueur selon la rareté (coupés par prefers-reduced-motion). */
+function htmlRecompense(r, i) {
+  const rarete = RARETES[r.rarete]?.nom || '';
+  if (r.type === 'ecus') {
+    return `<section class="carte recompense"><p class="recompense__raison">${esc(r.raison)}</p>
+      <p class="recompense__nom texte-or">+${r.ecus} écus</p></section>`;
+  }
+  const o = r.objet;
+  const visuel = r.type === 'equipement'
+    ? svgObjet(o.emplacement, o.calque, `rec${i}`)
+    : svgCuriosite(o.zone_liee.split('-')[0], o.rarete);
+  return `
+    <section class="carte recompense recompense--${r.rarete}">
+      <p class="recompense__titre">${r.surprise ? 'Butin surprise !' : r.type === 'equipement' ? 'Nouvel équipement !' : 'Coffre ouvert !'}</p>
+      <div class="recompense__scene">
+        <span class="recompense__rayons" aria-hidden="true"></span>
+        <span class="recompense__objet">${visuel}</span>
+      </div>
+      <p class="recompense__nom">${esc(o.nom)}</p>
+      <p class="recompense__rarete rarete--${r.rarete}">${esc(rarete)} · ${esc(r.raison)}</p>
+      ${r.type === 'curiosite' ? `
+        <p class="recompense__phrase">${esc(o.phrase_rigolote)}</p>
+        <p class="recompense__anecdote"><strong>Le savais-tu ?</strong> ${esc(o.anecdote)}</p>
+        <a class="bouton bouton--petit" href="#/cabinet">Voir le Cabinet de curiosités</a>`
+        : `<p class="recompense__phrase">${esc(o.description)}</p>
+        <a class="bouton bouton--petit" href="#/heros">L’équiper</a>`}
+    </section>`;
+}
+
 function messageOrla(b) {
   if (b.taux === 100) return 'Sans faute ! Tes réponses sont solides comme les remparts.';
   if (b.taux >= 70) return 'Belle session ! Revois les quelques points ratés et ce sera parfait.';
@@ -478,10 +511,19 @@ function messageOrla(b) {
 
 async function terminer(ecran, ctx, session, zone, etatAvant) {
   ecran.querySelector('#zone-question').innerHTML = '<p class="chargement">Calcul du bilan…</p>';
-  const royaumes = await chargerRoyaumesOuverts().catch(() => []);
+  const royaumeId = zone.id.split('-')[0];
+  const [royaumes, equipement, butin] = await Promise.all([
+    chargerRoyaumesOuverts().catch(() => []),
+    chargerEquipement('mage').catch(() => []),
+    chargerButin(royaumeId).catch(() => []),
+  ]);
   const avant = jauges(ctx.sauvegarde, royaumes);
   let b;
-  await ctx.modifier((s) => { b = enregistrerSession(s, session, { etatAvant }); });
+  let recompenses = [];
+  await ctx.modifier((s) => {
+    b = enregistrerSession(s, session, { etatAvant });
+    recompenses = attribuerRecompenses(s.heros, b, { zoneId: zone.id, mode: session.mode, equipement, butin });
+  });
   const apres = jauges(ctx.sauvegarde, royaumes);
   const s = ctx.sauvegarde;
   const nomNotion = (id) => zone.notions.find((n) => n.id === id)?.nom || id;
@@ -510,6 +552,7 @@ async function terminer(ecran, ctx, session, zone, etatAvant) {
         <p class="bulle__texte"><span class="bulle__nom">Orla</span>${esc(messageOrla(b))}</p>
       </div>
       ${raisonDefaite ? `<p class="texte-braise">${esc(raisonDefaite)}</p>` : ''}
+      ${recompenses.map(htmlRecompense).join('')}
       ${b.niveaux.niveauApres > b.niveaux.niveauAvant ? `
         <section class="carte evenement evenement--or niveau-gagne">
           <h2>Niveau ${b.niveaux.niveauApres} !</h2>
