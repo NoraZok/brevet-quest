@@ -332,3 +332,8 @@ Repères pour les prochaines étapes :
 
 - **Logique** : `js/lib/sprint.js`. Début = `parametres.dateSprint`, sinon le 1er avril avant le brevet. Avant cette date, la carte affiche « Sprint brevet à partir du … » ; ensuite, une bannière « Lancer une épreuve du Conseil » par royaume.
 - **Épreuve du Conseil** (`#/session/sprint-<royaume>/sprint`) : 15 questions mélangées de toutes les zones vues en classe (ou déjà jouées) du royaume, sans habillage de préférence. Les notions comptent pour la maîtrise et la Revanche (chaque question garde sa vraie zone) ; l'état des zones (conquête, défense) n'est pas modifié.
+
+Étape 7.3 (finitions) :
+
+- Contrôles automatiques (Playwright) sur tous les écrans : zones tactiles ≥ 44 px, contraste du texte (4,5:1, ou 3:1 pour les grands titres), aucune animation en boucle quand `prefers-reduced-motion` est actif. Corrigé : royaumes et attributs scellés trop pâles, « + » des emplacements vides.
+- Poids : environ 3 Mo mis en cache une seule fois. Les icônes PNG ne sont pas recompressées (bandes visibles dans le dégradé).

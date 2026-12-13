@@ -528,7 +528,7 @@ a { color: var(--turquoise); }
 }
 .onglet .royaume__embleme { width: 34px; height: 34px; }
 .onglet[aria-current="page"] { border-color: var(--or); color: var(--texte); background: var(--surface-2); box-shadow: 0 0 12px rgba(242, 184, 75, .25); }
-.onglet--scelle { opacity: .6; }
+.onglet--scelle { opacity: .72; }
 
 .carte-niveau { font-size: 1rem; color: var(--texte-2); margin: 18px 0 8px; }
 
@@ -654,7 +654,7 @@ a { color: var(--turquoise); }
 .attribut { display: grid; text-align: center; padding: 8px 4px; border-radius: var(--rayon-petit); background: var(--fond-2); border: 1px solid var(--bordure); }
 .attribut__nom { font-size: .78rem; color: var(--texte-2); }
 .attribut__valeur { font-family: var(--police-titre); font-weight: 900; font-size: 1.3rem; color: var(--turquoise); }
-.attribut--scelle { opacity: .5; }
+.attribut--scelle { opacity: .72; }
 
 .voie h1 { text-align: center; }
 .classes { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
@@ -723,7 +723,7 @@ a { color: var(--turquoise); }
 .slot:focus-visible, .slot:hover { border-color: var(--or); }
 .slot__vignette { width: 44px; height: 44px; display: grid; place-items: center; }
 .slot__vignette .objet-apercu { width: 44px; height: 44px; }
-.slot__vide { font-size: 1.6rem; color: var(--bordure-2); }
+.slot__vide { font-size: 1.6rem; color: var(--texte-2); }
 .slot__nom { font-size: .72rem; color: var(--texte-2); }
 .slot__objet { font-size: .78rem; font-weight: 700; line-height: 1.15; }
 
