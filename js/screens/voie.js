@@ -72,6 +72,8 @@ export function afficher(ecran, ctx) {
     if (!ok) return;
     await ctx.modifier((s) => choisirClasse(s.heros, id));
     ctx.toast(`Te voilà ${CLASSES[id].nom} !`);
-    ctx.naviguer(premier ? 'qg' : 'heros');
+    // « Retour » ne doit pas ramener sur ce choix : on remplace l'écran au lieu d'en empiler un.
+    if (!premier && ctx.hashPrecedent === '#/heros') history.back();
+    else ctx.remplacerRoute(premier ? 'qg' : 'heros');
   });
 }
