@@ -5,6 +5,7 @@ import { typoArbre } from '../lib/typo.js';
 import { confirmer, portraitOrla, portraitBram, ouvrirGrimoire, htmlPastilles } from '../lib/ui.js';
 import { trouverZone, chargerQuestions, chargerRoyaumesOuverts, chargerEquipement, chargerButin } from '../lib/donnees.js';
 import { attribuerRecompenses } from '../lib/butin.js';
+import { definirAvantMiseAJour } from '../lib/mises-a-jour.js';
 import { estZoneSprint, preparerSprint } from '../lib/sprint.js';
 import { svgObjet } from '../lib/personnage.js';
 import { svgCuriosite } from '../lib/ui-heros.js';
@@ -32,6 +33,8 @@ export function afficher(ecran, ctx, params) {
   const mode = estZoneSprint(params[0]) ? 'sprint' : MODES[params[1]] ? params[1] : 'standard';
   const minuteurs = new Set();
   let actif = true;
+  // Écran quitté (autre écran affiché) : le bilan ne doit plus s'afficher ici.
+  const nav = { quitte: false, avant: ctx.hashPrecedent };
   const nettoyer = () => {
     actif = false;
     for (const id of minuteurs) clearInterval(id);
@@ -49,7 +52,7 @@ export function afficher(ecran, ctx, params) {
   chargement
     .then(([trouve, questions]) => {
       if (!actif) return;   // le joueur a déjà quitté l'écran
-      lancer(ecran, ctx, trouve, questions, mode, minuteurs, nettoyer);
+      lancer(ecran, ctx, trouve, questions, mode, minuteurs, nettoyer, nav);
     })
     .catch((e) => {
       console.warn(e);
@@ -60,7 +63,68 @@ export function afficher(ecran, ctx, params) {
       typoArbre(ecran);
     });
 
-  return nettoyer;
+  return () => { nav.quitte = true; nettoyer(); };
+}
+
+/**
+ * Protège la session contre le bouton « Retour » du téléphone.
+ *
+ * L'historique devient : [écran d'avant] [session] [garde]. « Retour » retire
+ * la garde sans changer d'adresse : pendant les questions, on demande
+ * confirmation ; après le bilan, on va à la zone. L'entrée « session » est
+ * marquée : y revenir plus tard ne relance pas les questions (voir app.js).
+ */
+function protegerHistorique(ctx, nav, destRetour) {
+  const hashSession = location.hash;
+  history.replaceState({ bq: 'session' }, '');
+  history.pushState({ bq: 'garde' }, '');
+  let sortie = null;
+  let enConfirmation = false;
+
+  definirAvantMiseAJour(() => (nav.fini ? Promise.resolve(true) : confirmer({
+    titre: 'Mettre à jour maintenant ?',
+    message: 'L’app va redémarrer : les réponses de cette session ne seront pas enregistrées. Tu peux aussi finir la session d’abord.',
+    ok: 'Mettre à jour',
+    annuler: 'Finir la session',
+  })));
+
+  // Nous sommes sur l'entrée « session » : on la remplace par la destination,
+  // ou on recule si la destination est justement l'écran d'avant.
+  const sortir = (dest) => {
+    if (nav.avant && nav.avant === `#/${dest}`) history.back();
+    else ctx.remplacerRoute(dest);
+  };
+  // Depuis l'entrée « garde » : on la retire d'abord.
+  nav.quitterVers = (dest) => {
+    sortie = dest;
+    history.back();
+  };
+
+  ctx.surRetour(async () => {
+    if (location.hash !== hashSession || !history.state || history.state.bq !== 'session') return;
+    if (sortie !== null) {
+      const dest = sortie;
+      sortie = null;
+      sortir(dest);
+      return;
+    }
+    if (nav.fini) {
+      sortir(destRetour);
+      return;
+    }
+    // Pendant les questions : on remet la garde et on demande.
+    history.pushState({ bq: 'garde' }, '');
+    if (enConfirmation) return;
+    enConfirmation = true;
+    const ok = await confirmer({
+      titre: 'Quitter la session ?',
+      message: 'Les réponses de cette session ne seront pas enregistrées.',
+      ok: 'Quitter',
+      annuler: 'Continuer',
+    });
+    enConfirmation = false;
+    if (ok && !nav.fini && !nav.quitte) nav.quitterVers(destRetour);
+  });
 }
 
 /** Options de tirage selon le mode et la maîtrise actuelle. */
@@ -82,7 +146,7 @@ function optionsSession(s, zone, mode) {
   return options;
 }
 
-function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, nettoyer) {
+function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, nettoyer, nav) {
   const etatAvant = etatZone(ctx.sauvegarde, zone);
   const session = construireSession(zone, questions, optionsSession(ctx.sauvegarde, zone, mode));
   const total = session.questions.length;
@@ -98,6 +162,9 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
     typoArbre(ecran);
     return;
   }
+
+  const destRetour = zone.sprint ? `carte/${zone.royaume}` : `zone/${zone.id}`;
+  protegerHistorique(ctx, nav, destRetour);
 
   ecran.innerHTML = `
     <div class="session">
@@ -146,7 +213,7 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
       session.tempsEcoule = true;
       session.index = total;
       nettoyer();
-      terminer(ecran, ctx, session, zone, etatAvant);
+      terminer(ecran, ctx, session, zone, etatAvant, nav);
     }
   }, 1000);
   minuteurs.add(idChrono);
@@ -158,7 +225,7 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
       ok: 'Quitter',
       annuler: 'Continuer',
     });
-    if (ok) ctx.naviguer(zone.sprint ? `carte/${zone.royaume}` : `zone/${zone.id}`);
+    if (ok && !nav.fini && !nav.quitte) nav.quitterVers(destRetour);
   });
 
   const zoneQ = ecran.querySelector('#zone-question');
@@ -187,7 +254,7 @@ function lancer(ecran, ctx, { royaume, zone }, questions, mode, minuteurs, netto
     if (session.defaite) session.index = total;
     if (session.index >= total) {
       nettoyer();
-      terminer(ecran, ctx, session, zone, etatAvant);
+      terminer(ecran, ctx, session, zone, etatAvant, nav);
       return;
     }
     afficherQuestion();
@@ -514,7 +581,10 @@ function messageOrla(b) {
   return 'Pas de panique : commence par le Grimoire, puis reviens. Chaque erreur t\'apprend quelque chose.';
 }
 
-async function terminer(ecran, ctx, session, zone, etatAvant) {
+async function terminer(ecran, ctx, session, zone, etatAvant, nav) {
+  // Une seule fois (fin du chrono et dernière réponse au même moment, par exemple).
+  if (nav.fini) return;
+  nav.fini = true;
   ecran.querySelector('#zone-question').innerHTML = '<p class="chargement">Calcul du bilan…</p>';
   const royaumeId = zone.royaume || zone.id.split('-')[0];
   const [royaumes, equipement, butin] = await Promise.all([
@@ -531,6 +601,8 @@ async function terminer(ecran, ctx, session, zone, etatAvant) {
   });
   const apres = jauges(ctx.sauvegarde, royaumes);
   if (royaumes.length) await ctx.modifier((sv) => noterJauges(sv, apres));
+  // Le joueur a quitté pendant le calcul : la session est enregistrée, rien à afficher.
+  if (nav.quitte) return;
   const s = ctx.sauvegarde;
   const nomNotion = (id) => zone.notions.find((n) => n.id === id)?.nom || id;
   const evt = b.evenement && EVENEMENTS[b.evenement];
@@ -617,4 +689,13 @@ async function terminer(ecran, ctx, session, zone, etatAvant) {
     </div>`;
   typoArbre(ecran);
   window.scrollTo(0, 0);
+
+  // Liens du bilan : on quitte proprement la session (la garde de l'historique
+  // est retirée), pour que « Retour » ne ramène jamais sur ces questions.
+  ecran.addEventListener('click', (ev) => {
+    const lien = ev.target.closest('a[href^="#/"]');
+    if (!lien || nav.quitte) return;
+    ev.preventDefault();
+    nav.quitterVers(lien.getAttribute('href').slice(2));
+  });
 }

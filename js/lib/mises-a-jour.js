@@ -2,6 +2,16 @@
 
 let travailleurEnAttente = null;
 let rechargementDemande = false;
+let avantMiseAJour = null;
+
+/**
+ * Un écran peut demander confirmation avant d'appliquer la mise à jour
+ * (la page se recharge : une session en cours serait perdue).
+ * `fn` renvoie une promesse de booléen ; null pour retirer la demande.
+ */
+export function definirAvantMiseAJour(fn) {
+  avantMiseAJour = fn;
+}
 
 function montrerBandeau(travailleur) {
   travailleurEnAttente = travailleur;
@@ -11,8 +21,9 @@ function montrerBandeau(travailleur) {
 export function initMisesAJour() {
   if (!('serviceWorker' in navigator)) return;
 
-  document.getElementById('bouton-maj').addEventListener('click', () => {
-    if (!travailleurEnAttente) return;
+  document.getElementById('bouton-maj').addEventListener('click', async () => {
+    if (!travailleurEnAttente || rechargementDemande) return;
+    if (avantMiseAJour && !(await avantMiseAJour())) return;
     rechargementDemande = true;
     document.getElementById('bouton-maj').disabled = true;
     travailleurEnAttente.postMessage({ type: 'APPLIQUER_MAJ' });

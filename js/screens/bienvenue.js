@@ -46,7 +46,7 @@ export function afficher(ecran, ctx) {
     }
     await ctx.modifier((s) => { s.joueur.prenom = prenom; });
     demanderStockagePersistant();
-    ctx.naviguer('voie');
+    ctx.remplacerRoute('voie');
   });
 
   const champFichier = ecran.querySelector('#fichier-restaurer');

@@ -337,3 +337,9 @@ Repères pour les prochaines étapes :
 
 - Contrôles automatiques (Playwright) sur tous les écrans : zones tactiles ≥ 44 px, contraste du texte (4,5:1, ou 3:1 pour les grands titres), aucune animation en boucle quand `prefers-reduced-motion` est actif. Corrigé : royaumes et attributs scellés trop pâles, « + » des emplacements vides.
 - Poids : environ 3 Mo mis en cache une seule fois. Les icônes PNG ne sont pas recompressées (bandes visibles dans le dégradé).
+
+Bouton « Retour » du téléphone (décembre 2026) :
+
+- Une session ne se relance **jamais** par « Retour », « Suivant » ou un rechargement. L'écran de session marque son entrée d'historique (`history.state.bq`) et ajoute une entrée « garde » : « Retour » pendant les questions demande confirmation ; après le bilan, il mène à la zone. Une entrée de session marquée est redirigée vers la zone (`js/app.js`).
+- `ctx.remplacerRoute(route)` change d'écran sans empiler d'entrée (utilisé après le prénom et le choix de la voie) ; `ctx.surRetour(fn)` réagit à « Retour » sur la même adresse.
+- « Mettre à jour » pendant une session demande confirmation (la page redémarre).
